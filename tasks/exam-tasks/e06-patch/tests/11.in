@@ -1,0 +1,151 @@
+file doc/f0.txt 14
+end
+++
+begin begin if
+begin y=2
+return
+beta -- else
+beta x=1
+-- ++ ++
+loop
+
+if return
+x=1 y=2
+if
+y=2 ++
+file src/f1.txt 14
+{
+begin -- y=2
+delta delta }
+return {
+end alpha
+-- }
+alpha end x=1
+loop y=2
+return
+x=1 beta end
+++ @@ if
+loop
+++ else
+++ ++
+file A/f2.txt 15
+begin
+else y=2
+y=2 begin
+alpha @@ else
+loop beta else
+delta
+begin
+--
+x=1 delta
+
+++ loop
+++ else else
+{ if
+y=2
+y=2
+file A/f3.txt 17
+delta
+{
+++ beta
+{ alpha
+++ loop
+end -- delta
+else
+@@ --
+if @@
+-- gamma
+alpha beta
+} loop
+y=2 } {
+delta ++ beta
+return --
+beta
+beta y=2 beta
+patch
+--- a/doc/f0.txt
++++ b/doc/f0.txt.new
+@@ -1,11 +1,11 @@
+ end
+ ++
+-else -- y=2
++alpha
++if begin
++return
++y=2
+ delta return loop
+ begin begin if
+-begin y=2
+--- ++ ++
+-loop
+ 
+ if return
+ x=1 y=2
+--- a/src/f1.txt
++++ b/src/f1.txt
+@@ -1,10 +1,15 @@ @@ -1 +1 @@
+ {
+ begin -- y=2
+ delta delta }
++if
++@@ -- y=2
++begin
+ return {
+ {
++delta @@ alpha
++--
+ end alpha
+--- }
++-- end
+ alpha end x=1
+ loop y=2
+ return
+@@ -15,3 +20,4 @@
+ y=2 x=1
+ ++ else
+ ++ ++
++{ x=1
+--- a/A/f2.txt
++++ b/A/f2.txt.new
+@@ -2,12 +2,15 @@
+ else y=2
+ y=2 begin
+ alpha @@ else
++gamma @@
++}
++beta if
+ if
+-delta
+ begin
+ --
+ x=1 delta
+ 
++++ x=1
+ ++ loop
+ ++ else else
+ { if
+diff --git a/A/f3.txt b/A/f3.txt
+index 123..456 100644
+--- a/A/f3.txt
++++ b/A/f3.txt
+@@ -4,16 +4,16 @@ 
+ { alpha
+ ++ loop
+ end -- delta
+-else
+-@@ --
+ if @@
+ -- gamma
+ alpha beta
+-} loop
++gamma gamma @@
++end
++} @@
++delta
+ y=2 } {
+ delta ++ beta
+ gamma @@
+ begin
+ else begin
+ return --
+-beta

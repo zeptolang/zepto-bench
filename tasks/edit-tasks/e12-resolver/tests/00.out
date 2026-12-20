@@ -1,0 +1,16 @@
+ok 2
++ app 1.0.0
++ log 1.0.0
+app 1.0.0 by project
+log 1.0.0 by app (2.0.0 available)
+ok 3
++ theme 1.5.0
+app 1.0.0 by project
+log 1.0.0 by app (2.0.0 available)
+theme 1.5.0 by project,app? (2.0.0 available)
+app 1.0.0 by project
+log 1.0.0 by app (2.0.0 available)
+theme 1.5.0 by app? (2.0.0 available)
+ok 2
+- theme 1.5.0
+conflict theme

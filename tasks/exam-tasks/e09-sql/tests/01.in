@@ -1,0 +1,10 @@
+table e 0
+x:int y:text
+select * from e
+select count(*), count(x), sum(x), min(y) from e
+select x, count(*) from e group by x
+select sum(x) as s from e having count(*)=0
+select x from e having 1=1
+select 1 from e
+select max(x)+1 from e having count(*)>0
+select * from e a left join e b on a.x=b.x

@@ -1,0 +1,565 @@
+no match
+rule 1
+match ?*r=[] ?x=((2 -3 2 b) (2 b 2 a) (g b a 2))
+0: (f (1 a) g)
+no match
+match ?y=(b)
+match ?*r=[(f f)] ?x=(g g)
+0: (g 1 (((-3 1 -3 g) (b b) g) 1 ((2) a)))
+no match
+rule 2
+match ?y=2
+no match
+error: no rule 19
+0: (g ((a b) (-3 b b g) () (1 b)) f)
+match
+rule 3
+no match
+rule 4
+no match
+0: (g () (((g f) -3 1)))
+0: (f g a)
+0: (f (2 (b f) (f f) g) 2)
+0: (f ((-3)) (((f 1) (g b 1) (f g g g)) -3))
+0: (f 2 (g (() (2)) g))
+0: (g b b)
+0: (g ((b b 2) a) -3)
+0: (g (() (b b g)) (f ()))
+0: (g a ((() b) ((g g 2 g) (1 2 g) 1 (2 b f)) ((1 1 -3) (b) 1) (2 (f f a))))
+no match
+no match
+rule 5
+0: (f (a 2 ()) (((1) (1 g) g) (2 (2 a)) ()))
+no match
+0: (f -3 ())
+0: (f (1 () 2) g)
+0: (f 2 (a -3))
+no match
+no match
+no match
+1: (f (?x 1 ?x) ?y ?*r) => a
+2: (g (?y) ?*r) => b
+3: (f a ?*r) => g
+4: (g (a 1 ?y -3) ?x) => f
+5: (g 2 a) => 1
+0: (g (a (g f g) 1) f)
+no match
+no match
+no match
+no match
+0: (g b -3)
+no match
+no match
+0: (f (b (a -3 a) a 2) (2 (g b (1 2 f))))
+rule 6
+no match
+0: (g () 1)
+0: (f b (((a f 1) (g a)) 2 f (f (a) (b 2 f))))
+no match
+no match
+no match
+rule 7
+#7 1
+1: 1
+no match
+no match
+2: (((b a -3) g) (f -3 (1 b) 2))
+0: (f g ())
+match ?*r=[((g 1 -3) g (f f))] ?x=a
+match ?*r=[] ?x=(g)
+match ?*r=[g (f (b 2) 2 2)] ?x=((f 2) () 2)
+1: g
+match ?*r=[((a 1) 2 g)] ?x=((b) (f 1))
+1: (-3 f a)
+1: ()
+0: (f () ((g (-3 2 a)) (1 (-3 2) () (a)) f ((1 -3) -3)))
+0: (f () g)
+1: b
+no match
+rule 8
+#7 (f ((f -3) g (g f)) 1)
+1: (f ((f -3) g (g f)) 1)
+error: unbound variable ?x
+no match
+1: g
+dropped 4
+rule 9
+1: (f (?x 1 ?x) ?y ?*r) => a
+2: (g (?y) ?*r) => b
+3: (f a ?*r) => g
+5: (g 2 a) => 1
+6: (f f ?y ?*r) => (-3 f ?y)
+7: (g ?x ?y ?*r) => ?y
+8: (f (?y) ?y ?*r) => -3
+9: (f ?x a) => b
+1: (-3 f b)
+no match
+no match
+no match
+no match
+rule 10
+no match
+rule 11
+match ?*r=[] ?x=f
+#7 -3
+1: -3
+no match
+match ?y=b
+rule 12
+match ?*r=[] ?x=(f -3 1)
+no match
+0: (f ((b 2 1) 1) b)
+1: (f () ((a 2 2) (2 -3 1) (a) ()))
+0: (f (2 (2 -3) f (f f)) (a ((a 1 g)) ((1 b a) (2 b a)) 1))
+no match
+#7 (((2 -3 b) () (-3 a 2 a)) 2 (-3 (f 2 -3 -3) f))
+1: (((2 -3 b) () (-3 a 2 a)) 2 (-3 (f 2 -3 -3) f))
+error: unbound variable ?y
+match ?y=1
+1: (f (?x 1 ?x) ?y ?*r) => a
+2: (g (?y) ?*r) => b
+3: (f a ?*r) => g
+5: (g 2 a) => 1
+6: (f f ?y ?*r) => (-3 f ?y)
+7: (g ?x ?y ?*r) => ?y
+8: (f (?y) ?y ?*r) => -3
+9: (f ?x a) => b
+10: (f (g g) ?x) => b
+11: (g g ?x) => b
+12: (f -3 ?y ?*r) => -3
+0: (f ((1 g b) 1 (b g 2)) f)
+match ?y=(a ((2 a b) 2) g)
+1: (f (?x 1 ?x) ?y ?*r) => a
+2: (g (?y) ?*r) => b
+3: (f a ?*r) => g
+5: (g 2 a) => 1
+6: (f f ?y ?*r) => (-3 f ?y)
+7: (g ?x ?y ?*r) => ?y
+8: (f (?y) ?y ?*r) => -3
+9: (f ?x a) => b
+10: (f (g g) ?x) => b
+11: (g g ?x) => b
+12: (f -3 ?y ?*r) => -3
+error: unbound variable ?x
+error: unbound variable ?x
+no match
+0: (f 2 (-3 g -3))
+match ?z=f
+error: no rule 15
+no match
+rule 13
+1: (f (?x 1 ?x) ?y ?*r) => a
+2: (g (?y) ?*r) => b
+3: (f a ?*r) => g
+5: (g 2 a) => 1
+6: (f f ?y ?*r) => (-3 f ?y)
+7: (g ?x ?y ?*r) => ?y
+8: (f (?y) ?y ?*r) => -3
+9: (f ?x a) => b
+10: (f (g g) ?x) => b
+11: (g g ?x) => b
+12: (f -3 ?y ?*r) => -3
+13: (f ?x ?y ?*r) => (g ?x b -3)
+3: b
+1: (-3 1 ((2 2) g))
+1: -3
+#13 (g b b -3)
+#7 b
+2: b
+no match
+1: (f (?x 1 ?x) ?y ?*r) => a
+2: (g (?y) ?*r) => b
+3: (f a ?*r) => g
+5: (g 2 a) => 1
+6: (f f ?y ?*r) => (-3 f ?y)
+7: (g ?x ?y ?*r) => ?y
+8: (f (?y) ?y ?*r) => -3
+9: (f ?x a) => b
+10: (f (g g) ?x) => b
+11: (g g ?x) => b
+12: (f -3 ?y ?*r) => -3
+13: (f ?x ?y ?*r) => (g ?x b -3)
+match ?*r=[] ?x=b
+#7 (2 (b a) (a b) -3)
+1: (2 (b a) (a b) -3)
+2: b
+1: a
+no match
+no match
+1: g
+1: ((1 b (b g b)) ((2 b) (f) (g -3)))
+#13 (g ((a g -3 -3) (g b) (g 1)) b -3)
+#7 b
+2: b
+no match
+match ?*r=[] ?x=((-3 -3 2) (g -3) (1 f))
+2: b
+1: (f (?x 1 ?x) ?y ?*r) => a
+2: (g (?y) ?*r) => b
+3: (f a ?*r) => g
+5: (g 2 a) => 1
+6: (f f ?y ?*r) => (-3 f ?y)
+7: (g ?x ?y ?*r) => ?y
+8: (f (?y) ?y ?*r) => -3
+9: (f ?x a) => b
+10: (f (g g) ?x) => b
+11: (g g ?x) => b
+12: (f -3 ?y ?*r) => -3
+13: (f ?x ?y ?*r) => (g ?x b -3)
+2: b
+no match
+#13 (g (() a (g b g 1)) b -3)
+#7 b
+2: b
+no match
+#7 1
+1: 1
+no match
+1: b
+rule 14
+#7 (-3 ((-3) ()) (1 (f 1 1) b g))
+#13 (-3 ((-3) ()) (1 (g 1 b -3) b g))
+#7 (-3 ((-3) ()) (1 b b g))
+3: (-3 ((-3) ()) (1 b b g))
+#7 f
+1: f
+#13 (g ((-3 f b a) ()) b -3)
+#7 b
+2: b
+no match
+no match
+rule 15
+2: b
+#7 ()
+1: ()
+match ?*r=[] ?x=()
+2: b
+dropped 5
+dropped 7
+0: (g 2 ())
+2: b
+error: no rule 4
+dropped 15
+0: (g b ((2 -3 2 (1 f b -3)) ((2 1 f) 1 (1 b)) 1 ((2 f) 2)))
+rule 16
+match ?*r=[f] ?x=()
+no match
+rule 17
+no match
+error: no rule 5
+0: (g () a)
+error: unexpected end
+error: no rule 4
+0: (g (a 1 1) (1 1))
+0: (g () (1 (a (b 1 -3)) ((f) (1 2))))
+0: (g ((a f f) (-3 2 f) g b) 2)
+no match
+1: (g 2 b -3)
+#13 (g (-3 2) b -3)
+1: (g (-3 2) b -3)
+no match
+#3 (g () (() ((b -3) g) ((1 g) -3)))
+1: (g () (() ((b -3) g) ((1 g) -3)))
+dropped 11
+1: (g 2 b -3)
+0: (g ((1 a) -3) ())
+no match
+no match
+match ?*r=[] ?x=()
+no match
+no match
+no match
+#17 (g (b (a g)) (() g () f))
+1: (g (b (a g)) (() g () f))
+0: (g () (((2 g) (b b) f) g 1))
+no match
+no match
+no match
+error: no rule 19
+#13 (g (() 2 (b)) b -3)
+1: (g (() 2 (b)) b -3)
+#13 (g 1 b -3)
+1: (g 1 b -3)
+0: (g (b (b b g f) -3) (() 2))
+match ?*r=[] ?x=g
+error: unbound variable ?x
+dropped 14
+rule 18
+match ?y=(g -3 f)
+match ?x=-3
+error: no rule 15
+no match
+dropped 1
+match ?z=1
+0: (g ((-3 2 1) f (-3 2 2)) (((-3) g (2) f) 1))
+no match
+0: (g (1 b) ((f 2) ((-3 2) -3 2 (2 f 1)) ((g 2) (b 2 -3))))
+error: trailing input
+error: no rule 11
+0: (g 1 (((a -3) (g b g 1) b (b -3 1 1)) -3 -3))
+no match
+1: (g b b -3)
+0: (g () a)
+no match
+rule 19
+1: (g ((2 b 1 1) (b b)) b -3)
+#13 (g ((-3) (g -3) 2 (g 1 b -3)) a)
+1: (g ((-3) (g -3) 2 (g 1 b -3)) a)
+no match
+0: (g (-3 2 2) -3)
+1: (g g b -3)
+rule 20
+match ?*r=[f b] ?x=1
+1: g
+1: (-3 f (1 b -3))
+#13 (g (g 1 ()) b -3)
+1: (g (g 1 ()) b -3)
+dropped 9
+1: (g 2 b -3)
+error: unbound variable ?y
+0: (g ((a b) (1 b)) ())
+no match
+1: (g g b -3)
+no match
+#2 (g ((1 b b) (2 1 -3) (1 b 2)) b)
+1: (g ((1 b b) (2 1 -3) (1 b 2)) b)
+1: (g (2 2 (f) b) b -3)
+no match
+1: (g (2 (2 -3) (g 2 b -3)) (b (2 1)))
+rule 21
+0: (g a f)
+no match
+dropped 3
+2: b
+1: (g ((g a) -3 ()) b -3)
+rule 22
+rule 23
+error: trailing input
+no match
+0: (g g (1 (())))
+match ?*r=[] ?x=((2 g b) -3 ())
+no match
+no match
+0: (g 1 (1 g 1))
+match ?z=1
+match ?*r=[((b) -3)] ?x=()
+1: (g ((b) (f b) (g g -3) ()) b -3)
+no match
+error: unbound variable ?x
+0: (g (-3 1) (g))
+no match
+no match
+no match
+no match
+1: (g 1 (((b b f) (f) (f)) ((-3 f f) (a b) -3) (() g (1 2 b f) a)))
+no match
+1: (g (g (g 1 b -3) (g b)) (() ((b 1 2) f) 1 ()))
+dropped 2
+no match
+no match
+rule 24
+no match
+no match
+error: unbound variable ?y
+match ?z=(2 (2 1) a (-3 -3))
+error: unexpected end
+0: (g (() f (g)) (((g) 2 (a a) (g b f)) 2 2))
+no match
+#13 (g ((1 b) (1 2 g) (2 1) (g)) b -3)
+1: (g ((1 b) (1 2 g) (2 1) (g)) b -3)
+rule 25
+#13 (g (f) b -3)
+1: (g (f) b -3)
+1: (g g b -3)
+6: (f f ?y ?*r) => (-3 f ?y)
+8: (f (?y) ?y ?*r) => -3
+10: (f (g g) ?x) => b
+12: (f -3 ?y ?*r) => -3
+13: (f ?x ?y ?*r) => (g ?x b -3)
+16: (g (?y 1 2) ?x) => ?x
+17: (f f ?*r) => b
+18: (g ?x ?x) => f
+19: (f 1 ?x) => ((g f) (?x b 2) b)
+20: (g (-3 2 f ?x) a) => a
+21: (f b ?y ?*r) => a
+22: (g ?x a) => (b b ())
+23: (f (f 1 2 ?y) ?*r) => ()
+24: (f ?y ?x) => ?x
+25: (f ?y ?*r) => (())
+no match
+0: (g -3 f)
+no match
+0: (g b ())
+error: no rule 9
+no match
+no match
+no match
+no match
+0: (g -3 2)
+error: no rule 5
+no match
+no match
+0: (g -3 (() ((g f) () (g a) ())))
+no match
+1: (b b ())
+error: no rule 1
+0: f
+no match
+#13 (g () b -3)
+1: (g () b -3)
+no match
+match ?*r=[2 (-3)] ?x=(1 a)
+no match
+0: b
+error: unbound variable ?x
+0: (g b ((2 1) (a ())))
+no match
+error: unbound variable ?y
+rule 26
+dropped 12
+rule 27
+no match
+no match
+1: (g (b) b -3)
+no match
+no match
+rule 28
+rule 29
+no match
+no match
+1: (g ((a) (2)) b -3)
+0: (g () (g))
+1: (g ((2 a) (-3 g) 1 1) b -3)
+match ?*r=[((b g f a))] ?x=()
+#13 (g ((-3 1 -3) -3 (a a 1 f) 2) b -3)
+1: (g ((-3 1 -3) -3 (a a 1 f) 2) b -3)
+no match
+no match
+match ?x=()
+1: (g (2) b -3)
+0: (g b (b f 1))
+rule 30
+6: (f f ?y ?*r) => (-3 f ?y)
+8: (f (?y) ?y ?*r) => -3
+10: (f (g g) ?x) => b
+13: (f ?x ?y ?*r) => (g ?x b -3)
+16: (g (?y 1 2) ?x) => ?x
+17: (f f ?*r) => b
+18: (g ?x ?x) => f
+19: (f 1 ?x) => ((g f) (?x b 2) b)
+20: (g (-3 2 f ?x) a) => a
+21: (f b ?y ?*r) => a
+22: (g ?x a) => (b b ())
+23: (f (f 1 2 ?y) ?*r) => ()
+24: (f ?y ?x) => ?x
+25: (f ?y ?*r) => (())
+26: (f () ?y ?*r) => ((g) ?y)
+27: (f ?x ?y ?*r) => (() (a) ?x)
+28: (f (a ?x) ?x) => a
+29: (f (?x g) ?x) => (1 (?x a g))
+30: (g () ?y ?*r) => ?y
+0: (g f ((2) f g))
+match
+no match
+1: (g a b -3)
+rule 31
+1: ()
+no match
+#13 (g () b -3)
+#30 b
+2: b
+match ?*r=[] ?x=1
+no match
+no match
+no match
+no match
+6: (f f ?y ?*r) => (-3 f ?y)
+8: (f (?y) ?y ?*r) => -3
+10: (f (g g) ?x) => b
+13: (f ?x ?y ?*r) => (g ?x b -3)
+16: (g (?y 1 2) ?x) => ?x
+17: (f f ?*r) => b
+18: (g ?x ?x) => f
+19: (f 1 ?x) => ((g f) (?x b 2) b)
+20: (g (-3 2 f ?x) a) => a
+21: (f b ?y ?*r) => a
+22: (g ?x a) => (b b ())
+23: (f (f 1 2 ?y) ?*r) => ()
+24: (f ?y ?x) => ?x
+25: (f ?y ?*r) => (())
+26: (f () ?y ?*r) => ((g) ?y)
+27: (f ?x ?y ?*r) => (() (a) ?x)
+28: (f (a ?x) ?x) => a
+29: (f (?x g) ?x) => (1 (?x a g))
+30: (g () ?y ?*r) => ?y
+31: (g ?x ?*r) => ()
+2: ()
+match ?*r=[((2 2))] ?x=b
+#6 (-3 f b)
+1: (-3 f b)
+no match
+no match
+#13 (g b b -3)
+#31 ()
+2: ()
+no match
+match ?x=g
+#13 (g ((g 2 -3 g) a 2 (1 f)) b -3)
+#31 ()
+2: ()
+match ?*r=[] ?x=(a 2)
+1: ()
+rule 32
+#13 (g ((g f g) (g 2) -3) b -3)
+#31 ()
+2: ()
+2: ()
+2: ()
+no match
+1: ()
+1: (b b ())
+match ?*r=[] ?x=f
+2: ()
+no match
+no match
+rule 33
+#13 (g ((1 f -3)) b -3)
+#31 ()
+2: ()
+no match
+no match
+#31 ()
+1: ()
+0: 1
+no match
+match ?*r=[b] ?x=(2)
+1: ()
+#31 ()
+1: ()
+no match
+#13 (g () b -3)
+#30 b
+2: b
+no match
+match ?*r=[] ?x=(2 1 ())
+no match
+match ?z=(((a a) 2) (-3 () (2 2 2)) g)
+no match
+error: trailing input
+rule 34
+no match
+0: g
+error: no rule 4
+#13 (g b b -3)
+#31 ()
+2: ()
+#31 ()
+1: ()
+no match
+1: ()
+no match
+1: ()
+no match
+1: ()
+#31 ()
+1: ()

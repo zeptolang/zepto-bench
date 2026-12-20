@@ -1,0 +1,14 @@
+rule 1
+rule 2
+#2 (+ 1 (len ((b c))))
+#2 (+ 1 (+ 1 (len ())))
+#1 (+ 1 (+ 1 0))
+builtin (+ 1 1)
+builtin 2
+5: 2
+match ?*b=[1 ()] ?a=(x y)
+1: (5 (* 4611686018427387904 2) (- -7 01))
+error: unbound variable ?y
+error: unexpected end
+dropped 2
+1: (len ()) => 0

@@ -1,0 +1,98 @@
+query 1
+w
+abc
+aXc
+a%c
+a_c
+a.c
+(5 rows)
+query 2
+w
+abc
+aXc
+ac
+a%c
+a_c
+a.c
+(6 rows)
+query 3
+w
+abc
+aXc
+ac
+a%c
+ABC
+a_c
+a.c
+it's
+ 'a'
+(9 rows)
+query 4
+w
+(0 rows)
+query 5
+w
+(0 rows)
+query 6
+w
+abc
+(1 rows)
+query 7
+w
+a.c
+(1 rows)
+query 8
+w
+it's
+ 'a'
+(2 rows)
+query 9
+w
+abc
+aXc
+ac
+a%c
+a_c
+a.c
+(6 rows)
+query 10
+w
+abc
+aXc
+ac
+a%c
+a_c
+a.c
+(6 rows)
+query 11
+w
+abc
+aXc
+a%c
+ABC
+a_c
+a.c
+(6 rows)
+query 12
+w
+(0 rows)
+query 13
+w
+(0 rows)
+query 14
+w|v
+abc|abc
+a_c|a_c
+aXc|aXc
+(3 rows)
+query 15
+?|?
+ 'a'|it's
+(1 rows)
+query 16
+w
+aXc
+a%c
+a_c
+a.c
+(4 rows)

@@ -1,0 +1,11 @@
+cursor 1 2 visible
+bells 1
+history 0
+screen
+|abcd |
+|f   x|
+|y23!5|
+styles
+1 0-0: bold
+1 4-4: bold
+2 0-4: bold

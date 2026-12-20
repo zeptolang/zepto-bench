@@ -1,0 +1,19 @@
+screen 12 6
+row border pad=1 align=center
+  col border w=3 h=9 id=tall
+    text id=t "in\nside"
+  text h=0 id=zero "zero"
+  col border w=2 h=2 id=two
+    text id=u "u"
+  col border w=1 id=one
+    text id=v "v"
+  col border w=9 h=3 id=wide
+    text id=x "wide text"
+screen 8 4
+col align=end pad=1
+  row border h=1 id=p
+    text id=q "q"
+  text w=20 id=r "abcdefghijklmnop"
+screen 6 5
+col border pad=3 id=deep
+  text id=s "s"

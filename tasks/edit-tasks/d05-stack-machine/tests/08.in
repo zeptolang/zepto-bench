@@ -1,0 +1,27 @@
+const a 5
+const a 6
+const a
+const
+const a 5 6
+const 5 a
+const a a
+const 1x 2y
+const b 9223372036854775808
+const b -9223372036854775809
+const b +5
+const b 5
+const b x
+const b 7
+1: const c 1
+ push c
+x: const x 1
+x: const d 1
+ push d
+const a: 1
+const e 1:
+ push e
+Const f 1
+const: const g 1 ; fine
+ push g
+ const g 1;2
+---

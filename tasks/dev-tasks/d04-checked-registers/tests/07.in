@@ -1,0 +1,616 @@
+set b -9223372036854775808
+add b b
+print b
+hex b
+set b -9223372036854775808
+sub b b
+print b
+hex b
+set b -9223372036854775808
+mul b b
+print b
+hex b
+set b -9223372036854775808
+div b b
+print b
+hex b
+set b -9223372036854775808
+rem b b
+print b
+hex b
+set b -9223372036854775808
+and b b
+print b
+hex b
+set b -9223372036854775808
+xor b b
+print b
+hex b
+set b -9223372036854775807
+add b b
+print b
+hex b
+set b -9223372036854775807
+sub b b
+print b
+hex b
+set b -9223372036854775807
+mul b b
+print b
+hex b
+set b -9223372036854775807
+div b b
+print b
+hex b
+set b -9223372036854775807
+rem b b
+print b
+hex b
+set b -9223372036854775807
+and b b
+print b
+hex b
+set b -9223372036854775807
+xor b b
+print b
+hex b
+set b -4611686018427387904
+add b b
+print b
+hex b
+set b -4611686018427387904
+sub b b
+print b
+hex b
+set b -4611686018427387904
+mul b b
+print b
+hex b
+set b -4611686018427387904
+div b b
+print b
+hex b
+set b -4611686018427387904
+rem b b
+print b
+hex b
+set b -4611686018427387904
+and b b
+print b
+hex b
+set b -4611686018427387904
+xor b b
+print b
+hex b
+set b -4294967296
+add b b
+print b
+hex b
+set b -4294967296
+sub b b
+print b
+hex b
+set b -4294967296
+mul b b
+print b
+hex b
+set b -4294967296
+div b b
+print b
+hex b
+set b -4294967296
+rem b b
+print b
+hex b
+set b -4294967296
+and b b
+print b
+hex b
+set b -4294967296
+xor b b
+print b
+hex b
+set b -2147483648
+add b b
+print b
+hex b
+set b -2147483648
+sub b b
+print b
+hex b
+set b -2147483648
+mul b b
+print b
+hex b
+set b -2147483648
+div b b
+print b
+hex b
+set b -2147483648
+rem b b
+print b
+hex b
+set b -2147483648
+and b b
+print b
+hex b
+set b -2147483648
+xor b b
+print b
+hex b
+set b -10
+add b b
+print b
+hex b
+set b -10
+sub b b
+print b
+hex b
+set b -10
+mul b b
+print b
+hex b
+set b -10
+div b b
+print b
+hex b
+set b -10
+rem b b
+print b
+hex b
+set b -10
+and b b
+print b
+hex b
+set b -10
+xor b b
+print b
+hex b
+set b -3
+add b b
+print b
+hex b
+set b -3
+sub b b
+print b
+hex b
+set b -3
+mul b b
+print b
+hex b
+set b -3
+div b b
+print b
+hex b
+set b -3
+rem b b
+print b
+hex b
+set b -3
+and b b
+print b
+hex b
+set b -3
+xor b b
+print b
+hex b
+set b -2
+add b b
+print b
+hex b
+set b -2
+sub b b
+print b
+hex b
+set b -2
+mul b b
+print b
+hex b
+set b -2
+div b b
+print b
+hex b
+set b -2
+rem b b
+print b
+hex b
+set b -2
+and b b
+print b
+hex b
+set b -2
+xor b b
+print b
+hex b
+set b -1
+add b b
+print b
+hex b
+set b -1
+sub b b
+print b
+hex b
+set b -1
+mul b b
+print b
+hex b
+set b -1
+div b b
+print b
+hex b
+set b -1
+rem b b
+print b
+hex b
+set b -1
+and b b
+print b
+hex b
+set b -1
+xor b b
+print b
+hex b
+set b 0
+add b b
+print b
+hex b
+set b 0
+sub b b
+print b
+hex b
+set b 0
+mul b b
+print b
+hex b
+set b 0
+div b b
+print b
+hex b
+set b 0
+rem b b
+print b
+hex b
+set b 0
+and b b
+print b
+hex b
+set b 0
+xor b b
+print b
+hex b
+set b 1
+add b b
+print b
+hex b
+set b 1
+sub b b
+print b
+hex b
+set b 1
+mul b b
+print b
+hex b
+set b 1
+div b b
+print b
+hex b
+set b 1
+rem b b
+print b
+hex b
+set b 1
+and b b
+print b
+hex b
+set b 1
+xor b b
+print b
+hex b
+set b 2
+add b b
+print b
+hex b
+set b 2
+sub b b
+print b
+hex b
+set b 2
+mul b b
+print b
+hex b
+set b 2
+div b b
+print b
+hex b
+set b 2
+rem b b
+print b
+hex b
+set b 2
+and b b
+print b
+hex b
+set b 2
+xor b b
+print b
+hex b
+set b 3
+add b b
+print b
+hex b
+set b 3
+sub b b
+print b
+hex b
+set b 3
+mul b b
+print b
+hex b
+set b 3
+div b b
+print b
+hex b
+set b 3
+rem b b
+print b
+hex b
+set b 3
+and b b
+print b
+hex b
+set b 3
+xor b b
+print b
+hex b
+set b 10
+add b b
+print b
+hex b
+set b 10
+sub b b
+print b
+hex b
+set b 10
+mul b b
+print b
+hex b
+set b 10
+div b b
+print b
+hex b
+set b 10
+rem b b
+print b
+hex b
+set b 10
+and b b
+print b
+hex b
+set b 10
+xor b b
+print b
+hex b
+set b 2147483648
+add b b
+print b
+hex b
+set b 2147483648
+sub b b
+print b
+hex b
+set b 2147483648
+mul b b
+print b
+hex b
+set b 2147483648
+div b b
+print b
+hex b
+set b 2147483648
+rem b b
+print b
+hex b
+set b 2147483648
+and b b
+print b
+hex b
+set b 2147483648
+xor b b
+print b
+hex b
+set b 4294967295
+add b b
+print b
+hex b
+set b 4294967295
+sub b b
+print b
+hex b
+set b 4294967295
+mul b b
+print b
+hex b
+set b 4294967295
+div b b
+print b
+hex b
+set b 4294967295
+rem b b
+print b
+hex b
+set b 4294967295
+and b b
+print b
+hex b
+set b 4294967295
+xor b b
+print b
+hex b
+set b 4294967296
+add b b
+print b
+hex b
+set b 4294967296
+sub b b
+print b
+hex b
+set b 4294967296
+mul b b
+print b
+hex b
+set b 4294967296
+div b b
+print b
+hex b
+set b 4294967296
+rem b b
+print b
+hex b
+set b 4294967296
+and b b
+print b
+hex b
+set b 4294967296
+xor b b
+print b
+hex b
+set b 3037000499
+add b b
+print b
+hex b
+set b 3037000499
+sub b b
+print b
+hex b
+set b 3037000499
+mul b b
+print b
+hex b
+set b 3037000499
+div b b
+print b
+hex b
+set b 3037000499
+rem b b
+print b
+hex b
+set b 3037000499
+and b b
+print b
+hex b
+set b 3037000499
+xor b b
+print b
+hex b
+set b 3037000500
+add b b
+print b
+hex b
+set b 3037000500
+sub b b
+print b
+hex b
+set b 3037000500
+mul b b
+print b
+hex b
+set b 3037000500
+div b b
+print b
+hex b
+set b 3037000500
+rem b b
+print b
+hex b
+set b 3037000500
+and b b
+print b
+hex b
+set b 3037000500
+xor b b
+print b
+hex b
+set b 4611686018427387904
+add b b
+print b
+hex b
+set b 4611686018427387904
+sub b b
+print b
+hex b
+set b 4611686018427387904
+mul b b
+print b
+hex b
+set b 4611686018427387904
+div b b
+print b
+hex b
+set b 4611686018427387904
+rem b b
+print b
+hex b
+set b 4611686018427387904
+and b b
+print b
+hex b
+set b 4611686018427387904
+xor b b
+print b
+hex b
+set b 9223372036854775806
+add b b
+print b
+hex b
+set b 9223372036854775806
+sub b b
+print b
+hex b
+set b 9223372036854775806
+mul b b
+print b
+hex b
+set b 9223372036854775806
+div b b
+print b
+hex b
+set b 9223372036854775806
+rem b b
+print b
+hex b
+set b 9223372036854775806
+and b b
+print b
+hex b
+set b 9223372036854775806
+xor b b
+print b
+hex b
+set b 9223372036854775807
+add b b
+print b
+hex b
+set b 9223372036854775807
+sub b b
+print b
+hex b
+set b 9223372036854775807
+mul b b
+print b
+hex b
+set b 9223372036854775807
+div b b
+print b
+hex b
+set b 9223372036854775807
+rem b b
+print b
+hex b
+set b 9223372036854775807
+and b b
+print b
+hex b
+set b 9223372036854775807
+xor b b
+print b
+hex b

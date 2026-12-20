@@ -1,0 +1,4803 @@
+mode wrap
+set s 42
+set m 6364136223846793005
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t
+mul s m
+add s 1442695040888963407
+set t s
+shr t 33
+xor t s
+print t

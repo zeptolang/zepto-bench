@@ -1,0 +1,18 @@
+regions 0:
+none
+network 0 0
+error: unknown town a
+error: unknown town a
+error: town a exists
+error: unknown town b
+error: unknown town b
+error: unknown town c
+0: a
+0: a
+none
+regions 1: 1/a
+none
+network 0 0
+error: same town
+error: unknown town b
+regions 1: 1/a

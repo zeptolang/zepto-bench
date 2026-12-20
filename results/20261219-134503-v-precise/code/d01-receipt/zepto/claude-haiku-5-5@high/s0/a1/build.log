@@ -1,0 +1,4 @@
+main.zepto:46:5: error: this is not a Zepto comment
+        // Discount: pct% of subtotal, rounded half away from zero.
+        ^
+    help: comments start with #

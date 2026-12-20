@@ -1,0 +1,225 @@
+query 1
+sku|sku|?|val
+(0 rows)
+query 2
+a|id|?
+8|1|0
+5|2|0
+(2 rows)
+query 3
+?|n1|n2|val
+-10|-3|0|-36
+-17|-1|0|-11
+NULL|NULL|0|NULL
+-15|10|0|100
+-35|0|0|0
+-36|0|0|0
+-4|7|0|63
+(7 rows)
+query 4
+n0
+(0 rows)
+query 5
+?|n1|n2
+Green|NULL|blue
+(1 rows)
+query 6
+val
+-5
+-5
+-5
+(3 rows)
+query 7
+val|n1|n2
+(0 rows)
+query 8
+n0
+(0 rows)
+query 9
+val|?
+(0 rows)
+query 10
+?|n1|val
+(0 rows)
+query 11
+c|?|?
+Red|Red|8
+(1 rows)
+query 12
+?|?
+NULL|redred
+(1 rows)
+query 13
+n0|val|n2
+(0 rows)
+query 14
+c|?
+(0 rows)
+query 15
+c0|id|n2
+12|19|it's
+11|5|redred
+10|9|a b
+(3 rows)
+query 16
+a|c1
+(0 rows)
+query 17
+val|?
+red|9
+it's|12
+blue|8
+axb|8
+a_b|6
+a b|10
+Red|8
+Green|2
+(8 rows)
+query 18
+?|val
+1|-3
+1|-3
+1|-3
+1|-3
+1|-3
+1|-3
+1|-3
+1|-3
+(8 rows)
+query 19
+val|?|?|n3
+it's|Red|6|redred
+it's|red|7|redred
+it's|blue|10|redred
+it's|Red|14|redred
+it's|a_b|1|redred
+it's|axb|10|redred
+it's|NULL|4|redred
+it's|it's|8|redred
+(8 rows)
+query 20
+error: ambiguous column id
+query 21
+n0
+(0 rows)
+query 22
+n0|n1|?|c3
+-1|15|15|a_b
+(1 rows)
+query 23
+n0|val|?|n3
+8|9|50%|NULL
+8|10|50%|NULL
+8|50%|50%|NULL
+(3 rows)
+query 24
+?|c1|val
+axb|1|NULL
+axb|1|blue
+axb|1|it's
+axb|2|10
+(4 rows)
+query 25
+?|val|b|k
+-10|1|a b|-1
+(1 rows)
+query 26
+?|val|v2|?
+blue|redred|NULL|96
+(1 rows)
+query 27
+?
+(0 rows)
+query 28
+id|a|b|val
+32|3|redred|NULL
+1|6|blue|NULL
+40|7|a_b|NULL
+13|7|9|NULL
+(4 rows)
+query 29
+val|?|v2
+50%|9|-2
+(1 rows)
+query 30
+b|c1|n2|val
+NULL|NULL|Green|4
+10|10|50%|4
+50%|50%|redred|4
+9|9|50%|4
+Green|Green|Red|4
+Red|Red|Green|4
+a b|a b|10|4
+a_b|a_b|10|4
+(8 rows)
+query 31
+n0|n1|id|n3
+(0 rows)
+query 32
+b
+a b
+Green
+a_b
+Red
+NULL
+blue
+50%
+(7 rows)
+query 33
+id|a|c
+3|9|NULL
+2|5|10
+22|4|50%
+12|10|9
+30|2|Green
+26|-1|Green
+11|-3|Green
+21|-2|Red
+(8 rows)
+query 34
+val|v1|n2
+(0 rows)
+query 35
+id|?
+9|a b
+10|a b
+28|a b
+35|a b
+(4 rows)
+query 36
+c0|val|?|v3
+Red|NULL|NULL|NULL
+NULL|NULL|NULL|NULL
+9|NULL|NULL|NULL
+it's|NULL|NULL|NULL
+(4 rows)
+query 37
+c|id|c2
+NULL|3|NULL
+NULL|20|NULL
+NULL|7|NULL
+NULL|4|NULL
+10|2|10
+50%|22|50%
+9|12|9
+Green|30|Green
+(8 rows)
+query 38
+sku|val|k|b
+Green|10|1|NULL
+it's|8|2|it's
+a b|4|-2|NULL
+50%|3|-3|axb
+(4 rows)
+query 39
+val
+17
+23
+21
+9
+12
+(5 rows)
+query 40
+n0|val|v2|?
+1|10|1|3
+(1 rows)

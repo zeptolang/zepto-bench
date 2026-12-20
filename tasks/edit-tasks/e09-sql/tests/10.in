@@ -1,0 +1,107 @@
+table t1 12
+id:int a:int b:text val:int
+1|8|9|7
+2|12|red|
+3|0|a_b|0
+4|12|10|4
+5|2||4
+6|3|redred|
+7|-2|a_b|-3
+8|8||11
+9|-1|axb|0
+10|5||
+11|3||9
+12|6|10|5
+table t2 10
+id:int a:int c:text
+1|1|blue
+2|-2|Green
+3|-3|red
+4|-2|Red
+5||
+6||9
+7||
+8|0|red
+9||redred
+10|10|redred
+table items 9
+sku:text val:int k:int b:text
+10|2|-2|
+red|3||blue
+blue|8|7|axb
+|8|11|a b
+Red|||Red
+||3|redred
+|7||
+|8|9|
+red|5|5|
+SELECT b, -8*val, t1.id FROM t1 WHERE t1.a=CASE When 3<t1.a THEN id WHEN case WHEN b like 'r%d' THEN a WHEN val BETWEEN t1 . val AND a THEN t1.a end IN (id) then id WHEN t1.b IS NULL THEN val else t1.id end
+SELECT z1.a*y.id AS val FROM t2 x1 JOIN t2 AS y on x1 . c>x1.c AND CASE WHEN CASE WHEN 'red'<=y.c Then 10 WHEN x1.a IS null THEN x1.a END IS NOT NULL Then y.c END LIKE '%''%' join t2 z1 ON z1.c = x1.c
+SELECT DISTINCT CASE WHEN CASE when COUNT(items.val)<>6 then MIN(y.val) when -10<=SUM(items.k) then SUM(k) End in (min(DISTINCT y.val)) then min(y.id) when max(CASE WHEN y.val<items.val THEN y.b END)<>MIN(items.b) THEN MAX(CASE WHEN '50%' LIKE '50%' THEN 8 else k end) END As c0, case when SUM(0) between 1 AND 3 THEN 5 ELSE 6 END AS n1, COUNT(id) - 4 as val, MIN(items.sku) AS n3 FROM items JOIN t1 y On CASE WHEN id IS NULL then NULL when items.b LIKE '_%_' THEN sku WHEN items.b<=items . sku then '''' end = CASE when items.b not LIKE '%b' THEN NULL when sku = items.b THEN 'yes' WHEN y.val <> 5 then NULL else '''' END AND y.val-1 = case when a <> CASE WHEN items.k NOT IN (items.k) then items.val when '10' like '%b' THEN a when a between 3 and y.val THEN items.val ELSE y . val END then items.val ELSE items.val end GROUP by y.b having (COUNT(a-y.val) - max(distinct y.val*-1)) BETWEEN MAX(DISTINCT y.a) AND 1 or Min(distinct case WHEN CASE when 5 in (items.val, id) THEN '''' else '''' END = 'it''s' THEN items.b WHEN items.k IS null then items.sku WHEN (NULL * a)>id THEN '''' else NULL END)>=case when CASE WHEN max(distinct '10') LIKE 'r%d' THEN y . b ELSE max(y.b) END <> case when MIN(sku) in(y.b) Then NULL end then y.b end order BY val desc, val
+select items.val as c0, val + items.val, k AS c2, CASE when case WHEN items.b<items.sku THEN NULL WHEN b like '%e%' THEN NULL END LIKE '%''%' then 8 When case WHEN k + items.k=val then 'blue' When items.val=(7-k) THEN 'x' else sku END <> items . sku then val END AS val FROM items
+select sum(y.a) FROM items join t2 y ON y.id=items.k JOIN t1 z1 ON z1.a=y.a group BY items.k HAVING SUM(CASE WHEN CASE WHEN (k-k)<=0 THEN NULL ELSE z1.val end<(z1.id+k) THEN NULL WHEN y.a+k not IN (6, y.a, z1.a) THEN z1.id END)>9 LIMIT 8 offset 1
+SELECT c from t2 ORDER BY CASE WHEN c LIKE '%b' Then id WHEN a <> id THEN a END DESC, t2 . c ASC
+SELECT case WHEN 0 between val AND id then t1.val else a END as n0 FROM t1 where id BETWEEN id AND id ORDER BY (t1 . val*id) desc, n0 desc, t1.val ASC LIMIT 8 OFFSET 4
+SELECT id as c0, null FROM items left JOIN t2 y ON y.a=items.val WHERE 0=id--11 and (CASE when -1 = 11 THEN items.val else a END IS NULL OR items.val not in (id))
+SELECT count(distinct id)-7, MIN(DISTINCT 12) as c1, c AS c2, 5 from t2 WHERE (null+id)<t2.a OR CASE when CASE WHEN c LIKE '%\%' THEN id ELSE -3 end<>10 then '''' WHEN t2.c IN(t2.c) THEN c else 'x' end Not IN(c,c) OR CASE when a>=a Then a when 'blue' LIKE '_ed' THEN a else 3 end NOT IN (a, a, id) AND (id*4) BETWEEN a AND id group BY t2.c ORDER by c2 ASC, COUNT ( * ) DESC, sum(DISTINCT a)*COUNT(*)
+select t2.id AS val, t1.id from t1 Join t2 on t2.a=t1.val and CASE WHEN case when t1.id IS NULL THEN 'x' END <> CASE when (t2.id - t1.id) <> 4 THEN 'yes' WHEN (9 * t1 . a)=t2.a then b when t2.c like 'r%d' then '''' else 'x' END then t1.a WHEN CASE when t1.id=t2.id THEN 'yes' else NULL END<>b THEN t1.id ELSE t1.val END<=3 where val NOT IN (t1.id, val, t1.id) order BY val, (t1.id+t1.a) ASC
+SELECT t1.a-id FROM t1 ORDER by t1 . b, b
+SELECT 'a b' as val, COUNT(*) From t1 AS x1 where b<>'Green' ORDER BY MIN(b), val DESC, Case when 'blue' IS NULL then Min(DISTINCT x1.id) end DESC
+select DISTINCT 0*9 AS n0 From t2 WHERE (t2.id NOT BETWEEN a AND a AND id>id) ORDER BY n0 DESC, n0 DESC, n0
+SELECT CASE WHEN min(x1.a) = SUM(DISTINCT y1.a) THEN COUNT(DISTINCT t2.a*t2.a) end FROM t1 AS x1 join t1 AS y1 ON y1.id=x1.id left JOIN t2 ON t2.a=y1.val Where c not LIKE '_ed'
+select * FROM t1 LEFT join t1 AS y1 ON y1.val=t1.a ORDER By t1.b desc, CASE WHEN t1.id NOT IN (t1.id, y1.id, t1.a) THEN 'yes' ELSE y1.b END desc, t1.id desc
+SELECT distinct CASE When case WHEN 'axb' LIKE 'r%d' THEN val END=items.val THEN '''' ELSE 'yes' end AS val, (id+-5) FROM t2 JOIN items ON items.val=t2.id
+SELECT 'redred' AS val from t1 JOIN t2 AS y ON y.id=t1.val where c<>b GROUP BY y.id, y.id Having COUNT(CASE WHEN (t1.a-t1.a) in (y.a) THEN y.a else NULL END)<11 ORDER BY val, val
+SELECT max(t2.c) AS val, 'blue' AS c1 from t2 LEFT JOIN t2 y1 ON (5 IS NULL OR CASE WHEN CASE WHEN (y1.id+t2.id) IN (4, t2.a, y1 . a) THEN t2.id WHEN (y1.id*NULL) BETWEEN -8 and y1.a then -11 when y1.a + y1.id between t2.a and t2.id THEN t2.id ELSE y1.a end>=CASE WHEN t2.c<=t2.c THEN t2.id when y1.c LIKE '%e%' THEN 11 end THEN null WHEN y1.c Is NOT null THEN y1.a ELSE t2.a END<t2.id) JOIN t2 z1 ON z1.id=y1.a WHERE not t2.id*y1.id>=null group by z1.a, z1.a HAVING (CASE WHEN 2=max(distinct t2.id) then min(y1.id) when MIN(distinct t2.c) NOT LIKE '50%' THEN z1.a ELSE 9 End <> COUNT(*) OR Count ( * ) IN (min(DISTINCT CASE WHEN NULL<=case when 9 is null then y1.a ELSE z1.a end Then y1.a when CASE When z1.c Like '50%' THEN t2.id END IN (z1.a, t2.id) THEN 4 END), COUNT ( * ))) order by val ASC, COUNT(*) DESC, CASE when 'redred' LIKE '%\%' THEN COUNT(distinct y1.id) else count ( * ) END DESC
+SELECT sum(distinct val) AS val FROM t1 having max(t1.b) LIKE '50%' ORDER BY 'redred' ASC, COUNT(*)
+SELECT COUNT(*), max(t1.a) AS c1, MIN(b) AS val, 'red' as c3 FROM t1 where (Case WHEN -7 is NOT null then t1.id when 6 IS Null THEN val ELSE val END NOT IN (id, NULL, a) AND b NOT LIKE '_%_') or t1.id NOT in (id, 12, id) GROUP BY t1.id HAVING 0 is NULL or CASE WHEN Min(distinct CASE When b IS not NULL then 'yes' WHEN '10' not LIKE '%e%' then 'Green' end)<MIN(b) THEN '''' WHEN count ( * ) IN (count(t1.val), COUNT(val), max(DISTINCT CASE WHEN (2 - t1.id) <> t1.val THEN 5 when t1.id<=t1.id-t1.val Then t1.val when 2 IS NULL then val end)) THEN MIN('red') WHEN MIN(Case WHEN a=t1.val*a then 'x' when t1.b=b then 'yes' when t1.val = val THEN 'yes' ELSE 'yes' end) NOT LIKE '%b' THEN 'yes' ELSE CASE when 'it''s'=max('red') then 'yes' ELSE '9' end end<='a_b' order BY val ASC, val
+select * from items x1 where b LIKE '%' AND ('Green' NOT in(x1.b) AND b<CASE WHEN sku LIKE '%e%' THEN 'x' when x1.k=(-9 + 1) then x1 . b end) ORDER BY '10' desc, 10 ASC
+select distinct 'Red' As val, CASE WHEN case when 2 + id not between NULL AND count ( * ) THEN COUNT(*) ELSE id END BETWEEN Count(distinct val) AND 9 THEN MIN('it''s') when case WHEN 'Green' LIKE 'a_b' THEN COUNT(Distinct val) when -3 IN (SUM(val), MIN(val), MAX(a)) then id End Between id AND SUM(DISTINCT val) then NULL When MAX(DISTINCT t1 . a)<=COUNT(DISTINCT 3) THEN 'yes' else 'x' end AS c1 FROM t1 WHERE t1.a<>4 group BY t1.id, t1.id HAVING count(*)>CASE WHEN MIN(b) NOT IN('10') THEN count(id) else t1.id end
+SELECT 1 + count ( * ) AS n0, c AS n1 from items join t2 on t2.id=items.k group BY t2.c ORDER BY n1, CASE WHEN case WHEN c<Min(distinct b) then NULL When c like 'r%e%d' THEN 'x' WHEN SUM(t2.a) IS NULL then t2.c ELSE MIN(distinct items.b) END<t2.c THEN 12 WHEN MIN(Distinct t2.a) = CASE when count(t2.id)<>12 THEN Count(*) WHEN max(c) NOT like '' then 12 ELSE 3 END THEN SUM(distinct t2.id) when MAX(DISTINCT k) IN (max(distinct (a-id)), MIN(id), max(CASE when val>k + k then items.val WHEN b LIKE '%' THEN id WHEN 7 <> t2.id+NULL THEN k else items.val end)) then MIN(DISTINCT 2) else -8 END DESC
+SELECT DISTINCT y.id, y.val AS n1, CASE when (y.id + t1.val) NOT between 10 and y.val THEN y.a else t1.a END, CASE WHEN y.b=y.b Then t1.val WHEN t1.id<>4 then 0 ELSE t1 . val End FROM t1 LEFT JOIN t1 AS y ON y.a=t1.id Order by n1, n1 ASC
+SELECT t1.b as val, val AS n1 From t1 join t2 y1 ON val <> CASE when case WHEN t1.id IN (y1.a, val) THEN b WHEN y1.a + y1.a>=t1.id THEN b Else 'x' END LIKE '%\%' THEN 12 When y1.a-5=y1.a THEN t1.id ELSE t1.a END WHERE (y1.a<(8-val) AND 2 is NULL AND t1.val<t1.a AND y1 . c IS NULL)
+SELECT a AS c0, 4 AS c1, CASE when x1.c<c THEN c WHEN '50%' LIKE '%''%' THEN c WHEN c IN('a b',case WHEN x1.c LIKE 'a_b' Then c WHEN x1.a<>x1.a then NULL else c END,case WHEN x1.c like 'r%e%d' THEN 'x' when x1.c Not LIKE 'a_b' then '50%' end) THEN CASE WHEN x1.c like '_ed' THEN 'yes' WHEN c IS NULL THEN x1.c ELSE 'yes' END ELSE 'x' END as n2, c FROM t2 x1 where (id+id)>id ORDER by x1.a ASC, c1 DESC, a
+SELECT CASE WHEN c NOT LIKE '_ed' THEN 'yes' ELSE '''' end, CASE when a>=CASE WHEN 12>=a Then id WHEN a+a>x.a then 9 ELSE NULL end then a ELSE 11 END FROM t2 x order BY c desc, case when a NOT Between 9 and a then id WHEN c>='it''s' then a WHEN x.c <> 'Red' then x.id end DESC
+select CASE WHEN z1.id BETWEEN t1 . a and z1.id THEN 'x' When t2.c<>t1.b THEN CASE WHEN t1.val IS not NULL THEN NULL end END, z1.b from t1 join t2 ON t2.id=t1.val AND val<>CASE When val<>case WHEN t2.id IS NULL then t1.a end THEN t1.val END join t1 AS z1 ON -2<=t1.id OR case WHEN t1.id*z1.a = CASE WHEN t2.a NOT in (10, z1.val, t2.a, 7) THEN -12 when (t2.id + t1.a) IN (NULL, t1.a, t2.id, t2.a) then t1.val ELSE t1.val end THEN t2.c end <> t1.b
+SELECT distinct 8 AS c0, CASE when 4 is NOT NULL Then 2 WHEN 3 not IN (id, t1.val, -9) THEN a ELSE t1.id END from t1 LEFT JOIN items AS y ON a>=y.k LIMIT 8 offset 3
+SELECT case WHEN MIN(CASE WHEN k not IN (12, 12) THEN '10' WHEN 2<=items . k THEN sku end) In(max(items.b),b,max(sku)) THEN 7 WHEN -5=COUNT(*) then COUNT(distinct val) else COUNT ( * ) end, MIN('redred') AS n1, CASE WHEN max(distinct 'redred')>max(b) THEN max(case WHEN 'it''s' <> sku THEN 'yes' WHEN b<b THEN 'x' WHEN null<items.k*1 then 'yes' end) END FROM items WHERE sku<sku and val<>val AND val IN (k, val, 0) group By items.b
+SELECT id AS n0, c AS c1, case WHEN x . a*id between x.id AND x.a THEN x . a END, id+id as c3 FROM t2 x ORDER By c, id - id ASC LIMIT 2 OFFSET 5
+select (t2.a*t2.a) as n0 FROM t2
+SELECT sku, 2 AS val, b, items.k AS v3 FROM items order BY val ASC, items.k, 'a b' ASC
+SELECT (val * t1.val) AS c0, t1.b, y.sku AS c2 FROM t1 JOIN items AS y ON y.val=t1.a
+select MIN(y.b), MIN(distinct b), MAX(DISTINCT 12) As c2 from t1 AS x JOIN items y ON CASE when sku LIKE '%' then y.val end=(y.val - k) OR sku like '%e%' where x.val BETWEEN val AND id OR 7<>id AND x.val in (a, NULL, id, 8) Or x.b IS null group by x.b HAVING CASE WHEN max(sku) = MIN(y.sku) THEN 1 ELSE COUNT(*) end<>MAX(distinct a) and x.b IS NULL Order BY c2, case WHEN CASE when 12 BETWEEN min(y.val) AND 5 then null when x.b Like '' then 12 when MIN(x.b)>Min(distinct y.b) THEN 10 else MIN(y.k) end IS not NULL THEN MAX((k * id)) when MIN(CASE when x.val = -8 THEN x.b WHEN id+y.k <> null THEN 'it''s' when '10' IS null THEN x.b Else 'x' END)>'redred' THEN 8 ELSE -0 END desc, min(k) LIMIT 4 OFFSET 3
+SELECT x1.a AS n0, x1.a, c AS val FROM t1 AS x1 JOIN t1 ON case WHEN case when '9'=t1.b THEN t1.id end<>t1.a then x1.a else x1.id END>=t1.id Or x1.val <> 6 LEFT join t2 ON t2.id=x1.id
+SELECT MAX(NULL) AS c0, MIN(distinct b) FROM t2 JOIN t1 ON c <> c or t2.a=t1.id+8 WHERE NOT t2.id IN (t1.id, val, id) AND NOT val = CASE when '50%' NOT LIKE '%\%' THEN t2.id END HAVING -4 * Max(DISTINCT CASE WHEN t1.id*4>val*-6 then val when c IN(CASE WHEN NULL<t2.a then '''' when t1.a is NULL then '''' WHEN 'it''s' IN(t2.c,b,b) THEN c end) THEN val END) IS not NULL Order BY CASE WHEN Min(distinct t1.b)>='50%' THEN '10' WHEN max(t1.b) = 'redred' then NULL else '''' end desc
+Select * from items WHERE case WHEN CASE when val>=9 then k END<>CASE WHEN items.val>items.k THEN val WHEN k IN (val, val, items.k, k) THEN 5 ELSE items.val END Then k else items.k end = 8 OR k + items.val is Null OR items.sku LIKE '%' AND case WHEN items.k = items.k+items.val THEN items.sku end>'blue' ORDER by CASE WHEN 'blue'<b then -8 ELSE 7 end DESC
+select MIN(distinct CASE WHEN CASE WHEN items.k <> k THEN NULL WHEN sku>sku then sku End = b THEN 'yes' when 'axb' NOT LIKE 'r%d' THEN b END) AS n0, b, Case WHEN -12<>CASE when COUNT(7)>Max(DISTINCT val) THEN 1 else max(val) END THEN MIN(distinct val + val) WHEN max(sku) In(items.b,MIN(distinct Case when 11 BETWEEN val AND k THEN sku WHEN items.k * k<=-3 - k THEN items.b end),MIN(sku)) THEN MIN(k) WHEN CASE when 'axb'>=Min(distinct items.sku) THEN COUNT(*) WHEN b=items.b THEN 12 else 12 end BETWEEN sum(k) and 6 THEN 5 END AS n2 FROM items WHERE 'red'<sku GROUP BY items.b
+select CASE WHEN t1.val between t1.val AND COUNT(*) THEN COUNT(distinct -1*10) ELSE -7 END, MIN(case WHEN z.b not LIKE '%b' then '''' Else 'yes' END), SUM(DISTINCT case when case WHEN t2.id * k<>k THEN NULL ELSE '''' end like '%''%' THEN z.val END) AS val FROM t2 JOIN t1 ON t1.a=t2.a join items z ON z.k=t1.id WHERE (t1.val * 12)>z.val GROUP BY t1.val order BY COUNT(t1.val) ASC, '50%' DESC, val DESC
+SELECT MIN(distinct val), MIN(x1.val) As c1, MIN('9'), '9' FROM items x1 group BY x1.val, x1.k HAVING MIN(DISTINCT CASE WHEN val<>2 Then val else k END)<>0 or (-9 + k)<CASE WHEN CASE when '9' like '50%' THEN SUM(val) when 8>=SUM(x1.k) THEN COUNT ( * ) when COUNT(6) IN (sum(k)) THEN COUNT(distinct x1.k) END IS NULL then Sum(DISTINCT CASE WHEN 'axb'<=sku THEN x1.k END) WHEN CASE WHEN max(DISTINCT val) NOT IN (4, 1, MAX(DISTINCT k), MIN(x1.k)) THEN SUM(DISTINCT x1.val) ELSE SUM(val) END=MAX(DISTINCT x1.val) * 10 THEN SUM(DISTINCT -12) END ORDER BY c1 DESC, MIN('a_b') DESC limit 1
+SELECT MIN(CASE WHEN b = 'a_b' THEN 'yes' else '''' END) FROM items GROUP BY items.val order BY case WHEN 'a_b'<='Green' then COUNT ( * ) When CASE when MIN(distinct b)<Min(distinct 'redred') THEN MIN(DISTINCT val) END = case WHEN (items.val*items.val)<>MIN((null*NULL)) THEN null END Then COUNT(DISTINCT -9) else 12 END, COUNT(*) desc
+SELECT CASE WHEN MAX(distinct t1.val) in (COUNT ( * ), SUM(DISTINCT 5), Max(val)) then MIN(b) ELSE 'blue' END from t1 GROUP BY t1.a order by MIN(t1.b) LIMIT 5
+SELECT * FROM t2 AS x order by c desc
+SELECT CASE when id - a<CASE WHEN c IS NULL THEN t2.id End THEN 2 WHEN id + 12>Case WHEN 'axb' NOT in(t2.c,'10','redred') THEN 10 WHEN id>id THEN id WHEN c LIKE '%\%' THEN t2.id else Null END then id ELSE a END AS val, -0, c, Case WHEN CASE WHEN '9' NOT like '50%' Then '''' END IN(CASE when t2.c NOT IN(c) THEN t2.c WHEN 'it''s' NOT LIKE 'r%e%d' then c END) THEN a ELSE t2.id END FROM t2 Where c>c OR (id>=a and case WHEN (id - NULL)>CASE when c LIKE '_%_' THEN a WHEN a * -8 = t2.a THEN Null END THEN 'yes' END<>'blue')
+Select k AS val, id, c, CASE WHEN t2.c IN(sku) THEN val Else 3 END AS c3 FROM t2 join items ON NULL BETWEEN t2.id AND -10 limit 2 OFFSET 1
+SELECT DISTINCT case WHEN (id+9)<=(-3+9) THEN t2.a END as val, CASE WHEN a>=id THEN id WHEN a BETWEEN 2 AND id THEN t2.id else id END AS v1, CASE WHEN 1<-8 THEN t2.a WHEN c like 'a_b' THEN id when t2.a>4 THEN id END as v2, c AS n3 FROM t2 WHERE '9' in(c) order By n3, val, v2
+SELECT x1.id AS c0, NULL+id As val, x1.id AS n2, c from t2 x1 WHERE c<>c ORDER by c
+SELECT max(x.b), MAX(x.val), '50%' AS n2 FROM t1 AS x JOIN t1 on t1.a=x.id WHERE not (t1.a + x.id) IN (x.a, 11, -1) OR (CASE WHEN 'it''s' LIKE '%e%' THEN t1.val WHEN Case when x.id BETWEEN t1.val and 7 THEN '''' END LIKE '_%_' then -8 WHEN t1.b <> x.b THEN t1.a end = case WHEN x.b not in(x . b) THEN 4 else x.val END AND case when 'blue' NOT IN(t1.b,t1.b) Then x.id END<=CASE when x.b <> CASE when t1.b is NULL THEN t1.b else 'blue' end then NULL ELSE t1.val END) ORDER by n2 LIMIT 5
+select * FROM items Join t1 ON t1.a=items.k and a=t1.val WHERE case when NULL-3<=t1.id then 'x' WHEN 11<>t1.val THEN 'Red' WHEN t1.val<(NULL - t1.val) THEN 'x' END Not IN('a_b')
+select x1.id AS n0, a AS val from t2 x1 WHERE ((case WHEN id>a then id ELSE a END=a-x1.id AND 0>=id) or case when 0=-4 then x1.a else id end is NULL)
+SELECT z1.val, 12, 6 AS n2 from t2 AS x1 JOIN t1 AS y On y.id=x1.a JOIN items z1 ON z1.k=y.a WHERE (c LIKE '' OR y.val*y.a NOT IN (y.id) and y.val not in (k, x1.a, 1)) ORDER by n2 ASC, n2 desc, n2 desc
+SELECT t2.c, CASE WHEN (a - t2.id) BETWEEN a AND 5 THEN id WHEN CASE when a * a IS NULL then null when t2.a>-2 THEN id end IN (t2.id, t2.a, t2.a) THEN a ELSE id End, NULL + 3 AS n2 from t2 WHERE t2.c IN(c) ORDER by c desc, id DESC
+SELECT CASE WHEN 'Red' <> c then 5 ELSE id end FROM t2 WHERE (a IS NULL and (-1+-1) <> a) LIMIT 7 OFFSET 3
+SELECT items.b FROM t2 left Join t1 ON t1.id=t2.id JOIN items ON items.k=t2.a WHERE t1.id=t2.id ORDER by -3 DESC
+Select case WHEN max(CASE WHEN -8 BETWEEN -6 AND 10 Then sku WHEN items.sku is Null THEN b end) LIKE 'r%d' THEN 8 when 'a b'<MIN(distinct items.b) then SUM(DISTINCT items.val) when (COUNT(Distinct 5)-COUNT(*)) = CASE WHEN 12 = COUNT(DISTINCT k) then count(*) END THEN MIN(3) END, COUNT ( * ) as n1, case WHEN 1 IN (MIN(DISTINCT val)) THEN 4 WHEN CASE WHEN 8 * COUNT(*)<>max(val) THEN null ELSE MIN(k) END>case WHEN count ( * )<=COUNT ( * ) THEN 6 when Max(DISTINCT items.k)<COUNT(k) Then 4 when MAX(k + k) BETWEEN MIN(8) AND max(DISTINCT val) THEN COUNT(items.k) END then MAX(DISTINCT val) END from items WHERE k * val between k and -12 having (MAX(items.k)>=count ( * ) OR 'red'<>'Green') LIMIT 1 offset 5
+SELECT CASE WHEN CASE WHEN 1 IN (0, a, x.a, x.id) THEN x.a else id end<>2 THEN a END AS val, CASE when b<>b then x.id WHEN CASE WHEN val is not NULL THEN val when b NOT like '50%' then a when id>=id then val ELSE val END>CASE WHEN b>=x.b THEN 0 When b is null THEN a END then id end, b FROM t1 x ORDER BY 'Red', val ASC Limit 2 OFFSET 4
+SELECT COUNT(*) AS c0, CASE When SUM(DISTINCT -4) is NULL THEN count(10) ELSE NULL END AS n1, max(CASE WHEN CASE WHEN t2.c = b then id ELSE k END<=CASE WHEN b in(t2.c,c,y.b) then t2.id WHEN y.sku <> 'redred' then k else a END THEN 'yes' else NULL END) as c2, t2.c from t2 LEFT Join items y ON y.k=t2.id GROUP by t2.c HAVING COUNT(t2.a*val)>=-8 limit 6
+select '10' AS val, case WHEN -10>id THEN a When CASE when 'a b'>=b THEN val WHEN id<>val then id WHEN 11<=a*t1.id THEN a ELSE 8 END>t1.id THEN a WHEN case WHEN t1.a IS NULL THEN a when a<>val THEN val else t1.val end>-3 then id End AS v1 from t1 WHERE t1.b LIKE 'r%e%d' ORDER BY val, val ASC, t1.val
+select id FROM t2 ORDER BY c, t2.id, 'red' desc LIMIT 5 offset 4
+select DISTINCT b AS val, NULL as n1, x1.val as c2 from t1 AS x1 WHERE (b<=b OR (id BETWEEN a AND a OR val<>val))
+SELECT x1.sku, 5*val, x1.sku, case when 'Green'<CASE WHEN 3+k in (k, k) then 'yes' ELSE sku END then '''' ELSE sku END AS val from items x1 order by 8
+SELECT CASE when 'red' NOT IN('red',items.sku,Case when items.sku=items.sku THEN items.b End) then z1.k ELSE 8 END AS c0, items.val, c AS n2 FROM t2 left Join items on a=items.val AND NULL-t2.id IN (k, items.val, t2.a) left JOIN items AS z1 on z1.k=items.val
+select COUNT ( * ), max(9) AS n1 FROM items WHERE k = CASE WHEN -4 NOT BETWEEN val AND items.k Then 3 ELSE k end GROUP BY items.b HAVING COUNT(distinct items.val)=4 order by n1 ASC
+SELECT Min(distinct t1.b) AS c0, CASE WHEN max(x.sku) IS NULL then NULL WHEN max(distinct Case WHEN id * x.val<>(a-t1.a) THEN 'it''s' WHEN 'a_b' like 'r%e%d' THEN x.b ELSE t1.b END) is Null then max(CASE When id-a NOT in (t1.val, t1.val, t1.val) then 'yes' end) END, 9 - 7 AS c2, 'Red' FROM items AS x LEFT JOIN t1 on 'blue' LIKE '_ed' HAVING 'red' NOT LIKE '_ed' AND MAX(distinct 4) NOT BETWEEN COUNT((t1.val + t1.val)) and SUM(DISTINCT k)
+SELECT b AS val From t1 x ORDER by val desc, val, CASE when id * a NOT BETWEEN id AND x.a Then x.val end
+SELECT b, CASE WHEN '10' NOT LIKE '_%_' then t1.a END, 7 as c2, CASE when CASE WHEN val<t1.val-t1.a Then t1.a else val END IS NOT NULL THEN t1.a when t2.id * t1.val between t1.id AND val THEN t1.a WHEN (t1.a-11)<case when b LIKE '_ed' then t1.a end THEN -1 ELSE t2.a END FROM t2 LEFT join t1 ON t1.id=t2.id Where c IS NULL or t1.b LIKE '_%_' AND c like 'a_b' and b LIKE '50%' ORDER By c2 desc, b desc
+select id * a, id AS val, (12*11) FROM t2 order by t2.id-6 DESC, 'red' desc, t2.id - t2.a
+SELECT case WHEN c IN(t1.b) THEN t1.a else val END, t2.a as n1, val, (val+t1.a) from t2 LEFT JOIN t1 ON t1.a=t2.id WHERE (t2.id-t1.a<>CASE WHEN CASE when 3=val then 'yes' ELSE '''' end = t2.c THEN 9 END or CASE WHEN CASE WHEN t1.id <> t1.id then '''' ELSE NULL end Like '%' THEN t2.id when c like 'r%e%d' THEN 10 else val end>=t1.a) OR (c is null OR '9' LIKE '50%')
+select CASE WHEN CASE WHEN a IS NOT NULL THEN t2.a else id END=t2.id THEN 7 ELSE a END, id FROM t2 LIMIT 3

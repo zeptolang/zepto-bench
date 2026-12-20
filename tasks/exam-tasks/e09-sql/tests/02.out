@@ -1,0 +1,106 @@
+query 1
+n|s
+1|a
+2|NULL
+(2 rows)
+query 2
+n|s
+2|NULL
+(1 rows)
+query 3
+n|s
+1|a
+2|NULL
+(2 rows)
+query 4
+n|s
+1|a
+2|NULL
+(2 rows)
+query 5
+n|s
+1|a
+(1 rows)
+query 6
+n|s
+(0 rows)
+query 7
+n|s
+1|a
+2|NULL
+(2 rows)
+query 8
+n|s
+1|a
+(1 rows)
+query 9
+n|s
+(0 rows)
+query 10
+n|s
+2|NULL
+NULL|NULL
+(2 rows)
+query 11
+n|s
+1|a
+(1 rows)
+query 12
+n|s
+1|a
+2|NULL
+NULL|b
+NULL|NULL
+(4 rows)
+query 13
+n|s
+1|a
+NULL|b
+(2 rows)
+query 14
+n|s
+1|a
+(1 rows)
+query 15
+n|s
+(0 rows)
+query 16
+n|s
+1|a
+(1 rows)
+query 17
+n|s
+1|a
+2|NULL
+NULL|b
+NULL|NULL
+(4 rows)
+query 18
+n|s
+1|a
+2|NULL
+(2 rows)
+query 19
+n|s
+1|a
+(1 rows)
+query 20
+n|s
+1|a
+(1 rows)
+query 21
+n|s
+2|NULL
+(1 rows)
+query 22
+n|s
+2|NULL
+(1 rows)
+query 23
+n|s
+1|a
+(1 rows)
+query 24
+n|s
+2|NULL
+(1 rows)

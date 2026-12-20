@@ -1,0 +1,21 @@
+road s a 1 toll
+road s b 1
+road a t 1 toll
+road b t 1 toll
+road a u 1
+road u t 1
+road t z 1 toll
+route s t
+route s t 2
+route s t 1
+route s t 0
+route s z 2
+route s z 1
+route s z 3
+route z s 10
+road s z 100
+route s z 0
+route s z 1
+route s t 0
+route u b 0
+route u b 1

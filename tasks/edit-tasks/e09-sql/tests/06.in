@@ -1,0 +1,27 @@
+table t 6
+a:int b:int s:text
+1|10|x
+2||y
+|30|x
+2|10|
+||
+-3|5|Z
+table e 0
+a:int s:text
+select case when a=1 then 'one' when a=2 then 'two' else 'many' end as w, a from t
+select a, case when a>0 then b end from t
+select case when null then 1 when a is null then 2 when not a=2 then 3 end as k from t
+select case when a>1 then 1 when a>0 then 2 when a<=2 then 3 else -1 end*10+1 as v from t
+select -case when a>0 then a else 0-a end from t
+select 1 from t where case when a is null then 0 else a end = 0
+select a from t where case when s='x' then b else a end in (10, 2, 30)
+select a, s from t order by case when s is null then 'a' else s end desc, case when a=2 then null else a end
+select case when case when a=2 then 1 else 0 end=1 then case when b is null then 'n' end else 'else' end from t
+select case when a between 1 and 2 and b=10 or s='Z' then s end as s from t order by s
+select distinct case when a>0 then 'p' when a<0 then 'n' end as sign from t order by sign desc
+select (case when 1=1 then a end) as a from t limit 2
+SELECT CASE WHEN a=1 THEN'x'WHEN a=2 THEN'y'ELSE'z'END FROM t
+select a from t x join e on case when x.a=1 then 1 end=1
+select x.a, y.b from t x left join t y on x.a=case when y.a=2 then 1 when y.a=1 then 2 end
+select case when a=1 then null else null end from t
+select case when s like 'x' then s else 'no ' end as q, count(*) from t group by s having case when s is null then 2 else count(*) end > 1

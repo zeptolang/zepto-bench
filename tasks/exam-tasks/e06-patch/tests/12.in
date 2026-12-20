@@ -1,0 +1,484 @@
+file src/f0.txt 33
+@@ else y=2
+gamma
+-- end
+@@
+@@
+if
+gamma
+return else
+loop
+@@ -- {
+@@ y=2
+{
+beta ++ if
+else loop {
+delta --
+alpha @@
+loop
+@@
+}
+} y=2
+end
+@@
+++
+@@
+beta begin
+{ beta @@
+x=1 alpha loop
+@@
+-- gamma gamma
+delta
+delta
+{ gamma
+
+file A/f1.txt 29
+} --
+delta
+return loop
+x=1 return {
+-- ++
+beta { delta
+end y=2 y=2
+end return
+else beta loop
+{ delta {
+else
+else @@ return
+if
+begin x=1
+delta if alpha
+return begin else
+@@ begin else
+delta return
+{ else
+x=1 alpha loop
+alpha return
+{ return
+{
+begin begin gamma
+y=2
+return y=2 loop
+++ } else
+loop }
+else -- --
+file src/f2.txt 34
+-- gamma
+-- delta
+end alpha begin
+@@
+y=2 else
+{
+loop return --
+return {
+} begin
+} y=2
+--
+end -- begin
+} return gamma
+} else y=2
+y=2
+}
+x=1 if
+if y=2 {
+loop
+return end y=2
+loop end else
+beta ++ beta
+else gamma gamma
+++ x=1
+
+if
+return
+
+-- begin end
+loop begin alpha
+loop x=1
+gamma
+end
+end delta end
+file doc/f3.txt 31
+if
+y=2 beta
+delta alpha if
+beta { beta
+gamma gamma
+return loop
+return
+gamma -- @@
+--
+begin --
+begin
+gamma { alpha
+beta if
+--
+if return
+gamma
+--
+else x=1 alpha
+if {
+{
+beta begin ++
+end
+-- alpha alpha
+alpha alpha x=1
+beta delta
+alpha gamma
+begin
+@@
+}
+++ x=1
+loop y=2 @@
+file doc/f4.txt 33
+{
+--
+@@ ++
+gamma if if
+++
+} ++
+delta {
+beta if
+return
+delta
+beta else else
+x=1 loop
+delta
+--
+loop {
+++ @@
+@@ y=2 gamma
+
+}
+--
+{ if delta
+@@
+delta }
+++ x=1
+beta { ++
+loop
+}
+end
+{ begin beta
+-- } @@
+delta } y=2
+loop
+end gamma --
+file src/f5.txt 24
+++
+
+} if {
+return beta
+++
+@@ else ++
+} beta --
+else end return
+beta begin
+{ ++ ++
+if if delta
+x=1 if gamma
+@@ alpha
+++ end
+{ @@
+y=2
+y=2 {
+} delta }
+-- beta
+beta
+delta
+alpha
+else beta
+beta gamma beta
+file doc/f7.txt 38
+{ return
+alpha --
+else
+-- y=2 gamma
+-- end
+else --
+loop } @@
+} if y=2
+beta x=1
+
+{ @@
+else ++ loop
+
+gamma ++
+{
+alpha gamma
+alpha
+@@ loop
+++
+else end
+gamma return
+alpha x=1
+}
+if
+beta delta
+y=2 alpha ++
+@@ else loop
+return
+alpha loop
+x=1
+y=2 gamma
+delta
+beta
+return }
+} delta else
+else -- end
+alpha delta
+else ++
+patch
+diff --git a/src/f0.txt b/src/f0.txt
+index 123..456 100644
+--- a/src/f0.txt
++++ b/src/f0.txt
+@@ -2,8 +2,6 @@
+ @@
+ if
+ gamma
+-return else
+-loop
+ @@ -- {
+ @@ y=2
+ {
+@@ -11,6 +9,7 @@
+ else loop {
+ delta --
+ alpha @@
++y=2 x=1
+ loop
+ } if
+ { ++ {
+@@ -18,11 +17,12 @@
+ } y=2
+ end
+ @@
++gamma y=2 --
++y=2 x=1 }
++return } ++
+ ++
+ y=2 return x=1
+ beta begin
+-{ beta @@
+-x=1 alpha loop
+ @@
+ -- gamma gamma
+ delta
+diff --git a/A/f1.txt b/A/f1.txt
+index 123..456 100644
+--- a/A/f1.txt
++++ b/A/f1.txt
+@@ -4,18 +4,19 @@
+ beta { delta
+ end y=2 y=2
+ end return
+-else beta loop
++begin
++begin gamma gamma
++beta else
+ { delta {
+ else
+ delta if alpha
+ return begin else
+-@@ begin else
++} end else
+ delta return
+-{ else
+ x=1 alpha loop
+ alpha return
+ { return
+ {
+ ++ } else
+ loop }
+-if y=2
++y=2 beta @@
+diff --git a/src/f2.txt b/src/f2.txt
+index 123..456 100644
+--- a/src/f2.txt
++++ b/src/f2.txt
+@@ -9,10 +9,12 @@ def f():
+ loop return --
+ return {
+ } begin
+-} y=2
++return end return
+ --
+ end -- begin
+ else x=1
++else
++end else loop
+ gamma
+ } return gamma
+ } else y=2
+@@ -22,7 +24,10 @@
+ if y=2 {
+ loop
+ return end y=2
++begin alpha
++return else
+ loop end else
++if { if
+ beta ++ beta
+ else gamma gamma
+ ++ x=1
+@@ -31,6 +36,7 @@
+ return
+ 
+ -- begin end
++begin begin
+ loop begin alpha
+ loop x=1
+ gamma
+diff --git a/doc/f3.txt b/doc/f3.txt
+index 123..456 100644
+--- a/doc/f3.txt
++++ b/doc/f3.txt
+@@ -1,14 +1,12 @@
+ if
+ y=2 beta
+ delta alpha if
+-beta { beta
++alpha delta else
+ gamma gamma
+ return loop
+ return
+-gamma -- @@
++x=1
+ --
+-begin --
+-begin
+ gamma { alpha
+ beta if
+ --
+@@ -17,8 +15,11 @@
+ --
+ else x=1 alpha
+ if {
+-{
++{ @@
+ alpha alpha x=1
++y=2
++
++y=2
+ beta delta
+ if
+ if loop gamma
+--- a/doc/f4.txt
++++ b/doc/f4.txt
+@@ -4,12 +4,16 @@
+ delta {
+ beta if
+ return
++} ++ ++
++begin delta if
++return loop return
+ delta
+ beta else else
+ x=1 loop
+--- beta --
+ if ++
+ delta
++end
++return --
+ } begin
+ loop {
+ @@ y=2 gamma
+@@ -20,7 +24,7 @@
+ @@
+ delta }
+ -- { ++
+-++ x=1
++{ }
+ beta { ++
+ loop
+ }
+diff --git a/src/f5.txt b/src/f5.txt
+index 123..456 100644
+--- a/src/f5.txt
++++ b/src/f5.txt
+@@ -1,5 +1,8 @@
+ ++
+-
++if
++++ ++ else
++gamma end beta
++y=2 y=2 @@
+ } if {
+ return beta
+ ++
+@@ -12,11 +15,11 @@
+ if else
+ ++ end
+ { @@
+-loop beta delta
++end
+ loop y=2
+ y=2
+ beta
+ delta
+ alpha
+ else beta
+-beta gamma beta
++loop loop
+diff --git /dev/null b/doc/f6.txt
+index 123..456 100644
+--- /dev/null
++++ b/doc/f6.txt
+@@ -0,0 +1,32 @@
++delta
++beta else
++@@ delta {
++end } if
++return alpha }
++else
++@@ }
++end end if
++gamma
++else
++
++loop -- return
++@@ begin
++++ loop
++-- @@
++return { }
++loop end loop
++x=1
++{
++else
++{
++beta beta loop
++++
++--
++if
++} if
++loop delta --
++gamma
++beta if end
++beta x=1
++gamma y=2
++-- x=1 y=2
+--- a/doc/f7.txt
++++ b/doc/f7.txt
+@@ -1,16 +1,19 @@
+ { return
++delta
++if
++end loop gamma
+ alpha --
+--- y=2 gamma
++@@ alpha y=2
+ -- end
+ else --
+ loop } @@
+ } if y=2
+ beta x=1
+-
++} gamma
+ { @@
+ else ++ loop
+ 
+-gamma ++
++else alpha
+ {
+ alpha gamma
+ alpha

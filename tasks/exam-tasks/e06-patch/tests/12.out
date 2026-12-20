@@ -1,0 +1,289 @@
+modify src/f0.txt
+hunk 1 ok offset 3
+hunk 2 ok offset 3 fuzz 2
+hunk 3 failed
+modify A/f1.txt
+hunk 1 failed
+modify src/f2.txt
+hunk 1 failed
+hunk 2 ok offset -4
+hunk 3 ok offset -4
+modify doc/f3.txt
+hunk 1 ok
+hunk 2 failed
+modify doc/f4.txt
+hunk 1 failed
+hunk 2 failed
+modify src/f5.txt
+hunk 1 ok
+hunk 2 failed
+create doc/f6.txt
+hunk 1 ok
+modify doc/f7.txt
+hunk 1 failed
+file A/f1.txt 29
+} --
+delta
+return loop
+x=1 return {
+-- ++
+beta { delta
+end y=2 y=2
+end return
+else beta loop
+{ delta {
+else
+else @@ return
+if
+begin x=1
+delta if alpha
+return begin else
+@@ begin else
+delta return
+{ else
+x=1 alpha loop
+alpha return
+{ return
+{
+begin begin gamma
+y=2
+return y=2 loop
+++ } else
+loop }
+else -- --
+file doc/f3.txt 29
+if
+y=2 beta
+delta alpha if
+alpha delta else
+gamma gamma
+return loop
+return
+x=1
+--
+gamma { alpha
+beta if
+--
+if return
+gamma
+--
+else x=1 alpha
+if {
+{
+beta begin ++
+end
+-- alpha alpha
+alpha alpha x=1
+beta delta
+alpha gamma
+begin
+@@
+}
+++ x=1
+loop y=2 @@
+file doc/f4.txt 33
+{
+--
+@@ ++
+gamma if if
+++
+} ++
+delta {
+beta if
+return
+delta
+beta else else
+x=1 loop
+delta
+--
+loop {
+++ @@
+@@ y=2 gamma
+
+}
+--
+{ if delta
+@@
+delta }
+++ x=1
+beta { ++
+loop
+}
+end
+{ begin beta
+-- } @@
+delta } y=2
+loop
+end gamma --
+file doc/f6.txt 32
+delta
+beta else
+@@ delta {
+end } if
+return alpha }
+else
+@@ }
+end end if
+gamma
+else
+
+loop -- return
+@@ begin
+++ loop
+-- @@
+return { }
+loop end loop
+x=1
+{
+else
+{
+beta beta loop
+++
+--
+if
+} if
+loop delta --
+gamma
+beta if end
+beta x=1
+gamma y=2
+-- x=1 y=2
+file doc/f7.txt 38
+{ return
+alpha --
+else
+-- y=2 gamma
+-- end
+else --
+loop } @@
+} if y=2
+beta x=1
+
+{ @@
+else ++ loop
+
+gamma ++
+{
+alpha gamma
+alpha
+@@ loop
+++
+else end
+gamma return
+alpha x=1
+}
+if
+beta delta
+y=2 alpha ++
+@@ else loop
+return
+alpha loop
+x=1
+y=2 gamma
+delta
+beta
+return }
+} delta else
+else -- end
+alpha delta
+else ++
+file src/f0.txt 32
+@@ else y=2
+gamma
+-- end
+@@
+@@
+if
+gamma
+@@ -- {
+@@ y=2
+{
+beta ++ if
+else loop {
+delta --
+alpha @@
+y=2 x=1
+loop
+@@
+}
+} y=2
+end
+@@
+++
+@@
+beta begin
+{ beta @@
+x=1 alpha loop
+@@
+-- gamma gamma
+delta
+delta
+{ gamma
+
+file src/f2.txt 38
+-- gamma
+-- delta
+end alpha begin
+@@
+y=2 else
+{
+loop return --
+return {
+} begin
+} y=2
+--
+end -- begin
+} return gamma
+} else y=2
+y=2
+}
+x=1 if
+if y=2 {
+loop
+return end y=2
+begin alpha
+return else
+loop end else
+if { if
+beta ++ beta
+else gamma gamma
+++ x=1
+
+if
+return
+
+-- begin end
+begin begin
+loop begin alpha
+loop x=1
+gamma
+end
+end delta end
+file src/f5.txt 27
+++
+if
+++ ++ else
+gamma end beta
+y=2 y=2 @@
+} if {
+return beta
+++
+@@ else ++
+} beta --
+else end return
+beta begin
+{ ++ ++
+if if delta
+x=1 if gamma
+@@ alpha
+++ end
+{ @@
+y=2
+y=2 {
+} delta }
+-- beta
+beta
+delta
+alpha
+else beta
+beta gamma beta

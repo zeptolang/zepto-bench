@@ -1,0 +1,143 @@
+query 1
+error: unknown table ghost
+query 2
+error: unknown column t9.id
+query 3
+c0
+(0 rows)
+query 4
+?|?
+(0 rows)
+query 5
+n0
+(0 rows)
+query 6
+id|n1|?|c
+NULL|red|-11|red
+NULL|it's|-11|it's
+NULL|Red|-11|Red
+1|Green|-11|Green
+NULL|10|-11|10
+(5 rows)
+query 7
+val
+(0 rows)
+query 8
+?
+(0 rows)
+query 9
+val
+a b
+(1 rows)
+query 10
+val|n1|val|id
+(0 rows)
+query 11
+c0|?
+(0 rows)
+query 12
+?
+(0 rows)
+query 13
+?|c1
+9|9
+(1 rows)
+query 14
+error: unknown column x.nope
+query 15
+c0|c1|?
+7|7|5
+(1 rows)
+query 16
+c|val|v2|c3
+(0 rows)
+query 17
+c|c1|val|n3
+it's|it's|2|it's
+Green|Green|3|Green
+(2 rows)
+query 18
+id|a|b|val|id|a|c
+(0 rows)
+query 19
+?|?|c2
+9|NULL|NULL
+(1 rows)
+query 20
+id|?|?
+NULL|NULL|redred
+(1 rows)
+query 21
+error: ambiguous column a
+query 22
+sku|n1
+(0 rows)
+query 23
+error: unknown column nope
+query 24
+val
+it's
+Green
+10
+(3 rows)
+query 25
+k|c1|val|k
+(0 rows)
+query 26
+error: unknown table ghost
+query 27
+error: unknown table ghost
+query 28
+id|a|c
+5|8|10
+(1 rows)
+query 29
+?|val|val|c3
+(0 rows)
+query 30
+error: unknown column t9.id
+query 31
+c0|val|v2|?
+(0 rows)
+query 32
+id|a|c
+5|8|10
+4|NULL|red
+3|1|Green
+2|-1|it's
+1|8|Red
+(5 rows)
+query 33
+c0|val|?
+redred|NULL|NULL
+(1 rows)
+query 34
+b
+(0 rows)
+query 35
+id|a|c
+5|8|10
+(1 rows)
+query 36
+val|id
+(0 rows)
+query 37
+id|a|c
+4|NULL|red
+2|-1|it's
+3|1|Green
+5|8|10
+1|8|Red
+(5 rows)
+query 38
+?|b
+(0 rows)
+query 39
+val|n1|c2
+2|1|-5
+(1 rows)
+query 40
+val|c1
+-1|NULL
+2|15
+(2 rows)

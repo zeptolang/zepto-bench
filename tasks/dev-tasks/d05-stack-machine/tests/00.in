@@ -1,0 +1,16 @@
+; sum the numbers until a zero
+loop:  read
+       dup
+       jz done
+       load 0      ; running sum
+       add
+       store 0
+       jmp loop
+done:  push 61
+       emit
+       load 0
+       print
+       div
+---
+5 -7
+12 0

@@ -1,0 +1,68 @@
+query 1
+state|n|total
+paid|1254|181357
+open|1247|177893
+sent|1200|177593
+lost|1150|164303
+NULL|149|23362
+(5 rows)
+query 2
+customer|s
+NULL|19253
+61|2840
+359|2773
+259|2629
+141|2618
+376|2498
+356|2488
+-38|2456
+-21|2454
+221|2361
+(10 rows)
+query 3
+city|n
+Bonn|81
+Rome|79
+Oslo|70
+Kyiv|52
+Lima|49
+NULL|34
+(6 rows)
+query 4
+id|amount
+3842|395
+1251|392
+3680|384
+2012|378
+3268|375
+4607|374
+589|363
+4162|358
+1369|354
+590|354
+1919|353
+3800|352
+(12 rows)
+query 5
+s|a
+NULL|400
+lost|400
+open|400
+paid|400
+sent|400
+lost|399
+open|399
+paid|399
+sent|399
+lost|398
+open|398
+paid|398
+sent|398
+NULL|397
+lost|397
+paid|397
+sent|397
+lost|396
+open|396
+sent|396
+(20 rows)

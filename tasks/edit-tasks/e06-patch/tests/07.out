@@ -1,0 +1,22 @@
+modify p
+hunk 1 ok
+hunk 2 failed
+modify p
+hunk 1 ok
+hunk 2 ok offset 1
+rename q q2
+hunk 1 ok
+create one
+hunk 1 ok
+delete q2
+hunk 1 ok
+hunk 2 failed
+not deleted
+delete one
+hunk 1 ok
+file p 3 open
+A
+C
+2
+file q2 1 open
+r

@@ -1,0 +1,5 @@
+=10
+error line 13: stack underflow
+steps 29 max 2
+stack: 0
+memory: 0=10

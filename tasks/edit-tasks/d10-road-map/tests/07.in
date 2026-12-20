@@ -1,0 +1,42 @@
+regions load=5
+critical load=5
+network load=5
+route a b load=5
+near a 5 load=5
+town a
+route a b 3 load=5
+route b a load=5
+route a a load=5
+route a a 0 load=5
+near a 1000000000000000000 load=5
+regions load=5
+road a b 1 limit=4
+road b c 2 limit=5
+road c a 4 limit=6
+regions load=4
+critical load=4
+network load=4
+near a 9 load=4
+route a b load=4
+route b c load=4
+regions load=5
+critical load=5
+network load=5
+near a 9 load=5
+route a b load=5
+route b c load=5
+regions load=6
+critical load=6
+network load=6
+near a 9 load=6
+route a b load=6
+route b c load=6
+regions load=7
+critical load=7
+network load=7
+near a 9 load=7
+route a b load=7
+route b c load=7
+critical
+network
+regions

@@ -1,0 +1,9 @@
+screen 20 10
+col border id=main
+  row gap=1 margin=1 id=bar
+    text id=a "File"
+    text hidden id=b "Edit"
+    text margin=1 id=c "View"
+  col hidden
+    text id=d "x"
+  text margin=1 align=end id=e "ready"

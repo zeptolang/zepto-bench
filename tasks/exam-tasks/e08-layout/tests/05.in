@@ -1,0 +1,19 @@
+screen 11 7
+col justify=between align=center
+  text id=a "1"
+  text id=b "22"
+  text id=c "333"
+  text id=d "4444"
+screen 11 7
+col justify=center gap=1 align=end
+  text id=a "1"
+  row id=b
+  text id=c "333"
+screen 11 7
+row justify=between align=start
+  text id=a "1"
+screen 11 7
+row justify=end align=stretch
+  col id=z justify=end
+    text id=a "1"
+  col w=2 border id=e

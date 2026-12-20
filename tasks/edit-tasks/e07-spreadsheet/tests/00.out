@@ -1,0 +1,7 @@
+5|TRUE|2
+TRUE|FALSE!|#VALUE!
+|6|FALSE
+TRUE
+=NOT(B1)&"!"
+=IF(A2=B1,A1+TRUE,0)
+error: bad formula

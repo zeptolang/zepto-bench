@@ -1,0 +1,39 @@
+road a b 5 limit=3
+road b a 6 limit=9
+road a a 1 limit=1
+route a b load=3
+route a b load=4
+close a b
+limit b a 4
+route a b load=4
+open a b
+route b a load=4
+route b a load=5
+route b a 0 load=4
+limit a b none
+limit a b none
+route a b load=1000000000
+limit b a 1000000000
+route a b load=1000000000
+limit a z 5
+limit z y none
+limit a a 1
+regions
+remove a b
+road a b 7 toll
+route a b load=999999999
+route a b 0 load=1
+route a b 1 load=1
+remove b a
+limit a b 5
+road load limit 3 limit=2
+route load limit load=2
+route limit load 5 load=3
+near load 5 load=2
+near load 5 load=3
+road toll none 4 toll limit=7
+route toll none 0 load=1
+route none toll 1 load=7
+limit none toll 6
+route none toll 1 load=7
+regions load=7

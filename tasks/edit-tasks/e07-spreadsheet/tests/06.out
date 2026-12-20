@@ -1,0 +1,40 @@
+TRUE
+TRUE
+FALSE
+TRUE|TRUE|FALSE
+FALSE|FALSE|TRUE
+TRUE FALSE|#VALUE!|#VALUE!
+TRUE1|#VALUE!|#VALUE!
+-TRUE|#VALUE!|#VALUE!
+"TRUE"|#VALUE!|#VALUE!
+TRUE|#VALUE!|#VALUE!
+TRUE|TRUE|FALSE
+FALSE|FALSE|TRUE
+|FALSE|TRUE
+error: bad formula
+error: bad formula
+error: bad formula
+error: bad formula
+error: bad formula
+error: bad formula
+error: bad formula
+error: bad formula
+error: bad formula
+error: bad formula
+error: bad formula
+error: bad formula
+error: bad formula
+=TRUE+TRUE&TRUE
+2TRUE
+=TRUE
+=(FALSE)
+|||
+TRUE|TRUE|FALSE|2TRUE
+TRUE FALSE|#VALUE!|#VALUE!|
+TRUE1|#VALUE!|#VALUE!|
+-TRUE|#VALUE!|#VALUE!|
+"TRUE"|#VALUE!|#VALUE!|
+TRUE|#VALUE!|#VALUE!|
+TRUE|TRUE|FALSE|
+FALSE|FALSE|TRUE|
+|FALSE|TRUE|

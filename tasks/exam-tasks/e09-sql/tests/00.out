@@ -1,0 +1,27 @@
+query 1
+code|title
+law|Law
+(1 rows)
+query 2
+name|boss
+Bob|Ann
+Cyd|Ann
+Ann|NULL
+(3 rows)
+query 3
+title|n|?|?
+Operations|2|1320|Cyd
+Development|2|1920|Ann
+(2 rows)
+query 4
+p
+NULL
+(1 rows)
+query 5
+error: ambiguous column name
+query 6
+error: column pay is not grouped
+query 7
+?|?
+0|NULL
+(1 rows)

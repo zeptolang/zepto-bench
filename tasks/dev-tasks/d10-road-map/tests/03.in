@@ -1,0 +1,24 @@
+road s 10 1
+road s 9 1
+road s B 1
+road s a 1
+road 10 t 2
+road 9 t 1
+road B t 1
+road a t 1
+route s t
+route t s
+road s t 2
+route s t
+close s t
+close 9 t
+route s t
+road 10 A 1
+road A t 1
+route s t
+route t s
+near s 1
+near s 2
+near t 1
+near t 0
+critical

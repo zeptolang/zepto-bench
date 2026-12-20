@@ -1,0 +1,75 @@
+query 1
+?|?|?|?|?|?|?
+2|6|4|7|13|-1|b
+(1 rows)
+query 2
+g|c|?
+a|3|3
+NULL|1|5
+b|0|3
+(3 rows)
+query 3
+?|?|?|?|?
+4|0|1|0|NULL
+(1 rows)
+query 4
+g
+a
+NULL
+(2 rows)
+query 5
+a|b|s
+3|2|2
+(1 rows)
+query 6
+k|g
+b|b
+big|a
+five|NULL
+(3 rows)
+query 7
+g|?
+b|NULL
+NULL|5
+a|0
+(3 rows)
+query 8
+?
+NULL
+NULL
+NULL
+NULL
+NULL
+NULL
+NULL
+NULL
+(8 rows)
+query 9
+?
+3
+(1 rows)
+query 10
+n
+1
+2
+(2 rows)
+query 11
+?
+0
+(1 rows)
+query 12
+?
+7
+(1 rows)
+query 13
+?
+4
+(1 rows)
+query 14
+?
+NULL
+(1 rows)
+query 15
+?
+1
+(1 rows)

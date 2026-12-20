@@ -1,0 +1,10 @@
+ const n 5
+ push n
+ const n2 6
+ const n3 7
+ div
+ push n3
+f: const x 1
+ call f
+ ret
+---

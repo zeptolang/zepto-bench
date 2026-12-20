@@ -1,0 +1,23 @@
+open a1 10
+open a2 5
+open a3 5
+trade b1 a2 5 103
+trade b1 a3 2 103
+pending s1
+S 105 10 1
+S 103 3 1
+B -
+reject b2 would trade
+killed b3
+trade b4 a3 3 103
+trade b4 a1 2 105
+triggered s1
+trade s1 a1 8 105
+order a1 filled filled 10 remaining 0
+order s1 filled filled 8 remaining 0
+reject a1 duplicate
+open b5 4
+open b5 4
+trades 5 volume 20 notional 2080 last 105 vwap 104.0000
+S -
+B 110 4 1

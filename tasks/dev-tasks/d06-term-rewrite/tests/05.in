@@ -1,0 +1,17 @@
+rule (+ 1 2) => wrong
+rule (+ ?a b) => (plus ?a)
+rule plus => minus
+rule + => plus
+trace (+ (+ 1 2) b)
+trace (+ x y)
+rule (f ?*x) => general
+rule (f a) => special
+eval (f a)
+drop 5
+eval (f a)
+eval (f b)
+rule (f ?*x) => (g ?*x end ?*x)
+trace (f)
+trace (f b (f c))
+trace (f a)
+rules

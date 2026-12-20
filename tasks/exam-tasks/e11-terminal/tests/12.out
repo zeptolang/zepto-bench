@@ -1,0 +1,22 @@
+cursor 3 4 hidden
+bells 6
+history 6
+|       |
+|       |
+|       |
+|bd feed|
+|ac    w|
+|ide wor|
+screen
+|      \|
+||      |
+|hbh.cc7|
+|       |
+|   7 w |
+styles
+0 0-5: bg=1
+0 6-6: fg=4 bg=8
+1 0-1: fg=4 bg=12
+1 2-6: bg=1
+2 0-6: fg=4 bg=12
+3 0-6: bg=1

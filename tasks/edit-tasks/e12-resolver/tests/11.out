@@ -1,0 +1,109 @@
+ok 3
++ lib1 1.1.2
++ lib2 1.2.2
++ lib4 1.1.1
+lib1 1.1.2 by project
+lib2 1.2.2 by project,lib1?
+lib4 1.1.1 by project
+ok 3
+lib1 1.1.2 by project
+lib2 1.2.2 by project,lib1?
+lib4 1.1.1 by project
+error: z_0 is not required
+conflict lib4
+ok 3
+- lib4 1.1.1
++ q3 0.0.2
+lib1 1.1.2 by project
+lib2 1.2.2 by project,lib1?
+q3 0.0.2 by project (1.1.2 available)
+error: q9 1.2.1 is yanked
+error: q9 1.2.1 is yanked
+conflict q3
+error: lib4 is not required
+conflict q3
+lib1 1.1.2 by project
+lib2 1.2.2 by project,lib1?
+q3 0.0.2 by project (1.1.2 available)
+error: q9 1.2.1 is yanked
+conflict q3
+lib1 1.1.2 by project
+lib2 1.2.2 by project,lib1?
+q3 0.0.2 by project (1.1.2 available)
+ok 2
+- q3 0.0.2
+error: z_0 is not required
+conflict lib2
+ok 1
+- lib2 1.2.2
+lib1 1.1.2 by project
+ok 5
++ a8 1.2.0
++ lib2 1.1.1
++ q3 0.2.1
++ q7 1.2.2
+conflict z_0
+error: lib1 is not required
+conflict z_0
+ok 2
+- a8 1.2.0
+- lib1 1.1.2
+~ lib2 1.1.1 -> 1.0.0
+- q7 1.2.2
+error: q9 1.2.1 is yanked
+ok 3
++ lib4 1.1.1
+lib2 1.0.0 by project (1.1.1 available)
+lib4 1.1.1 by project,lib2?
+q3 0.2.1 by project (1.1.2 available)
+ok 3
+ok 2
+- q3 0.2.1
+lib2 1.0.0 by project (1.1.1 available)
+lib4 1.1.1 by project,lib2?
+ok 2
+ok 2
+lib2 1.0.0 by project (1.1.1 available)
+lib4 1.1.1 by project,lib2?
+ok 2
+lib2 1.0.0 by project (1.1.1 available)
+lib4 1.1.1 by project,lib2?
+error: q3 is not required
+ok 2
+ok 2
+ok 2
+ok 2
+ok 1
+- lib4 1.1.1
+ok 0
+- lib2 1.0.0
+nothing installed
+conflict z_0
+error: lib4 is not required
+conflict z_0
+error: q3 is not required
+conflict z_0
+conflict z_0
+nothing installed
+error: lib1 1.1.2 is yanked
+conflict z_0
+nothing installed
+conflict z_0
+nothing installed
+conflict z_0
+nothing installed
+conflict z_0
+error: lib2 is not required
+conflict lib1
+error: q7 0.2.0 is yanked
+conflict lib1
+conflict lib2
+nothing installed
+conflict lib2
+error: q3 is not required
+conflict lib2
+nothing installed
+error: z_0 0.1.2 is yanked
+ok 1
++ lib4 1.2.2
+ok 1

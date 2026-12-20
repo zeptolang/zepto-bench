@@ -1,0 +1,100 @@
+road limit11 T8 1 limit=5
+road T8 x1 2
+road T12 load17 2 limit=4
+road T9 load3 1
+road T9 load17 1 limit=4
+road limit11 T9 1 toll limit=3
+road T4 T8 3 toll limit=2
+road load3 limit11 3
+road T8 load3 2
+road T8 T12 1 toll limit=5
+road T4 x1 1 limit=2
+road T4 load3 3 limit=2
+road T12 x1 3
+road load17 T4 2
+near T8 4 load=1
+road limit11 x1 1 toll limit=3
+close x1 T9
+route x1 limit11 0 load=6
+route load3q x1 load=2
+limit load17 T12 none
+route x1 T12 load=3
+network load=4
+open T4 x1
+limit load17 T12 4
+route load17 limit11 load=5
+route T12 T12 load=1
+limit T9 load3 3
+limit T4 T8 5
+route x1 T8 load=3
+critical load=2
+close x1 limit11
+route load17 T12 load=5
+route T8 load3 load=4
+route T8 T4 3 load=3
+close load3 T4
+critical load=4
+route T4 T12 load=6
+road T9 load3 2 toll
+route limit11 load17 load=2
+road T8 load3 1 toll
+close limit11 T8
+close T9 load3
+close T12 x1
+route T9 T9 load=6
+route T8 T12 1 load=2
+limit limit11 T9 none
+route limit11 T4 2 load=3
+limit load3 T4 5
+network load=4
+open T9 load3
+route T4 load3 1 load=4
+close load3 T12
+route limit11 T4
+limit load3 T9 4
+route x1 T9 0
+near T8 1 load=6
+limit T9 load3 none
+route T9 T8 10
+limit x1 T4 5
+route load17 T8 load=4
+open T12 T8
+road x1 T8 3
+route T8 limit11 3 load=4
+critical load=4
+limit load3 T4 none
+regions load=5
+remove limit11 T8
+route load3 x1
+route T12 T9
+near T4q 4 load=1
+open load3 T4
+remove x1 T4
+limit x1 T8 2
+remove T4 x1
+route T9 T4 3
+route T4 load3 10 load=3
+limit load17 T9 none
+route load3 load17 3 load=5
+limit limit11 T9 4
+route T4 load17
+route T12 load3 load=5
+critical
+limit load17 T4 none
+open load3 T8
+road T4 T8 1 limit=1
+remove T8 load3
+limit T12 T8 5
+limit load3 T8 3
+regions
+regions load=3
+regions load=5
+regions load=6
+critical
+critical load=3
+critical load=5
+critical load=6
+network
+network load=3
+network load=5
+network load=6

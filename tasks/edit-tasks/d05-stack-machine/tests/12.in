@@ -1,0 +1,62 @@
+const: dup
+ const c1 164
+ depth
+l3: print
+a: const loop -9223372036854775808
+ push
+ const loop a ; const a 5
+ push push
+ store const
+ push a ; const a 5
+ consts
+ const b 256
+Big: store const
+l13: jz a ; const a 5
+loop: mul ; const a 5
+ const
+Big: push _x
+ push a ; const a 5
+ sub
+ push 151 ; const a 5
+ load 129
+ add a ; const a 5
+push: push 134 ; const a 5
+ call push
+ load _x ; const a 5
+ push 98 ; const a 5
+ push loop
+ push 161
+ push push ; const a 5
+ dup
+ jz a
+ jmp 1
+ sub ; const a 5
+ sub
+ const a-b
+ const _x 7
+ push push
+_x: load push
+ store -a
+b: jnz l13
+ store loop
+ const a 7
+ const loop 116 ; const a 5
+ over
+ const _x 100 ; const a 5
+l45: depth ; const a 5
+ eq ; const a 5
+ const loop
+ const c1 -9223372036854775808 ; const a 5
+ call b
+l50: store 256
+ add a
+ push a b
+ push push
+ push push ; const a 5
+ read
+ push 189
+ pop ; const a 5
+ const a -9223372036854775808 ; const a 5
+ sub
+---
+61 17 22 86 -6

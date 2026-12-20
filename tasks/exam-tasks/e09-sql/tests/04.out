@@ -1,0 +1,99 @@
+query 1
+error: ambiguous column id
+query 2
+error: unknown table q
+query 3
+error: unknown table q
+query 4
+error: unknown column a.z
+query 5
+error: unknown column a.id
+query 6
+id
+1
+2
+(2 rows)
+query 7
+error: unknown column c.id
+query 8
+error: unknown column c.id
+query 9
+a
+2
+(1 rows)
+query 10
+error: ambiguous column id
+query 11
+n
+1
+2
+(2 rows)
+query 12
+n|k
+2|y
+1|x
+(2 rows)
+query 13
+n
+-2
+-1
+(2 rows)
+query 14
+a
+-2
+-1
+(2 rows)
+query 15
+a
+-2
+-1
+(2 rows)
+query 16
+n
+-2
+-1
+(2 rows)
+query 17
+error: column n is not grouped
+query 18
+error: column a.id is not grouped
+query 19
+error: column id is not grouped
+query 20
+error: column n is not grouped
+query 21
+error: unknown column zz
+query 22
+error: unknown column yy
+query 23
+error: column a.id is not grouped
+query 24
+error: unknown column b
+query 25
+id|n|?|id|?
+1|x|1|1|id
+2|y|2|2|id
+(2 rows)
+query 26
+n
+x
+y
+(2 rows)
+query 27
+id|id
+1|1
+2|2
+(2 rows)
+query 28
+id
+1
+2
+(2 rows)
+query 29
+id
+1
+(1 rows)
+query 30
+id|?
+2|2
+(1 rows)

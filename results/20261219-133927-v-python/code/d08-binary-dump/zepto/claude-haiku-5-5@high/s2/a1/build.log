@@ -1,0 +1,4 @@
+main.zepto:1:1: error: unexpected `def`
+    def hexv(c: int) -> int:
+    ^
+    help: functions are declared with `fn`

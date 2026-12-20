@@ -1,0 +1,34 @@
+fn parse_big(s: str) -> big {
+    let t = s
+    let neg = false
+    if t.startswith("-") {
+        neg = true
+        t = t[1:]
+    }
+    let n = len(t)
+    let acc: big = big(0)
+    let first = n % 18
+    if first == 0 {
+        first = 18
+    }
+    let pos = 0
+    let take = first
+    while pos < n {
+        let chunk = int(t[pos:pos + take])
+        acc = acc * (10 ** take) + big(chunk)
+        pos += take
+        take = 18
+    }
+    if neg {
+        acc = -acc
+    }
+    return acc
+}
+
+fn main() {
+    let lines = read_lines()
+    let a = parse_big(lines[0].strip())
+    let b = parse_big(lines[1].strip())
+    let p = a * b
+    print(p)
+}

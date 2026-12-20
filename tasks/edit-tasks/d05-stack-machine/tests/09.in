@@ -1,0 +1,25 @@
+ load zero
+ store top
+ load over
+ store minus
+ push over
+ push minus
+ push nothing
+ load nothing
+ store nothing
+ load Zero
+ load 0zero
+ push -zero
+ push zero top
+ jmp zero
+ call top
+ add zero
+ push here
+here: load here
+ const zero 0
+ const top 255
+ const over 256
+ const minus -1
+ load bad
+ const bad 1 2
+---

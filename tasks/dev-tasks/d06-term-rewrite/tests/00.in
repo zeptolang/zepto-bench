@@ -1,0 +1,9 @@
+rule (len ()) => 0
+rule (len (?x ?*rest)) => (+ 1 (len (?*rest)))
+trace (len (a (b c)))
+match (f ?a ?*b) (f (x  y) 1 ( ))
+eval ((+ 2 3) (* 4611686018427387904 2) (- -7 01))
+rule (dup ?x) => (pair ?x ?y)
+eval (a (b c)
+drop 2
+rules

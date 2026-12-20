@@ -1,0 +1,1502 @@
+ call l0 ; l0
+l44: push 1
+ loadix
+3: halt
+ load 72
+5: halt
+ call l6 ; l6
+ pop
+ eq
+l288: push 9
+l122: push 10
+l349: push 11
+ load 296
+ load 150
+ load 381
+l370: push 15
+l228: push 16
+ swap
+ load 6
+ jmp l166
+ load 71
+ call l21 ; l21
+l377: push 22
+ depth
+ swap
+ load 26
+l17: push 26
+ load 120
+ jmp l217
+ call l29 ; l29
+ call l30 ; l30
+ depthx
+ overx
+ notx
+ storex
+ call l35 ; l35
+ storeix
+ load 392
+ load 250
+ jmp l347
+l353: push 40
+ loadx
+ loadi
+ dupx
+ jmp l94
+45: halt
+ jmp l569
+l290: push 47
+l191: push 48
+ load
+ jmp l379
+l75: push 51
+ call l52 ; l52
+l34: push 53
+ lt
+ load 8
+ overx
+57: halt
+l331: push 58
+ rotx
+ load 399
+ load 264
+ call l62 ; l62
+ load 370
+ store
+ call l65 ; l65
+ loadi
+ jmp l600
+ load 325
+ print
+ loadix
+ jmp l396
+ load 371
+l177: push 73
+ rotx
+ rotx
+l347: push 76
+ storex
+ call l78 ; l78
+ load 303
+ eq
+ call l81 ; l81
+ load 149
+ call l83 ; l83
+l183: push 84
+ call l85 ; l85
+ storex
+87: halt
+ call l88 ; l88
+ load 90
+ swap
+ gtx
+l38: push 92
+ mulx
+l376: push 94
+95: halt
+ jmp l420
+l33: push 97
+ jmp l280
+99: halt
+ jmp l549
+l120: push 101
+ load 322
+103: halt
+ load 335
+l9: push 105
+ jmp l247
+ call l107 ; l107
+ load 322
+ print
+l233: push 110
+ swapx
+l374: push 112
+113: halt
+ load 8
+ storex
+ addx
+ call l117 ; l117
+ load
+ jmp l138
+l259: push 120
+ call l121 ; l121
+ load 109
+l83: push 123
+ load 67
+ jmp l93
+ load 108
+ jmp l450
+ mod
+129: halt
+130: halt
+131: halt
+ eqx
+ eqx
+ load 320
+ storei
+ rot
+ print
+ call l138 ; l138
+ depth
+ load 124
+ load 276
+ call l142 ; l142
+ storei
+ load
+ call l145 ; l145
+ swap
+ call l147 ; l147
+l355: push 148
+l101: push 149
+ load 309
+ ltx
+ call l152 ; l152
+ call l153 ; l153
+ depthx
+ call l155 ; l155
+ add
+ jmp l508
+158: halt
+ load 69
+ add
+ jmp l234
+162: halt
+ jmp l4
+ call l164 ; l164
+ jmp l410
+ load 6
+ call l167 ; l167
+ mod
+169: halt
+170: halt
+171: halt
+ jmp l114
+ overx
+ mulx
+ call l175 ; l175
+ jmp l160
+ call l177 ; l177
+ call l178 ; l178
+ jmp l474
+180: halt
+ mod
+ jmp l5
+ call l183 ; l183
+ call l184 ; l184
+ dup
+ loadix
+ divx
+188: halt
+ lt
+ jmp l36
+l297: push 191
+l179: push 192
+ modx
+ rotx
+ call l195 ; l195
+ load 284
+l151: push 197
+ ltx
+l59: push 199
+ jmp l152
+ jmp l492
+ call l202 ; l202
+ mod
+ overx
+205: halt
+ over
+ load
+ eq
+ call l209 ; l209
+ load 332
+ mul
+l295: push 212
+ call l213 ; l213
+214: halt
+ jmp l374
+l81: push 216
+ load 241
+ load 10
+ jmp l50
+ mod
+221: halt
+ jmp l598
+ jmp l421
+ call l224 ; l224
+ swapx
+ jmp l536
+ dup
+l16: push 228
+ storei
+ call l230 ; l230
+231: halt
+ load
+l372: push 233
+ rotx
+235: halt
+ load 248
+ jmp l150
+238: halt
+l294: push 239
+l358: push 240
+ jmp l156
+ call l242 ; l242
+243: halt
+ eqx
+ call l245 ; l245
+ jmp l538
+247: halt
+ jmp l374
+ jmp l203
+l38: push 250
+ mod
+ over
+ subx
+ load 42
+l245: push 255
+256: halt
+ load 14
+258: halt
+ jmp l476
+l158: push 260
+261: halt
+ jmp l98
+ jmp l310
+ eq
+l124: push 265
+ jmp l579
+l154: push 267
+ swapx
+ call l269 ; l269
+ call l270 ; l270
+ jmp l403
+ jmp l47
+l166: push 273
+ neg
+l153: push 275
+ lt
+ dupx
+ jmp l417
+ load 163
+ call l280 ; l280
+281: halt
+ store
+ subx
+ load 205
+ load 228
+l250: push 286
+ load 205
+ over
+ call l289 ; l289
+ load 392
+ call l291 ; l291
+292: halt
+ load 400
+294: halt
+ lt
+l12: push 296
+ call l297 ; l297
+ load 224
+ call l299 ; l299
+300: halt
+ call l301 ; l301
+ storex
+l78: push 303
+ call l304 ; l304
+l10: push 305
+306: halt
+ loadx
+ loadix
+l394: push 309
+ jmp l350
+l265: push 311
+l134: push 312
+ storei
+ load 71
+ swapx
+ addx
+ swapx
+ load
+l273: push 319
+ jmp l415
+ jmp l570
+ storei
+ gt
+324: halt
+ call l325 ; l325
+ load 62
+327: halt
+ rotx
+ mod
+ call l330 ; l330
+ load 223
+332: halt
+333: halt
+334: halt
+ mulx
+l163: push 336
+ dupx
+ jmp l189
+l231: push 339
+340: halt
+341: halt
+ call l342 ; l342
+ call l343 ; l343
+ jmp l319
+ load 57
+ storeix
+ call l347 ; l347
+ call l348 ; l348
+349: halt
+ load 171
+l262: push 351
+352: halt
+ jmp l23
+ call l354 ; l354
+ gtx
+356: halt
+ call l357 ; l357
+ neg
+ negx
+ call l360 ; l360
+ call l361 ; l361
+ jmp l374
+ add
+ load 231
+365: halt
+ load 249
+ popx
+ jmp l22
+l85: push 369
+ notx
+ load 342
+ store
+ not
+ jmp l47
+ call l375 ; l375
+ jmp l405
+ load 301
+378: halt
+ rot
+ swapx
+ call l381 ; l381
+ load 72
+ storex
+ call l384 ; l384
+ divx
+ call l386 ; l386
+l186: push 387
+ dupx
+ load 284
+ call l390 ; l390
+ jmp l158
+ call l392 ; l392
+l334: push 393
+l131: push 394
+ dup
+ jmp l351
+397: halt
+ jmp l128
+ modx
+ negx
+ jmp l384
+ print
+ div
+404: halt
+ load 394
+l221: push 406
+l79: push 407
+l113: push 408
+l166: push 409
+ load 254
+ jmp l538
+ divx
+ over
+ load 205
+ store
+ call l416 ; l416
+ jmp l514
+418: halt
+ jmp l325
+l220: push 420
+ load 262
+ jmp l356
+ load 41
+l91: push 424
+ load 22
+l190: push 426
+ load 308
+ rot
+429: halt
+ call l430 ; l430
+ storeix
+ rotx
+ load 398
+ overx
+ storei
+ storex
+ gt
+ jmp l112
+ jmp l162
+l312: push 440
+ load 66
+l271: push 442
+ loadi
+ call l444 ; l444
+445: halt
+ jmp l76
+ load
+l280: push 448
+l104: push 449
+ jmp l452
+ load 332
+ loadi
+ call l453 ; l453
+ loadx
+ eqx
+ loadi
+ neg
+ jmp l150
+ call l459 ; l459
+460: halt
+ over
+462: halt
+ load
+ jmp l233
+ printx
+466: halt
+ addx
+468: halt
+ load 305
+470: halt
+471: halt
+ load 64
+ load
+ jmp l232
+475: halt
+ jmp l27
+ loadix
+ eq
+479: halt
+ swapx
+ swap
+ call l482 ; l482
+483: halt
+ load 271
+ print
+486: halt
+ notx
+ jmp l315
+ jmp l295
+ eqx
+l47: push 491
+ depthx
+l175: push 493
+ pop
+ mul
+ storeix
+ jmp l451
+ neg
+ jmp l543
+500: halt
+ dup
+ jmp l111
+ jmp l409
+ call l504 ; l504
+505: halt
+ eq
+507: halt
+l119: push 508
+ load 163
+l264: push 510
+ printx
+512: halt
+ modx
+514: halt
+515: halt
+l85: push 516
+l222: push 517
+ call l518 ; l518
+ jmp l482
+ load 238
+ load 384
+522: halt
+ load 189
+ call l524 ; l524
+525: halt
+526: halt
+l225: push 527
+ jmp l116
+ call l529 ; l529
+530: halt
+531: halt
+ jmp l93
+ print
+534: halt
+ swap
+ load 396
+537: halt
+ jmp l230
+ load
+ jmp l249
+ call l541 ; l541
+ mulx
+ load 231
+ negx
+ divx
+546: halt
+l361: push 547
+548: halt
+ jmp l29
+ overx
+ popx
+ neg
+ call l553 ; l553
+ over
+ print
+556: halt
+ storeix
+ load 151
+ ltx
+ call l560 ; l560
+ mulx
+ jmp l142
+ call l563 ; l563
+ printx
+ jmp l356
+566: halt
+ call l567 ; l567
+ jmp l124
+ load 278
+l331: push 570
+571: halt
+ load 337
+ jmp l387
+ not
+ store
+ load 131
+ load 330
+ call l578 ; l578
+ jmp l418
+ not
+ rot
+ gtx
+l121: push 583
+ jmp l537
+ mulx
+586: halt
+ jmp l79
+ load 35
+l360: push 589
+ load 305
+591: halt
+ load 120
+ load 224
+ mul
+ divx
+ swap
+l144: push 597
+598: halt
+ jmp l580
+600: halt
+ jmp l332
+l79: push 602
+ loadix
+ ltx
+ pop
+ jmp l76
+ mod
+l364: push 608
+609: halt
+ eq
+ call l611 ; l611
+ call l612 ; l612
+613: halt
+ load 141
+ jmp l164
+616: halt
+ sub
+ call l618 ; l618
+ swap
+ load 316
+l382: push 621
+ load 201
+ load 73
+ load 67
+l198: push 625
+ call l626 ; l626
+ div
+ load
+ jmp l502
+ load 383
+ ltx
+ jmp l117
+l10: push 633
+l232: push 634
+ load 133
+l218: push 636
+l208: push 637
+ call l638 ; l638
+ eqx
+ sub
+ call l641 ; l641
+l111: push 642
+ divx
+ mul
+ depth
+ load 284
+ call l647 ; l647
+ storei
+ load
+ swapx
+ storeix
+ jmp l36
+l85: push 653
+ mod
+ load 19
+ jmp l289
+657: halt
+ jmp l381
+ add
+ jmp l375
+661: halt
+662: halt
+ popx
+ not
+ load 303
+ eq
+l118: push 667
+ swapx
+669: halt
+ jmp l333
+ load 109
+ load
+ jmp l55
+ mulx
+675: halt
+ jmp l136
+ load 289
+678: halt
+ mulx
+ jmp l507
+l385: push 681
+l370: push 682
+683: halt
+ call l684 ; l684
+ mod
+ load 60
+ load 14
+ print
+ call l689 ; l689
+ load 376
+ notx
+ rot
+ loadi
+ lt
+ over
+ call l696 ; l696
+ load 142
+ swapx
+ load 211
+ load 139
+ loadix
+ rotx
+ jmp l229
+ jmp l475
+ load 339
+ call l706 ; l706
+707: halt
+ load 103
+709: halt
+ load 284
+l40: push 711
+ call l712 ; l712
+713: halt
+714: halt
+ jmp l251
+ call l716 ; l716
+ print
+ jmp l237
+719: halt
+ add
+l326: push 721
+ over
+ jmp l529
+ addx
+ swap
+ jmp l521
+ store
+ call l728 ; l728
+ mulx
+ load 54
+ call l731 ; l731
+ gt
+ eq
+ load 204
+ jmp l230
+ load 214
+ loadi
+ print
+ notx
+ load 187
+ swapx
+ pop
+ jmp l145
+ call l744 ; l744
+745: halt
+ mul
+ load 29
+ call l748 ; l748
+749: halt
+ mod
+ jmp l598
+752: halt
+ eq
+754: halt
+ neg
+ mulx
+ jmp l174
+ rot
+ jmp l114
+ call l760 ; l760
+ load 70
+l385: push 762
+ rotx
+ mod
+ rotx
+ jmp l333
+ lt
+ mod
+ load 234
+ call l770 ; l770
+ dupx
+ addx
+ jmp l154
+774: halt
+l322: push 775
+776: halt
+777: halt
+l127: push 778
+ gtx
+ pop
+ call l781 ; l781
+ load 161
+ jmp l456
+ call l784 ; l784
+785: halt
+l327: push 786
+787: halt
+ call l788 ; l788
+ load 385
+ call l790 ; l790
+791: halt
+ call l792 ; l792
+ modx
+ sub
+ jmp l4
+ call l796 ; l796
+l325: push 797
+ print
+ call l799 ; l799
+800: halt
+801: halt
+ overx
+803: halt
+ jmp l461
+l308: push 805
+ load 96
+ load 203
+ jmp l305
+l295: push 809
+ load 326
+ call l811 ; l811
+l250: push 812
+ jmp l544
+ store
+ storei
+ call l816 ; l816
+ add
+ jmp l343
+ negx
+ lt
+ load 161
+ load 11
+ load 59
+ call l824 ; l824
+ load 287
+ modx
+ load 223
+ addx
+ loadi
+ subx
+ jmp l24
+ call l832 ; l832
+ load 388
+ sub
+ load 77
+ jmp l336
+ storex
+ jmp l561
+l145: push 839
+ load 318
+ load 130
+ storei
+ load 310
+ notx
+ jmp l117
+l334: push 846
+ jmp l176
+ load 343
+849: halt
+ load 112
+ overx
+l44: push 852
+ load 92
+854: halt
+l99: push 855
+l218: push 856
+ jmp l498
+ load 23
+ negx
+ load 23
+861: halt
+ jmp l8
+ jmp l403
+ swap
+ call l865 ; l865
+ jmp l148
+ load 374
+l221: push 868
+l122: push 869
+ call l870 ; l870
+l290: push 871
+ call l872 ; l872
+ jmp l23
+874: halt
+ load 363
+876: halt
+877: halt
+ load 313
+ load 125
+ call l880 ; l880
+ call l881 ; l881
+ depthx
+883: halt
+ jmp l249
+ rot
+ call l886 ; l886
+ addx
+ div
+ pop
+ loadix
+ addx
+ depth
+ jmp l236
+ addx
+ swap
+ call l896 ; l896
+ jmp l569
+ call l898 ; l898
+ store
+l216: push 900
+ mod
+902: halt
+ load 217
+ load 237
+ ltx
+906: halt
+ sub
+ call l908 ; l908
+ modx
+ call l910 ; l910
+ sub
+ swap
+ call l913 ; l913
+ divx
+ jmp l397
+916: halt
+ swapx
+l395: push 918
+l131: push 919
+l65: push 920
+l177: push 921
+ gt
+l377: push 923
+ depthx
+925: halt
+926: halt
+927: halt
+ call l928 ; l928
+ jmp l482
+930: halt
+ jmp l495
+l125: push 932
+l286: push 933
+ call l934 ; l934
+l22: push 935
+ load 385
+l116: push 937
+ jmp l313
+ pop
+ sub
+ load 330
+ gt
+943: halt
+l8: push 944
+l396: push 945
+l345: push 946
+ printx
+ eqx
+ call l949 ; l949
+ store
+ load 261
+ over
+ jmp l17
+ load 243
+ load 326
+ jmp l305
+ call l957 ; l957
+ gtx
+ load 362
+960: halt
+l121: push 961
+ load 280
+ mulx
+964: halt
+965: halt
+ load 158
+ mod
+ depth
+ call l969 ; l969
+l377: push 970
+971: halt
+ gtx
+ call l973 ; l973
+ jmp l152
+ rotx
+ rot
+ call l977 ; l977
+ load 337
+l15: push 979
+ call l980 ; l980
+l53: push 981
+ printx
+l174: push 983
+l1: push 984
+l363: push 985
+ dup
+987: halt
+ negx
+ load
+l143: push 990
+ load 367
+ load 266
+993: halt
+ load 232
+l190: push 995
+996: halt
+997: halt
+ storex
+ load 331
+ jmp l110
+ jmp l79
+ add
+1003: halt
+ load 0
+1005: halt
+1006: halt
+ jmp l150
+ printx
+ load 207
+ depthx
+ call l1011 ; l1011
+ eqx
+ call l1013 ; l1013
+ jmp l370
+ not
+ jmp l259
+ load 278
+ load 192
+ call l1019 ; l1019
+l162: push 1020
+ load 380
+ rotx
+ gtx
+1024: halt
+ jmp l246
+l7: push 1026
+1027: halt
+1028: halt
+ load 265
+l312: push 1030
+1031: halt
+ load 315
+ jmp l193
+l80: push 1034
+ call l1035 ; l1035
+l14: push 1036
+ call l1037 ; l1037
+1038: halt
+l119: push 1039
+ load 184
+ call l1041 ; l1041
+ call l1042 ; l1042
+ call l1043 ; l1043
+1044: halt
+ eqx
+ jmp l167
+1047: halt
+ load 166
+ rotx
+ load 178
+ jmp l130
+l118: push 1052
+ call l1053 ; l1053
+ call l1054 ; l1054
+ call l1055 ; l1055
+ load 279
+ load 396
+l45: push 1058
+ jmp l47
+l179: push 1060
+ load 204
+1062: halt
+ overx
+l13: push 1064
+l101: push 1065
+ load 34
+1067: halt
+ load 397
+l352: push 1069
+1070: halt
+1071: halt
+ jmp l443
+ pop
+ call l1074 ; l1074
+ sub
+ eq
+ notx
+1078: halt
+1079: halt
+ call l1080 ; l1080
+1081: halt
+ neg
+ load 229
+ load 175
+ load 246
+ jmp l483
+ load 368
+l282: push 1088
+ load 264
+l113: push 1090
+ load 115
+ jmp l58
+ gt
+1094: halt
+1095: halt
+ printx
+l169: push 1097
+ call l1098 ; l1098
+l390: push 1099
+1100: halt
+ jmp l257
+ jmp l290
+ swap
+1104: halt
+ load 187
+ jmp l41
+ load 317
+ call l1108 ; l1108
+ call l1109 ; l1109
+l319: push 1110
+ jmp l104
+ load 1
+l76: push 1113
+ call l1114 ; l1114
+ load 252
+1116: halt
+l82: push 1117
+ store
+ jmp l35
+l23: push 1120
+ jmp l87
+l156: push 1122
+ load 302
+ not
+1125: halt
+ ltx
+ jmp l279
+ jmp l438
+ call l1129 ; l1129
+1130: halt
+ call l1131 ; l1131
+ jmp l251
+ swap
+ notx
+ call l1135 ; l1135
+ overx
+1137: halt
+ load 59
+l277: push 1139
+ store
+ storeix
+ mulx
+ jmp l168
+ depthx
+ mul
+ call l1146 ; l1146
+ call l1147 ; l1147
+ load 10
+l205: push 1149
+l118: push 1150
+1151: halt
+ mul
+ call l1153 ; l1153
+ rotx
+ neg
+ jmp l246
+l347: push 1157
+ mul
+l42: push 1159
+l343: push 1160
+ load 156
+ ltx
+ call l1163 ; l1163
+ call l1164 ; l1164
+ call l1165 ; l1165
+1166: halt
+ storei
+ popx
+ jmp l468
+ depth
+ jmp l587
+ load 154
+ load 87
+ mod
+ call l1175 ; l1175
+ call l1176 ; l1176
+ jmp l535
+1178: halt
+ mulx
+l48: push 1180
+ sub
+l297: push 1182
+ call l1183 ; l1183
+ load 209
+ storeix
+l331: push 1186
+ load 259
+1188: halt
+ mul
+ call l1190 ; l1190
+ print
+ load 115
+l372: push 1193
+l98: push 1194
+1195: halt
+ rot
+ jmp l101
+ negx
+1199: halt
+ mul
+l225: push 1201
+ load 151
+l15: push 1203
+ call l1204 ; l1204
+ call l1205 ; l1205
+1206: halt
+1207: halt
+1208: halt
+ call l1209 ; l1209
+1210: halt
+ load 19
+1212: halt
+1213: halt
+ addx
+1215: halt
+ notx
+1217: halt
+ load 399
+1219: halt
+ load 340
+ jmp l217
+ mul
+ load 162
+ load 0
+l142: push 1225
+l284: push 1226
+ call l1227 ; l1227
+ load 248
+1229: halt
+l358: push 1230
+l85: push 1231
+ neg
+ jmp l449
+ call l1234 ; l1234
+l173: push 1235
+l209: push 1236
+ negx
+1238: halt
+ jmp l519
+1240: halt
+ eqx
+ jmp l487
+l297: push 1243
+ notx
+ jmp l74
+ load 115
+1247: halt
+1248: halt
+ load 125
+ jmp l481
+ eqx
+ storeix
+l216: push 1253
+ call l1254 ; l1254
+ jmp l497
+ load 54
+ storeix
+1258: halt
+1259: halt
+1260: halt
+ jmp l22
+ pop
+ jmp l402
+1264: halt
+l210: push 1265
+ load 66
+ gtx
+ call l1268 ; l1268
+ jmp l588
+ mul
+l173: push 1271
+ neg
+ depth
+ loadi
+ swap
+l148: push 1276
+ call l1277 ; l1277
+ call l1278 ; l1278
+ jmp l221
+1280: halt
+1281: halt
+1282: halt
+l357: push 1283
+ lt
+ load 141
+ load 353
+ modx
+ rotx
+ call l1289 ; l1289
+ store
+ load
+ printx
+l276: push 1293
+ popx
+ storeix
+ storei
+ load 124
+l216: push 1298
+ overx
+ mul
+ mulx
+ load 65
+ loadi
+ gtx
+ load 157
+ jmp l86
+ jmp l33
+l115: push 1308
+ load 299
+ mulx
+ load 338
+ dup
+ pop
+ loadix
+ subx
+ sub
+ ltx
+l0: push 1318
+ storex
+ call l1320 ; l1320
+1321: halt
+ load 205
+ call l1323 ; l1323
+l161: push 1324
+ load 344
+ rotx
+l387: push 1327
+ jmp l201
+ load 256
+1330: halt
+l36: push 1331
+ storex
+l159: push 1333
+ jmp l310
+ gtx
+1336: halt
+ jmp l481
+ load 267
+ pop
+ modx
+ load 204
+ call l1342 ; l1342
+ jmp l412
+ load 250
+ jmp l143
+ load 39
+ gt
+ load 167
+ load 320
+ jmp l398
+l309: push 1351
+l382: push 1352
+ load 38
+ loadx
+1355: halt
+ jmp l165
+1357: halt
+l252: push 1358
+ jmp l149
+l179: push 1360
+1361: halt
+ call l1362 ; l1362
+ load 176
+ mod
+1365: halt
+ jmp l559
+1367: halt
+1368: halt
+ load 382
+1370: halt
+ over
+ eqx
+ load 72
+1374: halt
+ jmp l423
+ notx
+1377: halt
+l115: push 1378
+ load 305
+ load 78
+ overx
+ eq
+ jmp l311
+ call l1384 ; l1384
+ rot
+ load 34
+ call l1387 ; l1387
+ call l1388 ; l1388
+l271: push 1389
+ mulx
+ loadix
+ load 19
+ ltx
+ loadi
+1395: halt
+ swap
+ storei
+l252: push 1398
+ notx
+ print
+l361: push 1401
+ store
+ gtx
+ store
+ neg
+1406: halt
+ divx
+ dupx
+ call l1409 ; l1409
+ depthx
+ call l1411 ; l1411
+ sub
+1413: halt
+ print
+l267: push 1415
+1416: halt
+ depthx
+ swap
+ mul
+ mulx
+1421: halt
+1422: halt
+ store
+1424: halt
+ rot
+ call l1426 ; l1426
+ jmp l469
+ jmp l439
+ popx
+ loadix
+ call l1431 ; l1431
+ storex
+l392: push 1433
+ load 84
+ jmp l330
+ call l1436 ; l1436
+ dup
+ eqx
+ jmp l425
+ pop
+ jmp l357
+ call l1442 ; l1442
+ popx
+l308: push 1444
+ load 247
+ not
+1447: halt
+ ltx
+ div
+ load 100
+ jmp l93
+ jmp l124
+ gtx
+ jmp l99
+ modx
+ jmp l186
+1457: halt
+l154: push 1458
+ jmp l314
+1460: halt
+ call l1461 ; l1461
+l193: push 1462
+ mul
+ div
+ pop
+l59: push 1466
+ load 65
+1468: halt
+ call l1469 ; l1469
+l309: push 1470
+ jmp l316
+l62: push 1472
+l307: push 1473
+l386: push 1474
+1475: halt
+ not
+1477: halt
+ jmp l340
+ load 152
+ jmp l24
+ load 223
+ rotx
+ call l1483 ; l1483
+l151: push 1484
+ jmp l203
+1486: halt
+l124: push 1487
+ call l1488 ; l1488
+ call l1489 ; l1489
+ call l1490 ; l1490
+ call l1491 ; l1491
+ load 390
+ load 188
+ jmp l99
+l176: push 1495
+ load 301
+ load 101
+l88: push 1498
+l393: push 1499
+---
+4

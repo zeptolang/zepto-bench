@@ -1,0 +1,48 @@
+ok 2
++ lib3 1.2.1
++ q2 1.2.1-rc.0
+lib3 1.2.1 by q2
+q2 1.2.1-rc.0 by project
+ok 2
+error: z_0 is not required
+ok 2
+ok 2
+lib3 1.2.1 by q2
+q2 1.2.1-rc.0 by project
+error: z_0 is not required
+ok 4
+- lib3 1.2.1
+~ q2 1.2.1-rc.0 -> 1.0.2
++ q4 1.2.0
++ z_0 1.0.0
++ z_1 1.2.0
+q2 1.0.2 by project,z_1
+q4 1.2.0 by q2,z_1
+z_0 1.0.0 by q2
+z_1 1.2.0 by project,z_0
+ok 4
+ok 1
+~ q2 1.0.2 -> 1.1.0
+- q4 1.2.0
+- z_0 1.0.0
+- z_1 1.2.0
+q2 1.1.0 by project
+conflict z_0
+error: z_0 1.0.0 is yanked
+conflict z_0
+conflict z_0
+conflict z_1
+error: no z_1 0.1.2-alpha.10
+error: lib3 0.1.1 is yanked
+ok 3
++ z_0 0.0.1
++ z_1 0.1.0
+error: lib3 0.1.1 is yanked
+conflict z_1
+error: no z_1 1.0.0-alpha.0
+conflict z_1
+q2 1.1.0 by project
+z_0 0.0.1 by project
+z_1 0.1.0 by project (1.2.0 available)
+conflict q2
+conflict q2

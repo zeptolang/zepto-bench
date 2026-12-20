@@ -1,0 +1,86 @@
+{
+  "created": "20261219-155600-exam-go",
+  "harness_version": "0.1.0",
+  "models": [
+    "claude-haiku-5-5@high"
+  ],
+  "model_specs": [
+    {
+      "spec": "claude-haiku-5-5",
+      "effort": "high"
+    }
+  ],
+  "thinking": "model default (adaptive on current Claude models)",
+  "max_tokens_per_reply": 64000,
+  "samples": 3,
+  "max_attempts": 3,
+  "jobs": 12,
+  "tasks": [
+    "e01-rate-limiter",
+    "e02-image-edits",
+    "e03-route-table",
+    "e04-track",
+    "e05-account-merge",
+    "e06-patch",
+    "e07-spreadsheet",
+    "e08-layout",
+    "e09-sql",
+    "e10-scheduler",
+    "e11-terminal",
+    "e12-resolver"
+  ],
+  "task_fingerprints": {
+    "e01-rate-limiter": "ddd2272e18f18f07",
+    "e02-image-edits": "2b658542132ad95e",
+    "e03-route-table": "7357a44543b8de36",
+    "e04-track": "5d17566626329d0d",
+    "e05-account-merge": "a2d4fbf7b9ea761f",
+    "e06-patch": "4eb617eef320df92",
+    "e07-spreadsheet": "265ae5941bfcab5b",
+    "e08-layout": "bda169692a08ec15",
+    "e09-sql": "1b1648a4739198b0",
+    "e10-scheduler": "ca39507f0d9d5581",
+    "e11-terminal": "69890f734a6e32e1",
+    "e12-resolver": "8df52047cdee2a99"
+  },
+  "time_limits_cpu_seconds": {
+    "e01-rate-limiter": 5.0,
+    "e02-image-edits": 5.0,
+    "e03-route-table": 5.0,
+    "e04-track": 5.0,
+    "e05-account-merge": 5.0,
+    "e06-patch": 5.0,
+    "e07-spreadsheet": 5.0,
+    "e08-layout": 5.0,
+    "e09-sql": 5.0,
+    "e10-scheduler": 5.0,
+    "e11-terminal": 5.0,
+    "e12-resolver": 5.0
+  },
+  "host": {
+    "os": "macOS-27.2.1-arm64-arm-64bit",
+    "machine": "arm64",
+    "cpus": 15,
+    "python": "3.12.16"
+  },
+  "executor": {
+    "kind": "docker",
+    "image": "langbench-toolchains:2026.12",
+    "image_id": "sha256:e06bf52e7bbe6567d262ba9b448a768c7a0c6a9cc877a0962d4bf5b1a975feae",
+    "repo_digests": [
+      "langbench-toolchains@sha256:e06bf52e7bbe6567d262ba9b448a768c7a0c6a9cc877a0962d4bf5b1a975feae"
+    ],
+    "memory": "8g",
+    "network": "none"
+  },
+  "languages": {
+    "go": {
+      "version": "go version go1.27.5 linux/arm64",
+      "build": "go build -trimpath -o prog main.go && ./prog"
+    }
+  },
+  "language_references": {},
+  "system_prompts": {
+    "go": "You are an expert Go programmer taking part in a programming benchmark.\nWrite a complete, self-contained Go program that solves the task.\n\nRules:\n- Read all input from standard input and write the answer to standard output, exactly in the specified format. Print nothing else to stdout.\n- Exit with status 0.\n- Use only the standard library.\n- Toolchain: go version go1.27.5 linux/arm64. The program is a single file `main.go`, built and run with: `go build -trimpath -o prog main.go && ./prog`.\n- Use `package main`.\n- Reply with exactly one fenced code block (```go) that contains the whole file."
+  }
+}

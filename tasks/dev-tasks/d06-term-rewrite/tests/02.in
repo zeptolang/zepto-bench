@@ -1,0 +1,44 @@
+rule
+rule a
+rule a b
+rule a =>
+rule a => )
+rule ) => a
+rule (a => b
+rule (a) ) => b
+rule => => =>
+eval =>
+rule a => b c
+rule ?x => ?y
+rule ?*x => a
+rule a => ?*x
+rule (f ?*x a) => ?*y
+rule (f ?*x) => ?*x
+rule (f ?*x) => (?*x ?*x ?x)
+rule (f ?x) => (?*x)
+rule (f ?X) => (
+rule (f ?*) => ?
+match
+match a
+match a b c
+match ?*a b
+match (?*a ?b) ?c
+match ?a (b ?c ?d)
+match (a ?) ?b-c
+eval
+eval ?x
+eval (a ?*b)
+eval a b
+eval a)
+eval ((a)
+trace )
+eval (?a
+rules
+eval (=> =>)
+drop 2
+drop 1
+drop 1
+rule a => a
+rules
+eval a
+eval b

@@ -1,0 +1,220 @@
+query 1
+error: unknown column nope
+query 2
+error: unknown table ghost
+query 3
+error: unknown column t9.id
+query 4
+error: unknown column t9.id
+query 5
+error: unknown column t9.id
+query 6
+error: unknown column zz.x
+query 7
+c0|?|val|n3
+(0 rows)
+query 8
+b
+it's
+10
+NULL
+(3 rows)
+query 9
+error: unknown column nope
+query 10
+error: unknown column x.nope
+query 11
+error: unknown column items.nope
+query 12
+error: unknown column zz.x
+query 13
+id|a|b|val
+1|2|it's|6
+2|2|50%|-2
+3|-3|Green|NULL
+4|4|NULL|7
+5|NULL|Green|4
+6|12|10|NULL
+7|8|NULL|NULL
+8|4|red|9
+(8 rows)
+query 14
+error: unknown column nope
+query 15
+error: unknown column t9.id
+query 16
+n0|c1|?|c3
+11|0|red|red
+11|0|axb|axb
+11|0|Red|Red
+11|0|Red|Red
+11|0|9|9
+11|0|50%|50%
+11|0|NULL|NULL
+(7 rows)
+query 17
+error: ambiguous column id
+query 18
+?
+(0 rows)
+query 19
+error: unknown column t2.nope
+query 20
+n0|c1|?
+NULL|NULL|NULL
+(1 rows)
+query 21
+error: ambiguous column id
+query 22
+error: unknown table ghost
+query 23
+error: unknown column t2.nope
+query 24
+error: unknown table ghost
+query 25
+error: unknown table ghost
+query 26
+error: unknown column t9.id
+query 27
+error: unknown column nope
+query 28
+c0
+(0 rows)
+query 29
+error: unknown column val
+query 30
+error: unknown column x.nope
+query 31
+error: unknown table ghost
+query 32
+error: unknown table ghost
+query 33
+n0|id
+(0 rows)
+query 34
+error: unknown column zz.x
+query 35
+error: unknown column nope
+query 36
+error: unknown table ghost
+query 37
+error: unknown column nope
+query 38
+error: unknown column val
+query 39
+c0
+1
+3
+4
+5
+(4 rows)
+query 40
+?|c1
+(0 rows)
+query 41
+error: unknown column t9.id
+query 42
+sku|n1|?|k
+it's|16|24|8
+redred|-10|30|10
+red|121|33|11
+50%|-10|15|5
+a_b|24|36|12
+Red|7|21|7
+Red|3|3|1
+(7 rows)
+query 43
+c0
+(0 rows)
+query 44
+error: unknown column t1.nope
+query 45
+val|c1|c2
+-9|NULL|-3
+72|NULL|12
+56|NULL|8
+4|0|2
+2|7|2
+NULL|9|NULL
+16|11|4
+32|17|4
+(8 rows)
+query 46
+error: unknown table ghost
+query 47
+error: unknown column x1.nope
+query 48
+error: unknown table ghost
+query 49
+?|?|?|val
+red|1|Green|9
+red|2|Green|9
+red|-5|Green|9
+red|4|Green|9
+red|5|Green|9
+red|6|Green|9
+(6 rows)
+query 50
+val
+1
+(1 rows)
+query 51
+?
+12
+12
+(2 rows)
+query 52
+c0
+(0 rows)
+query 53
+error: unknown table ghost
+query 54
+error: unknown table ghost
+query 55
+error: unknown column nope
+query 56
+error: unknown column a
+query 57
+error: unknown table ghost
+query 58
+error: unknown column items.nope
+query 59
+?|n1
+(0 rows)
+query 60
+error: unknown column nope
+query 61
+error: unknown column zz.x
+query 62
+val
+NULL
+NULL
+NULL
+-7
+-11
+(5 rows)
+query 63
+error: unknown table ghost
+query 64
+error: unknown column t9.id
+query 65
+error: unknown table ghost
+query 66
+error: unknown column zz.x
+query 67
+error: unknown column t9.id
+query 68
+sku|val|k|b
+a_b|2|12|red
+red|11|11|Red
+redred|-1|10|9
+it's|2|8|50%
+Red|1|7|axb
+50%|-2|5|Red
+Red|3|1|NULL
+(7 rows)
+query 69
+error: unknown table ghost
+query 70
+val|?|v2
+(0 rows)

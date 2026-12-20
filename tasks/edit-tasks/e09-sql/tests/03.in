@@ -1,0 +1,23 @@
+table s 8
+g:text v:int w:int
+b|1|5
+a||5
+|3|
+b||1
+|4|2
+a||7
+B|-1|
+b|1|5
+select g, count(*), count(v), sum(v), min(v), max(w) from s group by g
+select g, v, count(*) as c from s group by v, g order by c desc, v, g desc
+select distinct g as g, v as v from s order by v desc, g
+select distinct v as v from s limit 2 offset 1
+select sum(v*w), sum(v)*sum(w), sum(v+1) from s
+select g from s group by g having sum(v) is null
+select g from s group by g having not sum(v) > 1
+select * from s order by g, v desc, w
+select * from s order by w limit 0
+select * from s order by w limit 5 offset 7
+select count(1), count(null), count(g) from s where v is null
+select max(g), min(g) from s
+select g,w from s group by g,w order by max(v) desc, count(*)

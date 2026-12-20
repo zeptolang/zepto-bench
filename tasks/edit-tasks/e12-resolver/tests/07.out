@@ -1,0 +1,41 @@
+ok 4
++ app 1.0.0
++ x 1.0.0
++ y 0.5.0
++ zed 0.1.0
+app 1.0.0 by project
+x 1.0.0 by app
+y 0.5.0 by app (1.0.0 available)
+zed 0.1.0 by app?,x,y (1.0.0 available)
+ok 4
+app 1.0.0 by project
+x 1.0.0 by app
+y 0.5.0 by app (1.0.0 available)
+zed 0.1.0 by app?,x,y (1.0.0 available)
+ok 4
+ok 4
+app 1.0.0 by project
+x 1.0.0 by app
+y 0.5.0 by app (1.0.0 available)
+zed 0.1.0 by app?,x,y (1.0.0 available)
+conflict app
+conflict app
+app 1.0.0 by project (1.1.0 available)
+x 1.0.0 by app
+y 0.5.0 by app (1.0.0 available)
+zed 0.1.0 by app?,x,y (1.0.0 available)
+ok 4
+~ app 1.0.0 -> 1.1.0
+~ x 1.0.0 -> 0.9.1
+~ y 0.5.0 -> 1.0.0
+~ zed 0.1.0 -> 1.0.0
+app 1.1.0 by project,zed?
+x 0.9.1 by app,zed? (1.0.0 available)
+y 1.0.0 by app
+zed 1.0.0 by app?,x,y
+conflict zed
+app 1.1.0 by zed?
+x 0.9.1 by app,zed? (1.0.0 available)
+y 1.0.0 by app
+zed 1.0.0 by project,app?,x,y
+conflict zed

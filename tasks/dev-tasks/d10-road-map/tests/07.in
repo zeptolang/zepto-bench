@@ -1,0 +1,205 @@
+road 32 x3 1 toll
+road 29 0 1
+road T34 10 1
+road Ab15 0 2 toll
+road 32 x3 2 toll
+road T34 18 2 toll
+road 10 T34 2 toll
+road Ab2 32 1 toll
+road 10 T34 2
+road T22 29 2
+road 32 x3 1 toll
+road T22 29 2
+road 29 T34 2
+road x3 32 1 toll
+road T34 0 2
+road 18 T34 1
+road T34 10 2 toll
+road T22 18 2
+road 0 Ab15 2 toll
+road T22 18 2
+road 0 18 1 toll
+road T1 x3 2 toll
+near T6 3
+route 0 T6
+road T34 10 1
+remove 0 29
+road T34 10 2
+route T22 10 3
+road T34 10 2
+route 0 32 0
+close T34 0
+route 29 T22
+route T22 29 2
+near Ab15 7
+near 29 0
+route 29 T1
+route T6 10 2
+route Ab15 T1
+route 0 T34 10
+close T22 18
+road T22 18 2
+route T6 29 10
+route 29 T1 1
+near 32 7
+close Ab15 0
+route T1 T1 0
+remove 0 29
+close T22 29
+remove 10 T34
+close 0 18
+close 29 T22
+regions
+open T22 29
+close 29 T34
+route 10 T22 0
+route x3 Ab15 1
+open 32 Ab2
+network
+route T22 T1 2
+road T34 18 2
+open x3 32
+close T22 18
+critical
+route T22 T34
+critical
+route Ab15 0 10
+open Ab15 0
+route Ab15 32
+road T1 x3 1
+close 0 Ab15
+route 18 T22 1
+route 0 32 10
+close T34 10
+close T22 29
+open 18 T22
+route x3 x3
+route T34 T1
+route T6 32
+open T22 29
+road 0 Ab15 2
+near 0 5
+open x3 32
+close T22 18
+network
+road 10 29 1
+route Ab15 Ab2 1
+regions
+near T1 8
+route T22 32
+remove 18 T22
+route 18 T22
+near T22 1
+close 10 T34
+near x3 6
+close T34 10
+route T1q 32 1
+route T22 18 10
+route 18 32 0
+route 29 T34
+close x3 T1
+route Ab2 T34 1
+close 29 0
+route 18 x3
+route Ab2 0 1
+near Ab15 5
+road 10 T34 1
+open T34 18
+open Ab15 32
+near x3 6
+network
+route 10 0 1
+regions
+open 18 x3
+route 29 T22 3
+route 18 T22
+near Ab15 8
+route 29 Ab15 1
+route 0 T34 1
+route Ab15 Ab15
+route Ab2 Ab2 10
+route T22 0 1
+close 32 x3
+route 29 Ab15
+route Ab15 29
+close T34 10
+remove T34 10
+close 18 T22
+route T6 10 10
+remove 10 T34
+near Ab15 1
+close 29 T22
+route Ab15 32
+route Ab2 29 2
+open x3 32
+open 29 0
+route Ab2 x3 3
+road T34 0 1
+near 32 1
+near T22 4
+open 0 Ab15
+open 0 Ab15
+route Ab2 T22 10
+route 32 Ab15 0
+route 0 T1 10
+route Ab2 x3
+close 10 T34
+route 10 29
+close x3 32
+road 18 T34 2
+route 29 10
+close T34 18
+near 32 4
+close x3 T1
+road 0 29 1
+route Ab15 T1 0
+regions
+close 0 Ab15
+regions
+remove T22 29
+close Ab2 32
+close 18 0
+network
+road 32 x3 1
+route 0 18 3
+close 10 T34
+remove Ab2 32
+near 10 5
+route Ab2 T34
+close Ab15 0
+route 32 32
+road T34 18 1
+route 29 T34 1
+close 18 T22
+route x3 x3 3
+road 32 x3 1
+route T22 32 0
+route 0 32 10
+near T34 6
+close T34 10
+close T34 10
+route 10 T22 3
+close 0 T34
+close Ab15 0
+route 32 T22
+route 32 Ab15 2
+route x3 T34
+close 10 T34
+remove T34 10
+route T22 T6 2
+road 18 T22 2
+remove T34 18
+route T22 Ab15
+route 32 18
+open T34 10
+near T1 1
+route T1 0
+close 29 0
+close 10 Ab2
+route x3 32 2
+route T34 10 0
+remove T34 18
+road x3 32 2
+regions
+critical
+network

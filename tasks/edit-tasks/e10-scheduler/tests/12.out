@@ -1,0 +1,77 @@
+0 io_22 killed
+4 Net5 ended
+6 job10: a:b
+6 job10: step
+23 Net20 killed
+30 io_19: hi
+30 io_19 ended
+33 p7: step
+34 job14: hi
+56 job2: a:b
+61 io_18 ended
+61 p1: hi
+61 p1 ended
+70 Net9: hi
+71 io_16 ended
+104 io_15 killed
+104 job14 ended
+112 job23: step
+115 job10: hi
+118 job2 ended
+149 job10: hi
+175 p0: hi
+177 job10: hi
+177 job10 ended
+177 io_3: step
+179 Net9: 100%
+179 Net9 ended
+181 Net17 ended
+181 Net12: a:b
+185 Net12 ended
+185 job23 ended
+196 p11: a:b
+203 io_3 ended
+203 p6: a:b
+203 p6 ended
+228 p8: hi
+233 io_13: step
+261 p7: hi
+284 p11 ended
+284 p7 ended
+287 p0 ended
+317 io_21: a:b
+325 job24: hi
+339 io_13: a:b
+339 io_13 ended
+351 io_21 ended
+363 Net4 ended
+368 p8 ended
+470 job24 ended
+p0 287 98 116 47 26
+p1 61 0 27 8 2
+job2 118 42 0 40 9
+io_3 203 44 2 129 10
+Net4 363 40 258 39 12
+Net5 4 0 0 0 1
+p6 203 0 199 0 2
+p7 284 92 3 177 22
+p8 368 82 230 26 19
+Net9 179 118 25 0 25
+job10 177 158 2 11 34
+p11 284 42 186 34 15
+Net12 185 4 147 0 1
+io_13 339 64 162 77 14
+job14 104 42 10 18 10
+io_15 104 15 89 0 5
+io_16 71 16 5 38 4
+Net17 181 6 171 0 3
+io_18 61 34 27 0 8
+io_19 30 0 2 0 1
+Net20 23 0 5 0 0
+io_21 351 42 243 28 13
+io_22 0 0 0 0 0
+job23 185 48 107 6 13
+job24 470 136 254 40 29
+core 0 354
+core 1 430
+core 2 339

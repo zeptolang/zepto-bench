@@ -1,0 +1,17 @@
+10.1.0.0/16 lab
+10.0.0.0/8 core
+0.0.0.0/0 uplink
+bad address
+host bits set
+bad length
+bad address
+bad network
+10.1.0.0/17 lab
+10.1.128.0/17 lab
+replaced core
+no route
+0.0.0.0/0 uplink
+10.0.0.0/8 main
+10.1.0.0/17 lab
+10.1.128.0/17 lab
+total 4

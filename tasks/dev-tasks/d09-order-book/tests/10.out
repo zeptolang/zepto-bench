@@ -1,0 +1,1398 @@
+open b0 18
+open b1 24
+open b2 16
+open a3 10
+trade a3 b2 10 98
+trade b1 b2 6 97
+open a5 9
+open b6 3
+open b7 3
+trade b1 a8 2 97
+open Y9 10
+killed Y10
+trade b1 a11 15 97
+open Y12 19
+cancelled b1 1
+open a14 17
+open X15 19
+open a16 13
+open X15 19
+trade X18 X15 19 92
+open b19 10
+open a20 5
+trade a20 b6 3 98
+open X22 15
+open a16 13
+open X24 1
+open b25 7
+reject X15 not active
+expired X27 2
+open X28 4
+reject Y10 not active
+open b30 13
+open X22 15
+order b7 open filled 0 remaining 3
+cancelled b30 13
+reject X27 not active
+trade b25 b35 6 99
+open X36 9
+open X37 8
+open X38 18
+reject a11 duplicate
+open X40 16
+pending s41
+killed a42
+killed b43
+S 101 19 1
+S 100 9 1
+B 99 1 1
+B 98 2 1
+trade a45 a5 9 100
+trade a45 Y12 7 101
+open a46 10
+open Y47 4
+open Y48 3
+open X49 19
+trades 9 volume 77 notional 7454 last 101 vwap 96.8052
+reject b2 not active
+trade b25 b52 1 99
+trade a20 b52 2 98
+trade a46 b52 10 96
+trade a16 b52 7 93
+killed X53
+open Y54 6
+open Y55 12
+open X56 17
+order Y48 open filled 0 remaining 3
+trade X58 X56 17 97
+open X58 59
+order X27 cancelled filled 0 remaining 0
+open b60 11
+reject a42 not active
+open a62 15
+open b63 18
+pending s64
+triggered s64
+trade X58 s64 12 99
+expired X65 6
+open a66 3
+S 111 8 1
+S 108 37 4
+S 107 18 1
+S 106 27 2
+S 105 10 1
+S 104 11 1
+S 101 12 1
+S 100 3 1
+B 99 47 1
+B 93 6 1
+B 92 37 2
+B 90 14 3
+B 89 18 1
+B 88 16 1
+B 84 3 1
+reject b0 duplicate
+trade X58 X69 5 99
+expired a70 16
+open X71 13
+trade X58 b72 2 99
+expired X73 7
+open a74 18
+reject a8 not active
+trade X58 b76 11 99
+reject a20 not active
+open b78 8
+open b79 7
+trade X58 b80 8 99
+cancelled b19 10
+reject b30 not active
+open Y83 1
+open a84 15
+trade X58 X85 14 99
+open Y55 12
+trade X58 a87 7 99
+trade a16 a87 6 93
+trade a84 a87 2 93
+order X65 cancelled filled 0 remaining 0
+trade a84 a89 13 93
+trade X49 a89 1 92
+triggered s41
+trade X49 s41 12 92
+reject Y10 not active
+order Y54 open filled 0 remaining 6
+open X92 9
+open X93 18
+open Y94 8
+open X95 1
+reject b19 not active
+open b97 15
+open X98 3
+killed Y99
+open a62 15
+open a101 4
+open X102 1
+trade b103 X95 1 94
+trade b103 X102 1 94
+trade b103 Y94 2 95
+reject a11 not active
+order X58 filled filled 76 remaining 0
+trade b106 Y94 5 95
+reject b35 not active
+order X38 open filled 0 remaining 18
+pending s109
+triggered s109
+trade s109 Y94 1 95
+trade s109 a62 8 95
+open Y110 16
+trade a111 a62 7 95
+trade a111 X93 2 97
+open b112 3
+killed a113
+open a114 4
+reject Y94 not active
+open X116 19
+trades 34 volume 234 notional 22566 last 97 vwap 96.4359
+open X118 3
+open a119 1
+reject a66 duplicate
+open a121 5
+killed b122
+killed X123
+open X124 12
+open Y125 8
+open a126 15
+pending s127
+reject b128 would trade
+open Y48 3
+open b130 10
+trade Y131 X93 14 97
+reject a114 duplicate
+open b133 11
+open Y134 10
+cancelled b63 18
+open a136 6
+trade a137 X93 2 97
+trade a137 a121 1 98
+open X138 6
+trade b133 Y139 11 95
+trade X124 Y139 3 93
+triggered s127
+trade X124 s127 9 93
+trade Y134 s127 3 93
+open a140 4
+open a141 2
+open a142 9
+trade a143 a141 2 94
+open a143 17
+order X65 cancelled filled 0 remaining 0
+reject s127 not active
+open Y146 8
+S 100 12 1
+S 99 12 2
+S 98 10 2
+B 96 17 1
+B 93 7 1
+B 92 49 6
+open Y148 2
+open X149 1
+open a150 7
+open a151 2
+open Y152 13
+order b97 open filled 0 remaining 15
+trade Y154 a121 4 98
+trade X155 a136 6 98
+open X156 13
+open Y157 11
+trade a143 a158 9 96
+open b159 12
+open Y160 52
+trade b161 a150 7 98
+trade b161 X92 4 99
+reject a162 would trade
+open Y163 19
+trade a143 Y164 8 96
+trade b159 Y164 8 95
+open b165 17
+cancelled b130 10
+trade b159 a167 2 95
+cancelled Y148 2
+trade b169 X92 5 99
+trade b169 b112 3 99
+trade b169 Y55 10 100
+trade b159 a126 2 95
+trade b165 a126 13 94
+S 106 11 1
+S 105 13 2
+S 104 83 4
+S 102 16 3
+S 101 25 2
+S 100 2 1
+B 94 4 1
+B 93 7 1
+B 92 51 7
+B 91 19 1
+B 90 14 3
+B 89 31 2
+cancelled X156 13
+cancelled b165 4
+open b174 11
+open X175 20
+open X176 10
+trades 55 volume 360 notional 34692 last 94 vwap 96.3667
+open X178 15
+open b179 15
+open Y152 13
+open X181 5
+reject b169 not active
+expired X183 3
+cancelled X149 1
+cancelled a66 3
+open a186 10
+reject a113 not active
+open b188 17
+trade X189 b179 13 96
+order a126 filled filled 15 remaining 0
+open Y191 7
+open b192 9
+pending s193
+open b194 11
+open a195 16
+open X196 3
+killed b197
+trade a198 Y191 7 94
+open a198 4
+reject X199 would trade
+open Y200 2
+open b201 14
+open Y202 11
+trade a198 a203 4 95
+trade Y134 a203 7 93
+open b204 13
+open b205 1
+order b201 open filled 0 remaining 14
+open Y207 15
+S 99 25 2
+S 97 17 1
+S 96 2 1
+S 95 15 1
+B 94 13 1
+B 93 11 1
+B 92 86 9
+B 91 19 1
+open a209 14
+open a210 56
+open X211 18
+open X212 7
+open Y213 5
+open b214 2
+pending s215
+open X216 4
+open a217 8
+trade b204 Y218 13 94
+trade b194 Y218 11 93
+trade X49 Y218 6 92
+trade a74 Y218 18 92
+trade b78 Y218 8 92
+open X219 17
+open X220 4
+cancelled b192 9
+open X222 11
+open Y223 3
+open X224 10
+open X225 3
+trade b79 X226 3 92
+open b227 7
+pending s228
+trade b79 b229 4 92
+trade a114 b229 4 92
+trade X138 b229 6 92
+open b230 11
+cancelled b230 11
+reject Y164 not active
+open X233 17
+trade a151 a234 2 92
+trade X175 a234 3 92
+open b235 5
+open Y236 14
+open X237 11
+trade X238 Y207 8 95
+cancelled X233 17
+trade b240 Y207 7 95
+trade b240 X216 4 95
+trade b240 b179 2 96
+trade b240 a210 4 96
+open a241 16
+pending s242
+killed b243
+open X244 9
+open a245 9
+trade X175 X246 17 92
+trade X178 X246 1 92
+open Y247 14
+trade X178 X248 14 92
+trade b235 X248 4 92
+trade b235 X249 1 92
+trade X116 X249 16 91
+trade a250 X244 9 95
+trade a250 a210 1 96
+order s228 pending filled 0 remaining 20
+open X252 1
+open X253 5
+open X254 8
+open a255 19
+open a256 15
+open a257 24
+reduced a217 5
+S 102 16 3
+S 101 19 2
+S 100 30 4
+S 99 19 2
+S 97 27 2
+S 96 74 3
+B 95 8 1
+B 91 3 1
+B 90 32 5
+B 89 47 3
+B 88 37 5
+B 87 16 2
+reject X233 not active
+killed Y261
+open b262 10
+open Y263 9
+open Y264 72
+killed X265
+open b266 5
+cancelled X254 8
+open Y268 10
+reject Y263 duplicate
+open a270 8
+open X271 14
+trade X271 Y272 11 95
+open X273 1
+open X274 10
+open Y275 7
+order Y268 open filled 0 remaining 10
+trades 84 volume 568 notional 54079 last 95 vwap 95.2095
+killed Y278
+open Y279 3
+open b280 6
+open a281 20
+open X282 5
+pending s283
+trade X271 X284 3 95
+trade X273 X284 1 95
+expired X284 10
+trade X116 X285 3 91
+trade Y268 X285 6 91
+open a286 6
+open b287 13
+open Y288 14
+reject X238 not active
+open Y290 14
+open Y291 8
+cancelled Y236 14
+open Y293 9
+open a294 10
+killed a295
+open b280 6
+trade a286 X297 6 93
+open X297 9
+killed b298
+open b299 18
+cancelled s242 14
+order X297 open filled 6 remaining 9
+open X302 28
+trades 89 volume 587 notional 55836 last 93 vwap 95.1210
+trades 89 volume 587 notional 55836 last 93 vwap 95.1210
+trade Y291 b305 8 92
+trade Y268 b305 3 91
+open b306 4
+trade a307 X297 9 93
+trade a307 b306 4 93
+trade a307 a210 1 96
+reduced Y264 67
+cancelled Y293 9
+open a310 18
+open X311 7
+open b312 7
+open X313 7
+open b314 7
+killed Y315
+trade Y268 Y316 1 91
+trade X311 Y316 1 91
+trade X317 a310 10 94
+open X318 15
+open X319 1
+reject b1 not active
+order Y288 open filled 0 remaining 14
+killed a322
+trade X311 a323 6 91
+trade X28 a323 2 90
+order X237 open filled 0 remaining 11
+open b325 11
+open Y326 17
+reject Y293 not active
+reject a286 not active
+trade X28 Y329 2 90
+trade Y47 Y329 4 90
+trade Y54 Y329 6 90
+trade X219 Y329 6 90
+open b280 6
+S 102 34 4
+S 101 24 3
+S 100 48 6
+S 99 19 2
+S 98 82 3
+S 97 34 3
+S 96 83 4
+S 94 14 2
+B 90 26 3
+B 89 60 5
+B 88 54 6
+B 87 16 2
+B 86 57 5
+B 85 14 1
+B 84 1 1
+B 83 36 3
+open a332 16
+open Y333 4
+expired b334 20
+trade b335 a332 16 93
+trade b335 a310 4 94
+reject X265 not active
+open b337 11
+reject a322 duplicate
+open a339 2
+open Y340 10
+open X341 19
+open a342 68
+expired b343 20
+open X344 9
+cancelled b314 7
+pending s346
+open Y347 12
+order a270 open filled 0 remaining 8
+open X349 12
+reject b335 not active
+open a351 3
+trade X219 Y352 11 90
+trade X252 Y352 1 90
+trade Y290 Y352 3 90
+trade Y290 Y353 1 90
+open Y354 18
+open b355 7
+trade Y290 Y356 3 90
+trade Y290 Y357 7 90
+open Y357 13
+open a358 8
+open Y359 13
+expired X360 4
+open X361 10
+open Y362 5
+trade a363 Y357 4 90
+pending s364
+trade X365 Y357 8 90
+reject Y353 not active
+killed b367
+trade Y368 Y357 1 90
+trade Y368 a358 4 91
+open X369 7
+trade b0 Y370 16 89
+open Y371 11
+trade a372 a358 4 91
+trade a372 b337 4 92
+expired Y373 8
+trade a374 b337 7 92
+trade a374 Y340 5 92
+trade X375 Y340 5 92
+trade X375 Y354 18 93
+open X375 53
+cancelled X319 1
+open b377 1
+cancelled X369 7
+killed b379
+trade X375 a380 17 93
+open b381 17
+trade X375 a382 10 93
+cancelled b355 7
+reject a363 not active
+trade Y247 a310 4 94
+trade Y247 b280 6 94
+open Y247 4
+open Y386 8
+pending s387
+triggered s387
+trade s387 a210 8 96
+trade Y247 Y388 4 94
+trade X375 Y388 11 93
+killed Y389
+open b390 12
+open b391 9
+open X392 6
+open X393 5
+open Y394 18
+pending s395
+open a396 5
+reject s283 is a stop
+trade X375 X398 15 93
+trade X392 X398 5 92
+open Y399 14
+trade b400 a210 5 96
+reject X56 not active
+open Y402 20
+open a403 2
+open a404 2
+pending s405
+open Y406 19
+open Y407 13
+expired a408 14
+trades 132 volume 857 notional 80703 last 96 vwap 94.1692
+killed b410
+trade X392 X411 1 92
+trade a396 X411 5 91
+trade Y402 X411 4 91
+trade Y402 X412 13 91
+reduced X341 17
+open Y414 16
+reject a374 not active
+trade Y416 a404 2 95
+trade Y416 a210 4 96
+open a417 19
+open X418 17
+open X419 10
+open X420 19
+open a421 18
+trade a421 Y422 10 92
+open Y423 5
+open X424 4
+reject s387 not active
+open a426 20
+open b427 19
+reject X365 duplicate
+open a429 20
+order b367 cancelled filled 0 remaining 0
+open X431 9
+open b432 2
+expired b433 1
+killed a434
+S 98 98 3
+S 97 60 5
+S 96 120 9
+S 95 19 1
+S 94 20 1
+B 92 12 2
+B 91 22 2
+B 90 9 1
+B 89 46 6
+B 88 54 6
+open Y436 3
+pending s437
+open X438 8
+open X439 1
+trade X439 Y440 1 93
+trade a421 Y440 8 92
+open a441 19
+open X442 1
+trade X424 X443 4 92
+trade Y436 X443 3 92
+open X443 61
+cancelled Y399 14
+trade Y402 X445 3 91
+trade Y406 X445 17 91
+open b446 10
+trade Y406 Y447 2 91
+trade b391 Y447 9 90
+trade b0 Y447 2 89
+trade X71 Y447 3 89
+killed Y448
+killed X449
+open X450 5
+open Y451 6
+trade X71 X452 10 89
+trade a241 X452 10 89
+open a453 8
+open b454 9
+open a455 17
+trade a241 a456 6 89
+trade a270 a456 8 89
+trade X282 a456 3 89
+open a457 18
+open a458 15
+open a459 14
+open Y460 14
+trade a458 a457 15 91
+reject X222 duplicate
+reject X398 not active
+reject Y436 not active
+open X465 16
+trade X282 a466 2 89
+trade a403 a466 2 89
+trade X40 a466 1 88
+reject X424 not active
+reject a434 not active
+trade X40 X469 7 88
+open X470 2
+order Y402 filled filled 20 remaining 0
+open X472 9
+open X473 19
+order Y402 filled filled 20 remaining 0
+open X475 2
+open b476 5
+trade X472 a477 8 89
+trade Y478 a457 3 91
+trade Y478 b476 5 91
+trade Y478 X443 3 92
+trade X472 a479 1 89
+trade X40 a479 5 88
+open b480 9
+reject Y148 not active
+open X482 10
+reject X412 not active
+open Y484 15
+trade b480 X485 9 89
+open X485 4
+open Y486 13
+open b487 3
+open a488 5
+trade X40 b489 3 88
+trade X98 b489 3 88
+trade Y200 b489 2 88
+trade b205 b489 1 88
+trade a256 b489 9 88
+trade a256 Y490 6 88
+open b491 17
+open Y492 10
+trade X493 X485 4 89
+trade X493 Y492 8 89
+trade Y326 X494 7 88
+open X495 12
+order X450 open filled 0 remaining 5
+trade Y497 Y492 2 89
+open Y497 13
+trade Y498 b491 17 90
+trade Y498 X443 47 92
+trade Y497 X499 13 89
+open X499 19
+open Y500 6
+open X501 2
+reject Y492 not active
+trade Y503 X499 17 89
+trade Y326 X504 10 88
+trade Y500 X504 6 88
+trade Y213 X504 3 87
+triggered s395
+trade Y213 s395 2 87
+trade X222 s395 10 87
+triggered s405
+trade X222 s405 1 87
+trade b446 s405 7 87
+trade Y505 X499 2 89
+open Y505 13
+open Y506 11
+trade a507 X443 11 92
+trade Y505 a508 6 91
+trade X509 a488 1 92
+open X510 18
+reject Y10 not active
+open X512 2
+trade Y505 b513 4 91
+killed Y514
+open a515 16
+S 99 34 4
+S 98 106 4
+S 97 97 7
+S 96 142 11
+S 95 34 2
+S 94 22 2
+S 92 4 1
+B 91 3 1
+B 88 11 1
+B 87 3 1
+B 86 148 9
+B 85 22 2
+B 84 67 6
+B 83 53 4
+reject a234 not active
+open b518 20
+open a519 2
+cancelled a453 8
+trade Y521 a488 4 92
+trade Y521 a426 8 94
+open Y522 18
+trade X523 a426 10 94
+open Y524 11
+open X525 15
+trade Y505 X526 3 91
+open X526 8
+pending s527
+killed X528
+reject a529 would trade
+trade a519 X530 1 90
+S 95 52 3
+S 94 4 2
+S 91 8 1
+B 90 1 1
+B 88 11 1
+B 87 3 1
+trade a519 Y532 1 90
+trade Y506 Y532 11 88
+reject X528 not active
+expired Y534 20
+reject s364 duplicate
+reject Y373 not active
+reject X499 not active
+trade b538 X526 8 91
+expired b538 9
+cancelled X501 2
+open a540 7
+trade a541 a426 2 94
+trade a541 X420 17 95
+triggered s527
+trade s527 X420 2 95
+trade s527 Y484 4 95
+open b542 6
+open Y543 5
+killed b544
+open b545 20
+trade b446 Y546 3 87
+trade a119 Y546 1 86
+trade Y146 Y546 5 86
+open X547 3
+open X548 18
+cancelled a540 7
+open a550 2
+open Y551 4
+open X552 1
+open a553 5
+order Y484 open filled 4 remaining 11
+trade X548 Y555 3 89
+open Y556 5
+pending s557
+open a558 16
+cancelled Y556 5
+cancelled s364 3
+open Y561 10
+order Y555 filled filled 3 remaining 0
+pending s563
+reject Y546 not active
+open a565 16
+open X566 80
+order Y492 filled filled 10 remaining 0
+open b568 9
+open a569 8
+killed X570
+open b571 4
+reject X504 not active
+open X573 8
+reject X526 not active
+order b538 cancelled filled 8 remaining 0
+order b571 open filled 0 remaining 4
+trade X573 X577 7 90
+expired X578 7
+reject s364 not active
+open Y580 13
+open b581 6
+cancelled a550 2
+open a583 9
+open b584 20
+open Y585 7
+reject a541 not active
+trade X587 Y543 4 93
+pending s588
+triggered s588
+trade s588 Y543 1 93
+trade s588 Y484 11 95
+trade s588 Y522 1 95
+trade X573 a589 1 90
+trade X548 a589 15 89
+pending s590
+open X591 15
+open b592 14
+open Y593 48
+expired a594 8
+open b595 4
+trade X552 Y596 1 88
+trade Y580 Y596 2 88
+trade b597 b595 4 90
+trade b597 Y593 11 91
+reject Y422 not active
+trade Y580 a599 11 88
+open a599 4
+open a600 1
+pending s601
+reject b538 not active
+cancelled b568 9
+cancelled Y522 17
+S 98 109 5
+S 97 121 9
+S 96 134 10
+S 95 1 1
+S 92 15 1
+S 91 37 1
+S 88 4 1
+B 86 142 8
+B 85 22 2
+B 84 74 7
+B 83 92 7
+B 82 180 12
+B 81 43 5
+B 80 48 5
+reject b568 not active
+open X607 5
+trade Y146 X608 3 86
+trade b174 X608 10 86
+order X220 open filled 0 remaining 4
+killed Y610
+reject s364 not active
+pending s612
+pending s613
+open a614 4
+open X615 8
+open a616 7
+open a617 6
+open a618 16
+killed X619
+open b620 6
+trade b174 Y621 1 86
+trade a245 Y621 9 86
+trade X302 Y621 3 86
+open a622 18
+open a623 7
+reject X624 would trade
+trade Y625 a599 4 88
+trade Y625 a616 7 88
+trade Y625 a622 3 89
+open Y626 10
+open a627 10
+open a628 16
+open b629 7
+open b630 2
+open b631 5
+pending s632
+open Y633 18
+S 91 37 1
+S 90 6 1
+S 89 15 1
+B 86 126 6
+B 85 22 2
+B 84 80 8
+open b635 72
+open X636 15
+reject a616 not active
+open b638 44
+open b639 2
+open X640 17
+open X641 2
+trades 228 volume 1440 notional 133234 last 89 vwap 92.5236
+killed a643
+open b644 17
+open Y645 19
+open a646 20
+cancelled b592 14
+trade a648 a622 10 89
+cancelled s590 18
+trades 229 volume 1450 notional 134124 last 89 vwap 92.4993
+reject a651 would trade
+killed Y652
+open a653 11
+reject Y621 not active
+open a655 14
+pending s656
+trade Y657 a622 5 89
+trade Y657 b620 2 90
+trade b658 b620 4 90
+trade b658 Y593 5 91
+open b659 9
+killed Y660
+reject X619 not active
+open Y662 6
+open b663 6
+trade a646 a664 12 87
+reject a651 not active
+pending s666
+open a617 6
+reject a651 not active
+reject X624 not active
+open X670 16
+pending s671
+trade a672 b659 9 88
+trade a672 Y593 11 91
+S 91 21 1
+B 87 8 1
+trade a646 a674 8 87
+trade X302 a674 7 86
+open Y675 14
+open Y676 11
+open b677 20
+reject b620 not active
+pending s679
+open Y680 18
+trade X302 b681 15 86
+trade X302 b682 3 86
+trade a342 b682 16 86
+pending s683
+triggered s683
+trade a342 s683 12 86
+open Y684 10
+trade a342 Y685 3 86
+killed a686
+open b687 8
+open b688 4
+reject a648 not active
+open Y690 15
+open b691 19
+trade a342 X692 2 86
+cancelled b639 2
+open b694 32
+open a695 7
+trade a342 Y696 5 86
+pending s697
+cancelled Y676 11
+open X699 10
+reject Y657 not active
+trade a342 b701 17 86
+pending s702
+open X703 9
+open b704 19
+order a198 filled filled 11 remaining 0
+open a706 10
+reject a643 not active
+trade a708 b704 4 88
+open X709 15
+open a710 13
+trade a342 b711 13 86
+pending s712
+open b713 20
+killed b714
+open X715 15
+open X716 17
+trade b390 a717 12 86
+trade b454 a717 2 86
+trade b454 X718 7 86
+trade X475 X718 2 86
+trade a627 X718 10 86
+expired X719 13
+open Y720 2
+open a721 16
+open b722 1
+trade X699 X723 5 86
+open b724 14
+open b725 7
+trade X699 a726 1 86
+open a727 13
+reject a674 not active
+killed a729
+trades 255 volume 1642 notional 150801 last 86 vwap 91.8398
+open Y731 12
+open X732 2
+open a733 2
+trade X699 X734 4 86
+trade Y347 X734 12 85
+trade X482 X734 4 85
+order Y675 open filled 0 remaining 14
+open a736 6
+reject a737 would trade
+open Y738 16
+open b739 13
+trade X482 Y740 6 85
+trade b644 Y740 17 85
+trade a653 Y740 11 85
+trade Y680 Y740 18 85
+open X741 11
+reject Y742 would trade
+trade Y743 Y731 11 87
+open Y744 12
+trade X741 a745 11 86
+open a745 5
+trade b746 a745 5 86
+open b746 6
+open a747 4
+cancelled X709 15
+order b230 cancelled filled 0 remaining 0
+killed Y750
+open X751 14
+cancelled a695 7
+cancelled a733 2
+expired X754 2
+trade b746 b755 6 86
+trade X703 b755 5 85
+open b756 13
+trade b757 Y731 1 87
+trade b757 b704 3 88
+killed b758
+open b759 7
+open b760 8
+trade X703 b761 2 85
+open X762 5
+trade X763 b704 10 88
+open b764 17
+reject s697 is a stop
+open X766 3
+open Y767 5
+order X751 open filled 0 remaining 14
+order s712 pending filled 0 remaining 1
+pending s770
+open X771 19
+reject Y772 would trade
+trade X703 X773 2 85
+trade Y720 X773 2 85
+trade b725 X773 7 85
+trade Y83 X773 1 84
+triggered s193
+trade X393 s193 5 84
+trade Y394 s193 9 84
+triggered s228
+trade Y394 s228 9 84
+trade a417 s228 11 84
+triggered s671
+trade a417 s671 8 84
+trade X419 s671 9 84
+pending s774
+open a775 15
+open Y776 6
+open Y777 10
+open a778 16
+trade X419 b779 1 84
+trade Y460 b779 14 84
+trade Y585 b779 5 84
+cancelled s770 5
+open a781 7
+trade X762 Y777 5 85
+open a783 3
+trade X784 Y777 5 85
+trade X784 X771 8 86
+reject Y772 not active
+trade Y585 Y786 2 84
+trade X640 Y786 8 84
+trades 289 volume 1879 notional 170961 last 84 vwap 90.9851
+order b758 cancelled filled 0 remaining 0
+trade X640 b789 9 84
+trade b687 b789 5 84
+open X790 40
+trade b687 b791 3 84
+trade X732 b791 1 84
+reject b757 not active
+reject s774 is a stop
+open b794 16
+pending s795
+triggered s795
+trade s795 X771 5 86
+reject s795 not active
+expired Y797 12
+trade X732 Y798 1 84
+trade a255 Y798 9 83
+triggered s613
+trade a255 s613 6 83
+triggered s666
+trade a255 s666 4 83
+trade X274 s666 1 83
+pending s799
+open X800 16
+pending s801
+trade X274 a802 9 83
+trade X313 a802 4 83
+open a803 19
+trade X313 Y804 3 83
+trade a455 Y804 2 83
+trade a455 a805 11 83
+open a806 20
+pending s807
+order Y776 open filled 0 remaining 6
+reject b757 not active
+reject Y786 not active
+killed a811
+open X812 16
+trade b813 X771 6 86
+trade b813 a803 9 86
+open b814 15
+pending s815
+open a816 9
+open a816 9
+open a818 18
+trade a455 b819 4 83
+trade b545 b819 20 83
+trade Y561 b819 10 83
+trade a583 b819 9 83
+trade b629 b819 7 83
+trade b630 b819 2 83
+trade Y690 b819 4 83
+open a820 12
+open b821 11
+trade Y690 b822 11 83
+trade b739 b822 9 83
+trade b739 b823 4 83
+trade X196 b823 1 82
+triggered s215
+trade X196 s215 2 82
+trade Y202 s215 11 82
+trade X220 s215 1 82
+triggered s557
+trade X220 s557 3 82
+trade a281 s557 9 82
+trade a281 X824 11 82
+trade X318 X824 3 82
+trade X318 a825 5 82
+open a826 15
+open X827 9
+open b828 2
+open Y829 4
+open Y830 4
+open a831 5
+trade X318 b832 7 82
+trade Y362 b832 5 82
+trade Y371 b832 6 82
+trade Y371 b833 4 82
+reject X641 duplicate
+open Y835 10
+reject a836 would trade
+open X837 2
+reject Y777 not active
+trade Y371 X839 1 82
+trade Y386 X839 8 82
+trade b427 X839 19 82
+trade X470 X839 2 82
+trade X512 X839 2 82
+trade X566 X839 12 82
+open X840 7
+open b841 2
+cancelled a826 15
+open Y843 8
+killed a844
+open X845 15
+open b846 15
+open X847 12
+cancelled Y830 4
+trade X566 Y849 5 82
+open a850 7
+reject Y777 not active
+reject b779 not active
+order s801 pending filled 0 remaining 9
+killed Y854
+expired b855 7
+open X856 4
+trade X566 Y857 6 82
+open a858 11
+open a859 19
+killed b860
+open Y861 12
+cancelled b846 15
+open b863 17
+trade X864 b828 2 85
+trade X864 a858 11 85
+trade X864 a803 6 86
+open Y865 76
+open b866 2
+pending s867
+triggered s867
+trade s867 Y865 8 84
+open X868 2
+killed Y869
+expired a870 17
+trade X566 b871 7 82
+trade X566 b872 4 82
+trade X566 X873 17 82
+open Y874 19
+reject a836 unknown
+reject a836 not active
+open b877 16
+open Y878 19
+open a879 15
+reject b822 not active
+open X881 5
+open Y882 9
+cancelled Y878 19
+pending s884
+triggered s884
+trade s884 Y865 17 84
+trades 345 volume 2242 notional 201087 last 84 vwap 89.6909
+open Y886 10
+pending s887
+open Y888 12
+open b889 18
+open X890 20
+cancelled X868 2
+open a892 11
+trade X566 X893 20 82
+trade X566 a894 9 82
+trade b635 a894 3 82
+open a895 9
+pending s896
+triggered s896
+trade s896 Y865 15 84
+reject b133 duplicate
+order X845 open filled 0 remaining 15
+reject b872 not active
+trade b635 Y900 12 82
+S 84 36 1
+B 82 73 2
+open a902 16
+reject b846 not active
+trade b635 X904 11 82
+killed a905
+order Y843 open filled 0 remaining 8
+reject b833 not active
+reject a908 would trade
+trade b635 a909 10 82
+expired Y910 15
+open b911 10
+open Y912 3
+trade b635 a913 6 82
+trade b635 b914 8 82
+reject s896 not active
+open Y916 10
+expired b917 13
+open Y918 2
+trade b635 X919 18 82
+open b920 20
+open b921 12
+open Y922 20
+trade b635 Y923 4 82
+trade a721 Y923 13 82
+reject Y923 not active
+open b925 11
+trade a721 a926 3 82
+trade a209 a926 12 81
+triggered s437
+trade a209 s437 2 81
+trade X237 s437 10 81
+killed X927
+trade X237 Y928 1 81
+trade Y279 Y928 3 81
+trade X349 Y928 8 81
+reject s867 not active
+trade X349 b930 4 81
+trade b487 b930 2 81
+open Y931 16
+killed a932
+open X933 16
+open Y934 12
+open Y935 3
+open X936 1
+trade b937 X933 9 82
+trade b487 b938 1 81
+trade a618 b938 15 81
+expired Y939 6
+open Y940 11
+order a745 filled filled 16 remaining 0
+trade a618 Y942 1 81
+trade b631 Y942 5 81
+trade Y744 Y942 7 81
+trade Y744 Y943 5 81
+trade b756 Y943 3 81
+trade b756 b944 1 81
+trade b756 X945 2 81
+reject Y943 not active
+trade b756 Y947 7 81
+trade b759 Y947 7 81
+trade a781 Y947 3 81
+pending s948
+cancelled Y918 2
+open Y950 3
+open a951 14
+reject X893 not active
+pending s953
+open b921 12
+trades 379 volume 2482 notional 220698 last 81 vwap 88.9194
+order b930 filled filled 6 remaining 0
+open b957 9
+pending s958
+trade a781 a959 4 81
+trade a441 a959 14 80
+triggered s656
+trade a441 s656 5 80
+trade X465 s656 14 80
+open a960 7
+open Y961 19
+open X962 18
+trade Y961 X963 9 81
+open b964 13
+killed X965
+order Y943 filled filled 8 remaining 0
+order a905 cancelled filled 0 remaining 0
+pending s968
+trade Y961 b969 2 81
+open a970 9
+expired b971 3
+reject b917 not active
+expired X973 2
+open a974 17
+reject a909 not active
+trade Y961 b976 7 81
+killed b977
+reject Y928 not active
+open b979 14
+open b980 11
+open Y981 12
+open X982 10
+open Y983 15
+reject b930 not active
+open a985 11
+cancelled b312 7
+trade Y961 a987 1 81
+trade b979 a987 8 81
+open a988 8
+killed Y989
+trade b979 X990 6 81
+trade X465 X990 2 80
+trade Y551 X990 2 80
+expired X991 18
+open Y992 15
+trade Y551 a993 2 80
+trade a553 a993 5 80
+trade b571 a993 4 80
+trade X636 a993 8 80
+open X994 10
+trade X636 a995 7 80
+trade Y645 a995 1 80
+open X996 19
+open X997 18
+open b998 76
+open b999 19
+S 112 18 2
+S 111 8 1
+S 108 36 4
+S 107 52 4
+S 106 11 1
+S 105 25 4
+S 104 140 9
+S 103 34 3
+S 102 47 5
+S 101 79 8
+S 100 73 8
+S 99 63 8
+S 98 109 5
+S 97 119 9
+S 96 198 12
+S 95 17 2
+S 94 30 3
+S 93 20 2
+S 92 18 2
+S 91 53 3
+S 90 54 4
+S 89 69 4
+S 88 49 6
+S 87 31 2
+S 86 22 2
+S 85 9 1
+S 84 47 2
+S 82 7 1
+B 81 76 1
+B 80 84 6
+B 79 141 12
+B 78 69 8
+B 77 73 7
+B 76 45 5
+B 75 18 2
+B 74 34 3
+B 73 50 3
+B 72 106 7
+B 71 16 1
+B 70 59 8
+B 69 44 4
+B 68 37 2
+B 67 70 6
+B 66 60 5
+B 65 40 3
+B 64 25 3
+B 63 14 1
+trades 397 volume 2583 notional 228815 last 80 vwap 88.5850

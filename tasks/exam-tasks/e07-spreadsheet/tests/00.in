@@ -1,0 +1,22 @@
+set A1 10
+set A2 -4
+set A3 text
+set B1 = sum( A1:a3 , 5 ) * (2+$a$1)
+get B1
+formula B1
+copy B1 C2
+formula C2
+get C2
+set D1 =IF(A1>A2, "big " & A1, 1/0)
+set D2 =D3+1
+set D3 =D2
+set D4 =1/0+D3
+show A1:D4
+delete 3
+formula B1
+insert 2
+formula B1
+formula D1
+copy D1 A1
+formula A1
+set C1 =1+

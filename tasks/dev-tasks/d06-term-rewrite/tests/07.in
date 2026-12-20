@@ -1,0 +1,8 @@
+rule (add z ?y) => ?y
+rule (add (s ?x) ?y) => (s (add ?x ?y))
+rule (mul z ?y) => z
+rule (mul (s ?x) ?y) => (add ?y (mul ?x ?y))
+trace (add (s (s (s z))) (s (s z)))
+eval (mul (s (s (s (s z)))) (s (s (s (s (s z))))))
+eval (mul (s (s (s (s (s (s (s (s (s (s (s z))))))))))) (s (s (s (s (s (s (s (s (s (s (s (s z)))))))))))))
+eval (mul (s (s (s (s (s (s (s (s (s (s (s (s (s (s (s (s (s (s (s (s z)))))))))))))))))))) (s (s (s (s (s (s (s (s (s (s (s (s (s (s (s (s (s (s (s (s z)))))))))))))))))))))

@@ -1,0 +1,19 @@
+buy a 10 100
+buy b 10 100
+buy c 10 100
+sell s1 4 100
+reduce a 5
+reprice b 100
+book 2
+sell s2 5 99
+sell s3 5 100
+order a
+order c
+reduce c 3
+order c
+reduce c 3
+order c
+reduce b 11
+reduce b 1
+book 9
+stats

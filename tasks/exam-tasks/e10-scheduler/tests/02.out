@@ -1,0 +1,13 @@
+6 a ended
+9 d: d
+13 d: d2
+13 d: d3
+14 c: c
+14 c ended
+18 b ended
+19 d ended
+a 6 0 1 0 1
+b 18 7 6 0 3
+c 14 7 7 0 3
+d 19 5 9 0 3
+core 0 19

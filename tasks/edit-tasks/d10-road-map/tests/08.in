@@ -1,0 +1,49 @@
+road s 10 1 limit=1
+road s 9 1 limit=3
+road s B 1
+road s a 1 toll limit=4
+road 10 t 2
+road 9 t 1 limit=2
+road B t 1 limit=3
+road a t 1
+route s t load=1
+route t s load=1
+route s t 0 load=1
+route t s 0 load=1
+route s t 1 load=1
+route t s 1 load=1
+route s t load=2
+route t s load=2
+route s t 0 load=2
+route t s 0 load=2
+route s t 1 load=2
+route t s 1 load=2
+route s t load=3
+route t s load=3
+route s t 0 load=3
+route t s 0 load=3
+route s t 1 load=3
+route t s 1 load=3
+route s t load=4
+route t s load=4
+route s t 0 load=4
+route t s 0 load=4
+route s t 1 load=4
+route t s 1 load=4
+route s t load=5
+route t s load=5
+route s t 0 load=5
+route t s 0 load=5
+route s t 1 load=5
+route t s 1 load=5
+limit 10 s 5
+road 10 A 1 limit=5
+road A t 1 toll limit=5
+route s t load=5
+route t s 1 load=5
+route s t 0 load=5
+near s 3 load=5
+near s 2 load=3
+critical load=5
+critical load=3
+network load=3

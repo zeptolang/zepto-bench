@@ -1,0 +1,53 @@
+ok 1
++ q0 1.2.0
+q0 1.2.0 by project
+ok 1
+q0 1.2.0 by project
+ok 1
++ lib2 1.1.0
+- q0 1.2.0
+lib2 1.1.0 by project
+ok 1
+ok 1
+lib2 1.1.0 by project
+ok 0
+- lib2 1.1.0
+error: q0 is not required
+ok 2
++ lib1 1.0.0-rc.2
++ lib2 1.1.0
+ok 0
+- lib1 1.0.0-rc.2
+- lib2 1.1.0
+ok 0
+ok 0
+error: q3 1.0.2 is yanked
+error: lib1 is not required
+ok 0
+ok 0
+nothing installed
+ok 0
+ok 0
+nothing installed
+ok 0
+ok 2
++ lib1 1.1.1
++ q0 1.2.0
+ok 2
+conflict lib2
+conflict lib2
+error: q4 0.1.0 is yanked
+conflict lib2
+conflict lib2
+conflict lib2
+lib1 1.1.1 by project,q0?
+q0 1.2.0 by - (1.2.2 available)
+error: q3 1.0.1-alpha.0 is yanked
+conflict lib2
+conflict lib2
+error: q3 1.2.1 is yanked
+error: lib5 1.2.2 exists
+conflict lib2
+lib1 1.1.1 by project,q0?
+q0 1.2.0 by - (1.2.2 available)
+conflict lib1

@@ -1,0 +1,48 @@
+set A1 =
+set A1 = -
+set A1 =1+
+set A1 =+1
+set A1 =--1
+set A1 =(1
+set A1 =1)
+set A1 =1=2=3
+set A1 =(1=2)=3
+set A1 =1 2
+set A1 =A0
+set A1 =A01
+set A1 =A1000
+set A1 =AA1
+set A1 =$$A1
+set A1 =A$1$
+set A1 =A1:B2
+set A1 =SUM(A1:B2)
+set A1 =SUM()
+set A1 =SUM(1,)
+set A1 =SUM((B1:B2))
+set A1 =SUM(B1:B2+1)
+set A1 =IF(1,2)
+set A1 =IF(1,2,3,4)
+set A1 =IF(B1:B2,1,2)
+set A1 =SUM
+set A1 =FOO(1)
+set A1 ="a
+set A1 ="a""b"
+set A1 =1 < = 2
+set A1 =1 <= 2
+set A1 =1 <> 2
+set A1 =#REF!
+set A1 =#REF
+set A1 =SUM(#REF!:B2)
+set A1 =1234567890123456
+set A1 =1.5
+set A1 =SUM (b1 : $c$2 , 1)
+set A1 =s um(1)
+set A1 =a 1
+set A1 =5%
+set A1 ='a'
+set A1 =-(-B1)
+set A1 ==1
+formula A1
+set A2 =1
+set A2 =1+
+get A2

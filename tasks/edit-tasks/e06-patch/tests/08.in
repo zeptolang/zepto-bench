@@ -1,0 +1,30 @@
+file e 1 open
+
+file f 1
+
+file g 2 open
+a
+
+patch reverse
+--- /dev/null
++++ b/e
+@@ -0,0 +1 @@
++
+\ No newline at end of file
+--- /dev/null
++++ b/f
+@@ -0,0 +1 @@
++
+\ No newline at end of file
+--- a/g
++++ b/g
+@@ -1,2 +1,2 @@
+ a
+-b
++
+\ No newline at end of file
+--- a/h
++++ /dev/null
+@@ -1 +0,0 @@
+-h
+\ No newline at end of file

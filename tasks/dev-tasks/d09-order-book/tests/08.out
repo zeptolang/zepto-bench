@@ -1,0 +1,21 @@
+pending x
+open m 3
+open n 3
+trade m o 1 5
+triggered x
+trade m x 1 5
+open n 3
+trade m p 1 5
+trade n p 3 5
+reject p not active
+open q 2
+open q 2
+reject m not active
+reject n not active
+trade q q2 1 8
+trade q r 1 8
+open r 8
+open r 8
+S 9 8 1
+B -
+trades 6 volume 8 notional 46 last 8 vwap 5.7500

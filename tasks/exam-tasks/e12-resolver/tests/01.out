@@ -1,0 +1,22 @@
+nothing installed
+ok 0
+ok 0
+nothing installed
+error: x is not required
+conflict x
+nothing installed
+conflict x
+error: x 1.0.0 exists
+ok 1
++ x 1.0.0
+error: x 1.0.0 is yanked
+error: no y 1.0.0
+error: no x 1.0.1
+ok 1
+x 1.0.0 by project
+conflict x
+x 1.0.0 by project
+ok 0
+- x 1.0.0
+ok 0
+nothing installed

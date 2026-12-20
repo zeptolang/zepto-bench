@@ -1,0 +1,158 @@
+error: road 32 x3 exists
+error: road 10 T34 exists
+error: road 10 T34 exists
+error: road 32 x3 exists
+error: road T22 29 exists
+error: road x3 32 exists
+error: road 18 T34 exists
+error: road T34 10 exists
+error: road 0 Ab15 exists
+error: road T22 18 exists
+error: unknown town T6
+error: unknown town T6
+error: road T34 10 exists
+error: road T34 10 exists
+5: T22 > 18 > T34 > 10
+error: road T34 10 exists
+no route
+2: 29 > T22
+2: T22 > 29
+0=2 18=3 T22=5 T34=5 10=6 29=7
+none
+no route
+error: unknown town T6
+no route
+3: 0 > 18 > T34
+error: road T22 18 exists
+error: unknown town T6
+no route
+Ab2=1 x3=1 T1=3
+0: T1
+error: no road 0 29
+error: road 29 T22 is closed
+regions 6: 4/32 3/18 1/0 1/10 1/Ab15 1/T22
+no route
+no route
+error: road 32 Ab2 is open
+network 5 8
+no route
+error: road T34 18 exists
+error: road x3 32 is open
+error: road T22 18 is closed
+18-T34 29-T22 32-Ab2 32-x3 T1-x3
+no route
+18-T34 29-T22 32-Ab2 32-x3 T1-x3
+no route
+no route
+error: road T1 x3 exists
+no route
+no route
+error: no road T34 10
+0: x3
+no route
+error: unknown town T6
+error: road 0 Ab15 exists
+none
+error: road x3 32 is open
+network 5 8
+no route
+regions 5: 4/32 3/10 2/18 1/0 1/Ab15
+x3=2 32=3 Ab2=4
+no route
+no route
+none
+error: no road 10 T34
+32=1 Ab2=2 T1=2
+error: no road T34 10
+error: unknown town T1q
+no route
+no route
+no route
+no route
+error: no road 29 0
+no route
+no route
+none
+error: road T34 18 is open
+error: no road Ab15 32
+32=1 Ab2=2
+network 6 8
+no route
+regions 5: 5/10 3/32 1/0 1/Ab15 1/T1
+error: no road 18 x3
+2: 29 > T22
+6: 18 > T34 > 10 > 29 > T22
+none
+no route
+no route
+0: Ab15
+0: Ab2
+no route
+no route
+no route
+error: no road 18 T22
+error: unknown town T6
+error: no road 10 T34
+none
+no route
+no route
+error: no road 29 0
+2: Ab2 > 32 > x3
+error: road T34 0 exists
+Ab2=1 x3=1
+none
+error: road 0 Ab15 is open
+no route
+no route
+no route
+2: Ab2 > 32 > x3
+error: no road 10 T34
+1: 10 > 29
+error: road 18 T34 exists
+1: 29 > 10
+Ab2=1
+error: road x3 T1 is closed
+no route
+regions 7: 4/0 2/32 1/18 1/T1 1/T22 1/T34 1/x3
+regions 8: 3/0 2/32 1/18 1/Ab15 1/T1 1/T22 1/T34 1/x3
+error: road 18 0 is closed
+network 2 2
+error: road 32 x3 exists
+no route
+error: no road 10 T34
+29=1 0=2
+no route
+error: road Ab15 0 is closed
+0: 32
+error: road T34 18 exists
+no route
+error: no road 18 T22
+0: x3
+error: road 32 x3 exists
+no route
+no route
+none
+error: no road T34 10
+error: no road T34 10
+no route
+error: road 0 T34 is closed
+error: road Ab15 0 is closed
+no route
+no route
+no route
+error: no road 10 T34
+error: no road T34 10
+error: unknown town T6
+no route
+no route
+error: no road T34 10
+none
+no route
+error: no road 10 Ab2
+no route
+no route
+error: no road T34 18
+error: road x3 32 exists
+regions 9: 2/10 2/18 1/0 1/32 1/Ab15 1/Ab2 1/T1 1/T34 1/x3
+10-29 18-T22
+network 2 3

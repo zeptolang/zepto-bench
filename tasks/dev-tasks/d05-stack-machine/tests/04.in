@@ -1,0 +1,25 @@
+x: push 9223372036854775808
+y: push -9223372036854775808
+z: push --5
+:
+ jmp x:
+ jmp 1x
+ call
+ ret 5
+a: b: add
+ push 1;2
+ store -1
+ load 007
+ load 0000000000000000000000255
+ push +5
+x: nonsense 1 2
+ jz undefined_1
+ jnz _ok ; fine
+_ok: PRINT
+	push	00012
+ jmp x y
+k-k: halt
+ push 0x10
+; ok: never defined
+ jmp ok
+---

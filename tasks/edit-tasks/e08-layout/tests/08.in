@@ -1,0 +1,30 @@
+screen 21 3
+row justify=between gap=2
+  text hidden id=a "a"
+  text id=b "b"
+  text id=c hidden w=9 grow=5 "c"
+  text id=d "d"
+  row hidden border id=e
+    text id=f "f"
+    col id=g
+      text hidden id=h "h"
+  text id=i "i"
+screen 5 2
+col hidden border id=root
+  text id=x "x"
+screen 8 4
+row justify=between
+  text id=x "x"
+  text hidden id=y "y"
+screen 12 6
+row align=start id=r
+  col border id=box
+    text hidden "a long line"
+    text id=s "s"
+  col border id=none
+    text hidden "a"
+    text hidden "b"
+screen 4 1
+text hidden id=only "only"
+screen 4 1
+text margin=1 id=only "only hidden"

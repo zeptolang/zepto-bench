@@ -1,0 +1,10 @@
+5 4
+drop I h
+drop O !
+drop O
+stats
+drop B <h>
+stats
+drop O h!
+show
+stats

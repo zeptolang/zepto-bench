@@ -1,0 +1,10 @@
+modify a.txt
+hunk 1 ok
+modify b.txt
+hunk 1 failed
+file a.txt 3 open
+one
+two
+three
+file b.txt 1
+x

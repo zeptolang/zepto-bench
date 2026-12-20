@@ -1,0 +1,16 @@
+0 a: a1
+0 b: b1
+2 c: c
+3 c ended
+3 a: a2
+7 b: b2
+9 b ended
+9 a: a3
+9 a ended
+9 d: d
+9 d ended
+a 9 4 5 0 3
+b 9 4 5 0 2
+c 3 1 0 0 4
+d 9 0 3 0 2
+core 0 9

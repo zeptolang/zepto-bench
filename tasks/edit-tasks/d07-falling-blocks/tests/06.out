@@ -1,0 +1,30 @@
+score 0 rows 0 level 1 pieces 0
+heights 0 0 0 0 0 0
+holes 0
+held I
+clear 1 combo 1 points 100
+clear 1 combo 2 points 1150
+score 1288 rows 2 level 1 pieces 3
+heights 0 0 0 0 0 0
+holes 0
+held T
++------+
+|...T..|
+|..TTT.|
++------+
+score 1301 rows 2 level 1 pieces 5
+heights 0 4 3 3 1 0
+holes 3
+held S
+|.IIII.|
+|..SS..|
+|.SS...|
+|.J....|
+|.JJJ..|
+|...T..|
+|..TTT.|
++------+
+score 1305 rows 2 level 1 pieces 7
+heights 0 7 7 7 7 0
+holes 12
+held Z

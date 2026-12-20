@@ -1,0 +1,336 @@
+road Ab112 59 417746039053869
+road x106 T9 289331654498192 toll
+road x35 Ab63 977689758134391
+road Ab53 116 882140144209878
+road x109 Ab115 680444841838631
+road 75 x29 57335310146657 toll
+road 97 Ab35 830054419519592
+road 59 Ab96 807719386728077 toll
+road Ab68 Ab96 535402756653471
+road x41 x59 535283337649694
+road 114 T9 833198617660093
+road x32 T5 642239611451345
+road 41 Ab96 851285814887841
+road x81 59 312378256256508 toll
+road 116 Ab35 747212268760146
+road Ab53 T41 349269974674015
+road 52 x24 283414222976102
+road x106 Ab112 472320951726155
+road 97 Ab35 769254531933317
+road T5 x32 684344240258572
+road 52 x107 12063858563754 toll
+road T93 80 356084610723208
+road x81 x24 871771448212865
+road 97 T41 771302824060396
+road Ab110 x59 46944646121236 toll
+road Ab68 41 881881393371757
+road 59 x24 351195523614310
+road 52 x32 586820889904471
+road Ab110 97 585817986635883
+road 59 80 504935937672019 toll
+road 59 Ab68 345567881491330
+road 102 41 922100009175231 toll
+road 41 Ab68 512956392361883
+road Ab8 x107 151376545531486
+road 50 116 577636283967376
+road x35 x106 635526162225391 toll
+road T41 97 347758598391349
+road T93 T5 752234501995775
+road Ab68 Ab96 638340566120211
+road x29 Ab115 315906907824993
+road T63 116 336026758091403
+road 80 T9 577564604290689
+road x81 x24 451598193859812
+road x29 T5 347145748255111 toll
+road T81 x24 847445107451772
+route Ab35 102 1
+open 116 T63
+close 52 x32
+open Ab68 59
+route x106 x35
+near 41 462192352162238
+route x16 Ab96
+close x35 Ab63
+close x59 Ab110
+close Ab53 T41
+near Ab35 438626325650162
+close Ab68 41
+close T93 T5
+open 59 Ab96
+regions
+route T63 114
+route Ab35 Ab35
+open x81 x24
+open 97 Ab110
+near x81 2321750862300501
+route 2 Ab53 1
+near T9 3334159259570387
+close Ab68 59
+near 116 3539841019426175
+route x81 102 10
+near x16 1957142918903317
+open T5 T93
+route 80 2 1
+route 41 80 0
+route x109 T41
+road x24 59 474584407535717
+close Ab115 x29
+route 2 Ab112 0
+close 59 Ab112
+near x41 3753742320745183
+near 116 2146026098933061
+close 41 Ab68
+route T5 Ab110
+route x29 Ab112 3
+route T9 T5
+near x32 396633235186125
+open Ab68 Ab96
+route 41 T63 1
+route Ab8 75 0
+route 102 Ab35 10
+route x41 Ab35 0
+route 97 Ab63
+route Ab53 Ab8
+open 59 80
+remove Ab110 97
+route x24 97 1
+close T63 116
+close T41 97
+near T80 3245523783591169
+open T41 97
+near T63 124234866707797
+open x32 T5
+route Ab53 75
+close Ab115 x109
+close x106 T9
+route 59 x109 10
+critical
+route x24 Ab53
+near 50 3770091019600323
+open 41 Ab96
+route Ab63 x81 3
+close x81 x24
+route x109 Ab96
+route 102 59
+route 2 82
+close x59 x41
+road x32 T5 741896603510852
+close Ab68 41
+route 2 T63
+close Ab110 97
+route x35q x3
+route T80 Ab63
+close 59 x24
+near x32 3446917501658301
+network
+regions
+close T81 x24
+near Ab112 264539757852843
+route 102 x109 2
+route 41 x107 2
+route x109 x35 1
+regions
+route 50 T41
+route x41 116
+open x24 52
+open 59 Ab68
+route Ab96 x41 3
+road T5 x32 239086748224549
+route Ab35 80 2
+route Ab63 59
+close T9 114
+route x32 Ab53 3
+route x16 Ab115
+route Ab53 T5 0
+route T41 2
+remove x24 x81
+route x106 x24 2
+critical
+route Ab8 116
+route Ab53 T9
+route Ab53 T9 10
+remove T5 x32
+remove T41 Ab53
+route 97 x24
+close 52 x24
+route x107 T5
+open 41 102
+remove x35 x106
+close T41 97
+road T9 114 709555154859589
+close T9 80
+near 2 3588370265506814
+close T5 x29
+close 59 Ab96
+close Ab112 x106
+close x24 x81
+close Ab96 41
+route 41 x107 2
+route x35 82 0
+route T9 Ab96 2
+near x24 2328667681215910
+near T5 766055768773940
+route 59 116 3
+road 97 T41 106628125927289
+close Ab35 116
+route x107 102
+near 59 2487771293299083
+open x81 x24
+road 59 x81 270718873371566
+road x35 Ab63 70780066601396
+route Ab8 116 1
+route T81 Ab63
+route x35 2
+route Ab53 102 0
+route Ab8 Ab112
+close 80 59
+close x24 59
+route T63 50
+route 116 41
+close T5 x29
+near Ab8 3772666625438995
+critical
+network
+close 97 Ab110
+near Ab8 1356699922070288
+close Ab63 x35
+close 59 Ab68
+close 41 82
+open Ab53 T41
+route Ab68 52
+near T80 2176532585169006
+close T5 T93
+route T80 x106 3
+route x106 114
+route Ab115 T41 3
+near x29 1661481282393565
+route 114 T80 0
+close T81 x3
+open 50 T81
+route x35 x41
+open T5 T93
+near Ab35 2391148465819243
+route x41 82 1
+close x106 x35
+near x3 98005460504636
+route 50 41
+open x29 Ab115
+regions
+route T80 x29 0
+open Ab68 Ab96
+route 102 97
+near x3 2014171332977413
+open x24 59
+open 59 Ab112
+close T5 x32
+route x29 T93 2
+close Ab110 97
+road x106 T9 929137783412180
+route T5 x35 1
+open T81 x24
+route 52 x3 2
+route 2 T80
+remove T81 x24
+open 97 T41
+route Ab35 x29
+close x35 x106
+regions
+close x106 x35
+near T80 3751333677567363
+close 116 Ab53
+route T9 114 1
+route Ab96 T9
+route 97 Ab35 0
+near T63 3581620177615330
+open x29 75
+close 97 Ab35
+open x106 T9
+route 97 T63
+route 75 50
+route 50 80 2
+route x59 Ab8 10
+route 116 Ab63 10
+open Ab115 x29
+remove x24 52
+near x41 126139526328981
+route T63 x3
+road Ab112 59 153590355148428
+route Ab115 x32
+remove 59 Ab112
+close Ab115 x109
+near x24 3591925753163384
+remove x107 Ab8
+close x106 Ab112
+close 80 T9
+route 50 x35 10
+open Ab96 Ab68
+remove T5 x29
+close 80 T9
+route T5 T80
+route 80 x35 2
+near Ab63 1238818220161193
+route T81 x59 1
+close Ab115 x29
+close T41 Ab53
+route Ab110 52 10
+remove 116 Ab53
+route T81 52
+open T81 x24
+close Ab96 Ab68
+open Ab63 x35
+open 102 41
+open Ab115 Ab68
+open T81 x24
+near x24 2805846407377797
+road Ab115 x106 586346990920130
+route x109 x16
+near T9 2471664416458318
+remove 116 Ab53
+route x16 114
+close x41 x59
+close Ab68 41
+near x41 466008137898317
+close x35 x106
+close x32 T5
+road Ab63 x35 875147891699241
+route x16 x3
+critical
+route x59 T5
+open x32 52
+road x29 Ab115 478898890541006
+open x106 x35
+close 75 x29
+remove 116 T63
+close 116 Ab35
+route x24 x109 1
+close Ab96 Ab68
+close Ab110 97
+open Ab35 116
+open 52 x107
+route 2 x59
+route 41 x107
+road x24 T41 789432250513010
+near 41 486499094298128
+near 80 2130885777688711
+route Ab96 T80
+route Ab96 Ab8
+route x24 x29
+road x32 T5 5913755815708
+close Ab35 97
+close Ab96 59
+route 75 x81 1
+close T5 T93
+route Ab110 x109 1
+remove x24 x81
+near x35 2302037304992167
+network
+near x59 756026297180056
+route 2 x41 3
+remove T93 T5
+close x35 x106
+open x35 x106
+route x81 Ab63
+road T41 Ab53 742805563594666
+regions
+critical
+network

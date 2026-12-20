@@ -1,0 +1,4 @@
+main.zepto:1:9: error: expected `{` after the name, found `:`
+    enum Val:
+            ^
+    help: blocks use braces: { ... }

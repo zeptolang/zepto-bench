@@ -1,0 +1,21 @@
+modify t
+hunk 1 ok offset -1
+hunk 2 ok offset 1
+hunk 3 ok offset 5
+hunk 4 ok offset -88
+hunk 5 failed
+hunk 6 ok offset 11
+file t 13
+a
+b
+A
+b
+A
+B
+a
+b
+a
+b
+a
+B
+end

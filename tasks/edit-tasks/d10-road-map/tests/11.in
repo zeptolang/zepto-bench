@@ -1,0 +1,468 @@
+road load89 x0 3 toll limit=2
+road x25 x23 2 toll limit=4
+road T48 load60 4 limit=5
+road load119 x85 4 limit=4
+road T116 limit42 3 limit=1
+road limit4 T116 2 toll limit=1
+road 41 x40 4 limit=2
+road limit118 limit51 3 toll limit=3
+road x64 47 3 limit=5
+road x40 x18 2 limit=2
+road x40 load60 2 limit=5
+road limit51 limit19 1 limit=5
+road 2 x64 3
+road x25 limit51 2
+road limit42 2 2 limit=3
+road limit104 T74 4
+road 83 load60 3 toll limit=4
+road limit29 T116 1 toll limit=4
+road x97 47 1 limit=3
+road limit104 x97 4 limit=1
+road limit51 T86 3 limit=2
+road x58 25 2 limit=1
+road T116 x69 3 toll limit=3
+road 41 82 1
+road x0 x23 1 limit=1
+road 25 x64 2 limit=1
+road 41 83 2 limit=5
+road 82 T86 1 limit=3
+road T116 T75 4 toll limit=1
+road 41 47 3 toll
+road x64 load18 4 limit=5
+road 41 T116 1 toll
+road 41 83 3
+road 2 limit115 3 toll limit=1
+road x64 limit4 3 limit=1
+road load18 x58 2 toll limit=4
+road load80 limit19 3 limit=1
+road x23 82 3
+road limit115 load89 3 toll limit=2
+road x18 limit104 4 toll limit=2
+road limit104 T74 1 toll
+road load80 load89 1
+road 41 83 4 toll
+road limit45 load89 1 limit=2
+road limit104 limit51 2 limit=5
+road T74 limit104 1
+road 64 x9 3 toll limit=3
+road 41 x85 1 limit=3
+road limit115 load89 4 limit=1
+road 47 x64 4 limit=5
+road 83 x18 1
+road T86 T75 4 limit=5
+road limit115 x25 2 toll limit=3
+road 64 T116 3
+road load60 T48 3 limit=3
+road load80 limit104 4 limit=2
+road x97 T71 3 toll limit=5
+road x40 T71 3 limit=5
+road x40 limit115 3 toll limit=4
+road load89 x23 2 toll
+road 64 load18 1 toll limit=5
+road limit115 T86 1 limit=3
+road 47 load60 2 limit=5
+road load89 x25 2 toll limit=4
+road x0 x9 3 limit=5
+road x69 x23 4
+road T48 limit4 3 limit=3
+road limit118 T75 2 toll
+road 64 2 4 limit=3
+road load60 T86 1 limit=2
+road 2 load60 2 limit=1
+road T86 82 4
+road limit45 load18 3 toll limit=2
+road load89 T86 3 toll limit=3
+road x18 T71 2 toll limit=5
+road T75 x69 3 limit=3
+road 47 x25 3 toll
+road load18 x64 4 toll limit=4
+road T116 x69 4 toll limit=5
+road load119 limit118 1 limit=1
+near x64 4
+network load=5
+close load60 83
+road T48 limit4 3
+limit limit19 load80 none
+route limit45 x97 load=6
+road limit118 load119 2 toll limit=2
+road T116 41 4 limit=4
+close load119 x85
+network
+open x23 load89
+limit limit115 load89 2
+route load100 x85 load=1
+network load=3
+close 83 41
+road load89 x0 2 limit=1
+route T74 T75 0 load=2
+route load119 x25
+open 2 load60
+route limit29 limit113 3 load=6
+route limit45 load119 load=2
+route x23 limit29
+route x97 47 2 load=4
+remove limit104 x18
+close limit104 x18
+route 2 T74 1 load=6
+route load18 2
+route 47 25 load=2
+limit x69 T75 2
+limit x40 T71 5
+remove 41 T116
+limit T48 limit4 none
+critical
+route limit51 load80 load=1
+open limit104 x18
+open x64 limit4
+route T86 limit29 2 load=3
+open load18 x58
+route limit113 limit29 load=3
+road x0 load89 4 toll
+route x40 limit51 1 load=5
+route x0 load89 load=3
+route x40 x40 load=3
+remove T116 limit42
+road load60 83 4 limit=2
+near load80 15 load=2
+route limit42 x9 load=4
+route limit45 x40 load=4
+close limit104 x18
+route 64 64 load=1
+route 64 load18 0 load=1
+close 83 41
+near x9 9 load=2
+road T86 load60 4 toll limit=1
+near limit19 15
+route 2 x9 load=3
+limit 83 x9 5
+remove x64 limit4
+route x85 x58 load=1
+route limit118 limit19 1 load=3
+route x23 limit115 load=3
+remove load89 limit115
+route T86 83 load=5
+network load=6
+road limit19 load80 4 limit=5
+limit x69 x23 4
+route 82 41 1 load=2
+remove x97 limit104
+route x18 x18 load=5
+route limit42 load100 3 load=5
+limit 83 41 5
+close limit104 T74
+network
+route x58 limit29 load=4
+limit load80 limit104 4
+limit 83 x18 1
+close 83 41
+route x85 x18 load=6
+limit x40 x18 1
+near x64 10
+limit 25 x58 5
+remove limit51 limit104
+route x69 x0 10 load=6
+route x85 load18 load=3
+near load89 1 load=1
+route 47 x69 1 load=5
+limit load60 83 1
+route limit113 25 load=1
+limit T116 limit4 1
+near 2 15 load=3
+limit x64 load18 none
+near limit45 15
+route 47 limit45 10 load=6
+critical load=3
+route load89 limit42 load=1
+limit limit51 T86 4
+limit limit115 x40 none
+limit 2 x64 none
+route limit115 limit51 load=3
+route limit51 x9 1 load=3
+route 41 limit113 load=3
+network load=3
+route limit19 limit19 10 load=5
+route limit104 41 0 load=5
+route x18q T116 load=2
+close x40 limit115
+route x97 limit113
+near 64 16
+route x18 limit113 10
+route load100 limit19 load=1
+limit limit118 83 none
+limit limit104 limit51 none
+route load89 64 10
+route T71 x58 1 load=5
+limit x64 25 1
+route T71 limit115
+near x40 16 load=2
+route limit45 limit115 1 load=5
+road limit42 T116 4 limit=4
+open 47 x64
+route x25 47 3 load=3
+route limit42 x23 load=3
+open load18 x64
+close load80 limit104
+route 25 47 load=4
+route limit45 x25 load=2
+limit T48 load60 3
+close 41 47
+near load80 5
+critical load=6
+route x40 T75 10 load=3
+limit 64 x9 none
+regions load=5
+open x58 load18
+limit x25 limit51 none
+near load18 6 load=4
+road x40 T71 3 toll
+limit T116 limit42 3
+near limit115 6 load=4
+route load60 x0 load=5
+near limit42 2 load=5
+route x23 83 1 load=1
+near limit104 10 load=5
+close limit104 load80
+near limit118 3 load=1
+route load89 41 1 load=4
+critical
+road limit19 load80 3 limit=4
+route limit118 x58 load=3
+limit limit104 T74 3
+near 82 9 load=4
+limit load18 limit45 3
+route 25 load89 2 load=5
+remove limit115 2
+close limit118 limit51
+route load89 T71 3 load=4
+close load18 x64
+remove T116 limit42
+remove 2 64
+route x69 load100 load=1
+limit limit45 load18 4
+open T48 limit4
+limit T75 limit118 2
+route load100 82 2 load=6
+route T48 limit115
+limit limit51 limit104 5
+route x40 2 3
+limit 64 x9 5
+road T74 limit104 4 limit=5
+close T116 limit29
+close x23 x69
+remove x9 64
+road x64 25 2 toll limit=4
+limit T48 load60 4
+route T71 load80 load=2
+route limit29 41 2
+route 41 82 2 load=5
+road T48 limit4 3 toll limit=2
+route x23 T75 1 load=1
+route limit4 47 load=3
+route load60 T71 2 load=3
+regions load=3
+route T116 limit42 10 load=6
+close x18 83
+route x58 limit118 load=1
+limit 64 load18 5
+close T48 limit4
+route limit42 x0
+close limit51 x25
+route 83 load80 load=2
+limit limit115 load89 none
+limit limit51 limit19 3
+route 2 T48 0 load=6
+limit T116 limit42 5
+close 2 limit42
+close limit51 limit19
+close x0 x23
+near load80 2
+route x25 load119 1 load=1
+route load119 x40 1 load=5
+limit x23 load89 2
+limit x40 41 5
+route 83 limit29 load=4
+limit load89 T86 none
+regions load=6
+route x0 x23 1 load=5
+open T86 load89
+close load60 T48
+route x69 47 2 load=1
+route T48 limit45 10 load=4
+route limit42 2 2 load=5
+critical load=3
+limit 41 83 2
+limit limit104 T74 1
+route limit51 x0 1 load=5
+route x85 limit104 1 load=3
+near T48 13 load=1
+route limit4 T86 3 load=6
+regions load=5
+near T75 0 load=4
+close x97 limit104
+regions load=5
+near limit104 13 load=4
+road T74 limit104 4 toll limit=4
+road x0 x9 4
+road T48 load60 3 limit=3
+close x23 x0
+road 82 x23 2 toll
+open 83 41
+route limit51 load80 load=6
+limit x0 x23 5
+route limit104 x64
+near limit19 15 load=6
+route 83 83 load=2
+critical load=3
+close x9 x0
+road T86 82 3 limit=2
+open x64 25
+limit 82 41 3
+close x64 limit4
+route limit118 47 10
+route load100 limit29 1
+remove load89 x0
+near 25 6 load=5
+remove load60 83
+limit x18 T71 3
+near x23 16 load=2
+route T75 x85 2 load=6
+route x64 T86 0 load=3
+limit x40 x18 none
+limit x97 T71 3
+near T75 7 load=2
+close T86 82
+route T71 82 load=4
+road load60 47 3 toll limit=1
+route x58 limit113 1 load=1
+near load100 15
+route limit45 limit104 1 load=4
+route load89 limit19
+near x0 5 load=5
+limit load60 T48 4
+route x25 limit113 10 load=4
+route load100 2
+remove T74 limit104
+close x25 load89
+critical load=2
+route load80 47 load=1
+road x23 load89 4 limit=2
+route limit19 limit4 2 load=3
+route load80 load89 1
+route limit118 limit115 2 load=5
+near limit118 10 load=4
+limit load80 load89 4
+limit load80 limit104 4
+near 82 1 load=1
+limit x97 T71 3
+route T74 x40 1
+critical
+route load60 2 0
+route load18 T116 2 load=3
+close x64 2
+close T75 T116
+limit x58 load18 2
+remove load89 x0
+limit x97 x9 4
+critical load=4
+route T48 T86
+near load89 3 load=2
+route limit42 83 1 load=2
+network
+close 83 41
+route x25 load89 10
+open load18 x64
+near x64 2 load=5
+near 64 1 load=4
+route x64 load18 0 load=6
+limit x40 41 2
+route T116 x64 1 load=3
+route x85 x97
+limit x9 64 none
+route T74 limit118
+network
+road 83 82 3 toll limit=2
+near T75 14 load=2
+route x64 limit113 0
+road limit51 limit104 2
+route limit19 x18 load=5
+limit limit115 2 5
+limit load60 T48 2
+road 41 82 4 toll limit=2
+network
+regions load=3
+close x64 limit4
+route x9 41 0 load=2
+route limit113 limit29
+road limit104 x97 1
+regions load=5
+near 41 1 load=2
+route 82 x0 10
+route limit4 x97 load=2
+open limit115 load89
+remove 25 x64
+route T86 limit29 load=2
+road T71 x97 2 toll limit=5
+route T71 limit104 10 load=5
+route T75 x18
+route 64 41 load=1
+close 83 41
+near T74 13 load=4
+critical load=3
+open 83 41
+near limit115 2 load=1
+route x9 41 load=2
+open T116 x69
+route T74 limit51 3 load=6
+limit load89 T86 none
+route T116 load80
+route 83 load18 load=5
+open T75 limit118
+route limit29 limit115 1 load=3
+limit x58 25 3
+remove x23 load89
+route x18 limit113 10 load=5
+remove 41 83
+near load100 16 load=2
+critical load=1
+route load89 41 3 load=5
+near limit113 12 load=6
+route x23 83 load=5
+limit load89 x23 none
+route 83 x97 2
+open x40 x18
+remove 83 41
+critical load=4
+route 2 limit51 1 load=6
+route limit118 limit29 10 load=4
+route 41 limit19 1 load=6
+close load80 limit104
+network load=2
+open limit51 limit118
+near limit113 16 load=1
+open load89 x25
+limit T71 x40 3
+open T48 limit4
+route x69 x18
+route limit118 limit115 1 load=3
+route 47 x69 load=4
+route limit19 T86 load=4
+remove limit115 x25
+near limit19 8 load=3
+route x9 limit118 0 load=1
+near limit45 13
+near x69q 16
+road x40 T71 1
+limit limit4 T116 4
+road limit42 2 1 limit=1
+regions
+regions load=3
+regions load=5
+regions load=6
+critical
+critical load=3
+critical load=5
+critical load=6
+network
+network load=3
+network load=5
+network load=6

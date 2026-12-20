@@ -1,0 +1,21 @@
+match
+no match
+match
+match ?*a=[]
+no match
+match ?a=(x (y))
+match ?a=b
+no match
+match ?a=(b c)
+match ?*r=[1 2]
+no match
+match ?*x=[2 3] ?x=1
+no match
+match ?*c=[] ?a=1 ?b=2
+match ?*b=[() (())] ?a=2 ?b=1
+match ?*z=[s] ?a=r ?a10=p ?a9=q
+match ?x=(h)
+no match
+no match
+no match
+no match

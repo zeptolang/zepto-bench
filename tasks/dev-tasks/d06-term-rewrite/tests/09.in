@@ -1,0 +1,14 @@
+rule (d ?x ?x) => 1
+rule (d (+ ?a ?b) ?x) => (+ (d ?a ?x) (d ?b ?x))
+rule (d (* ?a ?b) ?x) => (+ (* (d ?a ?x) ?b) (* ?a (d ?b ?x)))
+rule (d ?c ?x) => 0
+rule (+ 0 ?a) => ?a
+rule (+ ?a 0) => ?a
+rule (* 0 ?a) => 0
+rule (* ?a 0) => 0
+rule (* 1 ?a) => ?a
+rule (* ?a 1) => ?a
+rule (+ ?a ?a) => (* 2 ?a)
+trace (d (+ (* x x) (* 3 x)) x)
+eval (d (* (* x y) (+ x (* 5 y))) y)
+eval (d (* x (* x (* x (* x x)))) x)

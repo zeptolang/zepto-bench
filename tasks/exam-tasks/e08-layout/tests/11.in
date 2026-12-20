@@ -1,0 +1,50 @@
+screen 90 45
+col border grow=1 id=d0
+  row border grow=1 id=d1
+    row border grow=1 id=d2
+      text "2"
+      col border grow=1 id=d3
+        row border grow=1 id=d4 align=center justify=end
+          row border grow=1 id=d5
+            col border grow=1 id=d6
+              text "6"
+              row border grow=1 id=d7
+                row border grow=1 id=d8
+                  col border grow=1 id=d9 align=center justify=end
+                    row border grow=1 id=d10
+                      text "10"
+                      row border grow=1 id=d11
+                        col border grow=1 id=d12
+                          row border grow=1 id=d13
+                            row border grow=1 id=d14 align=center justify=end
+                              text "14"
+                              col border grow=1 id=d15
+                                row border grow=1 id=d16
+                                  row border grow=1 id=d17
+                                    col border grow=1 id=d18
+                                      text "18"
+                                      row border grow=1 id=d19 align=center justify=end
+                                        row border grow=1 id=d20
+                                          col border grow=1 id=d21
+                                            row border grow=1 id=d22
+                                              text "22"
+                                              row border grow=1 id=d23
+                                                col border grow=1 id=d24 align=center justify=end
+                                                  row border grow=1 id=d25
+                                                    row border grow=1 id=d26
+                                                      text "26"
+                                                      col border grow=1 id=d27
+                                                        row border grow=1 id=d28
+                                                          row border grow=1 id=d29 align=center justify=end
+                                                            col border grow=1 id=d30
+                                                              text "30"
+                                                              row border grow=1 id=d31
+                                                                row border grow=1 id=d32
+                                                                  col border grow=1 id=d33
+                                                                    row border grow=1 id=d34 align=center justify=end
+                                                                      text "34"
+                                                                      row border grow=1 id=d35
+                                                                        col border grow=1 id=d36
+                                                                          row border grow=1 id=d37
+                                                                            row border grow=1 id=d38
+                                                                              text "38"

@@ -1,0 +1,92 @@
+12 10
+..XXXX......
+..X.........
+..X........X
+...........X
+.bbbb......X
+.bbbb.......
+.bbbb.......
+..bbbb......
+..bbbb......
+..bbb.......
+copy
+trim
+fill 7 8 b
+fill 8 10 a
+print
+rotate 90
+trim
+print
+count a
+flip v
+rotate 90
+scale 3
+copy
+count X
+fill 7 2 X
+rotate 270
+print
+crop 0 2 1 8
+scale 2
+count .
+count b
+fill 8 11 .
+flip v
+trim
+crop 0 2 6 9
+stamp 5 0
+flip v
+rotate 180
+count b
+fill 12 1 a
+copy
+rotate 180
+trim
+stamp 5 1
+count b
+crop 1 0 12 9
+crop 2 1 11 8
+stamp 5 3
+count X
+count .
+stamp 8 2
+fill 8 9 X
+flip h
+fill 10 4 .
+rotate 90
+count b
+print
+count a
+rotate 270
+fill 8 2 a
+fill 7 12 X
+fill 8 12 a
+rotate 90
+fill 10 5 a
+crop 1 2 8 8
+flip h
+count a
+copy
+stamp 3 0
+count .
+copy
+copy
+crop 2 0 0 10
+fill 3 2 .
+trim
+trim
+print
+stamp 12 11
+print
+stamp 4 9
+scale 0
+scale 3
+stamp 11 6
+fill 11 3 a
+scale 1
+rotate 90
+stamp 4 7
+flip v
+crop 2 2 7 9
+rotate 90
+print

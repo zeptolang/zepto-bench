@@ -1,0 +1,1917 @@
+file doc/f0.txt 16
+}
+-- --
+begin
+-- beta
+
+else
+delta return
+delta beta ++
+return loop delta
+loop if
+x=1 gamma
+x=1
+delta gamma
+loop loop
+loop
+delta
+file A/f2.txt 30
+alpha -- alpha
+return alpha
+-- alpha {
+if alpha {
+@@ x=1
+begin end
+gamma else delta
+loop gamma return
+x=1
+@@ if else
+x=1
+x=1
+begin
+y=2
+delta x=1 else
+else
+} --
+@@ --
+else
+beta { alpha
+end alpha
+loop y=2
+beta }
+@@ gamma x=1
+begin @@
+-- {
+return loop
+x=1
+return x=1
+end delta end
+file doc/f4.txt 24 open
+loop
+beta else
+loop gamma loop
+++ end
+return
+return
+loop
+loop loop @@
+beta }
+begin
+end
+beta
+end
+--
+if alpha y=2
+}
+gamma delta else
+gamma y=2
+begin ++ loop
+delta return delta
+beta
+loop return @@
+end
+++ beta
+file A/f5.txt 29 open
+y=2 end loop
+-- if
+else
+else gamma {
+begin loop
+y=2 { gamma
+-- @@
+x=1 gamma ++
+
+
+alpha else end
+{ return
+end
+y=2
+++ gamma
+else
+beta if
+delta beta
+
+-- if
+alpha alpha {
+loop y=2 }
+-- return gamma
+return
+else ++ gamma
+end
+{ x=1
+@@ @@
+++ y=2 loop
+file doc/f6.txt 36 open
+delta loop
+beta delta
+delta return
+if end
+return return
+x=1 if end
+}
+y=2
+else }
+} --
+-- }
+-- @@ {
+if end begin
+loop delta y=2
+return
+beta
+++ return
+++ @@ return
+beta
+beta beta
+begin
+gamma
+end if
+@@ @@ {
+return @@ return
+@@ else
+alpha {
+x=1
+@@
+gamma gamma }
+return
+x=1 beta {
+y=2 alpha --
+alpha if
+loop
+x=1 end y=2
+file src/f7.txt 26 open
+if
+begin if if
+alpha ++
+@@
+return alpha }
+y=2 y=2 end
+loop x=1 return
+x=1 delta
+y=2
+end
+gamma
+++ alpha
+{ { {
+else return {
+alpha
+x=1 return
+x=1
+} }
+}
+loop {
+delta begin
+gamma alpha x=1
+loop delta
+if if
+alpha @@
+@@ ++
+file A/f8.txt 32
+if gamma
+begin
+gamma
+beta
+}
+++ alpha else
+loop delta begin
+loop delta {
+beta beta if
+else
+loop --
+end
+beta if begin
+y=2 @@
+} { gamma
+loop delta
+beta return
+{ loop gamma
+else y=2 alpha
+x=1 }
+begin
+begin beta
+if end {
+y=2 ++ return
+++ { else
+end -- @@
+begin
+beta begin
+alpha if return
+++
+x=1 begin end
+return if
+file src/f9.txt 28
+} gamma
+
+@@ x=1
+else ++ if
+beta
+@@ gamma x=1
+delta x=1 --
+alpha else else
+@@ begin end
+alpha }
+beta
+begin alpha
+begin } y=2
+end
+beta alpha return
+{
+return ++
+y=2 end
+alpha begin
+end
+
+end
+return else loop
+delta begin {
+@@ if
+else
+else
+y=2
+file src/f10.txt.new 19 open
+}
+x=1
+}
+if else beta
+loop return
+} loop x=1
+beta else
+delta loop
+{ begin
+}
+x=1 alpha
+y=2 --
+loop
+++ y=2 delta
+loop gamma
+return
+if -- if
+beta return if
+x=1 -- if
+file A/f11.txt 23
+delta beta end
+delta
+{ else
+return
+}
+++
+-- y=2
+++ beta loop
+else loop
+@@ else ++
+if loop --
+gamma {
+y=2 y=2 }
+begin
+y=2 y=2 {
+
+beta
+loop if if
+@@ gamma ++
+++
+delta
+
+
+file src/f12.txt 21 open
+@@
+--
+return @@ alpha
+++ }
+
+loop
+return delta
+@@
+else
+gamma
+end delta
+} beta
+begin y=2
+-- if y=2
+gamma
+x=1 delta
+alpha loop }
+beta delta else
+delta begin gamma
+y=2 ++ x=1
+++ ++ beta
+file src/f13.txt.new 11
+return gamma
+x=1 loop y=2
+return {
+beta @@
+-- y=2
+loop -- loop
+delta return end
+++
+x=1 {
+++
+x=1
+file A/f14.txt 22 open
+else
+if begin
+beta
+else
+gamma end
+return
+}
+return
+y=2
+delta x=1
+alpha else
+}
+
+} if gamma
+{ return gamma
+y=2
+--
+beta begin {
+--
+delta delta --
+{
+beta if
+file src/f16.txt 16
+gamma
+{ { gamma
+end
+delta return --
+++ @@
+loop {
+else --
+y=2 return if
+loop end alpha
+begin
+if
+} @@
+beta y=2
+alpha ++ else
+alpha delta
+gamma loop
+file A/f17.txt.new 26 open
+end delta
+if
+beta
+if
+if } --
+
+y=2 alpha y=2
+++
+@@ }
+gamma
+} @@ {
+alpha
+-- alpha delta
+++ @@
+gamma
+beta beta
+else
+loop
+}
+{ gamma
+else
+x=1 }
+{
+x=1 @@ else
+{ } --
+return gamma
+file src/f18.txt 24
+gamma
+++
+++ ++
+gamma
+if {
+-- ++ ++
+if
+if
+end
+alpha
+loop x=1
+
+++ loop
+return end ++
+loop begin
+end delta beta
+else if return
+@@ delta
+delta x=1
+++
+--
+begin -- alpha
+beta
+@@ ++
+file A/f19.txt 30 open
+begin } beta
+loop
+else else {
+if ++
+return
+return delta
+-- @@
+beta loop
+begin
+++
+beta
+return
+return begin
+y=2 delta
+delta else else
+end loop
+}
+alpha
+{ return delta
+{
+++
+end begin
+alpha -- gamma
+gamma beta
+end
+delta
+@@ ++ {
+alpha
+x=1
+-- else if
+file doc/f20.txt 16 open
+loop
+--
+begin else ++
+return --
+beta {
+-- @@
+y=2
+@@ delta y=2
+x=1
+y=2 beta @@
+@@
+else
+loop ++
+loop
+x=1
+if y=2
+file src/f21.txt 22 open
+@@ x=1
+beta ++ loop
+begin
+}
+begin x=1
+loop y=2
+{
+loop
+y=2
+y=2
+end
+
+end
+return begin
+-- x=1
+x=1 beta
+@@ x=1
+++ delta }
+x=1 { if
+end
+delta x=1 ++
+end alpha --
+file doc/f22.txt.new 19
+delta
+y=2 else
+gamma @@
+y=2 x=1
+return beta
+end
+x=1
+beta y=2 else
+delta beta }
+beta x=1 y=2
+begin beta
+begin ++
+{ }
+else begin
+else ++
+y=2 end {
+delta if
+++ y=2 alpha
+y=2 } {
+file src/f23.txt 10 open
+begin --
+loop @@ {
+gamma y=2 {
+loop return }
+-- ++ }
+else beta else
+end
+-- delta {
+gamma ++ gamma
+{ begin {
+file doc/f24.txt 27
+-- x=1 end
+gamma
+begin { @@
+gamma end @@
+if end x=1
+begin
+gamma
+x=1
+alpha
+delta
+++ alpha
+y=2 if
+else }
+begin
+if loop
+-- begin begin
+if if @@
+beta delta ++
+else y=2 }
+return
+end beta end
+gamma } --
+else x=1
+} loop
+beta x=1 return
+loop gamma
+alpha
+file A/f25.txt 11
+x=1
+++ beta gamma
+
+if
+return
+++
+return else
+else }
+delta
+loop
+if if
+file A/f26.txt 28
+delta return
+loop end
+-- gamma
+loop x=1
+delta -- @@
+else y=2
+delta else {
+else else x=1
+if if y=2
+{ ++ @@
+end
+alpha loop
+--
+alpha gamma if
+gamma else }
+++ else beta
+begin
+{ delta
+-- alpha
+loop delta @@
+@@ delta
+beta end @@
+++
+{ return --
+else
+else gamma
+--
+x=1
+file A/f27.txt 9 open
+{
+{ } end
+beta beta
+@@ if
+end gamma
+alpha x=1 x=1
+@@ return delta
+@@
+alpha
+file doc/f28.txt.new 15 open
+return return ++
+x=1 return
+alpha
+begin x=1 x=1
+x=1
+if y=2 loop
+beta
+delta alpha
+@@ {
+x=1 alpha {
+alpha --
+delta { else
+loop
+{
+++ else
+file doc/f30.txt.new 31
+begin y=2 gamma
+x=1
+{ ++ }
+++ x=1
+beta if delta
+return -- ++
+loop ++ beta
+loop
+y=2
+gamma
+++ {
+begin loop
+end gamma --
+beta
+else -- end
+gamma gamma x=1
+return gamma {
+{ begin }
+++
+++
+}
+gamma y=2
+++ beta
+{ beta {
+if
+begin return }
+delta
+alpha
+x=1 alpha end
+gamma
+@@ @@ beta
+file src/f31.txt.new 20 open
+loop beta
+loop
+gamma } x=1
+++
+beta x=1 {
+y=2 ++
+{ else
+loop delta ++
+y=2 @@ begin
+++ return if
+delta
+y=2 ++
+loop
+{
+++ begin
+y=2 beta {
+--
+alpha begin @@
+return
+begin loop @@
+file doc/f32.txt.new 31
+end alpha
+delta loop loop
+loop end
+end } if
+{ return end
+delta y=2
+return {
+}
+-- begin
+return { --
+return end return
+else end
+{ ++
+if gamma
+delta alpha x=1
+end
+delta { else
+end
+y=2 else
+{ beta gamma
+++ delta
+begin ++
+x=1 beta
+if
+@@
+begin
+} alpha
+@@ loop {
+--
+loop {
+beta
+file A/f33.txt 24 open
+y=2 alpha begin
+alpha
+@@ @@ if
+begin
+x=1
+
+y=2 -- }
+begin
+begin gamma
+
+--
+beta ++ y=2
+loop @@
+x=1 beta x=1
+gamma begin x=1
+alpha else else
+
+begin else
+return { return
+delta loop y=2
+} if
+loop
+begin { begin
+{ @@ ++
+file A/f34.txt 20 open
+begin
+else @@ delta
+} x=1
+y=2
+@@ } x=1
+alpha return
+@@ -- if
+if gamma
+return beta --
+x=1 return else
+{ {
+gamma alpha gamma
+begin {
+return
+return delta
+gamma begin @@
+gamma if {
+{ begin
+delta
+} if
+file doc/f35.txt 7 open
+end delta beta
+loop
+y=2 if }
+{ else gamma
+} ++
+delta } else
+gamma beta if
+file doc/f36.txt 21 open
+delta
+++
+y=2 loop
+begin
+y=2 loop begin
+alpha begin
+@@ -- else
+alpha ++
+y=2 else begin
+else beta
+{ y=2 gamma
+loop beta @@
+else gamma delta
+loop
+begin
+delta --
+@@
+end @@ if
+gamma x=1
+if
+--
+file src/f37.txt 35 open
+return end gamma
+end @@ alpha
+y=2 gamma
+x=1 return
+-- begin
+@@ {
+++ } return
+@@ { gamma
+end
+return -- --
+{
+}
+end @@
+alpha alpha
+return --
+end x=1 begin
+beta alpha
+end
+beta alpha
+begin return ++
+++ end begin
+else loop delta
+}
+@@
+loop
+else if
+-- alpha @@
+-- }
+begin alpha return
+loop if --
+else end }
+y=2
+}
+else return
+begin
+file doc/f38.txt 19 open
+gamma
+if return loop
+end end
+beta } begin
+if
+{ loop gamma
+@@
+if
+@@ {
+begin beta beta
+return ++ gamma
+{ end loop
+else
+y=2 end alpha
+begin begin
+}
+@@ alpha return
+x=1 { {
+x=1 @@ return
+file doc/f39.txt 19
+-- loop return
+@@ ++
+++
+if y=2
+}
+x=1 if
+return end beta
+++ { begin
+begin y=2 loop
+}
+x=1 return
+end x=1 begin
+x=1 } --
+delta
+end
+-- y=2 if
+{
+@@ return loop
+delta -- begin
+patch reverse
+diff --git a/doc/f0.txt b/doc/f0.txt
+index 123..456 100644
+--- a/doc/f0.txt
++++ b/doc/f0.txt
+@@ -1,15 +1,15 @@ @@ -1 +1 @@
+ }
+-loop
+ -- --
+ begin
+ -- beta
++
++if
++delta beta ++
+ return loop delta
+-begin
+-{ alpha x=1
+ loop if
+ x=1 gamma
+ x=1
+ delta gamma
+ loop loop
+ loop
+-delta
+\ No newline at end of file
++delta
+--- a/doc/f1.txt
++++ /dev/null
+@@ -1,16 +0,0 @@
+-y=2
+-if
+-++ if begin
+-} ++
+-} y=2 {
+-++ @@ return
+-delta else loop
+-x=1 beta if
+-gamma
+-
+-delta x=1
+-y=2 return
+-@@
+-loop
+-return
+-++ else }
+\ No newline at end of file
+--- a/A/f2.txt
++++ b/A/f2.txt
+@@ -1,17 +1,20 @@
+ alpha -- alpha
+ return alpha
+ loop delta
+--- --
++if alpha {
+ @@ x=1
+ begin end
+ gamma else delta
+ loop gamma return
++x=1
+ @@ if else
++x=1
+ y=2
+ delta x=1 else
+ else
+ } --
+ @@ --
++else
+ beta { alpha
+ end alpha
+ begin @@
+@@ -19,4 +22,4 @@
+ return loop
+ x=1
+ return x=1
+-end delta end
++end delta end
+\ No newline at end of file
+--- a/doc/f3.txt
++++ /dev/null
+@@ -1,15 +0,0 @@ @@ -1 +1 @@
+-y=2
+-++ else
+-alpha
+-delta end else
+-alpha gamma {
+-if begin {
+-x=1 alpha begin
+-gamma gamma ++
+--- y=2 loop
+-loop
+-x=1 gamma --
+-{
+-@@ beta ++
+-return }
+-delta @@ }
+\ No newline at end of file
+diff --git a/doc/f4.txt b/doc/f4.txt
+index 123..456 100644
+--- a/doc/f4.txt
++++ b/doc/f4.txt
+@@ -6,9 +6,6 @@ 
+ return
+ loop
+ loop loop @@
+-y=2 } ++
+-beta begin y=2
+-y=2 begin
+ beta }
+ begin
+ alpha ++ loop
+@@ -21,7 +18,7 @@
+ gamma delta else
+ gamma y=2
+ begin ++ loop
++delta return delta
++beta
+ end
+-++ begin x=1
+-if return end
+-if -- end
+\ No newline at end of file
++++ beta
+\ No newline at end of file
+diff --git a/A/f5.txt b/A/f5.txt
+index 123..456 100644
+--- a/A/f5.txt
++++ b/A/f5.txt
+@@ -9,9 +9,14 @@
+ beta
+ x=1 gamma ++
+ 
++
+ alpha else end
+ { return
+ end
++y=2
++++ gamma
++else
++beta if
+ delta beta
+ 
+ else if
+@@ -22,8 +27,5 @@ @@ -1 +1 @@
+ else ++ gamma
+ end
+ { x=1
+-end delta }
+-@@
+-beta if
+ @@ @@
+ ++ y=2 loop
+\ No newline at end of file
+--- a/doc/f6.txt
++++ b/doc/f6.txt
+@@ -4,20 +4,23 @@
+ if end
+ return return
+ x=1 if end
+-++
+-begin return
++}
++y=2
+ else }
+ } --
+ loop delta y=2
+ return
+ beta
+-delta else
++++ return
+ ++ @@ return
+ beta
+ beta beta
+ begin
+ gamma
+ end if
++@@ @@ {
++return @@ return
++@@ else
+ alpha {
+ x=1
+ x=1 beta {
+diff --git a/src/f7.txt b/src/f7.txt
+index 123..456 100644
+--- a/src/f7.txt
++++ b/src/f7.txt
+@@ -2,14 +2,12 @@
+ begin if if
+ alpha ++
+ beta { }
+-beta
+---
+ return alpha }
+ y=2
+ gamma {
+ 
+ { @@ alpha
+-beta
++end
+ gamma
+ ++ alpha
+ { { {
+@@ -23,7 +21,6 @@
+ delta begin
+ gamma alpha x=1
+ loop delta
+-beta {
+-{
++if if
+ alpha @@
+-@@ ++
+\ No newline at end of file
++@@ ++
+--- a/A/f8.txt
++++ b/A/f8.txt
+@@ -2,11 +2,14 @@ @@ -1 +1 @@
+ begin
+ gamma
+ beta
+-delta delta
++}
+ ++ alpha else
+ ++ return --
+ loop delta {
+ beta beta if
++else
++loop --
++end
+ beta if begin
+ y=2 return
+ } { gamma
+@@ -16,12 +19,13 @@
+ x=1 { }
+ x=1 }
+ begin
++begin beta
+ if end {
+ y=2 ++ return
+ ++ { else
+ end -- @@
+ begin
+-else else --
++beta begin
+ alpha if return
+ ++
+ x=1 begin end
+diff --git /dev/null b/src/f9.txt
+index 123..456 100644
+--- /dev/null
++++ b/src/f9.txt
+@@ -0,0 +1,26 @@
++} gamma
++
++@@ x=1
++beta
++@@ gamma x=1
++gamma ++
++delta x=1 --
++alpha else else
++@@ begin end
++alpha }
++beta
++begin alpha
++begin } y=2
++end
++beta alpha return
++{
++return ++
++y=2 end
++alpha begin
++end
++
++end
++return else loop
++delta begin {
++else
++y=2
+--- a/src/f10.txt
++++ b/src/f10.txt.new
+@@ -1,11 +1,10 @@ def f():
++}
++x=1
+ }
+ } ++ return
+ beta else
+-}
+-}
+ delta loop
+ }
+-if
+ x=1 alpha
+ y=2 --
+ loop
+@@ -14,4 +13,4 @@
+ return
+ if -- if
+ beta return if
+-x=1 -- if
+\ No newline at end of file
++x=1 -- if
+diff --git a/A/f11.txt b/A/f11.txt
+index 123..456 100644
+--- a/A/f11.txt
++++ b/A/f11.txt
+@@ -11,14 +11,8 @@ 
+ if loop --
+ gamma {
+ y=2 y=2 }
+-} else
+-}
+ delta { }
+ begin
+-begin loop ++
+-@@
+-else
+-alpha
+ y=2 y=2 {
+ -- begin
+ begin
+@@ -26,4 +20,7 @@
+ beta
+ loop if if
+ @@ gamma ++
+-
+\ No newline at end of file
++++
++delta
++
++
+diff --git a/src/f12.txt b/src/f12.txt
+index 123..456 100644
+--- a/src/f12.txt
++++ b/src/f12.txt
+@@ -2,10 +2,9 @@
+ --
+ return @@ alpha
+ ++ }
+-gamma else --
+-end @@
++
++
+ loop
+-y=2 x=1
+ return delta
+ else alpha
+ else
+@@ -15,8 +14,9 @@
+ begin y=2
+ -- if y=2
+ gamma
++x=1 delta
+ alpha loop }
+ end
+ delta begin gamma
+ y=2 ++ x=1
+-++ ++ beta
++++ ++ beta
+\ No newline at end of file
+diff --git a/src/f13.txt b/src/f13.txt.new
+index 123..456 100644
+--- a/src/f13.txt
++++ b/src/f13.txt.new
+@@ -2,17 +2,12 @@ def f():
+ return {
+ beta @@
+ -- y=2
+-return alpha if
+-else {
+-if --
+-if delta end
+-if @@ {
+-++ @@ beta
+ delta
+ delta return end
+ ++
+ x=1 {
+ return
+-else return
+-gamma else if
+ {
++{ else --
++++
++x=1
+--- a/A/f14.txt
++++ b/A/f14.txt
+@@ -2,11 +2,8 @@ 
+ gamma end
+ return
+ }
+-return {
+-y=2 gamma @@
+ return
+ y=2
+-beta else
+ delta x=1
+ alpha else
+ }
+@@ -15,9 +12,5 @@
+ { return gamma
+ y=2
+ --
+-@@ --
+ beta begin {
+-loop --
+-loop delta
+-@@ else
+-beta if
+\ No newline at end of file
++beta if
+diff --git a/src/f15.txt b/src/f15.txt
+index 123..456 100644
+--- a/src/f15.txt
++++ b/src/f15.txt
+@@ -3,17 +3,13 @@ @@ -1 +1 @@
+ --
+ beta
+ x=1 } gamma
+-begin --
+-beta beta delta
+-end
+ end
+ gamma alpha
+ ++ alpha
+ x=1 loop end
++delta return }
++alpha
+ --
+-begin delta y=2
+-delta
+-}
+ --
+ gamma loop
+ begin -- if
+@@ -21,8 +17,6 @@
+ gamma alpha
+ if
+ -- { alpha
+-return alpha
+-begin beta
+ else x=1 y=2
+ ++
+-end end
++end end
+\ No newline at end of file
+diff --git a/src/f16.txt b/src/f16.txt
+index 123..456 100644
+--- a/src/f16.txt
++++ b/src/f16.txt
+@@ -1,12 +1,12 @@
+ loop if
+ ++ ++
+ delta begin
+-delta begin
+ gamma
+ { { gamma
++end
+ delta return --
+ else --
+-delta beta
++y=2 return if
+ loop end alpha
+ begin
+ if
+@@ -15,5 +15,5 @@ def f():
+ alpha ++ else
+ end return return
+ --
+-gamma end
+-gamma loop
+\ No newline at end of file
++alpha delta
++gamma loop
+diff --git a/A/f17.txt b/A/f17.txt.new
+index 123..456 100644
+--- a/A/f17.txt
++++ b/A/f17.txt.new
+@@ -1,13 +1,15 @@ def f():
+ end delta
+ if } --
+ 
+-y=2 }
++y=2 alpha y=2
+ ++
+ @@ }
+ gamma
+ } @@ {
+ alpha
+ -- alpha delta
++gamma
++beta beta
+ else
+ loop
+ }
+@@ -19,5 +21,5 @@ 
+ else x=1
+ {
+ x=1 @@ else
+-else end
+-return gamma
+\ No newline at end of file
++{ } --
++return gamma
+--- a/src/f18.txt
++++ b/src/f18.txt
+@@ -6,14 +6,19 @@
+ gamma
+ if {
+ if
++if
+ end
+ alpha
+ loop x=1
+ 
+ ++ loop
+-loop
++return end ++
+ loop begin
+ end delta beta
+ else if return
+ @@ delta
+-delta x=1
+\ No newline at end of file
++delta x=1
++++
++--
++begin -- alpha
++@@ ++
+\ No newline at end of file
+--- a/A/f19.txt
++++ b/A/f19.txt
+@@ -14,11 +14,13 @@ @@ -1 +1 @@
+ alpha
+ { return delta
+ {
+-loop } end
+ ++
+ end begin
+ alpha -- gamma
+ gamma beta
++end
++delta
++@@ ++ {
++alpha
+ x=1
+--- else if
+-beta else
+\ No newline at end of file
++-- else if
+\ No newline at end of file
+diff --git a/doc/f20.txt b/doc/f20.txt
+index 123..456 100644
+--- a/doc/f20.txt
++++ b/doc/f20.txt
+@@ -1,5 +1,7 @@
+ begin
+ ++ return
++loop
++--
+ begin else ++
+ return --
+ beta {
+@@ -8,13 +10,10 @@ 
+ @@ delta y=2
+ x=1
+ y=2 beta @@
+-y=2 loop if
+-begin loop
+-loop
+ @@
+ loop ++
+ y=2 else ++
+ begin alpha end
+ loop
+ x=1
+-if y=2
++if y=2
+\ No newline at end of file
+--- a/src/f21.txt
++++ b/src/f21.txt
+@@ -1,14 +1,17 @@
+ 
+-y=2 loop {
+ else end else
+ return
+ @@ x=1
+ beta ++ loop
++}
++begin x=1
++loop y=2
+ {
+ loop
+-else }
++y=2
++y=2
++end
+ 
+-y=2
+ end
+ return begin
+ @@ x=1
+@@ -16,4 +19,4 @@
+ x=1 { if
+ end
+ delta x=1 ++
+-end alpha --
++end alpha --
+\ No newline at end of file
+--- a/doc/f22.txt
++++ b/doc/f22.txt.new
+@@ -2,23 +2,21 @@ @@ -1 +1 @@
+ y=2 else
+ gamma @@
+ y=2 x=1
+-gamma alpha
+-if alpha
+ return beta
+ end
+ x=1
+ beta y=2 else
+ delta beta }
+-alpha
+ beta x=1 y=2
+ begin beta
+-if ++ end
+-{
+ begin ++
+ { }
+ else begin
+ x=1
+ } x=1 return
+ else ++
++y=2 end {
++@@
++x=1 gamma
+ @@ gamma ++
+-y=2 } {
+\ No newline at end of file
++y=2 } {
+diff --git a/src/f23.txt b/src/f23.txt
+index 123..456 100644
+--- a/src/f23.txt
++++ b/src/f23.txt
+@@ -2,17 +2,14 @@
+ loop @@ {
+ gamma y=2 {
+ loop return }
+-@@ if
+-return
++-- ++ }
++++ delta @@
+ alpha
+ else beta else
+ else {
+ @@
+ } alpha @@
+-delta
+-begin loop
+---
+ begin
+ -- delta {
+ gamma ++ gamma
+-{ begin {
+\ No newline at end of file
++{ begin {
+diff --git a/doc/f24.txt b/doc/f24.txt
+index 123..456 100644
+--- a/doc/f24.txt
++++ b/doc/f24.txt
+@@ -1,5 +1,5 @@
+ -- x=1 end
+-if
++gamma
+ begin { @@
+ gamma end @@
+ loop y=2 delta
+@@ -12,15 +12,17 @@
+ y=2 if
+ else }
+ begin
++if loop
++-- begin begin
+ { y=2 end
+ beta delta ++
+ return end @@
+ else y=2 }
+-loop --
++return
+ end beta end
+ gamma } --
+ else x=1
+ } loop
+ beta x=1 return
+ loop gamma
+-} delta
+\ No newline at end of file
++alpha
+diff --git a/A/f25.txt b/A/f25.txt
+index 123..456 100644
+--- a/A/f25.txt
++++ b/A/f25.txt
+@@ -3,7 +3,7 @@ 
+ x=1
+ ++ beta gamma
+ alpha delta
+-else
++y=2 gamma
+ begin
+ 
+ if
+@@ -12,8 +12,5 @@ 
+ return else
+ beta @@
+ delta
+-begin
+-++ } y=2
+-loop ++
+ loop
+ if if
+--- /dev/null
++++ b/A/f26.txt
+@@ -0,0 +1,29 @@
++delta return
++-- gamma
++loop x=1
++delta -- @@
++else y=2
++delta else {
++else else x=1
++if if y=2
++{ ++ @@
++end
++alpha loop
++{ } delta
++begin
++--
++alpha gamma if
++gamma else }
++++ else beta
++begin
++{ delta
++-- alpha
++loop delta @@
++@@ delta
++loop
++++
++{ return --
++else
++else gamma
++--
++x=1
+--- a/A/f27.txt
++++ b/A/f27.txt
+@@ -2,17 +2,9 @@
+ loop
+ {
+ { } end
+-if @@ x=1
+-loop delta {
+ end -- gamma
+-alpha return
+-} x=1 {
+-return ++
+-begin { ++
++@@ if
+ end gamma
+ alpha x=1 x=1
+ @@
+-delta
+-y=2 -- if
+-} alpha }
+-alpha
++alpha
+\ No newline at end of file
+--- a/doc/f28.txt
++++ b/doc/f28.txt.new
+@@ -4,14 +4,14 @@
+ begin x=1 x=1
+ x=1
+ if y=2 loop
+-beta return alpha
++beta delta
+ delta alpha
+ @@ {
+ x=1 alpha {
++alpha --
++delta { else
+ loop
+ {
+ ++
+-if
+-x=1 @@ y=2
+ begin gamma
+-++ else
+\ No newline at end of file
++++ else
+--- a/src/f29.txt
++++ /dev/null
+@@ -1,20 +0,0 @@
+-if ++ {
+-begin
+-begin @@
+-y=2
+-alpha
+-++ gamma {
+-@@ else
+-delta
+-gamma gamma
+-y=2 x=1 @@
+-} { beta
+-return end @@
+-alpha loop begin
+-y=2 -- alpha
+-loop
+-++ begin loop
+-x=1 gamma
+-beta if x=1
+-else return
+-{ loop
+\ No newline at end of file
+--- a/doc/f30.txt
++++ b/doc/f30.txt.new
+@@ -10,19 +10,19 @@ def f():
+ gamma
+ ++ {
+ begin loop
+-if if beta
+ end gamma --
+ beta
+ { begin }
+-gamma
+ ++
+ ++
+ }
++begin alpha --
+ gamma y=2
+ ++ beta
+ { beta {
+ if
++begin return }
+ delta
+ alpha
+ gamma
+-@@ @@ beta
+\ No newline at end of file
++@@ @@ beta
+--- a/src/f31.txt
++++ b/src/f31.txt.new
+@@ -1,12 +1,13 @@
+ loop beta
+ loop
+ gamma } x=1
++y=2 ++
+ { else
+-y=2 x=1 ++
++loop delta ++
+ y=2 @@ begin
+ ++ return if
+ delta
+-return
++y=2 ++
+ beta
+ {
+ ++ begin
+--- a/doc/f32.txt
++++ b/doc/f32.txt.new
+@@ -1,5 +1,7 @@ def f():
+ end alpha
+ delta loop loop
++loop end
++end } if
+ { return end
+ delta y=2
+ x=1 end
+@@ -19,6 +21,8 @@
+ x=1 beta
+ if
+ @@
++begin
++} alpha
+ @@ loop {
+ --
+ loop {
+diff --git a/A/f33.txt b/A/f33.txt
+index 123..456 100644
+--- a/A/f33.txt
++++ b/A/f33.txt
+@@ -4,17 +4,20 @@
+ x=1
+ 
+ y=2 -- }
+-x=1 if
++begin
+ begin gamma
+ 
+ --
+-delta {
++beta ++ y=2
+ loop @@
+ x=1 beta x=1
+ gamma begin x=1
++alpha else else
+ 
+ begin else
+ return { return
+ delta loop y=2
+ } if
+-loop
+\ No newline at end of file
++loop
++begin { begin
++{ @@ ++
+\ No newline at end of file
+diff --git a/A/f34.txt b/A/f34.txt
+index 123..456 100644
+--- a/A/f34.txt
++++ b/A/f34.txt
+@@ -1,15 +1,14 @@
+ begin
+ else @@ delta
+--- ++
+-@@ end
+ } x=1
+-x=1
++y=2
+ @@ } x=1
+ gamma
+ alpha return
++@@ -- if
+ if gamma
+ return beta --
+-x=1 }
++x=1 return else
+ { {
+ gamma alpha gamma
+ begin {
+@@ -17,4 +16,4 @@
+ gamma if {
+ { begin
+ delta
+-} if
+\ No newline at end of file
++} if
+diff --git a/doc/f35.txt b/doc/f35.txt
+index 123..456 100644
+--- a/doc/f35.txt
++++ b/doc/f35.txt
+@@ -1,18 +1,10 @@
+ end delta beta
+ loop
+-gamma
+-delta else begin
+-x=1
+-return loop return
+-} gamma
+ y=2 if }
+ { else gamma
+ ++ else loop
+-end delta }
+-return begin else
+-alpha x=1 delta
+ ++
+ ++ alpha end
+-x=1 else
++y=2
+ } ++
+ delta } else
+\ No newline at end of file
+diff --git a/doc/f36.txt b/doc/f36.txt
+index 123..456 100644
+--- a/doc/f36.txt
++++ b/doc/f36.txt
+@@ -1,12 +1,12 @@ @@ -1 +1 @@
+ delta
+ ++
+ y=2 loop
+-beta loop if
+ delta x=1
+ @@ }
+ begin
+ y=2 loop begin
+ alpha begin
++@@ -- else
+ @@ else return
+ x=1
+ alpha
+@@ -14,9 +14,12 @@
+ y=2 else begin
+ { y=2 gamma
+ loop beta @@
+-
++else gamma delta
+ loop
++begin
++delta --
++@@
+ end @@ if
+ gamma x=1
+ if
+---
+\ No newline at end of file
++--
+--- /dev/null
++++ b/src/f37.txt
+@@ -0,0 +1,30 @@
++return end gamma
++end @@ alpha
++y=2 gamma
++x=1 return
++-- begin
++@@ {
++++ } return
++@@ { gamma
++end
++return -- --
++{
++}
++end @@
++alpha alpha
++return --
++end x=1 begin
++beta alpha
++end
++beta alpha
++begin return ++
++++ end begin
++else loop delta
++@@
++loop
++else if
++-- alpha @@
++-- }
++loop if --
++else return
++begin
+\ No newline at end of file
+--- /dev/null
++++ b/doc/f38.txt
+@@ -0,0 +1,22 @@
++gamma
++if beta
++if return loop
++loop if --
++else y=2 ++
++end end
++beta } begin
++if
++{ loop gamma
++@@
++return alpha
++@@ {
++begin beta beta
++return ++ gamma
++{ end loop
++else
++y=2 end alpha
++begin begin
++}
++@@ alpha return
++x=1 { {
++x=1 @@ return
+--- a/doc/f39.txt
++++ b/doc/f39.txt
+@@ -2,15 +2,19 @@
+ ++
+ }
+ x=1 if
++return end beta
++++ { begin
++begin y=2 loop
+ }
+ x=1 return
+ end x=1 begin
+ x=1 } --
++delta
+ end
+ -- y=2 if
+ beta {
+ beta --
+ delta y=2
+ {
+-x=1 gamma
+-delta -- begin
+\ No newline at end of file
++@@ return loop
++delta -- begin

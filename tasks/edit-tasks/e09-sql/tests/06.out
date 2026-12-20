@@ -1,0 +1,130 @@
+query 1
+w|a
+one|1
+two|2
+many|NULL
+two|2
+many|NULL
+many|-3
+(6 rows)
+query 2
+a|?
+1|10
+2|NULL
+NULL|NULL
+2|10
+NULL|NULL
+-3|NULL
+(6 rows)
+query 3
+k
+3
+NULL
+2
+NULL
+2
+3
+(6 rows)
+query 4
+v
+21
+11
+-9
+11
+-9
+31
+(6 rows)
+query 5
+?
+-1
+-2
+NULL
+-2
+NULL
+-3
+(6 rows)
+query 6
+?
+1
+1
+(2 rows)
+query 7
+a
+1
+2
+NULL
+2
+(4 rows)
+query 8
+a|s
+2|y
+NULL|x
+1|x
+2|NULL
+NULL|NULL
+-3|Z
+(6 rows)
+query 9
+?
+else
+n
+else
+NULL
+else
+else
+(6 rows)
+query 10
+s
+NULL
+NULL
+NULL
+NULL
+Z
+x
+(6 rows)
+query 11
+sign
+p
+n
+NULL
+(3 rows)
+query 12
+a
+1
+2
+(2 rows)
+query 13
+?
+x
+y
+z
+y
+z
+z
+(6 rows)
+query 14
+error: ambiguous column a
+query 15
+a|b
+1|NULL
+1|10
+2|10
+NULL|NULL
+2|10
+NULL|NULL
+-3|NULL
+(7 rows)
+query 16
+?
+NULL
+NULL
+NULL
+NULL
+NULL
+NULL
+(6 rows)
+query 17
+q|?
+x|2
+no |2
+(2 rows)

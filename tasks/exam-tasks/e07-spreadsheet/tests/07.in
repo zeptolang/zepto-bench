@@ -1,0 +1,301 @@
+copy C4 C1
+set B5 91
+set B2 = 65
+get B2
+set A3 =IF(if(2,$A$4,c5), 2,d2*$A$1)
+get B1
+get A6
+get B5
+delete 4
+copy B2 A5
+get A6
+formula A6
+set C6 =$B4+0+IF($a3,D2,90)
+clear D1
+clear B2
+copy B4 A6
+get A3
+set B6 =if(A2/#REF!,9,if(c3,"a",A6))
+copy D4 A1
+set B5 -6
+get B5
+insert 6
+copy A5 B6
+get B6
+delete 5
+get C1
+get D3
+get A4
+get A1
+set C4 =C6
+show A1:D6
+set D2 =10+B1-(C4>="")
+get A4
+formula A3
+get C2
+formula D4
+set D6 =IF((D$5<= C$6),33,0)
+copy C1 D6
+set D6 15
+set C3 total sum
+set A6 42
+show A1:D6
+clear C4
+set D1 =C6+COUNT($A5:B$6 ,D5:D$3)
+formula B4
+delete 3
+get A5
+set B2 60
+delete 5
+set A4 =""-B4
+formula C1
+get B4
+delete 6
+get C2
+set D4 =A2+-"B,)"
+delete 3
+get B4
+set D6 =SUM(B$6 :A5)
+formula D6
+copy B5 C5
+set C3 =(10=)1)+("")
+set D6 =B3
+formula D3
+set C1 =Sum(A5:D$5,$B3:B3)-7
+set A4 -9
+set B5 =b$$
+set D2 =<3
+copy B5 D4
+get B5
+formula C4
+set B6 =(COUNT(C1:$A$3,$C6:C3)<>$C4+A$2)
+clear C6
+show A1:D6
+set D3 -8
+formula C1
+copy D1 B4
+get A6
+set D1 =(B5<=A4 / 1)
+show A1:D6
+get A6
+set D5 =MIN(B4 -0+0
+set B3 =Ab6
+get B4
+copy C1 A3
+formula B3
+set B2 =IF(2,C3,3)+ $B2-$c4
+formula B1
+set D5 -9
+get A1
+set B6 =Sum(A6:D2)
+copy B6 B2
+clear A1
+copy D6 D5
+get C1
+set B6 58
+formula D4
+copy C6 A3
+set B1 =SUM ($C$6:$B3,c4 :$A4)
+set B6 =7
+formula D1
+copy B1 C5
+get C1
+set A5 =B1- IF("a b",7,3)
+formula B3
+formula A4
+get A2
+set B3 =$C6* a$!+C2
+set A1 =if($B2,COUNT(C3:C$3),2)
+copy B6 B6
+formula D2
+insert 5
+get A4
+set A5 =$b6
+set A4 =A5
+set C5 =A1
+set C1 =-$$$6*10
+set A3 -9
+copy A4 C4
+set C1 total sum
+show A1:D6
+insert 1
+get A6
+formula B4
+show A1:D6
+show A1:D6
+get D2
+get A4
+set C2 =7-B2- 1-$)$2
+show A1:D6
+copy B6 D5
+delete 1
+get A1
+copy C2 D5
+insert 1
+set C3 13
+insert 6
+set B6 =C$1
+set C6 80
+copy D6 D4
+set C4 =(IF(A3,D2,10) <=IF($B5,C5,"a b"))
+copy B2 C4
+set A3 =$C,
+set C2 a
+insert 2
+show A1:D6
+formula A3
+copy A5 C1
+clear C5
+copy A6 B4
+clear B6
+show A1:D6
+show A1:D6
+copy A6 B5
+formula D6
+set A2 =COUNT(C$1:D$5 ,D$2:a5)
+get C6
+get B6
+formula A6
+set A5 80
+set A4 =2
+show A1:D6
+copy D6 D5
+set C6 =Sum(B6:C$1)+D$4 +D2
+formula C2
+set A6 =if($C1,Sum(1),(2 =2))
+copy C5 B1
+set A1 =(IF(10,10,$B$3))
+show A1:D6
+set B3 =Sum(3,1-B$,)
+show A1:D6
+get A6
+copy A4 B5
+set A1 =IF(B3,"B,)",(D$1>=b3))
+set B3 =-10 /0
+set B1 7
+set A4 =SUM($C6:D$5,A4A$3)
+formula A6
+get A3
+set A6 =Sum(B1:$B5,B5:$A$1)
+show A1:D6
+get D5
+show A1:D6
+set B6 =(a5*1)
+formula D6
+copy C4 D4
+set B4 =((B$1>=$B5)=COUNT($D3:D1,2))
+copy C5 B4
+get D1
+delete 4
+set D5 =c$3*MIN(D6:A(2,$B5:$A$2)
+insert 6
+copy D1 A3
+formula A1
+set C6 =1
+formula B4
+set C6 =-b4
+set B2 =(B1)+(A$2)
+get C1
+set D3 =--A5
+get B3
+set C1 = (2*"a b"<A3-D5)
+copy D1 D2
+set A5 =a"
+set B3 = 7
+insert 1
+copy A1 C4
+set C3 =$)$3-$c5& A3
+set B2 59
+set A3 =(7-D$6)
+set C1 =(a2<=B6)-2-D$4
+get C5
+formula C5
+set A5 =IF(A4-$B$6,M$X (B$5:C1),A6-C6)
+formula B2
+copy B5 A5
+set B2 =C4
+formula B5
+set A4 30
+delete 5
+set B1 46
+copy B6 C4
+delete 3
+clear B5
+formula A4
+formula C6
+show A1:D6
+formula C4
+set B6 =b!
+copy C4 B6
+copy A5 B4
+formula A3
+get B1
+get C2
+get B3
+get B1
+set B1 -1
+show A1:D6
+set D2 =2-A5&d$3+d2
+delete 3
+formula C6
+set D1 =(70)
+get D4
+copy A2 A4
+get B1
+get D6
+set C4 =,$1+(D6<=B$4)
+delete 3
+set D6 =:
+formula A6
+get D5
+get B1
+get D5
+set D6 55
+get D5
+show A1:D6
+set B3 =COUNT(-91,B1:$b3)
+copy D5 C6
+set A3 =IF((B$4<D6),MIN(C5:B6,D$1:$A1),($C$4))
+copy C4 C5
+set C6 =A$5*"B,)"+A$4
+set D6 -13
+formula B6
+formula D1
+set D4 =-MIN(D$6:$C$4,$C6:$B5)
+set C1 =MIN(A4:$a1)-0/A3
+get A5
+get C3
+get B4
+set D2 =C1- C2/(D1>=$A5)
+copy C1 D2
+copy A2 C3
+copy C5 C3
+formula D5
+copy D6 A1
+get D4
+copy A5 A2
+set C3 =0
+set B1 -3
+formula C2
+get C6
+formula C3
+get B6
+insert 3
+get C1
+formula A3
+get B5
+copy C2 A3
+copy C2 A1
+show A1:D6
+copy A2 A2
+set C5 =C1&$D4 -c$1/""
+set C2 1.5
+get A1
+set D2 -7
+set B4 37
+delete 3
+set A1 =10
+get B6
+set B1 =""
+copy D6 B4
+show A1:D6

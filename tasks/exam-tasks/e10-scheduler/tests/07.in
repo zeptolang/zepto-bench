@@ -1,0 +1,14 @@
+cores 4 quantum 1000000000000
+proc big 0 99
+run 1000000000000
+run 999999999999
+sleep 1000000000000
+run 1
+proc other 999999999999 0
+lock L
+sleep 1000000000000
+unlock L
+proc third 1000000000000 5
+lock L
+run 1000000000000
+wait big

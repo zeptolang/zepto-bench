@@ -1,0 +1,82 @@
+message 1:
+0
+ok values=1 depth=0 sum=0
+message 2:
+27
+ok values=1 depth=0 sum=27
+message 3:
+0
+ok values=1 depth=0 sum=0
+message 4:
+255
+ok values=1 depth=0 sum=255
+message 5:
+256
+ok values=1 depth=0 sum=256
+message 6:
+9223372036854775807
+ok values=1 depth=0 sum=9223372036854775807
+message 7:
+18446744073709551615
+ok values=1 depth=0 sum=18446744073709551615
+message 8:
+0
+ok values=1 depth=0 sum=0
+message 9:
+127
+ok values=1 depth=0 sum=127
+message 10:
+128
+ok values=1 depth=0 sum=128
+message 11:
+error at byte 1: overlong varint
+message 12:
+error at byte 1: overlong varint
+message 13:
+error at byte 2: truncated
+message 14:
+error at byte 1: truncated
+message 15:
+error at byte 1: truncated
+message 16:
+error at byte 2: truncated
+message 17:
+error at byte 8: truncated
+message 18:
+-1
+ok values=1 depth=0 sum=-1
+message 19:
+-28
+ok values=1 depth=0 sum=-28
+message 20:
+-256
+ok values=1 depth=0 sum=-256
+message 21:
+-9223372036854775808
+ok values=1 depth=0 sum=-9223372036854775808
+message 22:
+-9223372036854775809
+ok values=1 depth=0 sum=-9223372036854775809
+message 23:
+-18446744073709551616
+ok values=1 depth=0 sum=-18446744073709551616
+message 24:
+-18446744073709551616
+ok values=1 depth=0 sum=-18446744073709551616
+message 25:
+-4722366482869645213696
+ok values=1 depth=0 sum=-4722366482869645213696
+message 26:
+[
+  18446744073709551615
+  1
+  -1
+]
+ok values=4 depth=1 sum=18446744073709551615
+message 27:
+[
+  -18446744073709551616
+  -18446744073709551616
+  2361183241434822606848
+]
+ok values=4 depth=1 sum=2324289753287403503616

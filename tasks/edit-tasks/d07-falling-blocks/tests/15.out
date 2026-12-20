@@ -1,0 +1,474 @@
+blast 2
+clear 1 combo 1 points 100
+clear 1 combo 2 points 150
+clear 1 combo 1 points 100
+clear 1 combo 1 points 100
+score 845 rows 4 level 1 pieces 14
+heights 4 3 1 0 0 3 4 3
+holes 0
+held -
+clear 1 combo 1 points 100
+clear 2 combo 2 points 350
+clear 1 combo 3 points 200
+clear 1 combo 1 points 100
+score 1785 rows 9 level 1 pieces 22
+heights 3 4 4 4 4 3 2 2
+holes 2
+held -
+blast 2
+clear 3 combo 1 points 500
+blast 1
+blast 2
+clear 1 combo 1 points 200
+blast 2
+clear 3 combo 1 points 1000
+clear 1 combo 2 points 300
+clear 1 combo 3 points 400
+|..Z....Z|
+|.ZZZ..ZZ|
+|SZZ.OOTL|
+|#######.|
+|###.####|
++--------+
+clear 1 combo 1 points 200
+clear 1 combo 2 points 300
+clear 1 combo 1 points 300
+clear 1 combo 2 points 450
+clear 1 combo 1 points 300
+|...Z....|
+|.IZZ....|
+|.IZZ....|
+|.IZZLLL.|
+|.IZZLTT.|
+|.TZZTTTT|
+|#######.|
+|###.####|
++--------+
+clear 3 combo 1 points 1500
+clear 1 combo 1 points 300
+clear 1 combo 1 points 300
+clear 1 combo 2 points 450
+clear 3 combo 1 points 1500
+clear 1 combo 1 points 400
+clear 3 combo 1 points 2000
+clear 1 combo 1 points 400
+clear 3 combo 2 points 2200
+blast 1
+clear 2 combo 1 points 1500
+clear 2 combo 1 points 1500
+blast 1
+blast 2
+blast 1
+clear 3 combo 1 points 2500
+clear 1 combo 2 points 750
+clear 1 combo 1 points 500
+clear 1 combo 2 points 750
+clear 2 combo 1 points 1800
+clear 1 combo 1 points 600
+clear 2 combo 1 points 1800
+clear 1 combo 1 points 600
+clear 1 combo 1 points 600
+blast 2
+clear 2 combo 1 points 1800
+clear 2 combo 1 points 1800
+clear 1 combo 1 points 700
+clear 1 combo 1 points 700
+clear 1 combo 2 points 1050
+clear 1 combo 1 points 700
+blast 2
+clear 2 combo 1 points 2100
+clear 1 combo 2 points 1050
+clear 1 combo 1 points 700
+clear 1 combo 1 points 700
+clear 1 combo 2 points 1200
+clear 1 combo 1 points 800
+clear 3 combo 1 points 4000
+clear 2 combo 1 points 2400
+blast 2
+clear 1 combo 1 points 800
+game over at command 215
+|..T.....|
+|.TT.....|
+|.TT..L..|
+|.TT..L..|
+|.TT..LL.|
+|.TT..OO.|
+|.TT..OO.|
+|.TT..OO.|
+|.TT.IOO.|
+|.TT.IOO.|
+|.ST.ILL.|
+|.SS.IZL.|
+|.TS.ZZL.|
+|.TT.ZSS.|
+|.TZISSL.|
+|.ZZILLL.|
+|IZZIJJS.|
+|ILJI.Z.S|
+|I.ISSISS|
+|ZZOO.ZLL|
+|.IOOZTSI|
+|JJZJJ.TT|
+|..OOOOZI|
+|IZSS.ZLI|
+|ISSZS.LI|
+|IIZZ.SLL|
+|#######.|
+|###.####|
+|####.###|
+|######.#|
++--------+
+|..T.....|
+|.TT.....|
+|.TT..L..|
+|.TT..L..|
+|.TT..LL.|
+|.TT..OO.|
+|.TT..OO.|
+|.TT..OO.|
+|.TT.IOO.|
+|.TT.IOO.|
+|.ST.ILL.|
+|.SS.IZL.|
+|.TS.ZZL.|
+|.TT.ZSS.|
+|.TZISSL.|
+|.ZZILLL.|
+|IZZIJJS.|
+|ILJI.Z.S|
+|I.ISSISS|
+|ZZOO.ZLL|
+|.IOOZTSI|
+|JJZJJ.TT|
+|..OOOOZI|
+|IZSS.ZLI|
+|ISSZS.LI|
+|IIZZ.SLL|
+|#######.|
+|###.####|
+|####.###|
+|######.#|
++--------+
+score 52898 rows 78 level 8 pieces 205
+heights 14 29 30 16 22 28 26 13
+holes 15
+held Z
+|..T.....|
+|.TT.....|
+|.TT..L..|
+|.TT..L..|
+|.TT..LL.|
+|.TT..OO.|
+|.TT..OO.|
+|.TT..OO.|
+|.TT.IOO.|
+|.TT.IOO.|
+|.ST.ILL.|
+|.SS.IZL.|
+|.TS.ZZL.|
+|.TT.ZSS.|
+|.TZISSL.|
+|.ZZILLL.|
+|IZZIJJS.|
+|ILJI.Z.S|
+|I.ISSISS|
+|ZZOO.ZLL|
+|.IOOZTSI|
+|JJZJJ.TT|
+|..OOOOZI|
+|IZSS.ZLI|
+|ISSZS.LI|
+|IIZZ.SLL|
+|#######.|
+|###.####|
+|####.###|
+|######.#|
++--------+
+score 52898 rows 78 level 8 pieces 205
+heights 14 29 30 16 22 28 26 13
+holes 15
+held Z
+score 52898 rows 78 level 8 pieces 205
+heights 14 29 30 16 22 28 26 13
+holes 15
+held Z
+score 52898 rows 78 level 8 pieces 205
+heights 14 29 30 16 22 28 26 13
+holes 15
+held Z
+|..T.....|
+|.TT.....|
+|.TT..L..|
+|.TT..L..|
+|.TT..LL.|
+|.TT..OO.|
+|.TT..OO.|
+|.TT..OO.|
+|.TT.IOO.|
+|.TT.IOO.|
+|.ST.ILL.|
+|.SS.IZL.|
+|.TS.ZZL.|
+|.TT.ZSS.|
+|.TZISSL.|
+|.ZZILLL.|
+|IZZIJJS.|
+|ILJI.Z.S|
+|I.ISSISS|
+|ZZOO.ZLL|
+|.IOOZTSI|
+|JJZJJ.TT|
+|..OOOOZI|
+|IZSS.ZLI|
+|ISSZS.LI|
+|IIZZ.SLL|
+|#######.|
+|###.####|
+|####.###|
+|######.#|
++--------+
+score 52898 rows 78 level 8 pieces 205
+heights 14 29 30 16 22 28 26 13
+holes 15
+held Z
+score 52898 rows 78 level 8 pieces 205
+heights 14 29 30 16 22 28 26 13
+holes 15
+held Z
+|..T.....|
+|.TT.....|
+|.TT..L..|
+|.TT..L..|
+|.TT..LL.|
+|.TT..OO.|
+|.TT..OO.|
+|.TT..OO.|
+|.TT.IOO.|
+|.TT.IOO.|
+|.ST.ILL.|
+|.SS.IZL.|
+|.TS.ZZL.|
+|.TT.ZSS.|
+|.TZISSL.|
+|.ZZILLL.|
+|IZZIJJS.|
+|ILJI.Z.S|
+|I.ISSISS|
+|ZZOO.ZLL|
+|.IOOZTSI|
+|JJZJJ.TT|
+|..OOOOZI|
+|IZSS.ZLI|
+|ISSZS.LI|
+|IIZZ.SLL|
+|#######.|
+|###.####|
+|####.###|
+|######.#|
++--------+
+|..T.....|
+|.TT.....|
+|.TT..L..|
+|.TT..L..|
+|.TT..LL.|
+|.TT..OO.|
+|.TT..OO.|
+|.TT..OO.|
+|.TT.IOO.|
+|.TT.IOO.|
+|.ST.ILL.|
+|.SS.IZL.|
+|.TS.ZZL.|
+|.TT.ZSS.|
+|.TZISSL.|
+|.ZZILLL.|
+|IZZIJJS.|
+|ILJI.Z.S|
+|I.ISSISS|
+|ZZOO.ZLL|
+|.IOOZTSI|
+|JJZJJ.TT|
+|..OOOOZI|
+|IZSS.ZLI|
+|ISSZS.LI|
+|IIZZ.SLL|
+|#######.|
+|###.####|
+|####.###|
+|######.#|
++--------+
+score 52898 rows 78 level 8 pieces 205
+heights 14 29 30 16 22 28 26 13
+holes 15
+held Z
+|..T.....|
+|.TT.....|
+|.TT..L..|
+|.TT..L..|
+|.TT..LL.|
+|.TT..OO.|
+|.TT..OO.|
+|.TT..OO.|
+|.TT.IOO.|
+|.TT.IOO.|
+|.ST.ILL.|
+|.SS.IZL.|
+|.TS.ZZL.|
+|.TT.ZSS.|
+|.TZISSL.|
+|.ZZILLL.|
+|IZZIJJS.|
+|ILJI.Z.S|
+|I.ISSISS|
+|ZZOO.ZLL|
+|.IOOZTSI|
+|JJZJJ.TT|
+|..OOOOZI|
+|IZSS.ZLI|
+|ISSZS.LI|
+|IIZZ.SLL|
+|#######.|
+|###.####|
+|####.###|
+|######.#|
++--------+
+score 52898 rows 78 level 8 pieces 205
+heights 14 29 30 16 22 28 26 13
+holes 15
+held Z
+|..T.....|
+|.TT.....|
+|.TT..L..|
+|.TT..L..|
+|.TT..LL.|
+|.TT..OO.|
+|.TT..OO.|
+|.TT..OO.|
+|.TT.IOO.|
+|.TT.IOO.|
+|.ST.ILL.|
+|.SS.IZL.|
+|.TS.ZZL.|
+|.TT.ZSS.|
+|.TZISSL.|
+|.ZZILLL.|
+|IZZIJJS.|
+|ILJI.Z.S|
+|I.ISSISS|
+|ZZOO.ZLL|
+|.IOOZTSI|
+|JJZJJ.TT|
+|..OOOOZI|
+|IZSS.ZLI|
+|ISSZS.LI|
+|IIZZ.SLL|
+|#######.|
+|###.####|
+|####.###|
+|######.#|
++--------+
+|..T.....|
+|.TT.....|
+|.TT..L..|
+|.TT..L..|
+|.TT..LL.|
+|.TT..OO.|
+|.TT..OO.|
+|.TT..OO.|
+|.TT.IOO.|
+|.TT.IOO.|
+|.ST.ILL.|
+|.SS.IZL.|
+|.TS.ZZL.|
+|.TT.ZSS.|
+|.TZISSL.|
+|.ZZILLL.|
+|IZZIJJS.|
+|ILJI.Z.S|
+|I.ISSISS|
+|ZZOO.ZLL|
+|.IOOZTSI|
+|JJZJJ.TT|
+|..OOOOZI|
+|IZSS.ZLI|
+|ISSZS.LI|
+|IIZZ.SLL|
+|#######.|
+|###.####|
+|####.###|
+|######.#|
++--------+
+score 52898 rows 78 level 8 pieces 205
+heights 14 29 30 16 22 28 26 13
+holes 15
+held Z
+|..T.....|
+|.TT.....|
+|.TT..L..|
+|.TT..L..|
+|.TT..LL.|
+|.TT..OO.|
+|.TT..OO.|
+|.TT..OO.|
+|.TT.IOO.|
+|.TT.IOO.|
+|.ST.ILL.|
+|.SS.IZL.|
+|.TS.ZZL.|
+|.TT.ZSS.|
+|.TZISSL.|
+|.ZZILLL.|
+|IZZIJJS.|
+|ILJI.Z.S|
+|I.ISSISS|
+|ZZOO.ZLL|
+|.IOOZTSI|
+|JJZJJ.TT|
+|..OOOOZI|
+|IZSS.ZLI|
+|ISSZS.LI|
+|IIZZ.SLL|
+|#######.|
+|###.####|
+|####.###|
+|######.#|
++--------+
+score 52898 rows 78 level 8 pieces 205
+heights 14 29 30 16 22 28 26 13
+holes 15
+held Z
+|..T.....|
+|.TT.....|
+|.TT..L..|
+|.TT..L..|
+|.TT..LL.|
+|.TT..OO.|
+|.TT..OO.|
+|.TT..OO.|
+|.TT.IOO.|
+|.TT.IOO.|
+|.ST.ILL.|
+|.SS.IZL.|
+|.TS.ZZL.|
+|.TT.ZSS.|
+|.TZISSL.|
+|.ZZILLL.|
+|IZZIJJS.|
+|ILJI.Z.S|
+|I.ISSISS|
+|ZZOO.ZLL|
+|.IOOZTSI|
+|JJZJJ.TT|
+|..OOOOZI|
+|IZSS.ZLI|
+|ISSZS.LI|
+|IIZZ.SLL|
+|#######.|
+|###.####|
+|####.###|
+|######.#|
++--------+
+score 52898 rows 78 level 8 pieces 205
+heights 14 29 30 16 22 28 26 13
+holes 15
+held Z

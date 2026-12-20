@@ -1,0 +1,83 @@
+get 10.0.0.7
+add 10.0.0.4/30 backup
+get 10.0.0.10
+get 10.0.0.5
+add 10.0.0.0/8 dmz
+split 10.0.0.2/31
+get 10.0.0.12
+get 10.0.0.4
+get 10.0.0.11
+split 10.0.0.0/8
+add 10.0.0.0/28 core
+get 10.0.0.1
+add 10.0.0.0/8 core
+split 10.0.0.0/8
+add 10.0.0.0/20 uplink
+split 10.0.0.0/8
+add 10.0.0.0/8 lab
+get 10.0.0.13
+add 10.0.0.0/12 dmz
+get 10.0.0.5
+get 10.0.0.2
+add 10.0.0.6/31 uplink
+get 10.0.0.15
+split 10.0.0.0/28
+split 10.0.0.0/9
+del 10.0.0.0/27
+list
+split 10.0.0.6/31
+add 10.0.0.14/31 uplink
+get 10.0.0.0
+split 10.0.0.0/8
+del 10.0.0.6/31
+del 10.0.0.0/28
+del 10.0.0.6/31
+get 10.0.0.0
+add 10.0.0.9/32 7
+get 10.0.0.5
+get 10.0.0.12
+add 10.0.0.0/12 dmz
+get 10.0.0.2
+get 10.0.0.9
+split 10.0.0.0/28
+get 10.0.0.2
+del 10.0.0.0/29
+get 10.0.0.11
+get 10.0.0.0
+del 10.0.0.9/32
+add 10.0.0.2/32 office
+add 10.0.0.3/32 a1
+add 10.0.0.0/24 uplink
+add 10.0.0.0/16 7
+add 10.0.0.0/20 backup
+get 10.0.0.9
+get 10.0.0.11
+list
+add 10.0.0.0/24 core
+add 10.0.0.0/8 lab
+split 10.0.0.2/32
+add 10.0.0.8/31 core
+add 10.0.0.0/20 7
+add 10.0.0.2/31 dmz
+get 10.0.0.0
+add 10.0.0.0/12 backup
+get 10.0.0.4
+add 10.0.0.0/31 office
+add 10.0.0.4/30 core
+add 10.0.0.0/16 backup
+add 10.0.0.6/31 lab
+del 10.0.0.2/31
+del 10.0.0.0/20
+get 10.0.0.4
+del 10.0.0.0/9
+add 10.0.0.0/20 core
+split 10.0.0.4/30
+del 10.0.0.0/8
+add 10.0.0.0/13 7
+add 10.0.0.0/12 backup
+get 10.0.0.1
+get 10.0.0.15
+del 10.0.0.0/8
+add 10.0.0.0/24 lab
+get 10.0.0.0
+list

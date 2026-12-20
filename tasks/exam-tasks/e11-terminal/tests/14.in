@@ -1,0 +1,384 @@
+80 24
+\e[13A\e[28;27H\e[14B\r\e[?7l\e[43;0H\r\n?25h\t?25h\e[04m\e[0J\e[;91;38m
+\e[21X\eM\e7\e[20;H?25h dd.d ce. hgg e h.a  gaa.c.hgf..fdeef eca egcabf b.ghccab eha.fgh...d d dcd.g fbf febdc d.gfbeg.bb debf  fbfbbcg | \e[4;;49m
+\a?25hbdae.edddc.da ea.agfhdf.dff.c.ge.ce .g e gfafdchfh.gbee.bbhafeddabh fdbc.dehgghd
+\r\n\b\eMhello \r\n\e[1J\e[81;25H7 \a\nhbefffae hfae.acfafgch.abegcfbadeece
+\e[0;100;38;5m\r\n\e[100mwide word listgdd.. fbcge..gbhabcgbahggghhf .facfc.egghe beagfaad ah.ehbche.a fchdhadadafa.c h .ghhcha gdedhcccccdcgehf
+\\ \e\\\e[23C\e8\e8\n\e[1m\e[T\e[K[ok]g.g.afdhc....adhaecde f.df.f abbg.ahbfgfhh . .gcfe gc.c.ecb ee ceafb ghec ad age.cghbcfhdh
+x=1; \e[17P\a\e[B\e[J\e[1K|hello \r\nwide word lista \t\e[0F\r.cab gc..bba bhhhdbdeaebeh.aaagf.ag. c.ehf afcdc.bgfe addf .edghfchacf.bghfhd
+\e[9C\e[48;5;255;;107m\e[4h\e[A.ecdhcd e. dd.bgh.d.f baefb   eb.aegagbc e ddgeaaefcgdehg .ch.dfhefa ac gagabfhgbd \e[2J
+| \e[m\e[m\e7\e[m\e[94m\e[20X[ok] \e[57;54H\e[F7 \b\e8.hbd ge.f a .hfa. f.d.ecgcc.hf. .cgcbehafdhg.fg.edfg afa.fdehdbaa
+\t\b\eM\e[59;41H\e[5X\t\twide word list\e[?\e[35;1f\\ feh.eedgahdgdge gghddffegce .g.ah. g dafb adada efgccbhcg fdadc.fgaedc.dcaca. ffcd    gacg fbfaehae.bagf g
+\rls -la \t\r?25h ?25h\e[29;25H\nls -la\e[48;5;4;1;0mhello \t\t\a\e[m\e[8A
+\e[13M\eZhello\e[13;19r\e8x=1;\e[38;5;37;48m\r\n\b\b\b\r\n\e[41m\e7\r\e[30m
+\e[23Bhello \e[m\nend.end. end. \e[47mhe ddgag. bhgfdcffdecgbfhada   eb h..bachbffgecgdeghe hb .fg fehdgegg f fbdc.feeecfgbcbddfdcfb.f
+[ok]end..a.ffcb. gfge ebbad.bbgghedbd ffcf.b gece edfhdbd eh.egeggbgdeffeabgf fafecfag cbhgd.cce.dhffeedc.  ebd.dgcdgbbaa..ggcb fffda .a bdf wide word list
+\e\e[74;30H\e8hello\e[A\e[3A\b\tend.?25h[ok]\n~ \e[1K.hccaahf aeacbgeffhbfhehabecf abbh ge bgghhehe.h.dbh..b..cdff ffeffhb fcahbffgdc f \e[38;5m
+\e[4r\e[66;H\e[?7;25;1m\e[7l\rls -la\e[20Maend. mmm \t\e[2M\e[@a \bmmm \e[0K
+x=1;\e[ 1m\e[Send.\e[79;70H\n|\e[22d\eM\e[3;74f\e[?7;25hend. \t\e[C\r\n
+\e[7T\r\n\e[1K\e[m\b\b\b\e7\e[17B\e[27m deefb  eaagggabd.bc.cecafafggbahfhbc. cgbdeha.dh bha ahgcdfaghfhdhbah fcbg e.
+\ra.fhbfhhefab.d ed.g.aac heaa feeccbhdd\\\a\e[11S\\ \r[ok] x=1;ls -la\e[12G
+aa.hf hh fdabggb.cag..eef be.bffggf ffcedgaccadad dgbb  cdc.f hhhea.aahhdgccfch \e[4;38;5;300m
+\r\n\e7\e[m\ec\e[8L\e[0K\e[7l\e[0K\e[d\e[4Mwide word listend. \e[52;15H
+\r?25h \e[5M\e[16;81H\e[Sa\e[B\e[12;17r\e[4Ex=1;\e[77;58H\e[04m\e[1;48;5;;0m
+~a.ac befh.hb..gac hgaefe  e.g ef g.ab fdaffd.ecgggcge. gd aghgbg .a g. bhech. bcghd.aggecc
+end.\e[A\e[57;61f\e[;10H[ok] hhaacccbgababfgh.g .fhbcddhfchadbaheacc ag.hb d.hfedccc.edabgebd dd.gfdheb.f.dfcf  ee.d.bcg fehec. cgcfe.ca ea  e.gecdhgbe  b ggef.cca cbeddafeaff cb
+~ \e[25S\e[3m\b\b\b\e[1;2\e[23E\e[64;43H~\b\b\b\e[14@\n[ok]\e[18P\e7\b\b\b\b
+\e[20L\e[25X\e[94;37m\e7?25h \e[30m\t\r\n\e[2K\e[3;4;24m\e[15Eend.\e8\e[11G
+ls -la\eM\e[1G\e[m\\ |\e[1;2ls -la\e[73;f\e[0Jls -la \eD?25h end. end. \e[38;1;4m
+\eD\e[E\e[23B\e[L\e[43;H\n[ok]?25h7 a| \e[1Jgbeghcdfbafaeeee cecf.bcdh.bceghcbgggc ecfhda.ahhbfede.hbhef. efadhaffdb. cad.ccdbafghahdcfdb  .gdafagefbdhd.de hehbbe  cb.a
+\b\e[15@\r\nmmm\e[?\e[;21mae.gcge begffbdebhgehgafcdf.fe. .e.bggehaff .c cebhefe hahfdfbdh.defaec..ddaa dfgea.cd hgcd ecdachh hfdegfbefaca.baceggfd edcaf fghbhbcdaabhgah
+a \e[1m\t\e[1K\e[@\eEe.edfaahc.ch gchhe..e  bde.dfdb.e. h dag cee ghega.df.e .caf.efggdca aabebf
+\a\a[ok] \e[23A~\eM\e[999999999B|\a?25h\b\r\e[7m\e[mfbfbccc bgc..af\r\r\n
+\e[;22r7\e[1;2\e[1J\e[?7lmmm\e[P\e[17G\e[r\e[?h\e[G\e[19E\eMa\e[m\r\n\e[K
+?25h \e[101me ehd ec h  .ghfd bhhe.hhefd.hhfe ab eaafhagb\e[d\e[18P\e[m
+\rfhgbb..ge h. c  ahaggbeb.bcc bgbhcbg. cegeb..cbbbdagaccdb fa.bfeagcedfafedg.h gdhh
+\e7\\~ dabcch gcbha x=1; mmm\e[8M\e[6T\e[2J\rals -la \e[18S\e[m\eZ\e[;38;5;m
+wide word list\e[m\e[D\e7\r\e[22X\e[rx=1;\e[48;38;5;m\t\b\b\bawide word list
+\e[md cgggdadhdaaea   bafhdgdb.edbefcc.baebf.dahae dfcge afffgceac.h  db.e.edfd ffhcgcd.d.efbaggad  feegchge
+\r\n[ok] \e[00F\e[23F\e[m\r\e[07B\r\n\e[3;04;38;5;1m\e[48;27;101m[ok]\e[60;f
+\e[21F\e[B\e[34;109;22m[ok] \e[7@\nhello\e[C\eEx=1;\e[r\\\e[8@\e[K\a\e[41;31;22m
+\e[;4H\eD\eMca hdcdbfhhbffeghfecebdebdfg . adga.\e[48;0;31mbx=1; \e[1;2
+\\ \e[A\e[8T\e[104m?25h\e[34m\b\e[K\e[3S\e[;18fhellobhfaehbafc  .hah ffbfheggde g cf  ..c.agaaaffeb afegcdfdgff.egd h dhefggbhdcg bacaaa.heeeb efchedbceahfb..ahfg
+| \e[7m gfhe  fbfhcdhecc e.f eeeaehb   g fefbfecfeacdecdafdhegbd ca \eE
+\n\tx=1;\e[B\e[mdffgge dbhddgbfgcbbggf..feb.gfadbdggddd.c g d ad...acacef
+\eM\e[7S\b\b\b\e[97;24;99m\r\n\e[38;2;1;2;3m~ \e[13L\e[B\e[109m\e[20@a \t
+\eD\b\e[2K\e[11D\a[ok] hhhdafbba  c  gbd. e c.be ddcc a ab cgahhb  bffefhggfdhdghbbca. .gchcdh.hchdahcheehfh.e c ha fehhbbaef bhefagc hd a.cbebeeac
+\e[rgc.aa effagacbdchedgeegefggbccabegdedcahggf\e[;0H\e[;47f\\\e[9E\e[0;38;5;300m
+\e[2K\e[4;109m\e8egdad f.gbecchgdhbfgcbgcehc..fhcce.f c.dgd.cad bg a.g abgh  bfd.fh d.f affe
+\e[7l\e[07C[ok] hello \e[<end. \e[11Pls -la \e[?7;25l\e[20Eend.\r\nmmm ?25h
+\r\n\\\e[T\e[B\e[22;H\e[24G\e[5D\r\n?25hend.\e[m?25h\b\e[21A\e[@bdd.ga c cec.agg edfadddc.bddbgeahacchbc.ahcfgfdh.a gaff f.ahh.affafbbefae.ggbhade a a.g \e[0K
+hello hello\\\e8\a\e[9C\e[;6r\e[41;0m\e[21;Hls -la \\\\ 7 \e[Kwide word list \e[00M
+\b\e[2T\e[m\e[m\\ \als -la\b\b\bwide word list~[ok] \b\e[2Cwide word list
+f. aa. bhdda.fbde\e[16d\e[04m\e[04;38;1;4m?25h \e[K\e8\nhello \e[Fa\eM\e[21;;04m
+\b\b\b\e[r\e[100m\e[28;49H\e[38;5;;38;5mee fd.bbb  cf c.b g bceddbdeeb...fhhgbfaebcagd dg dhbfdhebfafdb
+\e[38;5;;3;48m\e[2K?25h heahgeeaheff ahgh.fdabghc.edeffgaafehhc.dhb fcach
+a \e[4B\e[?7;25;1m7 \e[53;71H\r\n\e[;71H\r\n\r\n\e[M\eD\e[47;40H\e[1;2\e[107;27;44m
+\ax=1; \r\e[8T\e7\e[m\e[104;100;30m\e[104mx=1;\a\e7\e[8L\tx=1;end.\r\n\\ \e[1J
+\e[?7;25h\e[1Jend.7 [ok]\e[19X\e[21B\e[d\e[end. [ok]\e[48;5;255;91;38;5;1m
+\e[24;12rwide word list\e[C\e[21m\bah cc hceceda.hhdbddg.cecfgab a\e[11P
+\b~ ?25hmmm\e[48;5;;0m\eEhello \eM~\r\n\e[2d?25h\\ \eDbcf cdcedec aca.d ebgefdd
+\e[mbdb g.g cddd   .cdeaccbfgbde\e[15M\e[38;5m\e[;78H\e[Kf.gg efad eabhbfdahdhddggeachchg hdbge eagbae badfhhedgbef feb..bac.bf
+\r\n\e[m[ok]\e[L\r\n\e[53;21H dg.. cbbhfceee f.ag h cgdbhgedggfabhdhadd. cdeagbh cgffdb
+\b\b\bgdbg.cggbgd.fhadfe.addbbh cfhaa gfa eag cb.dhcbeh.eafd ehello\e[1m
+\e[@\e[0J\e[73;00f\\\e[19E\e8\e[10B| \e[101m\e[;50H\e[13dx=1; \e[6A\r\n
+\e[24M\e[?7;25;1m\r\ngbcch..edech gdcc  .addehbhagfe dehdfgedh  ahead  cddbfa.fh.h .e eaga ge.dcgcgde  eafc cdf e gebahgffa
+ls -la[ok] \r\n\n\a\e[;43Ha \e[31;78H\r\a\e[0;98m7\e[m\e[24d\n cabd.hah.dbcahgeacfb bebc .hbec  gf.fcd.ecf.hgffebace.de.bhcbhg b.abegebg.cggafahdcdhaaga. .dafehhggdgaghge .ad. gfgegegdgg.fe.ahbfdfgfbegcegeheb ag febfgh dhg
+\r\nls -lals -laa.d.hc.d..chfdcgb.fbgaabhfha ahgcheg.cc hdffeb gbaaahhee eeg d. fbhhaad.gc..addgdhabbchgbadedhdbfch ca efffffbedf.f..bccdg.db  ag..bdgafgh h hf.bc.fh  dac
+\e[0J\e[38;2;1;2;3;38m\e[19E.fchceffgafdhhagab.c bfbe.efebf.?25h a a?25h
+\r\n\e[48;5;255;m\n\e[21B|\eMf. hhdg h e.bh bfcgbffffbdbegb.bdga.chhcgfeehcab. .caghf .bach.h...bbf gcfdbcecfadacafe abfdchfbbc aefa . eddeabhaea .hbcabh. gc fffefa abdhf hd ...egdchbe
+~\e[9K\e[Tx=1;x=1;\\ \e[;9ffgfg hdc.daagb.gaaaacdeb adef adagebb. gd fe.ggfgdeddfda. cfba..bgfgf. eacdbheegg.g.gchdabdefb c. ..chdghcehf.accfd a.gh.cbdbe
+wide word list\e[mhello \eEegd.gefhfadaa.bc.bfhcefg  ggd.. beaca.haddga.fecbech
+\e7~ \e[G~\eDend..ce bdbc.efccca.dgbbeeg.faeaahcchged hf bfdgefa fhf.h.dd.h.bhha hafbfcahagd c. ha.dfdgb agcfhebgah..ag hfa. bbbcbdcdfdcha addhgbcecahg.a.acgfhf a.dchbha.h eabg
+mmm\t\e[Lhello \eM\r\n\b\b\b\r\nh gdhecfeedeca   he bbff d.dg.cg\b\b\b\eM
+\e[1;;04m\e[0K\\ \e[1P\e[T\r\n\e[m\eM\e[X\e[0L|x=1; \e[37;999999999H\e[17B
+\e[22G\tmmm \e[1F\e[3d\e8\eE\e[0K7 \n\\\t\eM\e[17Mhello \bmmm x=1; \e[;61H
+\e[r\e[m\eMfdcgdg  dagadhhee .chhcgc.b d c hadc. dab.ebhbafcfcaffgaechbhe e cdead e.fcgbhf. cacf. aca. h h fbgeadf ggacaeahchgcbfc.hddgdfdb.aacbeca.dbf
+\e[22F\t\e[m\e[0K\n\e[0m\e[11T\e[999999999Xwide word list\b\b\b\e[2J| \b
+a\e8\e[24m\r\e[1Ka\e[12G\e8abcfcabchffbgbh hffbh d.h.efggecfde\e[0m\r\r\n
+\e[E\e7mmm \e[T\b?25h\r\n\eD\e[40;38;2;1;2;3;0m\e[15;13f\eDa\e[56;61H\r\n
+\e[m\r\n\e[21@\e[0m\e[Sb fbfafafcegghcbcdfaag .  f.hbde ege.bgfhdg hbfff.hfbd .dhhgdhecdf dc e
+\e[m\e[25S\\~\e[39m\r\n\n\e[2A\e[1K\\\a\e[999999999;H?25h \e[0J\e[38;1;4m
+\e[11A\e[mx=1; [ok] habc.fc cdhbc  fd hfha hcbccbhcbe cae gfe.bfefb.fcb  .hha. def hdbgdhda.gde aacc ..hcdhacgbagedcagc h eh.ba.cfhg.e. cchfadgdfc
+\\\e7\e[12Fls -la wide word list ga.dechcegeehea..fbbffeb. .hgae chbhd ghfa.ac ddfgf
+|\e[5D\t\e[0m\e8\e[100;m\b\b\b\e[0J?25h\e[;25r7\e[04;38;5;mls -la .addge dgfbafeffec b ca eeffaafdghf.ehhgbhdb abb.dfbbgee..hb.cdegbeb . dagfcgdgh.ahcchceahg
+\r\e[3M\t\e[7Ac..f gaah.ccg cbebg .f a.fbbbggcacehabedeh.gd.aea edcf.a eadaaafgh gc.cg..hbcea.d  e fdbhfgc decdcf bh bbfe. dch.h ggg fgf hfgaghgcecdaabbd eef.h.chcdfacdagabbh fcbbeagh gffdbegg dbghc g ..gd.acg.gccfdd .fedchefecghaegebaddb hbcdh h.dhagefhhdfhdeadhefhbc
+x=1; \e[5deabcdgbc.deffccb ecad.eb.cbacfb dhd.e.dcaecdh eccadaed gfc. gghfgacbbfhcaeecfhef..dad.babchadc..cfg.. hcg  bg.bb.ghb dedbcdhfdaa..ecdafg fgdaf
+\e[J\e[5Dmmm\r\e[101mend. ~ end.\e7\b\t\e[19B\e[m\e[30;7f\e[6C\e[16T\a\e7
+\e[13B\a\eM\e[1J\e[1K~ a \\ dbdddbc.d.ggah g\e[1:2m\e[999999999P\e[0J\e[<
+~ \r\nhgd  cbegecbehcggcf  da.d.gcgf.be cffe  ceg.. .ec.efd..dac bgb.fgecdcfh.hc h cf.aaga edecfhfcfd.aahc c.. dbgffbaa.f .ba  gfhbee.bbdggegbb  geh.fe.dd   fb.geaf ~
+\r\n\e[22Ba  afdbe..cdcdhdbbgca.eaddehbhfc.   f.aac.bbd dh beebbdag abfedcecdfeaddgaegaedfa .fefhfa hccbahgcccfdffedfhhh .hf. ahfheb ed  fbhcde  ebgdf
+\e[2K\e[X\r\n\e[;24r\e[8;21r\e[23d\e7end. \e[1rdghbfcc.afa ggbed.bgf .cdcac..beegbdcfacabad. ggf cceccaeafa.c.ccbdbb.bb.d.ae.hgcgfa..bhbdddecehbg d h  dfdeheebf.hbbfbaba.cbh.eacehf  cd.eedabda \e[38;2;1;2;3;4m
+\e[22G\e[?7h\r\n\e[F\e[38;2;1;2;3;38;5;;39m\e[2L\e7?25hwide word list\e[10F
+ls -la hello\e[mgf d gdcccehbd.bcbcfeegaffd.eg e bgdecfbegd bcchabccbcghgfe gbhbfgfbffcgbcfehedbd ddef..a cdeeh .fbbhfd.fb.hc.ffc.bhfg.age dgh.fd
+\r\n\r\n\n\e[30m\e[m\e[0J\r\r\e[0J\eD[ok]gh.bbgfgd  .heggfddcaehgdffbe cega g fc addbaehfahg. gahbecbda.daafbaggffhdehc.bdfa....ebh egah eggd b.eae..h..
+\e[98m\r\eEend.[ok]\b\b\b\e[27m\r\n?25h\a\n\e[;2f\e[7E\e[0m7\e[18Fmmm\e[m
+\e[12F\e7\e[1:2m\r\n?25h\e[2K\e8bhcg cea eedg.bbbegccbh  ha geeebaffc eahc.egefha. ..dbbe fgahab.cga ae h ehbdghh.e g fhdgbg g.ehc
+\e[14B\t\b\\af bcbb\e[J\e[Jx=1; \e[999999999;25H\r\n\e[27;;41mca cg dab
+\e[38;5;;;0m\e[7r[ok]\e[3d\e[r\e[24M?25h ?25h\r\nfebfbgbfgg . ebeda eeg
+\e[1K\e[1dhh .acd.ecbdgcefdadchcc ad bgdffgddgfbcbea efaa hefcgagbhcf  d.g.h  dgc.eca facgg geacddcfebbfb de bcfedah ff gbcdgbhf.gaaeeabcde f cahbchacffb .bhccgf bhaae
+\r\n\e[25@\r\n\e[109m\e[2Tend. \e[8A\e[?7;25;1m~.f.geddfhb f .hdad  hc gb.bhgfeefdahfhdbbdcab hbb.ed fgfdaeg.dbc cf.bchec.cgab cadgecgdag  c.gf.ecfcg.bdc.hd.hbbhcdec.bdeh
+eadcbeecbc h.agfac..gfghbef.cfff.hbhh dhhe ahg  e\e[;28H\r\e[64;25f[ok]
+\e[23C?25h\e[4;19r\e[1K\e[1;11r\r\nmmm ~x=1; mmm\e[M|\b\b\b\e[6Bhello\eM
+\a\b\b\b\e[3;17r\eE\e[;16rx=1;\e[90;27m\r\n\e[109;38;1;4ma \e[17E\r\n\e[12L
+\e[0m\e[ 1m\e[P\e[34m[ok] \r\nag.a ha.aagchbfcfdcdfcde  faafhhgc.hchfh.dhh.d.gg cegchddac da bhh.g.eah..chfga.ed gbgcb ..g.egebdecdce.c
+\t\eD\e[?5A\awide word list  bbb bg \e8\e[0K\r\e[12A\e[23;10rx=1;end.  eg.bdf.hgf.hhbdd  bbbacgbhbfebf
+ls -la \e[17D\e[3;48;5;255;98m| \e7\e[0;m\n\e[T\e[27;22;0m\t[ok]\e[3M\e[98m
+\b\b\bb..c.eca.b adbggcghb.gfcfbd.agfgef hf .de.aff.aca.ccabbhgda\r\n\e[48;5;255;44;47m
+\e[?7h\n\\ hello\e[7Ba\e[0m\e[0;38;5;300m\e[22;94m\b\e[3D\rls -la \e[20P
+.gdgcf fcgccffdfba aceac.bdah.fhcdhhaaaa egdeehdbf. h habhfhdhf hhdgb.\r\n
+\e[C\e7\e[22@mmm\e[m7 \e[19X\e[13;15rend.?25h\e[25D hgabd fcf.eabbhggfhebh adgd cfafbbefaf  fce gh.b f cebg.gg .degdfgdahhd aedh .g a d f dfgcdabcf cagdcadgfh.gd eafcafbfeccfcc.ed.gfggdac
+\e[7m\r\n\e[19E\e[Smmm cae \n\e[1;2\eE\r\n\n\e[?7h|\e[@\e[0J| \r\n\e8?25h a \e[>1m
+\\?25h\r\n\e[38;2;1;2;3m\r\nls -la \e[17P\a\e[25A\t\e[Dwide word listls -la \e7
+?25h?25h \e[21m\r\n\\ wide word list\e[4d?25h \\\e[K\e[7P\b\b\b\bfgbebhh c.chdc..hac.dfddagcdhcg..eda cbbfb
+\e[21m\b\e[11;8r\r\n[ok] \eM\e[10Mls -la \e[0m\e[L\r\n\e7\eE\eE\r\n\e[7;H
+\e77 \e[2J\e[11Tx=1; \e[0J\r\n\e[m\r\n\e[2d\e8a[ok] \e[5T\e[?h\\ \b\b\b
+\e[mgaaaabagcba f ghcfd ah .bhef\e[18P\e[Dhello \e[m\e[41;101;97m\n\e[;47;38;1;4m
+\e[1X?25h x=1;\e[m\e[20D\n\e[1K\e[;2f\eE\e[2L\n\e[6r\r\nend. \r\n[ok] bfggc.hfbb ecffcd ggggfgef .ebf.db hhbcgf  bbfebgdfhgebcfb fadhbef. c egfa .beagg.gdehbhg
+| \r?25h \e[5L\e7\e[3J\e7\e7\\\\ \n\e[23Fend. \r\e[7L7 \e[12X\a~ \r\n\e\\
+\r\nhcdcehehb c bg hhaab  .h.cachcagba. becgaafadchcdcaaeafhhagb.a.d.fegcdb ab.caeh ..hg h bahb  \e8
+\e[19A\e[21G\e[m\r\n\e[07Fa abdg.bedhhaegecgcf ggegh adbdfcfhba .edcadddfhgdg c.gfefhfb..hgchebeah.gheheafe.bdfbe a.beaf .fbeabhfehegg.ccfaabdcfc
+\b\e[00B\e[;Hwide word list?25h \e[107;1m\\wide word list\e[D|\e[2J\e[21@
+wide word list\e[07r~ f..c.gh\eD\r\n\e[25X\a7 \e[19Lh fce.dhdaf.gehgfa.cchabgbd.acaafhe ghgabffc h.fbeecgc.
+\e[7S\t\e[99mbgg.eahfa eda hbehf.ccaaag.ceahbhfd.gheb ffef. bhfbdfa.b.ca .fgc.gfdbb.adaehffeh bgbffa.e a gbbfchbhaadefecgbcfdfg
+\e[31;49m\e[1K\e[8;1r. ghgdcgfb. gabghgggheb. c.bbhedhhfabadggdcc e..g.debhf ddag .ddbeh.egaa b  .e ehddah. fb  dcceechgb cb.cg..hhfe a cbe.e
+\r\n7\e[6T\e[108;0;48;5;4;1m\a\e[2P\e[58;13H\e[68;Hddadaabcgeaacggagb gbhaa e dhb fbcg.bbgehcc fffdeg aeadece.bbehdbfhfhfecdfegaabg dhehca.. .aeb .dda.hefge.fbabebebh
+\e[8M\e[Phello 7 \e[18@\n\e[;64H?25h \b\t\b\b\bhello \e[;r\e[0E\e[15B\r
+\e[90;104;38;5;m\r\n\r\nwide word list \e[m\n\e[m\e[0K\\ \e[Jx=1;\e[m\eM
+wide word listwide word list ehab.bg.eeafaabgh.ca.fbggadmmm\eE| \e[r\e[04;44m
+?25h\eE\e[?7;25h\e[15P7 \e[64;H\e[?7;25;1ma \e[21@\e[E\e[0;49;44m\e[64;H
+\r\n\e[21d\\ \a\r\n\r\\\e[15;recedag aah.bg.eddafhd aa..hcfddh .ggdhf.dda.hhc.afhfhhfafc.ggeg.af ecccfecfhagdcac hfd  cfdcech c.chh.aefbefeahbdgheegg dfaa.hedgfc fbbggfhbcffee.baghef.cgf
+\e[49;4;38m\e7\e[14C\\ bg hgfahg.bgc defd.e  bach.hf .gcae daefdhb.ag.a.efc a .dgcbee.ac abdddh.d.. fbhebhg .gfddgheaaehb.begecchbfe cdahhh
+~\e[41;2H\e[21D~wide word list\e[15G\e[11Bdcfhgadaaehaec. g dhggc gb. gcch bchbfh cdcdhacgfhh.fgfbfbh aefcge.. h hffeafbba hbebgdda..hgc dgch.g.gegabedhhf.haacadhd.hcd dg
+x=1; \e[;48;5;255;39m\e[23S\e[0K\e[9Lhceebbdeb afgfde f ged.affd g ddfa bfd  efgahhhdedaacagadf. chaa gbggcedbga..ea ggg cdg
+\e[18C\eD\e[Sx=1; end. wide word list \r\n\e[10X\e[E\e[22B\e[S\e[12$p\r
+mmm\e[?7;25;1m7 \b\r\n\r\n\e7\e[25C\e[?7;25l\e[;80H\e[1K\e[;31H\e[1B\e[7m
+\e[19;10r\n\e[16;12r\eM\r\n\e[75;H\b\b\b\twide word list \e[0K\b\b\b\e[M
+\e[0mhello\\ \n\e[ma\e[S\e[0Xwide word list\e[2;29f\eM|hello \e[?h?25h | \\ \r\n
+\e[22m\r\n\\\e[65;f\e[21;28H.e  bfd ba haeahebafegfbfbbc.aec.h  deffcdhdfggecgh.gf bebgfddecgc.afc
+wide word list \e[17Pa?25h \e[21m\e[10F\e[3;45H\e[12G\e[2K\e[T\e[72;H\e7
+\e[21B~ \tx=1; \e[7P\e[2Jx=1;\e[1?2Hcd.\b|\b\b\bbg ccccfddf.ccdadffe.fcb.bagb dg. a db.eedahea.  gh.a.fbgbh g
+\e[0Jmmm \e[J\e[;75Hmmm\e[m\e[12M?25h\e[43;43f\e[2K\e[37;63Hwide word list \e[J
+\r\n|7 fg.cage.cdf\e[24E\e[9T\e[2J\r\nmmm\e[19Adahbgcg edcgdgeeefdhcadefhbe..g.f bdfca
+|\n\e[;48m\e#\ec\e8\e8| ?25h \e[m\e[2K\e[2d\e[39;48;5;4;1;0mmmm\e[999999999S
+mmm\b\rh bb.cfb.gaef.g. cbbf  hbheaafghf db ca habdgbeeg.dbgh.hfgafgabaadhbbhegeeac
+\e[38;2;1;2;3;48ma \\\afcc.e f e fgah .dghge. adeh.gacadd.cegbaebgg.dfh.adcee a ac.fefaeha dcc.bhgcbc dded.edafhfc edge .eggb fcddagc .bdchggh.fgfe \e[;H
+defb bcfg. cd.aecgc..fbda.bggaefend. \e[99mx=1;\e[10P\e[48;5;;107m\e[C\e[7;04m
+e ffc b ghhhf edcbcd.b .adfffgc.d gcg bf f dfgafx=1;\r\n\e8\eD?25h \e[47;12H
+\a\\\e[m\e#\e[m?25h\e[25E\e[20C\e[8;26H\r\n\n7 \e[61;23Hwide word list\b
+\eDhello\e[2K\a\e[23E\e[rhello\e[0;30;0m\e[11L\e[m\eMx=1; mmm \e[25@7 \e[d
+helloa ?25h \b\r\n\e[14X\eMwide word listend.\eM cg  e degddhfaadeadded d .gafccefhba. h
+\e[m\e[13P\e[24A\r\n\af gdfacc.fcdgc eedff.ehbafefe. f bgg. fghh gea bbbd
+\tmmm \e[m\e[m\r\n\e[49;07H\e[16@f.. e.aef..a.d.ed.a  eb d ha ddghe a.dcbe h f cf.fa  ehef ..f.c.a..afcaf
+\e[m\e[17B\e[40;59Hmmm\ahello\\\e[16Awide word list\e[2K\eM\\ \r\e[T[ok]
+\r\n\n\\ \e[d\eD7| \aend. hello\e[Aa \e[Kwide word list\e[30m\e[17X\e8a bb.dgh ebh acde b  .b..d . dh edegbbcbfdfdaggd.face.gch.eg cfhdffhcedgb cfadd dgdbbddfffcgf. bhf.efe ba.bcd .bbbgbfbgbd.c fdfbab b aadgba.bea.achh.b
+\e[r\e[99m\e[;24;38;5m\t\eM\r\n\e[m\e[16;Hend. \e[24;;21m\eMls -la\e[Bhello
+\e[48m\r\n\e[3D\e[6S\r\n\\\e[m\e[19;rls -la \eM\e[04;48;5;;38;5m\r\e[1J
+\e[?7l\a\e[7m\ec\r\n\e[30m[ok]\e[3;48;5;255;21mhello\e[r\e8\e[94m\eDx=1; wide word list
+\r\nx=1; \e[rb f.gmmm[ok] \t\e[20Xmmm\e[16G\e[8;33fa \e[16G\r\nend. \e[47m
+x=1;\t\e[13D\e[25T\e[38;2;1;2;3;04;22m\e[17;15r\e[16L\e[8E\e[M\e[2J\e[07P
+\t\b\b\b7x=1; .f dfdagbg  .b.hbda.cgehh.egeecbagbb.g.he. a.be.g..a..cb.ba. c.aebgghgfchaea.e
+hello\e[108;91m\aa\e[0J\e[m\eD\e[8M\e[21M\e[;49f\e[40;78H\e8\e[K\bhello \e[X
+\e[>1m\e[14B\e[;56f\eM|\e[13T\e[2J\a\e[4B\e8\r\nx=1;[ok]\e[K\r\n7\a\e[48;5;255;21m
+\b[ok] \e[m\e[108;21;0m\e[m\r\e[;54f\eE hcedb ghde eh caheegdegdfedh f. bf b.dhh.b.gecfc.d  fabfcdg..aaddhcchgf.gfgchfa. h fdgcd  bbecg c  b f.aebh.hbgg
+end. \r\n\e[F\e[S\e[13Aend. \e[2J\e[21M\e[15;H\rmmm \e[15F\e[@\e7~\b\e8
+x=1;\r\e[J[ok] \t\a\e[B\b\b\b\b\e[21;108;38;2;1;2;3m\e[3X\e[D\eE\n\e[16G
+\e[G[ok] \e[?7l\e[8Ax=1;\n\a\e[1;104m\e[1?2H\e[17C\e[8G\e[8D\e[19S\tend. \r\n
+\eZ| \e[17;H\e[K\b\e[2;75H\e[C\e[1Jdbcacgcabdhcdhhc .hf. chafffdbffdbghaecf dfe
+\a\e[@\e[0K\e[20C\e[32;35H\b\b\b\e[1F\r\n\e[23Ammm\r\n[ok]mmm [ok] \b\b\b
+\e[109;38;1;4m\e[2K?25h\e[1J\t\e[2Jx=1; \t\e[21S\e[9;16r\e[L\e#| \e[66;999999999f
+\e[;65Hwide word list\e[40;38;2;1;2;3;mfe.aecedhaafcbcbfafc.chbecfgbe .h   f ea \e[P
+\e[Kend. \e[L?25h\r\e[m\e[63;69H\t\e[24m\e[41m\e7\n\\ \b\b\bmmm~\e[18C\e[40m
+\e[?7;25h\e[9X\e[7Dhello\r\n\\\e[38;5;m?25h\e[;14H\e[00d\r\nwide word list
+\e[10;13r\e7\r\n\e[00D\t[ok]\e[;31He f.eaabda bhfadbaca.cbbchgdfhdeggg heg aded.h fadg .afebhfbafehd .abgfbeceahb
+end.def.hg gbaaacf.dhddb .dga.ea ga ccfbhbg .ga bffacahhhghefafhg acbc accebhabe  bhffg .bc. ffca edd.afbhhb. bfcgc
+\eE\e[104;48m\e[12d\n\e[K\e[1?2Heff cc aec dchg. g.ehdhh gd eagdfdhdef.ddg.b cdhfhhabffdh.eaaeg.hf dfeabh.adegfcefda.ebed chdhagfecf dfh.ae h.ed fa
+end. \e[13D\e[1D\e[21;22H\t\r\n\eM\eD[ok] \e[37;48;5;255m\e[43;41H\a\e[21E
+\e[;59f\b\b\b[ok]\e[34;38;5;;22m\b\b\b\a\e[>1mend. 7 \eM\e[18;7r\r\n\na.a   egefd.cacd.eebcff gcc.ae .hedhdca caddfgghdbc ga.
+\a~ \e[m\a\rcecbgcefhfd\eE\e[100;48;5;255;38;1;4m\e[16;65fwide word list
+\e[m\e[0m\ec|\e[?25l\e[2@\e[2K\e[0J\e[?7h|\e[38;2;1;2;3m\e[18D\e[T7\a\e[L
+\e[A\e[\e[00C\e[1;2\e[J\e[101;;101m\e[18L\e[8D\e[?7h\e[48;47H\e[0K\eMls -la ls -la [ok] \e[5q
+\e[18@hello\r\n\e[24m\e[8D\e[4B\e[J\e[m\t\e[999999999;64H\e[1A\e[;H\n?25h 7 \a
+ c.e dagehcdhgdaeehdhfbc.ad.g.e  hdacdd hefde..fc..h.gd ebc.dfbhcabggeadf  .bdf.cg d
+\b\e[5qmmm\a\e[11;r\e[38;5;300;22;107m\eM\e[22;42f\e[?\e[m7\b\r\n\e[m\e[2J
+~ \e[m\b\e[r\e[m[ok] cf ahh.. becec c bbhd .ff gcee df.hdff  geceadcb h .bg. hagcadha.ehcghf h e ..hgeae
+fe .baccedchggcfhcbcfbd.h f beh ca f \b\b\b\b\n\e[18E\e[38m\\\e[999999999A
+7\e[0J\a\e8\r\nmmm\e[14X\e[1M\e[m[ok] end. \e[1J\\ [ok]\eM\e[A\e[2J\e[0J
+\e[15Scbceada  fefc c... chbha fcb.hae.aagfa.\e[K\a\e8\e[6E\ba \b\r\n\e[r
+aadaaeg bahb.afbg g.bdeebhad.ah.gh g .egbefecehbeadcbhecbfddwide word list \e[38;2;1;2;3;24;22m
+\ndecacfgfedef bbhhb ha .cafbbgbhgbhaede hdhbahg.dcf gdebceg gcggeg hg  bcghfb.hh hhcbg cbcbeachd gaeafbdb.hfafaf.adceg.cdfgf
+\e[13D|h.caafhhaff.aa.fcchbgccaefahbbbfgehb.ee dga ch cdaaa .   aba\r\e[90m
+[ok]\e[25F\e[;H\a\r\n\b\b\b\r\e\\a.dggf cdbcae ghcbgbb. fdeeahdhhgb.cfbc.chhafdfhffgbf gfdggcafg f.fcbd  h.bbggbdff a.ebdcedg h ghdaagcaf
+?25h c.hhcaffe ede a.dffbc.caeg eh .ec ch daef.g ccbabg cedcc.ah.f   gbhgfg adf.gb bdhfddaeabh.ahdhhcebegfe f.ceaeaf ceec.hecah edbegdaa.gcedahdag bdb aeahb.
+\e[1?2Hg cfecbbh. c..hcbcd.  agec.hebh.f hcdhfdg.hef gedhhab.adah efhd.gegdgaefgeffccgf h.afchag.fgcdce.b dcbcfdbff.
+end. \e[m\r\n\r\nls -la \b\b\bls -la \e[78;999999999Hcccabe dhh.h.cahbegdeegee.ffdc beahe fedg.hdf.h  begehhgcc..dfa gad.gddhfaggb h .cah aha .fa e.gcbeeadaaa bfc adgagghfacgac dcddceaeegghagcgdh
+\a\r\n\e[57;f\e[K[ok] \e[04;48;5;;101m[ok]\t\e[21m\eE\e[@[ok]\e[5q\abh.g.dgeaedfgfab ebhcbcedbgafdhb bh ab.db hea.dg cdga dcf edacdhcg.cgcfed a fcbf .fahfcehcchcbcgedd dhbheed.gchfa hd ..eccc cbefgeeabacbgbcch.h
+beg cdd.ddhd.bfeee baahgdgcehccacefabb gefbehd.a.f cb aggffch..gca.h ccbfgbhbfc cbeeebg.afgfc.g.hbgfgedadheddefbghadc agcebg.cefaad b.fb
+\e[1K\e[48;5;;0;1m\e8\e[44m\e8x=1;\r?25h [ok] \n\e?25h fhggg abg.aefbfcfghcfbdegddhfedeaecdffhcd.fbebbaebdfg aaa.
+\e[m\e[P\b\e[0J| .cca .baebhfhfb. bgbga acehf..ad\b\e8\e7ls -la  ebgbadf.adcdgbfeffe.ggacefcchbdgd. bffcha dhd acdhc fef aa gdaehadcg....bgeabccbechbecefaedbbgedbefgca.a ggfffgacb .dhhceahcafgbgg
+\\\e[?5Ag.fgf  cab ebdafbg g .. d   hee.fge fa.e.d.f.ffdeeacbdegdhbcga   e.gfgcae cc
+\e[91m\e7\\ mmm \e[1:2mend. \e[K\e[;f\e[97;22m\e[10S\r\n\e[31m\a\e[m\e[m
+\e[63;Hdch aac.aabbach gbed.dgdggb.f.cgadd .hacg d.agfbdd. bhbge.cdgbahdb   ccbceacehbe bdebhhfd bbcffbdd.gaeaadaddbdhfge...a d.efaf.gadgfbcbb.fcf
+[ok]\e7\b\e[10F\n\e[Ka\n\a\t\e[2Jwide word listacgdef b.dach ef cf. cbfcd egbea .ae.df.dbfdedcbd.addf.dfbgafddhafb e.dd. .ace hehcbebgbe ecf aechcadacbbb..he.eacbb.ac . ah.dfheeddecaf.dbfha
+\e[24;38;5;1m\e[r\eD\e[58;38H\e[14Cls -lax=1;\e[m cfdfehbbbgg fdhc ehbgdbbhh.f edbecccdbbfcad f eaghecaghgcffgchbffbb .egbdedg.cac. daad..eg.hbeg..dfe.aeheegaeh.a..d
+\e[m~\a\eD\e[40mls -la \e[13Acbbfgebdgfeggb dfchabhaf.fabbheeaea\eEhello \eM
+\nhello ls -la \e[5d\e[91;100;0m\r\n~\b\b\bx=1;\e[27;99;48m\e[m\e[11Dls -la
+\e[S| \e[4;48m[ok]\r\n\e[K\a\e[P\b\b\b\eD~\\ \e[15Ma \e[21;8r\r\raafggb hc.ec  f..edg.edcfegdhagf. f ge.g.b.dhgga.caefef c c fchaace  d bhced ae  daed gfh aaga hcbabc dcgeebhh. h.f  ahf.bcbgbbab. f eb.dch
+\r\n.ahbgbbb fg cbggbddhfghfb ad.d ghgg dgbf. f f bhhg.b\n\e[12F\r\n\r\n
+\e[;31m\e[18;57H\e8ls -la\a\e[1F\e[19L\e[9Xhello \e[18;3r\e[?7;25l\t feh.habbhebdbfdhd aeea.fh.agccbadegcdfa.cdhhga.gbh f
+\e[0K[ok]\r\e8\\\e[?\n\e[?1h\r\n\e[94;48;5;;22m\e[r\e[16F|fd de fbf.. fbdcdebcbddeg.d.geefgbbefehdfdega hge.deegdcfaa. .db.
+\e[1K\e[?7;25l\e[1J~\e[?25h7\e[13E\e[38;1;4m\e[m\tend.\e[1Ja\a\e[14daaahdabcda bachb gaeadgb ffaahegeafhdcgh
+ls -la \e[mx=1; \e[3mhello\e[14C\e[18B\e[m\tend.\e[1J\b\e[18;25r\e[m\e[K
+mmm \r\n~\b\e[m\e[35;H\e[m\e[38m\e[48m7 \e8\ec\a\t\e[12d\e[m\e[C\e[ma .ab.h.fdddhhefcfgbbdcb.cd.bhg
+\e[1;2\e[@\b\b\b\e[X[ok]\e[m\e[38;5;38;1;4m\e[20Fls -la \e7end. \a\e[5E
+\a\e[m\e[0;07H\b\b\b\e[07F\e7?25h\e[J\e[1;12r\e[41m\e[m\e87 \r\n\e[m\e[5L
+mmm ls -la\e[;r\e[10@\e8\e8\e[5q| | |\e[1A~ \e[14A\b\e[d\e[3;0m\a\b\b\b\b
+\eE\r\n\eE\e[14A\b\e[7;98;38;5;1m\e[B\nwide word listend.|\b\e[16P\r\n\e[8T
+e fadddea.chcgahcb.chegefefagf.fgcf d..dedchahca f aaff.eheeeecfac adbaffcdgfbbfbcg .h  .dhg decch.fgbafghh.abddd ecgaa heca .g.bf.e he.f dfec.gdah
+\e[;30H\e[55;4f\e[3m\e[17P\e[1m\e[14Lg ead f.dgg..g.gcdddagfhahaeefbb.b dehff bg.fb adbb
+\e[0K\b\e7mmm\e[48;5;255;40mbbd.cgecehcdfggh hefa bgaeggbec ebf bd.c.ch.
+\eM\e8\\ \e[2K\eD\n| hello\e[15@~ \\ \r\n|ddddhfggdafhwide word list\e[?25h
+\e[19L[ok]\e8\e[9Ebffedb.ccbbd dghcee.ehb .hcc.bbeg.ddhbbac.bb.ggd.ccac
+\e[0m\e[1D\e[38;5;300m\n\e[07S| \e[27;104;100m\e[38;5mend. \e[22;0mwide word list \e[4m
+\\ \e[4h\e[14T\e[5d\e[X\eE\e[21m\e[21G\e[0;0;mhello \e[00;80H\eDeede. feaf fgf ehgbhhgbbedefa fbgdgedf cbcdadh hcaehcaabdaf .ah.deeecc \e[999999999M
+\e[27;;90m\r\e[24P\e[22@|\e[X\e[G\e[r\e[104;108m\e[49m\e[62;15f|\e[S\e[24C
+\r\r\b\b\b\e[24E\e[3D\r\n\eD dhec.e.bfgcghgfbhcf.cefdbbbbdfaa fdfghag efae gehg.egagfdcc..fhf.dcbb  hhebdf.fh. affaedf.faa b afh..chahha dbddheegfee .bgegdadchdfeaegb  fabe e..
+x=1;\e[12F~ \b\e[1J\e[P. cag..bah b.eh.bfgfg..abffhebe e. ahhd .cafhehfcdceb f.ge haahg e .c b .ghf
+fdffgfhbgdgbgfdbg fhefgbagfbc hcgd be.ahcfcddb ecdgcgh.be.gg.b g.eecf.cef gddgf.cd.bchecachagebcegh
+\e[J\e[100;48;04m\r\n\e[m\e[44;22m\e[21L\e[;38;5;300m\r\n\e[67;14H\e[16M
+~ls -la\e[38;1;4;100m7\e[16;76H\e8\t\e[r\b\e[?25l\r\n\e[0B\e[S\r\n\e[2J
+\r\n\e[;67f\e[34m\e[16d\e[2M\e[1?2H\e[C\a\b\b\b\e[44m\n\e8\r\nhello\r\n
+\n\e[5;41fmmmend.\e[20;rc.daabhceg fdcgdh hcbafed.hdaf.gcaecaaagd.ge.bcbcgchdfabfeffdf a .ab.cfeb
+\b\e[38;5;1m\e[25L\e[9M\b\e[23;2r\e[?7;25;1m\r\e[m\a.faababc ecacfcebbhdhgd.cafhabebb..daf.g.hcefahfdfcdg.ccfbab..aechbffcgfec.fcacecdddaedecegabba  bbhcfcadb | \e[6T
+\e[r\e[6B\n\e[101m\e[20;81H\e[mls -la\e[4G\r\e[?7lfddced abadaaggcbgbdehd ddgfdcgafe.facdgcbb hgahbef  d.ga.ec.fffbcgaebafh d .
+~ \e[07B\e[4T\e[04m\e[14X\e[2J\e[21Gahdefbbdadb cha g.bgh h ffgc gegdhb.a.fbfe.g ga cbbgb  cbcehdb hfdhg.g.gcgb.ha.febbbegff hhha. b fb.cf afgf..b f fd.a .chagh. dddefacda de
+wide word list 7 ?25h \e8\e\\\r\n\eE\e[94;38;2;1;2;3;3m\e[0;1r\r\n\r\e[G
+\eM~end. \e[24L\t\e[24@ls -lals -la\t\a\e[27;0;1m\e[8D\e[59;H\e[mcadhha.bdggebhbafcfcdb g.fdf gbbefeeg .c bc..h.c cccbhhhggcdhfgb.agbe deheafbadhfgebbb ccdaae.he cbfceabgb
+\e[?25hhello a| \e[10E\e8gefaehcaacdeedfbdd cb.hfgfbh dadahafhgd geggd fb ghbeeaeef dacb.hffbfaea gab dagb
+\b\e[17G\e[7@\eD\e[20S\e[90m\e[16M\e[0;0m\\ \b\b\b\e7hello \e[m\e[ 1m\e[7l
+\b\b\b\r\nhc  dedf.h .ca.\e[99m\e[2J\b\b\bhello| ha.ccbghcag.fg bffbde.dgbedcg gfg g.f fgchhdd.bafhhecg.cdfgehefadhh  cfheffbhf.fahf  g
+fbcfggbdaeghc. ahd.bbbefch gccbhaddahgdccceccefa .acdfgb gafbgdg.egffdheegbc.cdagd f. efbd.. ba ddbaagggffcgg.. gfe.a .dd cb .bhbaeffafcadhecha.edf
+\e[6@\e[12F\e8\e[22;0m\eE\e[4F\e[28;56H\eE[ok] mmm\e[16B\e[J?25h \e[M\e[d
+\e[56;44f\eM\r\e[0mls -la\t\e[;27H\e[?h\r\n\b\b\bwide word list [ok]mmm
+\e[12@\e[K\a\e[21;19fg.g bgabedfd ab.gade fb abhbdb..dc b.h fgdbh..  df a.cfhb.d  ag bcdc.faa.cgggbfcecb h bgaddbd..bafca.egacagdfadhb.afagfebdfbb.gd  . gcfbf.dcgbec.hgdbbdbfd
+ls -la\e[4M\e[13S7 gdb..daghahe.aeedcchd.efbgd.ffdbaha.d eccbhgdbdghgaedhgbac eeahabeegcchdcb.dcghdbca bgeca . e accbdb. d eeb.a.d.hebfdfagh g
+\e7.afa.\e[17M\n|\e[6M\e[12$p\e8\e8\r\n\e7\r\e[4;38;5;1;38m\r\n\e[8M\e[12@
+\e[22S\ab a.g adccceefgb.hfbbcf bhhhdeacdfg.c.dcfc.bh gaedhe..fae fd  hfhh
+\e[48;5;m aedahfa.g bdegdhfddhad. eddeh hgbdgde.dcfehaegf.bgghd.afcdb cggd bb afd. .b fahga.bg.aadgdecadhdacfb.hbd.h
+\e[P7\\ \e[0K\b\b\bls -la ?25h\e[0;38;5;;38;5;300mls -la \e[6L\e[2X\a\e[;3m
+\e[48;0;27m\e[41;7;48;5;255m\e[18T\e[26;77H\ba\e[22Smmm ..a   a..d db.bbfdd..c bgfa.hcbbg fdahb .ege.dcc .hehdf  adadceabgdedbd.bafb.gbcehhf.ce a fbacafefd.dgbgcedcfchd  fe  g.e
+deff .c.acbbcabafabg.ahfbecab .ffhahfdg.ba.b.fcffhedc ae..c b.ebfg feedgaebdhhfcgec
+a \e[2J\e[22;74Hbbf.. fcad.cb.gcce.h.ffeggd ceebae cafcefcdffegaegdcfce fbc  be.hb hacecf  abaa afccacb.agedg  fa hgabaafbgfaehgh.b.h
+ls -la\e[44m\e[22ma\e[m\e[?7l\e[80;59fwide word list\e[0;24m\eM\e[16Aa fbg.
+\b\e7.hhhb.c.fgha aahagaa ge.bdaachhe eh cghab.aagd dh dadgbbcb fa cbddeac ..ebffgacdagedgfdhdb.efghbggd ae efgf  g
+\eD\b\b\bend. \e[27m\e[2K\e[mx=1;cabf db\t\e[11@\e[13;H[ok]\e[11Ceee de.ggdd.bgfecahahfb. gdd.ddhf b addh..eha  dghacbfd h.ehhgfdadafh..fhb ceb dd. dhcdaa .dh hdeddhgfdacfcch.gec fbaf
+\e[;75H\e[2K\e[?7h\e[B?25h\e[2K\e7\eE\e[1J\e[38;1;4m\b\e[m\e[00E\r\n\e[4;107;98m
+\e[14F\e8ls -la\e[4m\e[97m\e[40;38;5m\ec[ok]\e[38;5;300;0;40m?25hwide word list aeaehgaddcheafb dbcadeehfd.h \t
+\e[51;H[ok] end. \b\b\e[23@\e[1J\e[S\e[14@mmm\eE\e8\e[73;Hhh.f. ac ehcbaaa.eafg eh.cc
+hello\e[C\e[6B\eM\e[10D?25h \t\t\r\n\e[A\e[48;5;4;1;0m\a\e[14;8r\e[29;H
+\b\b\b\e[48;5;4;1;22;38;5;m bhga afgeeffdc.cbgeh eehcghdc fef.agdg.h.abbe fhf.g cfh.agecgfcdadf aagaebfeea aed hd.c.cdbgddfecea cdfbbe.cgaf.cedbeceb d acdeafbcgcgbacaf..eahhecb.daaad.bde
+end.\e7\eM\b\r\n\e[d\b\e[1S\r\n| \e[45;10f\e[m\a\r\n aefc.cedchedfhb. a.afa abfafcgddbebcafg.gcedf ghbbfdcghgffdaaeeabe eccaeea caec  bcfgbeec.g gfbdgh.gfhbdfb gbaah  ad  dhhddcecdgcghbfbdbb.fbhef
+\e[16D\e[21mls -la\e[1J[ok]wide word list\e[48;5;4;1m\e[;66H\eM\e[25;32f
+\r\nmmmfbfhag   hgahdgbcade.hcbafecghgeehhdb.bac. ebd.bdfhcbgegafcg f.hdcbbbccgh
+\b\b\b\e[108m\e[3Pa \e[2J\e7\b\e[3;90m\b\e[3;48fe dfe.da f b  ababf eecdgdabefa.bbgefecdccbagfc dbhfdfhh ge..c
+\a\e8\r\n\e[1;0m\e[6M\eM\e[2J\e[1K| \e[2J\e[8Gmmm\e[2K\r\e[;38;5;300;101m
+\e[48;22H g.ecccef. hagh.cccffh.gab.bgagadege.cdb..fadeccce.fchebbc h\e[12;f
+\e[38m\e[44m\\ \e[99m\e[2K\e[?7lhello \e[1J\r ahacefbdfe h.ghaa .ceeeef.chhcedbheeadff.da.hf f ebd f  hehbc hg hhffge  ag eh
+\e[1;Hend. \e[60;73f\e[2B\e[38;1;4ma \e[14;76H\e[22;101m\b\b\bls -la \e[4d
+\r\n\e[?7h\e[0Kls -laeh cgbf da g.d d.hd.faggghh.d fccehecdghbdcffhf  echhegdf.hhdfga.ecffbcahb ac adf.d.e ghfehhagh fbe.dcgf
+\e[16Sf.hahbgffh h d.haeaffddecb cdgfagcdefdg e gba de\e[r\\ haf.behdc ebbb dfafb.aac eahf.e  ac.egdce  f.h. gfehchf..achfbdacfbefb.edefebe.gg.gbfff.fddghfdbdfdcg..e eghg efehhcggbfd.da.. cahd egf.dhafb ab
+ ..egadf f edc.dcg chdgfccgfgffeedbedaahgbabdge\e[?1lend. bdfdcgggdfhbd.hf  efdddh.ghfg eddagfhcf e cd ggb beg hc.ebga.fdf d.bc.hh hce c.bcfggdfccfhcfhh..bghh
+\b\e[18Xls -la \e[24;38;5;1m\eMx=1; [ok] \e[19G\e[m\r\t\eM\e[44m\r\n\e[999999999;16r
+\e[C\e[;49;44m\r\n\e[1K\r\e[71;2H\e[26;46f\e[38;5;1m\b\b\b\e[25F\e[mmmm \e[59;25H
+\e[2J\e[r\e[24Lhello \r\n\e[23F\e[2J\e[7M\e[23@\e[5q\e[0;7;27m\eM\t\e[19A
+\r\n\e[00d\eD\e[2@\e[Cls -la\e[07d\e[38m~\e[A\r\n7 \e[>1mhello \e[40m\\ \e[C
+dgacbdeadeaahahfc.fgbc.e. hhb c.bgfagceh .gghfhe.cgae.cb hdhdbhdhddcbdggb hgd.hcfedf.d..dfgchhabgggebfgc hcc.dfcaedbda. ec.feegae.gchfbcfecg e.ecdc.g.gbc ee
+\e[m\bchf.gefcc.cdhfehfgfhhdhb bdfchfh ag.bef..gcd..c.bhbd.a c.ddgcehdhghb...e. egbgdbedgbaaggadfhgefcg hagbcc.b babg bgccefhch acchhceafd.f [ok] \\ \e[E
+end. \b\e[2dend. \e[1;r\e[mwide word list \e[38;8f e.c.bhg.f cgha agbd..fabghefc.a.b c.eagc deff eged.chgabgghecb d eagfbecge  fheedagaebae efbga cacfecfcf. edgbe.f ggebb  dcfdgad.hhfe
+\eD\e[3;27m\e[07C\e[13r\e[00T\e[?7;25h\e7\\ \e[?5A\a\b\b\b\b\e[1;69H\e[99;49m
+a\t\e8\e[0Kmmm \e[76;Hfgbe hcaddgbbfcab\e[10P\e[4L\e[;H\e[mwide word list \e[J
+\r\n\b\b\bddahebfbbcfbcb\e[;7f\b\b\b\b\e7\e[56;29Hmmm\e[;07Hbgcahdb.fh hh.f.bceebfdfd.afhhcg a d.g.a.cbf daef  daae.dedhdg.gd. dab eh d.dcff cfddedabge. dd eca..hd.fc b aadbddcg
+\e[F\a\e[15Xhello\e[23Tls -la\e[30m\n.f.aaebeegac .dcfg.fe\e7wide word list
+eaf bdb febeffdfhbbc gg g edgbefhbahb.b.ehb bdbcbbdeahfgfe  . gd.acc.fhfdbgf b
+\a\r\na\e[38;2;1;2;3m~ls -lawide word list\eE\b\b\b\e7?25h \e[15S[ok]\e[B
+\e[21;04m\e[22m\e[2J?25h\e[19P\e[76;64f\a\eM\r\n ag dab.e.eddfe..fbgegaeeagdhfec.cgfg cafdbdeh.aceghhebfa.bfdbehghd.be.chbahgbgg
+\e[12$p\r\e[9P\e[24E\e[48;38;5;1m[ok]\t\\ \e[7D|x=1;\e[00B\e[8@\e7a fbaa
+b.ggcfbf b bhaff..acecfbacgbgc cdfgdbdh.ffdgggcb.g.edcbacdgeghgac g.fhddhbhdgchbbahd c f..ghabgbageehddecaaehabbd
+\a\e[3E|\b\eE\e[15Da wide word list  f ede a cgch hebecfhhf.g d gcdfbcgceff aa bac.edh hdafdfec.bhhg. f febdfaacbghgf.
+gdah.gddebcbfhafb.hfchbhfe.c.e e .ggba.cgeebagefbaf.gc..gfagh.eehc.bhbbegeceddcg.hcabgegcacbh.aegcegcd.a dc
+\e[0J\e[4A\e[C\e[P\e[;61H\e[mend.\e[19X7 \e[21mend.\r\n\e[24P\r\n\t\r\n
+\e[;29Hhello\r\e[1Kadcafeacgfcchadcehc ccdgaefaede  hchfhello 7hello \e[10G
+\e[m\e[107m\e[07;Ha \eM\e[0K\e[16M\a\e[5T\e[0mwide word list mmm \e[6Twide word list \e8
+\e[?7lx=1;\e[16T\e[2K\t\r\e[B\t[ok] \b\b\b\r\nls -la \e[M\t\e[16S\b\b\b
+\e[Kmmm wide word list\e[7m\e[J\e[Pmmm|\e[3J ba.b.edcdcgfhcc b.hecddeabghc.fbfce.d gc.eaa habdgg.f.efd.. he e.dcabf.bh d dd.be fceedhefe
+\r\n\e[2J7 \\ \e[K7~ \e[22T\e[109;104;24m\b[ok] 7 \t\e[25P| \e[12F\e[r\e[m
+\nhello\e[48;5;4;1;0;3mls -la\e[67;76H\r\n\\a a\e[G\e[14;f\e[mwide word list \e[2M
+\e[20;H\e[34;38m\tgc.b.  cfge  dbacghd.dcfh.bgbc.  ehff.f  h.f e.cfeh.dgg. bec bedaghbeaa
+x=1; \n\r\n\e[2K\e[0;0;38;5m\e[15P\e[B\e[13Smmm | ls -la \r\e[2J\r\nmmm
+\r\n\e[11S\r\a[ok] \e[0J\e[99m\eMls -la\n\eMwide word list ~a mmmmmm\n\a
+\e[27;40m\e[99;101m\e[;10f\e[mf.d cahh ba\e[d\e[07F\e[18@\e[X\b\b\b\eD\t
+\eM\e[m7 \e[47;0;0m\a\e[;07H\e[mbbabccgde hdehcfgcae fbacdgdc\a\t\r\n\e[12;23r
+wide word list \e[;2H\e[K\r\n\e[6;6r\e[3J\r\n\e[13F\a\e[25L\r\n\e[11@wide word list
+\bmmm \b\b\b\e[2J\eD\e[4E\e[8Ehello \r\n\e[2J\e[J\e[0F\e[17X\e[13Pd dcgaghabgbeb hbeghd.fccdheecbaeabgaehch c ee  ..c.a fecbgcgc.ef
+ls -la\e[T\e[D\e[1K\e[19La \e[2E\b\b\b\e[9@\e[0Jadahfgedfhbhe ecbh.e.hghhbhheghbbab fcefggg cg.cbf.
+\e[L\e[P|hgeaf.g.a fgg. ecch  chd eggahgggddefhfcfeegaghceddc.ggghhfc .e.
+\nwide word list eg.hhc hbeeagfdhhf.agdgbaf.ecd  .dbdh hhbc...da.gdfgaccdca..deebfad..d hgghbafhgdffddfadbhee.a hbf
+ahfeeadbe.e . .cgd.ehfe.gc fghee h.c eg.hdfgcdahbdchh .eadgegbdbhchcdc.gfhf
+\e[27;48m\e7~a \e[9T\e[101m\b\b\b\bed hd.dee c. bafhabh. db.df\e[J\e[r\e[9K
+\eE\e[d\e[4P\r\eM\t7 x=1; \eD\e[1J\e[24X\b\e[101mwide word list \e[13C\r\n
+\e[24;74H\a\e[7Lad cgbhheadh.dcedchhdcb..gbf acbf.bgbedhhb. \tx=1; \e[1E
+\e[108m\e[47;m\e[04m\e[?7h\e[31;f\eDmmm \r\e[m\e[14S\r\e[m\\ ~\e[18Thdahbff.acgddefafgcbcf hfbgecffhac.ebbbcec.e ebcb b..bc.fh.ghbde d.gb.bchgbh.fgfaa ec.acbccghh .fcadbegeab d.ddh.bfe.ghagc gg.g.b f
+\n\b\e[1G\r\n\e[36;62H\e[ 1mcabgche fgdfgffadfgbh.babfcagccaachhf.acefb.hhf..g.debbe.edf h.hggaaee bhhaa ch ed.eaggfhbdeda fda.hg  f..he h.eafhgah.facf.cae .cfadcg.becdh hb.eec  e
+mmm\e[21A\e[20T\eM\e[M\e[0L\e[48;5;255;;34m\\~\e[999999999X\e[14dend.|\e[10X
+\e[1;3m\e[61;H\e7?25h\e[?7h\a\e[2J\e[?l[ok]\a\e[13@a\e[33;H\e[;64f\e[m\e[m
+\e[8;63H\eD\e[?25h\e[m\e[10B\b\b\b\r\b\r\e[39;47;38;5;300m\eD\r\t~hello \e7
+\e[6T\b\n\eE\e[74;38H\n\b\n?25h 7\eM\e[6Px=1;\e[17D\e[2;999999999f\r\e[23@
+\e7a.feefgha.h.hhcgadgf .d.ffd.bc fg.facfcfdcccc gc.h..he.hfeheh hb hffb
+\e[d\e[2Jls -la\eMx=1; \r\n ca  fh .agcbb.dc chh\r\n\a\e[1m\r\nahc.edhbf .b c.ffah bbcbfghb gebfbfae.g fda eeb fffchdccb.hegafeggdgg.ffefg hhf ahged acgbgaad.b ggcbbhhbebafhg
+\adedfb.cgbdeagfb  dhd dfeffbd.eahec\bbhhfa.cda bcaafhdeddeb bh bgahaf bbh.e.c  b cdgcaabgfeegdda aedhedagc g ah gahf
+|\e[?\e[48;5;255ma \e[27mls -la\e[m\e8b.be g  hghedc ecbad .gh ffggfgd .fahbccfb .cc hf.c.bgedhgaccf  fch.hg c g.db. gbcac.bhcc caagbghdda. dg.e.g hdac  dce.fhgchc bcgfgachgbgghhhdhf.db.bgae.e
+\ahello \e[1:2mhello\e[0X cffab.f..cgdb cg  .fgghfcgae.bdfbaced f.fggc.d
+\e[C\e[14B\eE| \e[3Jmmm \e[21;39;48;5;m\e[3r\e[101;98m\eM\e[16L\r\\ \t\e[2J
+\e[0;21;4m\e[38;5;300m||\e[@\e[E\e[?7;25h\e8ls -la \r\n\e[Jhello \e[37m
+\a\e[?1hwide word list ~\a[ok]\n\e[16D\r\tmmm \e[19G\n\e[23F ef.fc ca.gab hg  acd ehbg gc.hbad
+\e[73;H\e7\e[48;5;4;1;48;100m\e[38;5;mcdfdbfa.behgdhcaba.hhbca adh b afc.gbbdhcgbaa.afbechhaef.hdhfafeeefgcda.hg.f.cddgdcbd.fghehffddahdadehgaghg ... ecba.eccf.ddfcb afhda b  .bd acchccbd
+\e[F\eZ.hh g hegefaadgb. cfcgcfd ehehbg.a defagabab.cafg.befeh cheecffahfgdcbb..a. cg.cfc  c headcaegac g c bdcg . ehba gdghfh.ahgc .fbdfddfghhhg.daddhbc.fc.haca bbghgfff d.acfbeafbcfehbbdec.cafbedgb
+\e[K\e[1K\nmmm \t\r\n\e[47;fhello\r\na.h b.hgfe fbgbha.fafaeedh.gehefhcheece.h.dbfcabeg gc gac.e.bfecfad dgbdbca \n
+mmm [ok]\\ ~ \rcebfgedg.dbba.haf df.chdgh.ebb edaag f.hfbbdebaggedfcbeacbd a.ef. cegbb beedhbcegha..d .da.bbefh.ed.g.gbcbhdfe e
+\e[12B\e[;22m?25h\e8\e[1?2H\e[15;23r\eMend. a  dh. agdcb fda.bbgecdfad chaahbfhcc gbebefcdgha.fg.gb.ghfg a.ahddgbc eba.ec
+dg.af.beg..cc bbebdgfafc.fage ca. fcca hde fdffc.bb.bbhd.defgddc a .ebbb.h.ag c.d.de ad.adh bggedd.dfefdg dbdhehedbaehehc
+hello\\ \r\n[ok] \r\n\e[78;H\e[C\e8\e[48;5;255;48;101m\r|\b\b\b\e8mmm \e[999999999T
+\e\\\r\n\e[27;4m\n\e[22L\e[F\r\n\e[0;m\n\e[98;109m\e[25L~ \e[\e[18P\e[K
+\b\b\b\r\n\n\e8\e[4;39;0m\e[1J\ta\e[16E\e[1K7 \r\n\e[?7l\e[?1hh.bdhhbh.ahchb.a c. ffe.fddgb .he  efagb  bcccgcgc.cbgafbfdgcfcdhbg cagbbcdhcce.bc ehgacaeh.dcfdcacbdfabaaddeacafh..cfb.dgceheb
+agbbh bgdacd.fhd.hbd gegbebaed bbgfbce.ba d  ccd .bac .c ch dh abfhefgcdabhba.bae .feefa cecabcheaca. g
+\e[?1l\e[6Bx=1;[ok]ls -lax=1;\e[0T\b\b\e[@\e[24m gc dgf ahfac.g .bhgacgfad ae..bbeabchbhh.gbeedd b ebhfcbddeh..ba.hgca..gdcafaebdhceehfcf.bcf.
+\e[m\n\e[20X\e7\eE\\ a \e[104;108;48;5;255m\b\b\b.gaeh gcagbegc.cddbe ehh bbh.f.dh  f afd cfhgh ddb ggfeaehbfabeaaccdd.chfhdbcac d.egd eagea .e cce afe.hg .gabacgcf .ebea.dg.hf.ggch. gdhgg
+\e[38;5;300;48mde.  h chcdg\e[m\e[68;H\e[67;f\e[37;22;38;1;4m\b\b\b\e[9G
+\r\nx=1;7 \e[60;65f\e[X\e[23d\e[47m\eMb.dfef.ghfeeaa bfbbd.ebh.fhbace hed.d.dehcafc
+\e[98;37mhello\e[18Thello\e[;19Hahghe.hbbeebbgecbf.fhcddc efcedc .eag. .aaacdadaheafa a dc af.dhddccacfcag ceagebchg.bhedgfadcbb fce edeacc.f.ddbfgh gbbcg gd fba
+\e7\e[29;H\a\eD~\e[E\e[m?25h\b\b\b\r\n\e[48;5;255;38;1;4;108m\e[9C\eM\e[P
+\e[25;54H?25h x=1; \nmmm\t\e[;99ma7 \e[7ma\e[30m\e[37;25H| wide word list \e[1?2H
+\e[48;5;4;1m\r\n\e[da\e[104m\r\n\r\n\e[47m\e[20Dc cefbebad  fdgbg hga hgfb. gefceebe dfagdg.h hbh
+\e[22@\e[0Jdad fh be egbb.eeb. dfcfd.ddbbe.echcedaedchcc f b..eeee hecbd.c
+\e[?\e[38;2;1;2;3;34;38;5;300mhello\r\t\e[4h\r\n\e[0;3;100m\e[17P\r\nend. \e[12$p
+ls -lahello ed\e[48;5;;0m~\e[19G\b\b\b\e[E\\ \e[;49H\eM\e[20P\e[19Xwide word list ?25h \e[L
+\e8\r\n\e[36;Ha\e8\r\n\a?25h \e[24A\e[101m\e[1X\e8\e[14E\eEd.dccegffbffhbe cccbcdag.fh g.beaefbed gdd
+\e[d\\af fgeab bhghhbeddga.ccba.behcbd ga.dbgfed.h.f dggeed bde .eegh\e[2K
+\e[2C|wide word listahg bheeeaffggbhdagfe.cgffggfabhhe    d.ea  gacfdcbfdgcededeb gdechcaabee.ahef hecgdaa.ba.ddhhg. bec.gc..gh eaha..cdeecba .
+\e[?7l\e[m\e[15S\a\e7\e[70;21fhello wide word list\e8\r\n\e[1K\e[X\e[ 1m
+\e8\e[18Twide word list \e[K\a\e[13Mmmm\awide word list\e[51;71H\e[38;H
+[ok]?25h | \e[50;8H[ok]\e[4h\e[0;0m\e8\e[22;44m\e[999999999M\e[r\eM|ls -la \e[?25h
+\e[64;74H\e[F\e[0Jb dc.c chgef.gcecageffhbdhecde7\e[49mhello \e[0;7;48;5;4;1m
+\eE\e[27;30;0mx=1; \r\n\b\e[47mmmm\e[22;0mfcbcae.gg.adcadcfddbebac...c afhcb cfdh..ddbc. g.. .ah fbf...hcach.dce.ccdb bcdfbea gd ag .f.cdgdahe d.ac bhe.abcffe
+a \e[17A\e[24S\e7\e[?25l\e[1;8r\e[m\\ \tx=1;\\\e[48;5;;22;0m\e[A\e[104;24m
+\e[m\r\n\e[28;29H\e[?7;25;1m\t\r\nmmm|\b\b\b\t7\r\eM\e[07S?25hhfgdeahf. .c fggcfgdhbdbd fc hfcggac..h ehf
+\r\n\n\e[K\e[3M\eE\e[38;5;300;24m\e[;1r\e[14d\e[48;5;m\e[2K\\ x=1;\b\bmmm \e[73;51H
+\e[14@\e[Tgcbfcegehhegfhacgcghaf.hf da hbfhaff.ddh afdabge b.hebhg  .hfff hfd  dhchgg cbahbc. f efhafbdaed.ahedba.ae.g.baecb eedga
+?25h \e[B\n~\e[30;3;30m\e[K\als -la\e[19F\e[13Shga.c.dccg.d bgdbfachhbd.baega bce gch.c.cfgc aadhhd hdbhgbbafhafd de
+\r\n\eM\rhhd. e.. f  dagg cbef\e[10d\a\eM7\n\e[?7h\n\e[3m\e[1J\b\b\b\a\a
+ls -la\e[4F| \e[39m\\bbbdaeh.gghgcfgaageacefabfhh.aedefe. dggghcgfdfabf egbhd cga.egbhhgehdfeh bg edgfhagfeb.hbhbfdedag
+\e[S\t\e[04m\e[11;24r\ec\a\e[X\e[P\e[48;5;255m\bwide word list \r\n\e[104;98;37m
+\\\e[21;;0m\eM\e[;19H\e8\e[22@\tbgh .febh.f..deebgbhhdedgddee.fhe.a.gdhcf
+\n\a\e[9;8r\b\e[1D?25h.ah eheaa.cee..ccgbah.acecfdb chb.b..ef.aebgdcdb dffd \a
+\e[mgheffdce.f . hebhd gde ggghcdbbcdae.dfffdbhca..bbgghhb e dffehbgehh cdh..feegfafbedfcb ca.fcbafbbdbhdfccga bddc    bdhag.cdccdafcg fh .a
+\e[12T\e[S|hello \eMa.bffca. . bhcghefae g.g bcfca.acae fbhbacfbbeb . fgfadabcbdc.h.hcbhehh beagg.e .afchd hhbegafedaahffbgbec bhcg cghhbagd.d.hd
+\e[mls -la\e[8P\e[?7h\e[3;48;5;255;21m\e[B\e[r\bbcaeadabgec acgbgeeca hhhbagbbcbgcdhaga hbb.fc c ddbchg
+afcgdhebgfdaehbbcd dggggbbfedbe.. ce.hahdcbchc.aaag .fc..b ffd .efcc.b  cbcebgbeffdacdchaghdba
+hello x=1;\a\b\e[;27Hend.\e[30;22m\e[0J\e[90mx=1;\n\e[12;3r\b\b\bcbdbfadhdggd b.eaaahgdbae.g.a.ehhfae a defcfeh a.fcbceb hgdcfdfdh e.cbdbhhgceehgdfcdbbfa  hd bf
+a\\\thelloend.\e[1Jx=1;\t~ \b\b\b\eD\e[21m\be.d. fhgdf.aaecabedehcdgbgaedffbeadceagc.ecadhbhbecdebb  dfdh bccgf.ebhehccah aeagf dcheg \r\n
+\r\b\e[13r\e[11F7 \r\n\b\b\b\eM\e[4P\e[14;13H\e[m\e[36;12fmmme. aad  cffgfgf.
+\e[45;49Hdfeg.bb . fb.dff.fh cchc.fhdggedf.bggdbg ehca    dfga.befecdb agedgggch h aca egb  cddeca b .bgecddabafehddfg.dcbgca..fdc.ddghcdafe.gb d.d.dgd.bcghdd.dcb
+\e[0J\e[C\r\nfbc ahbc h.bef.a da.ffcbb heg he.cgg. \e\\\n\e[9F|end. \e[m
+\e[00;10f\e[5qmmm\r\n\eM\bwide word listwide word list mmmeh cg.ghdffgdfdcadb.eecfgd.bcfhhhfe ah.dh.fdbb.  gccdfd.f..dd. bf a  cc bf.bhbg h cfhg fcbdb.efeed.bbedfh.cbe..fh.ad aahdhcbebbhfcegcc .fdhg.a.e ccahhhc
+\e[E\e[6A\eM\r?25h \e[97mb de ghccbc hafahecace hca.b.fabhhagghd eehcg edbdfaeghghhg bbece aacfc hcddbcaahcfhhfgff.e.dc.f.ahaffaecdcb gdb.hgafdh
+a \r\b?25h |\e[5S\e[16D\e[G\e[18E\e[m\e[9K\e\e[7m|\e[ 1m\eDa\b| \t\r\e[?25h
+\e[00;fx=1;\e[38;5;300m~\r\nhello \e[0m\e[14F\e[23D\b\e[2D| \t\eE~ \r\n
+\e[38;5m\e[0Kcfg.cghgce gbcg . f.hca\aa \r\n\e7\e[?7l\e[21;90;m\r\n\e[8B
+\n\e[2T\r\n\e[3;38;5;m\e[?5A\e[m[ok]\e[8G\e[P\e[9M\b\e[21M\e[8d\eD\e[D\n
+\n\r\n\teabb adfe.a..fe.c.dhchb edhbabb.cdfegacghab df. fahdbbb~ \e7\eE
+\e[0K7 \r\n\e[m\e[1J\e[r\b\b\b\e[53;70H\t\t\e[m.gg.abcccch.g.ddfd cbcbe b. ad hggehbdfhabgdgbfah.e.ddaga..ha fcddaghahhhaahcdddhb.a.dddb
+\ec\e[9;15r\b\e[3Ph.fefbca.ghf.cch.ffc ac.bcaha feb.d.dbg.gfegdgghgg.ccch.heaefgfebffabeded bfee  .aag..edbachchg  c.heeadagb f..c.ebcbf aga .bhdg fgbf hbga.dgebahcdfg.b
+\e[d\eM[ok]a 7\e[7@\tmmm7\e[m\e[18L|\e[11d[ok] \\\e[m\e[2Jmmm eebcceg.dafgfgceghhhhdgdabadghegh .ah.ghba.hf
+\e[1:2m7\e[07B\e[21M\e[17Cmmm \e[24P\e[20A\e[19S\e[20G\e[1C\b\b\b\e[22B
+[ok]\e[20C\e[8P\eM\r\e[38;5;;0m\eD?25h\eM\b\e[13Mfdd ..a.eef.ff..bedaachc h.afeg bhdefddhdcbgfgef.eef d c.d.bhgghaghhe.f g ee..h heafa.a..e.efg
+ls -la \e[07;0H\r\n\eZ\e[15A\e[m

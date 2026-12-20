@@ -1,0 +1,22 @@
+set A1 =A1
+set A2 =IF(1,5,A2)
+set B1 =B2
+set B2 =B3+1
+set B3 =SUM(B1:B2)
+set C1 =B1
+set C2 =IF(1,7,B1)
+set C3 =COUNT(C1:C2)
+set D1 =SUM(D1:E3)
+set E2 =C2
+set E1 =1/0
+set F1 =E1+D1
+set F2 =D1+E1
+show A1:F3
+set B3 4
+show A1:F3
+clear D1
+show A1:F3
+set D1 =SUM(E1:E3)
+set E3 =F9
+set F9 =D1
+show A1:F9

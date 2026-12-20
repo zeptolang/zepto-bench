@@ -1,0 +1,123 @@
+file src/f0.txt 6 open
+x=1 ++ loop
+end ++ begin
+y=2 alpha gamma
+++
+return {
+beta end
+file A/f1.txt 6 open
+++ y=2
+x=1 y=2
+if
+{ end
+++ --
+-- } gamma
+file src/f2.txt 4 open
+-- alpha
+{
+
+if
+file A/f3.txt 8 open
+if
+++ @@
+return
+x=1
+gamma loop end
+++
+@@
+delta if
+file src/f4.txt 4
+} y=2
+-- y=2 end
+
+-- @@
+file doc/f5.txt 8 open
+@@ end
+++
+x=1 ++ }
+end --
+{ loop
+if
+@@ } x=1
+else loop
+patch
+--- a/src/f0.txt
++++ b/src/f0.txt
+@@ -1,6 +1,9 @@
+ x=1 ++ loop
++gamma
++y=2 ++ ++
+ end ++ begin
+ y=2 alpha gamma
+ ++
+ return {
+-beta end
+\ No newline at end of file
++beta end
++-- @@ loop
+diff --git a/A/f1.txt b/A/f1.txt
+index 123..456 100644
+--- a/A/f1.txt
++++ b/A/f1.txt
+@@ -1,6 +1,4 @@
+ ++ y=2
+ x=1 y=2
+ if
+-{ end
+-++ --
+--- } gamma
+\ No newline at end of file
++{ end
+\ No newline at end of file
+diff --git a/src/f2.txt /dev/null
+index 123..456 100644
+--- a/src/f2.txt
++++ /dev/null
+@@ -1,4 +0,0 @@
+--- alpha
+-{
+-
+-if
+\ No newline at end of file
+--- a/A/f3.txt
++++ b/A/f3.txt
+@@ -2,7 +2,7 @@
+ ++ @@
+ return
+ x=1
+-gamma loop end
+-++
+ @@
+-delta if
+\ No newline at end of file
++delta if
++y=2 return
++if
+--- a/src/f4.txt
++++ b/src/f4.txt
+@@ -1,4 +1,4 @@
+ } y=2
+ -- y=2 end
+-
+--- @@
+\ No newline at end of file
++return
++
+\ No newline at end of file
+diff --git a/doc/f5.txt b/doc/f5.txt
+index 123..456 100644
+--- a/doc/f5.txt
++++ b/doc/f5.txt
+@@ -1,8 +1,8 @@
++@@ x=1
++++ begin @@
+ @@ end
+ ++
+-x=1 ++ }
+-end --
+ { loop
+ if
+ @@ } x=1
+-else loop
+\ No newline at end of file
++else loop

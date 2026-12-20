@@ -1,0 +1,47 @@
+open a 12
+open b 4
+open c 10
+pending s1
+pending s2
+pending t1
+open d 6
+open e 6
+trade f a 1 100
+triggered s1
+trade s1 a 3 100
+trade s1 a 4 100
+trade s1 a 4 100
+trade s1 b 1 101
+trade s1 b 1 101
+trade s1 b 1 101
+S 103 3 1
+S 101 1 1
+B 99 2 1
+B 98 5 1
+trade g b 1 101
+trade g c 3 103
+trade g c 3 103
+trade g c 1 103
+triggered s2
+trade s2 c 2 103
+trade s2 c 1 103
+expired s2 2
+trade d h 2 99
+trade d h 2 99
+trade d h 1 99
+triggered t1
+trade d t1 1 99
+trade e t1 3 98
+S -
+B 98 2 1
+order s1 filled filled 14 remaining 0
+order t1 filled filled 4 remaining 0
+trades 18 volume 35 notional 3522 last 98 vwap 100.6286
+pending t2
+triggered t2
+trade e t2 2 98
+trade e t2 1 98
+expired t2 47
+S -
+B -
+trades 20 volume 38 notional 3816 last 98 vwap 100.4211

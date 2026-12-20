@@ -1,0 +1,38 @@
+table a 2
+id:int n:text
+1|x
+2|y
+table b 2
+id:int a:int
+1|2
+2|
+select id from a join b on a.id=b.a
+select z from a join q on 1=1
+select z from q join w on 1=1
+select a.z, id from a join b on a.id=b.id
+select a.id from a x
+select x.id from a x
+select n from a join b on c.id=1 join b c on 1=1
+select n from a join b on c.id=1 join b c on id=1 where id=1
+select a from a join b on a.id=a
+select n from a join b y on id=1
+select id as n from a order by n
+select id as n, n as k from a order by n desc
+select -id as n from a order by a.n desc
+select -id as a from b order by a+0
+select -id as a from b order by a
+select -id as n from a order by -id, n
+select n from a group by id
+select a.n, count(*) from a group by n order by a.id
+select count(n) from a order by id
+select n from a having id=1
+select zz from a group by yy order by xx
+select n from a where yy=1 order by xx
+select count(*) from a group by n having max(id)>1 and a . id>0
+select id, a from b where b=1 order by 1
+select (id), ((a.n)), id+0, id as id, 'id' from a
+select a . n from a
+SELECT a.id,b.id FROM a JOIN b ON a.id=b.id
+select a.id from a
+select id from a where n='x'order by id
+select id,sum(id)from a group by id having(sum(id)=2)

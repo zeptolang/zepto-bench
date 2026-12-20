@@ -1,0 +1,21 @@
+screen 14 7
+row align=center id=r
+  text margin=1 id=a "a"
+  col border margin=1 id=b
+    text margin=1 id=c "cc\nc"
+  text margin=3 id=d "d"
+  text margin=4 id=e "e"
+screen 9 5
+col align=end margin=7 id=root
+  text margin=1 id=a "a"
+  text margin=1 w=20 id=b "bbbbbbbbbbbbbb"
+  text margin=0 id=c "c"
+screen 9 5
+row pad=1
+  col margin=1 id=s
+    text id=t "tall\ntall"
+  col h=9 w=2 border margin=1 id=u
+screen 6 4
+row align=start
+  text margin=1000 id=far "x"
+  text id=lost "y"

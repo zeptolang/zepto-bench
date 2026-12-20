@@ -1,0 +1,20 @@
+screen 1 1
+.
+screen 1 1
+#
+t 1 1 0 0
+screen 2 2
+++
+++
+r 0 0 2 2
+t 1 1 0 0
+screen 3 1
+ab~
+t 0 0 3 1
+screen 4 2
+..ab
+....
+screen 7 3
+. a  ..
+.......
+ scree~

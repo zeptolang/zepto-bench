@@ -1,0 +1,23 @@
+ok 2
++ a 2.0.0
++ b 1.0.0
+a 2.0.0 by project,b
+b 1.0.0 by project,a (2.0.0 available)
+ok 2
+ok 2
+~ a 2.0.0 -> 1.0.0
+~ b 1.0.0 -> 2.0.0
+a 1.0.0 by b (2.0.0 available)
+b 2.0.0 by a
+ok 1
+- a 1.0.0
+- b 2.0.0
++ c 1.0.0
+ok 1
+ok 3
++ a 2.0.0
++ b 1.0.0
+~ c 1.0.0 -> 2.0.0
+a 2.0.0 by b,c
+b 1.0.0 by a (2.0.0 available)
+c 2.0.0 by project

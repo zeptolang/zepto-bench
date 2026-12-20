@@ -1,0 +1,4438 @@
+mode trap
+set a -9223372036854775808
+add a -9223372036854775808
+print a
+set a -9223372036854775808
+add a -9223372036854775807
+print a
+set a -9223372036854775808
+add a -4294967296
+print a
+set a -9223372036854775808
+add a -2147483648
+print a
+set a -9223372036854775808
+add a -10
+print a
+set a -9223372036854775808
+add a -2
+print a
+set a -9223372036854775808
+add a 0
+print a
+set a -9223372036854775808
+add a 1
+print a
+set a -9223372036854775808
+add a 4294967295
+print a
+set a -9223372036854775808
+add a 4294967296
+print a
+set a -9223372036854775808
+add a 3037000499
+print a
+set a -9223372036854775808
+add a 3037000500
+print a
+set a -9223372036854775808
+add a 4611686018427387904
+print a
+set a -9223372036854775808
+add a 9223372036854775806
+print a
+set a -9223372036854775808
+add a 9223372036854775807
+print a
+set a -9223372036854775807
+add a -9223372036854775808
+print a
+set a -9223372036854775807
+add a -4294967296
+print a
+set a -9223372036854775807
+add a -3
+print a
+set a -9223372036854775807
+add a 0
+print a
+set a -9223372036854775807
+add a 1
+print a
+set a -9223372036854775807
+add a 10
+print a
+set a -9223372036854775807
+add a 4294967295
+print a
+set a -9223372036854775807
+add a 4294967296
+print a
+set a -9223372036854775807
+add a 9223372036854775807
+print a
+set a -4611686018427387904
+add a -2147483648
+print a
+set a -4611686018427387904
+add a -3
+print a
+set a -4611686018427387904
+add a -2
+print a
+set a -4611686018427387904
+add a 2
+print a
+set a -4611686018427387904
+add a 3
+print a
+set a -4611686018427387904
+add a 9223372036854775806
+print a
+set a -4294967296
+add a -4294967296
+print a
+set a -4294967296
+add a -2
+print a
+set a -4294967296
+add a 0
+print a
+set a -4294967296
+add a 3
+print a
+set a -4294967296
+add a 10
+print a
+set a -4294967296
+add a 4294967295
+print a
+set a -4294967296
+add a 3037000500
+print a
+set a -4294967296
+add a 4611686018427387904
+print a
+set a -4294967296
+add a 9223372036854775807
+print a
+set a -2147483648
+add a -9223372036854775808
+print a
+set a -2147483648
+add a -4611686018427387904
+print a
+set a -2147483648
+add a -2147483648
+print a
+set a -2147483648
+add a -1
+print a
+set a -2147483648
+add a 1
+print a
+set a -2147483648
+add a 2147483648
+print a
+set a -2147483648
+add a 4611686018427387904
+print a
+set a -2147483648
+add a 9223372036854775806
+print a
+set a -10
+add a -9223372036854775808
+print a
+set a -10
+add a -2147483648
+print a
+set a -10
+add a -3
+print a
+set a -10
+add a 1
+print a
+set a -10
+add a 10
+print a
+set a -10
+add a 4611686018427387904
+print a
+set a -10
+add a 9223372036854775806
+print a
+set a -3
+add a -9223372036854775808
+print a
+set a -3
+add a -4611686018427387904
+print a
+set a -3
+add a -4294967296
+print a
+set a -3
+add a -2147483648
+print a
+set a -3
+add a -3
+print a
+set a -3
+add a -2
+print a
+set a -3
+add a -1
+print a
+set a -3
+add a 0
+print a
+set a -3
+add a 1
+print a
+set a -3
+add a 10
+print a
+set a -3
+add a 2147483648
+print a
+set a -3
+add a 4294967295
+print a
+set a -3
+add a 4611686018427387904
+print a
+set a -3
+add a 9223372036854775807
+print a
+set a -2
+add a -4611686018427387904
+print a
+set a -2
+add a -2147483648
+print a
+set a -2
+add a -10
+print a
+set a -2
+add a -1
+print a
+set a -2
+add a 0
+print a
+set a -2
+add a 2
+print a
+set a -2
+add a 3037000500
+print a
+set a -2
+add a 9223372036854775806
+print a
+set a -1
+add a -9223372036854775808
+print a
+set a -1
+add a -10
+print a
+set a -1
+add a -3
+print a
+set a -1
+add a -1
+print a
+set a -1
+add a 0
+print a
+set a -1
+add a 2
+print a
+set a -1
+add a 2147483648
+print a
+set a -1
+add a 4294967295
+print a
+set a -1
+add a 4611686018427387904
+print a
+set a -1
+add a 9223372036854775807
+print a
+set a 0
+add a -9223372036854775808
+print a
+set a 0
+add a -2147483648
+print a
+set a 0
+add a -10
+print a
+set a 0
+add a -1
+print a
+set a 0
+add a 1
+print a
+set a 0
+add a 2
+print a
+set a 0
+add a 3
+print a
+set a 0
+add a 2147483648
+print a
+set a 0
+add a 4294967295
+print a
+set a 0
+add a 4611686018427387904
+print a
+set a 0
+add a 9223372036854775806
+print a
+set a 1
+add a -9223372036854775808
+print a
+set a 1
+add a -9223372036854775807
+print a
+set a 1
+add a -4294967296
+print a
+set a 1
+add a -10
+print a
+set a 1
+add a -3
+print a
+set a 1
+add a -2
+print a
+set a 1
+add a -1
+print a
+set a 1
+add a 0
+print a
+set a 1
+add a 3
+print a
+set a 1
+add a 10
+print a
+set a 1
+add a 4294967295
+print a
+set a 1
+add a 4294967296
+print a
+set a 1
+add a 3037000500
+print a
+set a 1
+add a 9223372036854775806
+print a
+set a 1
+add a 9223372036854775807
+print a
+set a 2
+add a -9223372036854775807
+print a
+set a 2
+add a -4611686018427387904
+print a
+set a 2
+add a -2147483648
+print a
+set a 2
+add a 3
+print a
+set a 2
+add a 2147483648
+print a
+set a 2
+add a 4294967295
+print a
+set a 2
+add a 4294967296
+print a
+set a 2
+add a 3037000500
+print a
+set a 3
+add a -9223372036854775807
+print a
+set a 3
+add a -4294967296
+print a
+set a 3
+add a 0
+print a
+set a 3
+add a 2147483648
+print a
+set a 3
+add a 3037000499
+print a
+set a 3
+add a 9223372036854775806
+print a
+set a 3
+add a 9223372036854775807
+print a
+set a 10
+add a -4611686018427387904
+print a
+set a 10
+add a -10
+print a
+set a 10
+add a -1
+print a
+set a 10
+add a 1
+print a
+set a 10
+add a 3
+print a
+set a 10
+add a 4294967296
+print a
+set a 10
+add a 3037000499
+print a
+set a 10
+add a 9223372036854775806
+print a
+set a 2147483648
+add a -9223372036854775808
+print a
+set a 2147483648
+add a -9223372036854775807
+print a
+set a 2147483648
+add a -4294967296
+print a
+set a 2147483648
+add a -2147483648
+print a
+set a 2147483648
+add a -10
+print a
+set a 2147483648
+add a -1
+print a
+set a 2147483648
+add a 0
+print a
+set a 2147483648
+add a 2
+print a
+set a 2147483648
+add a 10
+print a
+set a 2147483648
+add a 4294967296
+print a
+set a 2147483648
+add a 3037000499
+print a
+set a 2147483648
+add a 3037000500
+print a
+set a 4294967295
+add a -9223372036854775807
+print a
+set a 4294967295
+add a -3
+print a
+set a 4294967295
+add a -2
+print a
+set a 4294967295
+add a -1
+print a
+set a 4294967295
+add a 2
+print a
+set a 4294967295
+add a 3
+print a
+set a 4294967295
+add a 3037000499
+print a
+set a 4294967295
+add a 4611686018427387904
+print a
+set a 4294967295
+add a 9223372036854775807
+print a
+set a 4294967296
+add a -9223372036854775807
+print a
+set a 4294967296
+add a -10
+print a
+set a 4294967296
+add a -2
+print a
+set a 4294967296
+add a 2
+print a
+set a 4294967296
+add a 10
+print a
+set a 4294967296
+add a 2147483648
+print a
+set a 4294967296
+add a 4294967295
+print a
+set a 4294967296
+add a 9223372036854775806
+print a
+set a 4294967296
+add a 9223372036854775807
+print a
+set a 3037000499
+add a -9223372036854775808
+print a
+set a 3037000499
+add a -4611686018427387904
+print a
+set a 3037000499
+add a -2147483648
+print a
+set a 3037000499
+add a -10
+print a
+set a 3037000499
+add a -1
+print a
+set a 3037000499
+add a 0
+print a
+set a 3037000499
+add a 1
+print a
+set a 3037000499
+add a 2147483648
+print a
+set a 3037000499
+add a 4294967296
+print a
+set a 3037000499
+add a 9223372036854775807
+print a
+set a 3037000500
+add a -9223372036854775807
+print a
+set a 3037000500
+add a -4611686018427387904
+print a
+set a 3037000500
+add a -4294967296
+print a
+set a 3037000500
+add a -2147483648
+print a
+set a 3037000500
+add a 1
+print a
+set a 3037000500
+add a 2
+print a
+set a 3037000500
+add a 2147483648
+print a
+set a 3037000500
+add a 4294967295
+print a
+set a 3037000500
+add a 4294967296
+print a
+set a 3037000500
+add a 3037000500
+print a
+set a 3037000500
+add a 4611686018427387904
+print a
+set a 3037000500
+add a 9223372036854775807
+print a
+set a 4611686018427387904
+add a -9223372036854775808
+print a
+set a 4611686018427387904
+add a -9223372036854775807
+print a
+set a 4611686018427387904
+add a -4294967296
+print a
+set a 4611686018427387904
+add a -10
+print a
+set a 4611686018427387904
+add a -2
+print a
+set a 4611686018427387904
+add a -1
+print a
+set a 4611686018427387904
+add a 0
+print a
+set a 4611686018427387904
+add a 2
+print a
+set a 4611686018427387904
+add a 10
+print a
+set a 4611686018427387904
+add a 4294967296
+print a
+set a 4611686018427387904
+add a 9223372036854775806
+print a
+set a 4611686018427387904
+add a 9223372036854775807
+print a
+set a 9223372036854775806
+add a -9223372036854775807
+print a
+set a 9223372036854775806
+add a -4611686018427387904
+print a
+set a 9223372036854775806
+add a -4294967296
+print a
+set a 9223372036854775806
+add a -10
+print a
+set a 9223372036854775806
+add a -2
+print a
+set a 9223372036854775806
+add a -1
+print a
+set a 9223372036854775806
+add a 3
+print a
+set a 9223372036854775806
+add a 10
+print a
+set a 9223372036854775806
+add a 2147483648
+print a
+set a 9223372036854775806
+add a 4294967295
+print a
+set a 9223372036854775806
+add a 4294967296
+print a
+set a 9223372036854775806
+add a 3037000499
+print a
+set a 9223372036854775806
+add a 3037000500
+print a
+set a 9223372036854775806
+add a 4611686018427387904
+print a
+set a 9223372036854775806
+add a 9223372036854775806
+print a
+set a 9223372036854775806
+add a 9223372036854775807
+print a
+set a 9223372036854775807
+add a -9223372036854775808
+print a
+set a 9223372036854775807
+add a -9223372036854775807
+print a
+set a 9223372036854775807
+add a -4611686018427387904
+print a
+set a 9223372036854775807
+add a -2147483648
+print a
+set a 9223372036854775807
+add a -10
+print a
+set a 9223372036854775807
+add a -2
+print a
+set a 9223372036854775807
+add a -1
+print a
+set a 9223372036854775807
+add a 0
+print a
+set a 9223372036854775807
+add a 1
+print a
+set a 9223372036854775807
+add a 2
+print a
+set a 9223372036854775807
+add a 3
+print a
+set a 9223372036854775807
+add a 4294967295
+print a
+set a 9223372036854775807
+add a 3037000500
+print a
+set a 9223372036854775807
+add a 9223372036854775807
+print a
+set a -9223372036854775808
+sub a -9223372036854775807
+print a
+set a -9223372036854775808
+sub a -4611686018427387904
+print a
+set a -9223372036854775808
+sub a -10
+print a
+set a -9223372036854775808
+sub a -3
+print a
+set a -9223372036854775808
+sub a -1
+print a
+set a -9223372036854775808
+sub a 10
+print a
+set a -9223372036854775808
+sub a 4294967296
+print a
+set a -9223372036854775808
+sub a 9223372036854775806
+print a
+set a -9223372036854775808
+sub a 9223372036854775807
+print a
+set a -9223372036854775807
+sub a -9223372036854775808
+print a
+set a -9223372036854775807
+sub a -10
+print a
+set a -9223372036854775807
+sub a -3
+print a
+set a -9223372036854775807
+sub a 0
+print a
+set a -9223372036854775807
+sub a 1
+print a
+set a -9223372036854775807
+sub a 2
+print a
+set a -9223372036854775807
+sub a 10
+print a
+set a -9223372036854775807
+sub a 2147483648
+print a
+set a -9223372036854775807
+sub a 9223372036854775807
+print a
+set a -4611686018427387904
+sub a -2147483648
+print a
+set a -4611686018427387904
+sub a -10
+print a
+set a -4611686018427387904
+sub a -3
+print a
+set a -4611686018427387904
+sub a 1
+print a
+set a -4611686018427387904
+sub a 4294967295
+print a
+set a -4611686018427387904
+sub a 3037000500
+print a
+set a -4611686018427387904
+sub a 4611686018427387904
+print a
+set a -4294967296
+sub a -4294967296
+print a
+set a -4294967296
+sub a -2147483648
+print a
+set a -4294967296
+sub a -10
+print a
+set a -4294967296
+sub a -2
+print a
+set a -4294967296
+sub a 1
+print a
+set a -4294967296
+sub a 3
+print a
+set a -4294967296
+sub a 2147483648
+print a
+set a -4294967296
+sub a 3037000499
+print a
+set a -4294967296
+sub a 3037000500
+print a
+set a -4294967296
+sub a 4611686018427387904
+print a
+set a -4294967296
+sub a 9223372036854775806
+print a
+set a -4294967296
+sub a 9223372036854775807
+print a
+set a -2147483648
+sub a -9223372036854775808
+print a
+set a -2147483648
+sub a -9223372036854775807
+print a
+set a -2147483648
+sub a -2
+print a
+set a -2147483648
+sub a -1
+print a
+set a -2147483648
+sub a 1
+print a
+set a -2147483648
+sub a 10
+print a
+set a -2147483648
+sub a 2147483648
+print a
+set a -2147483648
+sub a 4294967295
+print a
+set a -2147483648
+sub a 4294967296
+print a
+set a -2147483648
+sub a 3037000499
+print a
+set a -2147483648
+sub a 3037000500
+print a
+set a -2147483648
+sub a 9223372036854775806
+print a
+set a -10
+sub a -9223372036854775808
+print a
+set a -10
+sub a -9223372036854775807
+print a
+set a -10
+sub a -4611686018427387904
+print a
+set a -10
+sub a -3
+print a
+set a -10
+sub a -2
+print a
+set a -10
+sub a -1
+print a
+set a -10
+sub a 0
+print a
+set a -10
+sub a 1
+print a
+set a -10
+sub a 10
+print a
+set a -10
+sub a 2147483648
+print a
+set a -3
+sub a -9223372036854775808
+print a
+set a -3
+sub a -4611686018427387904
+print a
+set a -3
+sub a -4294967296
+print a
+set a -3
+sub a -2147483648
+print a
+set a -3
+sub a -3
+print a
+set a -3
+sub a -1
+print a
+set a -3
+sub a 0
+print a
+set a -3
+sub a 2
+print a
+set a -3
+sub a 10
+print a
+set a -3
+sub a 4294967295
+print a
+set a -3
+sub a 3037000499
+print a
+set a -3
+sub a 4611686018427387904
+print a
+set a -3
+sub a 9223372036854775806
+print a
+set a -3
+sub a 9223372036854775807
+print a
+set a -2
+sub a -9223372036854775808
+print a
+set a -2
+sub a -9223372036854775807
+print a
+set a -2
+sub a -4611686018427387904
+print a
+set a -2
+sub a -3
+print a
+set a -2
+sub a -2
+print a
+set a -2
+sub a -1
+print a
+set a -2
+sub a 3
+print a
+set a -2
+sub a 10
+print a
+set a -2
+sub a 2147483648
+print a
+set a -2
+sub a 4294967295
+print a
+set a -2
+sub a 3037000499
+print a
+set a -2
+sub a 3037000500
+print a
+set a -2
+sub a 9223372036854775807
+print a
+set a -1
+sub a -9223372036854775808
+print a
+set a -1
+sub a -2147483648
+print a
+set a -1
+sub a -10
+print a
+set a -1
+sub a -3
+print a
+set a -1
+sub a -2
+print a
+set a -1
+sub a 1
+print a
+set a -1
+sub a 3
+print a
+set a -1
+sub a 10
+print a
+set a -1
+sub a 2147483648
+print a
+set a -1
+sub a 4294967295
+print a
+set a -1
+sub a 4294967296
+print a
+set a -1
+sub a 3037000500
+print a
+set a -1
+sub a 4611686018427387904
+print a
+set a -1
+sub a 9223372036854775806
+print a
+set a -1
+sub a 9223372036854775807
+print a
+set a 0
+sub a -4294967296
+print a
+set a 0
+sub a -2147483648
+print a
+set a 0
+sub a -3
+print a
+set a 0
+sub a -2
+print a
+set a 0
+sub a 2
+print a
+set a 0
+sub a 10
+print a
+set a 0
+sub a 3037000500
+print a
+set a 0
+sub a 4611686018427387904
+print a
+set a 0
+sub a 9223372036854775806
+print a
+set a 1
+sub a -9223372036854775808
+print a
+set a 1
+sub a -9223372036854775807
+print a
+set a 1
+sub a -4611686018427387904
+print a
+set a 1
+sub a -4294967296
+print a
+set a 1
+sub a -2147483648
+print a
+set a 1
+sub a -3
+print a
+set a 1
+sub a -2
+print a
+set a 1
+sub a 0
+print a
+set a 1
+sub a 1
+print a
+set a 1
+sub a 4294967295
+print a
+set a 1
+sub a 4294967296
+print a
+set a 1
+sub a 3037000499
+print a
+set a 1
+sub a 3037000500
+print a
+set a 1
+sub a 9223372036854775806
+print a
+set a 2
+sub a -9223372036854775808
+print a
+set a 2
+sub a -4611686018427387904
+print a
+set a 2
+sub a -4294967296
+print a
+set a 2
+sub a -2147483648
+print a
+set a 2
+sub a -10
+print a
+set a 2
+sub a -3
+print a
+set a 2
+sub a -2
+print a
+set a 2
+sub a -1
+print a
+set a 2
+sub a 1
+print a
+set a 2
+sub a 2
+print a
+set a 2
+sub a 3
+print a
+set a 2
+sub a 10
+print a
+set a 2
+sub a 3037000499
+print a
+set a 2
+sub a 9223372036854775806
+print a
+set a 3
+sub a -4611686018427387904
+print a
+set a 3
+sub a -4294967296
+print a
+set a 3
+sub a 2
+print a
+set a 3
+sub a 10
+print a
+set a 3
+sub a 9223372036854775806
+print a
+set a 10
+sub a -9223372036854775808
+print a
+set a 10
+sub a 0
+print a
+set a 10
+sub a 1
+print a
+set a 10
+sub a 3
+print a
+set a 10
+sub a 4294967295
+print a
+set a 10
+sub a 4294967296
+print a
+set a 10
+sub a 3037000499
+print a
+set a 10
+sub a 4611686018427387904
+print a
+set a 2147483648
+sub a -9223372036854775808
+print a
+set a 2147483648
+sub a -9223372036854775807
+print a
+set a 2147483648
+sub a -4294967296
+print a
+set a 2147483648
+sub a -10
+print a
+set a 2147483648
+sub a -1
+print a
+set a 2147483648
+sub a 0
+print a
+set a 2147483648
+sub a 10
+print a
+set a 2147483648
+sub a 2147483648
+print a
+set a 2147483648
+sub a 4294967295
+print a
+set a 2147483648
+sub a 4611686018427387904
+print a
+set a 2147483648
+sub a 9223372036854775806
+print a
+set a 2147483648
+sub a 9223372036854775807
+print a
+set a 4294967295
+sub a -9223372036854775808
+print a
+set a 4294967295
+sub a -4294967296
+print a
+set a 4294967295
+sub a -2147483648
+print a
+set a 4294967295
+sub a -10
+print a
+set a 4294967295
+sub a -3
+print a
+set a 4294967295
+sub a -1
+print a
+set a 4294967295
+sub a 0
+print a
+set a 4294967295
+sub a 2
+print a
+set a 4294967295
+sub a 9223372036854775806
+print a
+set a 4294967295
+sub a 9223372036854775807
+print a
+set a 4294967296
+sub a -9223372036854775808
+print a
+set a 4294967296
+sub a -4611686018427387904
+print a
+set a 4294967296
+sub a -2147483648
+print a
+set a 4294967296
+sub a -1
+print a
+set a 4294967296
+sub a 0
+print a
+set a 4294967296
+sub a 10
+print a
+set a 4294967296
+sub a 4294967296
+print a
+set a 4294967296
+sub a 3037000500
+print a
+set a 4294967296
+sub a 9223372036854775806
+print a
+set a 4294967296
+sub a 9223372036854775807
+print a
+set a 3037000499
+sub a -9223372036854775807
+print a
+set a 3037000499
+sub a -4294967296
+print a
+set a 3037000499
+sub a -2147483648
+print a
+set a 3037000499
+sub a -10
+print a
+set a 3037000499
+sub a -3
+print a
+set a 3037000499
+sub a -2
+print a
+set a 3037000499
+sub a 0
+print a
+set a 3037000499
+sub a 2
+print a
+set a 3037000499
+sub a 3
+print a
+set a 3037000499
+sub a 2147483648
+print a
+set a 3037000499
+sub a 4294967295
+print a
+set a 3037000499
+sub a 3037000499
+print a
+set a 3037000499
+sub a 9223372036854775806
+print a
+set a 3037000500
+sub a -9223372036854775807
+print a
+set a 3037000500
+sub a -4294967296
+print a
+set a 3037000500
+sub a -2147483648
+print a
+set a 3037000500
+sub a -3
+print a
+set a 3037000500
+sub a -2
+print a
+set a 3037000500
+sub a 3
+print a
+set a 3037000500
+sub a 10
+print a
+set a 3037000500
+sub a 2147483648
+print a
+set a 3037000500
+sub a 3037000499
+print a
+set a 3037000500
+sub a 3037000500
+print a
+set a 3037000500
+sub a 4611686018427387904
+print a
+set a 4611686018427387904
+sub a -9223372036854775807
+print a
+set a 4611686018427387904
+sub a -4611686018427387904
+print a
+set a 4611686018427387904
+sub a -4294967296
+print a
+set a 4611686018427387904
+sub a -2147483648
+print a
+set a 4611686018427387904
+sub a -1
+print a
+set a 4611686018427387904
+sub a 0
+print a
+set a 4611686018427387904
+sub a 1
+print a
+set a 4611686018427387904
+sub a 2
+print a
+set a 4611686018427387904
+sub a 3
+print a
+set a 4611686018427387904
+sub a 10
+print a
+set a 4611686018427387904
+sub a 4294967295
+print a
+set a 4611686018427387904
+sub a 3037000499
+print a
+set a 4611686018427387904
+sub a 3037000500
+print a
+set a 9223372036854775806
+sub a -4611686018427387904
+print a
+set a 9223372036854775806
+sub a -10
+print a
+set a 9223372036854775806
+sub a -3
+print a
+set a 9223372036854775806
+sub a 0
+print a
+set a 9223372036854775806
+sub a 2
+print a
+set a 9223372036854775806
+sub a 10
+print a
+set a 9223372036854775806
+sub a 2147483648
+print a
+set a 9223372036854775806
+sub a 4611686018427387904
+print a
+set a 9223372036854775806
+sub a 9223372036854775807
+print a
+set a 9223372036854775807
+sub a -9223372036854775808
+print a
+set a 9223372036854775807
+sub a -9223372036854775807
+print a
+set a 9223372036854775807
+sub a -4611686018427387904
+print a
+set a 9223372036854775807
+sub a -3
+print a
+set a 9223372036854775807
+sub a -2
+print a
+set a 9223372036854775807
+sub a 0
+print a
+set a 9223372036854775807
+sub a 2147483648
+print a
+set a 9223372036854775807
+sub a 4294967295
+print a
+set a 9223372036854775807
+sub a 3037000499
+print a
+set a 9223372036854775807
+sub a 3037000500
+print a
+set a -9223372036854775808
+mul a -9223372036854775808
+print a
+set a -9223372036854775808
+mul a -9223372036854775807
+print a
+set a -9223372036854775808
+mul a -4611686018427387904
+print a
+set a -9223372036854775808
+mul a -4294967296
+print a
+set a -9223372036854775808
+mul a -2147483648
+print a
+set a -9223372036854775808
+mul a -10
+print a
+set a -9223372036854775808
+mul a -3
+print a
+set a -9223372036854775808
+mul a -2
+print a
+set a -9223372036854775808
+mul a -1
+print a
+set a -9223372036854775808
+mul a 0
+print a
+set a -9223372036854775808
+mul a 1
+print a
+set a -9223372036854775808
+mul a 2
+print a
+set a -9223372036854775808
+mul a 3
+print a
+set a -9223372036854775808
+mul a 10
+print a
+set a -9223372036854775808
+mul a 2147483648
+print a
+set a -9223372036854775808
+mul a 4294967295
+print a
+set a -9223372036854775808
+mul a 4294967296
+print a
+set a -9223372036854775808
+mul a 3037000499
+print a
+set a -9223372036854775808
+mul a 3037000500
+print a
+set a -9223372036854775808
+mul a 4611686018427387904
+print a
+set a -9223372036854775808
+mul a 9223372036854775806
+print a
+set a -9223372036854775808
+mul a 9223372036854775807
+print a
+set a -9223372036854775807
+mul a -9223372036854775808
+print a
+set a -9223372036854775807
+mul a -9223372036854775807
+print a
+set a -9223372036854775807
+mul a -4611686018427387904
+print a
+set a -9223372036854775807
+mul a -4294967296
+print a
+set a -9223372036854775807
+mul a -2147483648
+print a
+set a -9223372036854775807
+mul a -10
+print a
+set a -9223372036854775807
+mul a -3
+print a
+set a -9223372036854775807
+mul a -2
+print a
+set a -9223372036854775807
+mul a -1
+print a
+set a -9223372036854775807
+mul a 0
+print a
+set a -9223372036854775807
+mul a 1
+print a
+set a -9223372036854775807
+mul a 2
+print a
+set a -9223372036854775807
+mul a 3
+print a
+set a -9223372036854775807
+mul a 10
+print a
+set a -9223372036854775807
+mul a 2147483648
+print a
+set a -9223372036854775807
+mul a 4294967295
+print a
+set a -9223372036854775807
+mul a 4294967296
+print a
+set a -9223372036854775807
+mul a 3037000499
+print a
+set a -9223372036854775807
+mul a 3037000500
+print a
+set a -9223372036854775807
+mul a 4611686018427387904
+print a
+set a -9223372036854775807
+mul a 9223372036854775806
+print a
+set a -9223372036854775807
+mul a 9223372036854775807
+print a
+set a -4611686018427387904
+mul a -9223372036854775808
+print a
+set a -4611686018427387904
+mul a -9223372036854775807
+print a
+set a -4611686018427387904
+mul a -4611686018427387904
+print a
+set a -4611686018427387904
+mul a -4294967296
+print a
+set a -4611686018427387904
+mul a -2147483648
+print a
+set a -4611686018427387904
+mul a -10
+print a
+set a -4611686018427387904
+mul a -3
+print a
+set a -4611686018427387904
+mul a -2
+print a
+set a -4611686018427387904
+mul a -1
+print a
+set a -4611686018427387904
+mul a 0
+print a
+set a -4611686018427387904
+mul a 1
+print a
+set a -4611686018427387904
+mul a 2
+print a
+set a -4611686018427387904
+mul a 3
+print a
+set a -4611686018427387904
+mul a 10
+print a
+set a -4611686018427387904
+mul a 2147483648
+print a
+set a -4611686018427387904
+mul a 4294967295
+print a
+set a -4611686018427387904
+mul a 4294967296
+print a
+set a -4611686018427387904
+mul a 3037000499
+print a
+set a -4611686018427387904
+mul a 3037000500
+print a
+set a -4611686018427387904
+mul a 4611686018427387904
+print a
+set a -4611686018427387904
+mul a 9223372036854775806
+print a
+set a -4611686018427387904
+mul a 9223372036854775807
+print a
+set a -4294967296
+mul a -9223372036854775808
+print a
+set a -4294967296
+mul a -9223372036854775807
+print a
+set a -4294967296
+mul a -4611686018427387904
+print a
+set a -4294967296
+mul a -4294967296
+print a
+set a -4294967296
+mul a -2147483648
+print a
+set a -4294967296
+mul a -10
+print a
+set a -4294967296
+mul a -3
+print a
+set a -4294967296
+mul a -2
+print a
+set a -4294967296
+mul a -1
+print a
+set a -4294967296
+mul a 0
+print a
+set a -4294967296
+mul a 1
+print a
+set a -4294967296
+mul a 2
+print a
+set a -4294967296
+mul a 3
+print a
+set a -4294967296
+mul a 10
+print a
+set a -4294967296
+mul a 2147483648
+print a
+set a -4294967296
+mul a 4294967295
+print a
+set a -4294967296
+mul a 4294967296
+print a
+set a -4294967296
+mul a 3037000499
+print a
+set a -4294967296
+mul a 3037000500
+print a
+set a -4294967296
+mul a 4611686018427387904
+print a
+set a -4294967296
+mul a 9223372036854775806
+print a
+set a -4294967296
+mul a 9223372036854775807
+print a
+set a -2147483648
+mul a -9223372036854775808
+print a
+set a -2147483648
+mul a -9223372036854775807
+print a
+set a -2147483648
+mul a -4611686018427387904
+print a
+set a -2147483648
+mul a -4294967296
+print a
+set a -2147483648
+mul a -2147483648
+print a
+set a -2147483648
+mul a -10
+print a
+set a -2147483648
+mul a -3
+print a
+set a -2147483648
+mul a -2
+print a
+set a -2147483648
+mul a -1
+print a
+set a -2147483648
+mul a 0
+print a
+set a -2147483648
+mul a 1
+print a
+set a -2147483648
+mul a 2
+print a
+set a -2147483648
+mul a 3
+print a
+set a -2147483648
+mul a 10
+print a
+set a -2147483648
+mul a 2147483648
+print a
+set a -2147483648
+mul a 4294967295
+print a
+set a -2147483648
+mul a 4294967296
+print a
+set a -2147483648
+mul a 3037000499
+print a
+set a -2147483648
+mul a 3037000500
+print a
+set a -2147483648
+mul a 4611686018427387904
+print a
+set a -2147483648
+mul a 9223372036854775806
+print a
+set a -2147483648
+mul a 9223372036854775807
+print a
+set a -10
+mul a -9223372036854775808
+print a
+set a -10
+mul a -9223372036854775807
+print a
+set a -10
+mul a -4611686018427387904
+print a
+set a -10
+mul a -4294967296
+print a
+set a -10
+mul a -2147483648
+print a
+set a -10
+mul a -10
+print a
+set a -10
+mul a -3
+print a
+set a -10
+mul a -2
+print a
+set a -10
+mul a -1
+print a
+set a -10
+mul a 0
+print a
+set a -10
+mul a 1
+print a
+set a -10
+mul a 2
+print a
+set a -10
+mul a 3
+print a
+set a -10
+mul a 10
+print a
+set a -10
+mul a 2147483648
+print a
+set a -10
+mul a 4294967295
+print a
+set a -10
+mul a 4294967296
+print a
+set a -10
+mul a 3037000499
+print a
+set a -10
+mul a 3037000500
+print a
+set a -10
+mul a 4611686018427387904
+print a
+set a -10
+mul a 9223372036854775806
+print a
+set a -10
+mul a 9223372036854775807
+print a
+set a -3
+mul a -9223372036854775808
+print a
+set a -3
+mul a -9223372036854775807
+print a
+set a -3
+mul a -4611686018427387904
+print a
+set a -3
+mul a -4294967296
+print a
+set a -3
+mul a -2147483648
+print a
+set a -3
+mul a -10
+print a
+set a -3
+mul a -3
+print a
+set a -3
+mul a -2
+print a
+set a -3
+mul a -1
+print a
+set a -3
+mul a 0
+print a
+set a -3
+mul a 1
+print a
+set a -3
+mul a 2
+print a
+set a -3
+mul a 3
+print a
+set a -3
+mul a 10
+print a
+set a -3
+mul a 2147483648
+print a
+set a -3
+mul a 4294967295
+print a
+set a -3
+mul a 4294967296
+print a
+set a -3
+mul a 3037000499
+print a
+set a -3
+mul a 3037000500
+print a
+set a -3
+mul a 4611686018427387904
+print a
+set a -3
+mul a 9223372036854775806
+print a
+set a -3
+mul a 9223372036854775807
+print a
+set a -2
+mul a -9223372036854775808
+print a
+set a -2
+mul a -9223372036854775807
+print a
+set a -2
+mul a -4611686018427387904
+print a
+set a -2
+mul a -4294967296
+print a
+set a -2
+mul a -2147483648
+print a
+set a -2
+mul a -10
+print a
+set a -2
+mul a -3
+print a
+set a -2
+mul a -2
+print a
+set a -2
+mul a -1
+print a
+set a -2
+mul a 0
+print a
+set a -2
+mul a 1
+print a
+set a -2
+mul a 2
+print a
+set a -2
+mul a 3
+print a
+set a -2
+mul a 10
+print a
+set a -2
+mul a 2147483648
+print a
+set a -2
+mul a 4294967295
+print a
+set a -2
+mul a 4294967296
+print a
+set a -2
+mul a 3037000499
+print a
+set a -2
+mul a 3037000500
+print a
+set a -2
+mul a 4611686018427387904
+print a
+set a -2
+mul a 9223372036854775806
+print a
+set a -2
+mul a 9223372036854775807
+print a
+set a -1
+mul a -9223372036854775808
+print a
+set a -1
+mul a -9223372036854775807
+print a
+set a -1
+mul a -4611686018427387904
+print a
+set a -1
+mul a -4294967296
+print a
+set a -1
+mul a -2147483648
+print a
+set a -1
+mul a -10
+print a
+set a -1
+mul a -3
+print a
+set a -1
+mul a -2
+print a
+set a -1
+mul a -1
+print a
+set a -1
+mul a 0
+print a
+set a -1
+mul a 1
+print a
+set a -1
+mul a 2
+print a
+set a -1
+mul a 3
+print a
+set a -1
+mul a 10
+print a
+set a -1
+mul a 2147483648
+print a
+set a -1
+mul a 4294967295
+print a
+set a -1
+mul a 4294967296
+print a
+set a -1
+mul a 3037000499
+print a
+set a -1
+mul a 3037000500
+print a
+set a -1
+mul a 4611686018427387904
+print a
+set a -1
+mul a 9223372036854775806
+print a
+set a -1
+mul a 9223372036854775807
+print a
+set a 0
+mul a -9223372036854775808
+print a
+set a 0
+mul a -9223372036854775807
+print a
+set a 0
+mul a -4611686018427387904
+print a
+set a 0
+mul a -4294967296
+print a
+set a 0
+mul a -2147483648
+print a
+set a 0
+mul a -10
+print a
+set a 0
+mul a -3
+print a
+set a 0
+mul a -2
+print a
+set a 0
+mul a -1
+print a
+set a 0
+mul a 0
+print a
+set a 0
+mul a 1
+print a
+set a 0
+mul a 2
+print a
+set a 0
+mul a 3
+print a
+set a 0
+mul a 10
+print a
+set a 0
+mul a 2147483648
+print a
+set a 0
+mul a 4294967295
+print a
+set a 0
+mul a 4294967296
+print a
+set a 0
+mul a 3037000499
+print a
+set a 0
+mul a 3037000500
+print a
+set a 0
+mul a 4611686018427387904
+print a
+set a 0
+mul a 9223372036854775806
+print a
+set a 0
+mul a 9223372036854775807
+print a
+set a 1
+mul a -9223372036854775808
+print a
+set a 1
+mul a -9223372036854775807
+print a
+set a 1
+mul a -4611686018427387904
+print a
+set a 1
+mul a -4294967296
+print a
+set a 1
+mul a -2147483648
+print a
+set a 1
+mul a -10
+print a
+set a 1
+mul a -3
+print a
+set a 1
+mul a -2
+print a
+set a 1
+mul a -1
+print a
+set a 1
+mul a 0
+print a
+set a 1
+mul a 1
+print a
+set a 1
+mul a 2
+print a
+set a 1
+mul a 3
+print a
+set a 1
+mul a 10
+print a
+set a 1
+mul a 2147483648
+print a
+set a 1
+mul a 4294967295
+print a
+set a 1
+mul a 4294967296
+print a
+set a 1
+mul a 3037000499
+print a
+set a 1
+mul a 3037000500
+print a
+set a 1
+mul a 4611686018427387904
+print a
+set a 1
+mul a 9223372036854775806
+print a
+set a 1
+mul a 9223372036854775807
+print a
+set a 2
+mul a -9223372036854775808
+print a
+set a 2
+mul a -9223372036854775807
+print a
+set a 2
+mul a -4611686018427387904
+print a
+set a 2
+mul a -4294967296
+print a
+set a 2
+mul a -2147483648
+print a
+set a 2
+mul a -10
+print a
+set a 2
+mul a -3
+print a
+set a 2
+mul a -2
+print a
+set a 2
+mul a -1
+print a
+set a 2
+mul a 0
+print a
+set a 2
+mul a 1
+print a
+set a 2
+mul a 2
+print a
+set a 2
+mul a 3
+print a
+set a 2
+mul a 10
+print a
+set a 2
+mul a 2147483648
+print a
+set a 2
+mul a 4294967295
+print a
+set a 2
+mul a 4294967296
+print a
+set a 2
+mul a 3037000499
+print a
+set a 2
+mul a 3037000500
+print a
+set a 2
+mul a 4611686018427387904
+print a
+set a 2
+mul a 9223372036854775806
+print a
+set a 2
+mul a 9223372036854775807
+print a
+set a 3
+mul a -9223372036854775808
+print a
+set a 3
+mul a -9223372036854775807
+print a
+set a 3
+mul a -4611686018427387904
+print a
+set a 3
+mul a -4294967296
+print a
+set a 3
+mul a -2147483648
+print a
+set a 3
+mul a -10
+print a
+set a 3
+mul a -3
+print a
+set a 3
+mul a -2
+print a
+set a 3
+mul a -1
+print a
+set a 3
+mul a 0
+print a
+set a 3
+mul a 1
+print a
+set a 3
+mul a 2
+print a
+set a 3
+mul a 3
+print a
+set a 3
+mul a 10
+print a
+set a 3
+mul a 2147483648
+print a
+set a 3
+mul a 4294967295
+print a
+set a 3
+mul a 4294967296
+print a
+set a 3
+mul a 3037000499
+print a
+set a 3
+mul a 3037000500
+print a
+set a 3
+mul a 4611686018427387904
+print a
+set a 3
+mul a 9223372036854775806
+print a
+set a 3
+mul a 9223372036854775807
+print a
+set a 10
+mul a -9223372036854775808
+print a
+set a 10
+mul a -9223372036854775807
+print a
+set a 10
+mul a -4611686018427387904
+print a
+set a 10
+mul a -4294967296
+print a
+set a 10
+mul a -2147483648
+print a
+set a 10
+mul a -10
+print a
+set a 10
+mul a -3
+print a
+set a 10
+mul a -2
+print a
+set a 10
+mul a -1
+print a
+set a 10
+mul a 0
+print a
+set a 10
+mul a 1
+print a
+set a 10
+mul a 2
+print a
+set a 10
+mul a 3
+print a
+set a 10
+mul a 10
+print a
+set a 10
+mul a 2147483648
+print a
+set a 10
+mul a 4294967295
+print a
+set a 10
+mul a 4294967296
+print a
+set a 10
+mul a 3037000499
+print a
+set a 10
+mul a 3037000500
+print a
+set a 10
+mul a 4611686018427387904
+print a
+set a 10
+mul a 9223372036854775806
+print a
+set a 10
+mul a 9223372036854775807
+print a
+set a 2147483648
+mul a -9223372036854775808
+print a
+set a 2147483648
+mul a -9223372036854775807
+print a
+set a 2147483648
+mul a -4611686018427387904
+print a
+set a 2147483648
+mul a -4294967296
+print a
+set a 2147483648
+mul a -2147483648
+print a
+set a 2147483648
+mul a -10
+print a
+set a 2147483648
+mul a -3
+print a
+set a 2147483648
+mul a -2
+print a
+set a 2147483648
+mul a -1
+print a
+set a 2147483648
+mul a 0
+print a
+set a 2147483648
+mul a 1
+print a
+set a 2147483648
+mul a 2
+print a
+set a 2147483648
+mul a 3
+print a
+set a 2147483648
+mul a 10
+print a
+set a 2147483648
+mul a 2147483648
+print a
+set a 2147483648
+mul a 4294967295
+print a
+set a 2147483648
+mul a 4294967296
+print a
+set a 2147483648
+mul a 3037000499
+print a
+set a 2147483648
+mul a 3037000500
+print a
+set a 2147483648
+mul a 4611686018427387904
+print a
+set a 2147483648
+mul a 9223372036854775806
+print a
+set a 2147483648
+mul a 9223372036854775807
+print a
+set a 4294967295
+mul a -9223372036854775808
+print a
+set a 4294967295
+mul a -9223372036854775807
+print a
+set a 4294967295
+mul a -4611686018427387904
+print a
+set a 4294967295
+mul a -4294967296
+print a
+set a 4294967295
+mul a -2147483648
+print a
+set a 4294967295
+mul a -10
+print a
+set a 4294967295
+mul a -3
+print a
+set a 4294967295
+mul a -2
+print a
+set a 4294967295
+mul a -1
+print a
+set a 4294967295
+mul a 0
+print a
+set a 4294967295
+mul a 1
+print a
+set a 4294967295
+mul a 2
+print a
+set a 4294967295
+mul a 3
+print a
+set a 4294967295
+mul a 10
+print a
+set a 4294967295
+mul a 2147483648
+print a
+set a 4294967295
+mul a 4294967295
+print a
+set a 4294967295
+mul a 4294967296
+print a
+set a 4294967295
+mul a 3037000499
+print a
+set a 4294967295
+mul a 3037000500
+print a
+set a 4294967295
+mul a 4611686018427387904
+print a
+set a 4294967295
+mul a 9223372036854775806
+print a
+set a 4294967295
+mul a 9223372036854775807
+print a
+set a 4294967296
+mul a -9223372036854775808
+print a
+set a 4294967296
+mul a -9223372036854775807
+print a
+set a 4294967296
+mul a -4611686018427387904
+print a
+set a 4294967296
+mul a -4294967296
+print a
+set a 4294967296
+mul a -2147483648
+print a
+set a 4294967296
+mul a -10
+print a
+set a 4294967296
+mul a -3
+print a
+set a 4294967296
+mul a -2
+print a
+set a 4294967296
+mul a -1
+print a
+set a 4294967296
+mul a 0
+print a
+set a 4294967296
+mul a 1
+print a
+set a 4294967296
+mul a 2
+print a
+set a 4294967296
+mul a 3
+print a
+set a 4294967296
+mul a 10
+print a
+set a 4294967296
+mul a 2147483648
+print a
+set a 4294967296
+mul a 4294967295
+print a
+set a 4294967296
+mul a 4294967296
+print a
+set a 4294967296
+mul a 3037000499
+print a
+set a 4294967296
+mul a 3037000500
+print a
+set a 4294967296
+mul a 4611686018427387904
+print a
+set a 4294967296
+mul a 9223372036854775806
+print a
+set a 4294967296
+mul a 9223372036854775807
+print a
+set a 3037000499
+mul a -9223372036854775808
+print a
+set a 3037000499
+mul a -9223372036854775807
+print a
+set a 3037000499
+mul a -4611686018427387904
+print a
+set a 3037000499
+mul a -4294967296
+print a
+set a 3037000499
+mul a -2147483648
+print a
+set a 3037000499
+mul a -10
+print a
+set a 3037000499
+mul a -3
+print a
+set a 3037000499
+mul a -2
+print a
+set a 3037000499
+mul a -1
+print a
+set a 3037000499
+mul a 0
+print a
+set a 3037000499
+mul a 1
+print a
+set a 3037000499
+mul a 2
+print a
+set a 3037000499
+mul a 3
+print a
+set a 3037000499
+mul a 10
+print a
+set a 3037000499
+mul a 2147483648
+print a
+set a 3037000499
+mul a 4294967295
+print a
+set a 3037000499
+mul a 4294967296
+print a
+set a 3037000499
+mul a 3037000499
+print a
+set a 3037000499
+mul a 3037000500
+print a
+set a 3037000499
+mul a 4611686018427387904
+print a
+set a 3037000499
+mul a 9223372036854775806
+print a
+set a 3037000499
+mul a 9223372036854775807
+print a
+set a 3037000500
+mul a -9223372036854775808
+print a
+set a 3037000500
+mul a -9223372036854775807
+print a
+set a 3037000500
+mul a -4611686018427387904
+print a
+set a 3037000500
+mul a -4294967296
+print a
+set a 3037000500
+mul a -2147483648
+print a
+set a 3037000500
+mul a -10
+print a
+set a 3037000500
+mul a -3
+print a
+set a 3037000500
+mul a -2
+print a
+set a 3037000500
+mul a -1
+print a
+set a 3037000500
+mul a 0
+print a
+set a 3037000500
+mul a 1
+print a
+set a 3037000500
+mul a 2
+print a
+set a 3037000500
+mul a 3
+print a
+set a 3037000500
+mul a 10
+print a
+set a 3037000500
+mul a 2147483648
+print a
+set a 3037000500
+mul a 4294967295
+print a
+set a 3037000500
+mul a 4294967296
+print a
+set a 3037000500
+mul a 3037000499
+print a
+set a 3037000500
+mul a 3037000500
+print a
+set a 3037000500
+mul a 4611686018427387904
+print a
+set a 3037000500
+mul a 9223372036854775806
+print a
+set a 3037000500
+mul a 9223372036854775807
+print a
+set a 4611686018427387904
+mul a -9223372036854775808
+print a
+set a 4611686018427387904
+mul a -9223372036854775807
+print a
+set a 4611686018427387904
+mul a -4611686018427387904
+print a
+set a 4611686018427387904
+mul a -4294967296
+print a
+set a 4611686018427387904
+mul a -2147483648
+print a
+set a 4611686018427387904
+mul a -10
+print a
+set a 4611686018427387904
+mul a -3
+print a
+set a 4611686018427387904
+mul a -2
+print a
+set a 4611686018427387904
+mul a -1
+print a
+set a 4611686018427387904
+mul a 0
+print a
+set a 4611686018427387904
+mul a 1
+print a
+set a 4611686018427387904
+mul a 2
+print a
+set a 4611686018427387904
+mul a 3
+print a
+set a 4611686018427387904
+mul a 10
+print a
+set a 4611686018427387904
+mul a 2147483648
+print a
+set a 4611686018427387904
+mul a 4294967295
+print a
+set a 4611686018427387904
+mul a 4294967296
+print a
+set a 4611686018427387904
+mul a 3037000499
+print a
+set a 4611686018427387904
+mul a 3037000500
+print a
+set a 4611686018427387904
+mul a 4611686018427387904
+print a
+set a 4611686018427387904
+mul a 9223372036854775806
+print a
+set a 4611686018427387904
+mul a 9223372036854775807
+print a
+set a 9223372036854775806
+mul a -9223372036854775808
+print a
+set a 9223372036854775806
+mul a -9223372036854775807
+print a
+set a 9223372036854775806
+mul a -4611686018427387904
+print a
+set a 9223372036854775806
+mul a -4294967296
+print a
+set a 9223372036854775806
+mul a -2147483648
+print a
+set a 9223372036854775806
+mul a -10
+print a
+set a 9223372036854775806
+mul a -3
+print a
+set a 9223372036854775806
+mul a -2
+print a
+set a 9223372036854775806
+mul a -1
+print a
+set a 9223372036854775806
+mul a 0
+print a
+set a 9223372036854775806
+mul a 1
+print a
+set a 9223372036854775806
+mul a 2
+print a
+set a 9223372036854775806
+mul a 3
+print a
+set a 9223372036854775806
+mul a 10
+print a
+set a 9223372036854775806
+mul a 2147483648
+print a
+set a 9223372036854775806
+mul a 4294967295
+print a
+set a 9223372036854775806
+mul a 4294967296
+print a
+set a 9223372036854775806
+mul a 3037000499
+print a
+set a 9223372036854775806
+mul a 3037000500
+print a
+set a 9223372036854775806
+mul a 4611686018427387904
+print a
+set a 9223372036854775806
+mul a 9223372036854775806
+print a
+set a 9223372036854775806
+mul a 9223372036854775807
+print a
+set a 9223372036854775807
+mul a -9223372036854775808
+print a
+set a 9223372036854775807
+mul a -9223372036854775807
+print a
+set a 9223372036854775807
+mul a -4611686018427387904
+print a
+set a 9223372036854775807
+mul a -4294967296
+print a
+set a 9223372036854775807
+mul a -2147483648
+print a
+set a 9223372036854775807
+mul a -10
+print a
+set a 9223372036854775807
+mul a -3
+print a
+set a 9223372036854775807
+mul a -2
+print a
+set a 9223372036854775807
+mul a -1
+print a
+set a 9223372036854775807
+mul a 0
+print a
+set a 9223372036854775807
+mul a 1
+print a
+set a 9223372036854775807
+mul a 2
+print a
+set a 9223372036854775807
+mul a 3
+print a
+set a 9223372036854775807
+mul a 10
+print a
+set a 9223372036854775807
+mul a 2147483648
+print a
+set a 9223372036854775807
+mul a 4294967295
+print a
+set a 9223372036854775807
+mul a 4294967296
+print a
+set a 9223372036854775807
+mul a 3037000499
+print a
+set a 9223372036854775807
+mul a 3037000500
+print a
+set a 9223372036854775807
+mul a 4611686018427387904
+print a
+set a 9223372036854775807
+mul a 9223372036854775806
+print a
+set a 9223372036854775807
+mul a 9223372036854775807
+print a
+set a -9223372036854775808
+div a -9223372036854775807
+print a
+set a -9223372036854775808
+div a -4294967296
+print a
+set a -9223372036854775808
+div a -10
+print a
+set a -9223372036854775808
+div a -3
+print a
+set a -9223372036854775808
+div a -2
+print a
+set a -9223372036854775808
+div a -1
+print a
+set a -9223372036854775808
+div a 1
+print a
+set a -9223372036854775808
+div a 10
+print a
+set a -9223372036854775808
+div a 2147483648
+print a
+set a -9223372036854775808
+div a 4294967296
+print a
+set a -9223372036854775808
+div a 3037000499
+print a
+set a -9223372036854775808
+div a 9223372036854775806
+print a
+set a -9223372036854775808
+div a 9223372036854775807
+print a
+set a -9223372036854775807
+div a -4611686018427387904
+print a
+set a -9223372036854775807
+div a -2147483648
+print a
+set a -9223372036854775807
+div a -1
+print a
+set a -9223372036854775807
+div a 0
+print a
+set a -9223372036854775807
+div a 3
+print a
+set a -9223372036854775807
+div a 4294967295
+print a
+set a -9223372036854775807
+div a 4294967296
+print a
+set a -9223372036854775807
+div a 9223372036854775806
+print a
+set a -4611686018427387904
+div a -9223372036854775808
+print a
+set a -4611686018427387904
+div a -4611686018427387904
+print a
+set a -4611686018427387904
+div a -4294967296
+print a
+set a -4611686018427387904
+div a -2147483648
+print a
+set a -4611686018427387904
+div a -10
+print a
+set a -4611686018427387904
+div a -3
+print a
+set a -4611686018427387904
+div a -2
+print a
+set a -4611686018427387904
+div a 2
+print a
+set a -4611686018427387904
+div a 2147483648
+print a
+set a -4611686018427387904
+div a 4294967295
+print a
+set a -4611686018427387904
+div a 4294967296
+print a
+set a -4611686018427387904
+div a 3037000499
+print a
+set a -4611686018427387904
+div a 3037000500
+print a
+set a -4611686018427387904
+div a 4611686018427387904
+print a
+set a -4611686018427387904
+div a 9223372036854775806
+print a
+set a -4294967296
+div a -9223372036854775808
+print a
+set a -4294967296
+div a -9223372036854775807
+print a
+set a -4294967296
+div a -4611686018427387904
+print a
+set a -4294967296
+div a -2147483648
+print a
+set a -4294967296
+div a -10
+print a
+set a -4294967296
+div a -3
+print a
+set a -4294967296
+div a -2
+print a
+set a -4294967296
+div a 1
+print a
+set a -4294967296
+div a 2
+print a
+set a -4294967296
+div a 10
+print a
+set a -4294967296
+div a 2147483648
+print a
+set a -4294967296
+div a 4294967295
+print a
+set a -4294967296
+div a 3037000499
+print a
+set a -4294967296
+div a 4611686018427387904
+print a
+set a -2147483648
+div a -9223372036854775807
+print a
+set a -2147483648
+div a -4294967296
+print a
+set a -2147483648
+div a -10
+print a
+set a -2147483648
+div a -3
+print a
+set a -2147483648
+div a -2
+print a
+set a -2147483648
+div a 2
+print a
+set a -2147483648
+div a 10
+print a
+set a -2147483648
+div a 4294967296
+print a
+set a -2147483648
+div a 3037000499
+print a
+set a -2147483648
+div a 3037000500
+print a
+set a -2147483648
+div a 4611686018427387904
+print a
+set a -2147483648
+div a 9223372036854775807
+print a
+set a -10
+div a -9223372036854775807
+print a
+set a -10
+div a -4611686018427387904
+print a
+set a -10
+div a -2147483648
+print a
+set a -10
+div a -10
+print a
+set a -10
+div a -3
+print a
+set a -10
+div a -1
+print a
+set a -10
+div a 1
+print a
+set a -10
+div a 2
+print a
+set a -10
+div a 3
+print a
+set a -10
+div a 10
+print a
+set a -10
+div a 4294967295
+print a
+set a -10
+div a 3037000499
+print a
+set a -10
+div a 4611686018427387904
+print a
+set a -10
+div a 9223372036854775806
+print a
+set a -10
+div a 9223372036854775807
+print a
+set a -3
+div a -9223372036854775808
+print a
+set a -3
+div a -9223372036854775807
+print a
+set a -3
+div a -10
+print a
+set a -3
+div a -1
+print a
+set a -3
+div a 3
+print a
+set a -3
+div a 4294967295
+print a
+set a -3
+div a 4294967296
+print a
+set a -3
+div a 3037000500
+print a
+set a -3
+div a 9223372036854775806
+print a
+set a -3
+div a 9223372036854775807
+print a
+set a -2
+div a -9223372036854775808
+print a
+set a -2
+div a -4611686018427387904
+print a
+set a -2
+div a -10
+print a
+set a -2
+div a -1
+print a
+set a -2
+div a 1
+print a
+set a -2
+div a 2
+print a
+set a -2
+div a 2147483648
+print a
+set a -2
+div a 4294967295
+print a
+set a -2
+div a 4294967296
+print a
+set a -2
+div a 4611686018427387904
+print a
+set a -2
+div a 9223372036854775806
+print a
+set a -1
+div a -9223372036854775808
+print a
+set a -1
+div a -9223372036854775807
+print a
+set a -1
+div a -4611686018427387904
+print a
+set a -1
+div a -4294967296
+print a
+set a -1
+div a 0
+print a
+set a -1
+div a 10
+print a
+set a -1
+div a 4294967296
+print a
+set a -1
+div a 3037000500
+print a
+set a -1
+div a 4611686018427387904
+print a
+set a -1
+div a 9223372036854775806
+print a
+set a -1
+div a 9223372036854775807
+print a
+set a 0
+div a -9223372036854775808
+print a
+set a 0
+div a -4611686018427387904
+print a
+set a 0
+div a -2147483648
+print a
+set a 0
+div a 0
+print a
+set a 0
+div a 1
+print a
+set a 0
+div a 3
+print a
+set a 0
+div a 4294967296
+print a
+set a 0
+div a 3037000499
+print a
+set a 0
+div a 4611686018427387904
+print a
+set a 0
+div a 9223372036854775807
+print a
+set a 1
+div a -9223372036854775808
+print a
+set a 1
+div a -4611686018427387904
+print a
+set a 1
+div a -4294967296
+print a
+set a 1
+div a -2147483648
+print a
+set a 1
+div a -10
+print a
+set a 1
+div a -3
+print a
+set a 1
+div a 0
+print a
+set a 1
+div a 1
+print a
+set a 1
+div a 3
+print a
+set a 1
+div a 2147483648
+print a
+set a 1
+div a 3037000499
+print a
+set a 1
+div a 3037000500
+print a
+set a 2
+div a -4611686018427387904
+print a
+set a 2
+div a -2147483648
+print a
+set a 2
+div a -10
+print a
+set a 2
+div a -3
+print a
+set a 2
+div a 2
+print a
+set a 2
+div a 3
+print a
+set a 2
+div a 4611686018427387904
+print a
+set a 3
+div a -9223372036854775808
+print a
+set a 3
+div a -9223372036854775807
+print a
+set a 3
+div a -2147483648
+print a
+set a 3
+div a -1
+print a
+set a 3
+div a 0
+print a
+set a 3
+div a 10
+print a
+set a 3
+div a 2147483648
+print a
+set a 3
+div a 4294967295
+print a
+set a 3
+div a 4294967296
+print a
+set a 3
+div a 3037000500
+print a
+set a 3
+div a 4611686018427387904
+print a
+set a 3
+div a 9223372036854775806
+print a
+set a 3
+div a 9223372036854775807
+print a
+set a 10
+div a -9223372036854775808
+print a
+set a 10
+div a -4611686018427387904
+print a
+set a 10
+div a -4294967296
+print a
+set a 10
+div a -2147483648
+print a
+set a 10
+div a -10
+print a
+set a 10
+div a -3
+print a
+set a 10
+div a -2
+print a
+set a 10
+div a -1
+print a
+set a 10
+div a 0
+print a
+set a 10
+div a 1
+print a
+set a 10
+div a 2
+print a
+set a 10
+div a 10
+print a
+set a 10
+div a 2147483648
+print a
+set a 10
+div a 4294967295
+print a
+set a 10
+div a 4294967296
+print a
+set a 10
+div a 3037000500
+print a
+set a 10
+div a 4611686018427387904
+print a
+set a 10
+div a 9223372036854775807
+print a
+set a 2147483648
+div a -9223372036854775808
+print a
+set a 2147483648
+div a -4294967296
+print a
+set a 2147483648
+div a -2147483648
+print a
+set a 2147483648
+div a -3
+print a
+set a 2147483648
+div a 0
+print a
+set a 2147483648
+div a 1
+print a
+set a 2147483648
+div a 2
+print a
+set a 2147483648
+div a 3
+print a
+set a 2147483648
+div a 4294967295
+print a
+set a 2147483648
+div a 3037000499
+print a
+set a 2147483648
+div a 9223372036854775807
+print a
+set a 4294967295
+div a -9223372036854775807
+print a
+set a 4294967295
+div a -4611686018427387904
+print a
+set a 4294967295
+div a -4294967296
+print a
+set a 4294967295
+div a -2147483648
+print a
+set a 4294967295
+div a -3
+print a
+set a 4294967295
+div a -2
+print a
+set a 4294967295
+div a -1
+print a
+set a 4294967295
+div a 1
+print a
+set a 4294967295
+div a 2147483648
+print a
+set a 4294967295
+div a 4294967296
+print a
+set a 4294967295
+div a 3037000499
+print a
+set a 4294967295
+div a 9223372036854775807
+print a
+set a 4294967296
+div a -9223372036854775808
+print a
+set a 4294967296
+div a -9223372036854775807
+print a
+set a 4294967296
+div a -4294967296
+print a
+set a 4294967296
+div a -2147483648
+print a
+set a 4294967296
+div a -10
+print a
+set a 4294967296
+div a -3
+print a
+set a 4294967296
+div a -1
+print a
+set a 4294967296
+div a 2
+print a
+set a 4294967296
+div a 3
+print a
+set a 4294967296
+div a 10
+print a
+set a 4294967296
+div a 2147483648
+print a
+set a 4294967296
+div a 4294967295
+print a
+set a 4294967296
+div a 3037000500
+print a
+set a 4294967296
+div a 9223372036854775806
+print a
+set a 4294967296
+div a 9223372036854775807
+print a
+set a 3037000499
+div a -9223372036854775807
+print a
+set a 3037000499
+div a -4294967296
+print a
+set a 3037000499
+div a -2147483648
+print a
+set a 3037000499
+div a -10
+print a
+set a 3037000499
+div a -2
+print a
+set a 3037000499
+div a -1
+print a
+set a 3037000499
+div a 0
+print a
+set a 3037000499
+div a 1
+print a
+set a 3037000499
+div a 2
+print a
+set a 3037000499
+div a 3
+print a
+set a 3037000499
+div a 10
+print a
+set a 3037000499
+div a 4294967295
+print a
+set a 3037000499
+div a 4294967296
+print a
+set a 3037000499
+div a 4611686018427387904
+print a
+set a 3037000499
+div a 9223372036854775806
+print a
+set a 3037000499
+div a 9223372036854775807
+print a
+set a 3037000500
+div a -9223372036854775807
+print a
+set a 3037000500
+div a -2147483648
+print a
+set a 3037000500
+div a -2
+print a
+set a 3037000500
+div a -1
+print a
+set a 3037000500
+div a 0
+print a
+set a 3037000500
+div a 1
+print a
+set a 3037000500
+div a 3
+print a
+set a 3037000500
+div a 2147483648
+print a
+set a 3037000500
+div a 4294967295
+print a
+set a 3037000500
+div a 3037000499
+print a
+set a 3037000500
+div a 3037000500
+print a
+set a 3037000500
+div a 9223372036854775807
+print a
+set a 4611686018427387904
+div a -9223372036854775808
+print a
+set a 4611686018427387904
+div a -9223372036854775807
+print a
+set a 4611686018427387904
+div a -4611686018427387904
+print a
+set a 4611686018427387904
+div a -2147483648
+print a
+set a 4611686018427387904
+div a -10
+print a
+set a 4611686018427387904
+div a -3
+print a
+set a 4611686018427387904
+div a -2
+print a
+set a 4611686018427387904
+div a -1
+print a
+set a 4611686018427387904
+div a 1
+print a
+set a 4611686018427387904
+div a 10
+print a
+set a 4611686018427387904
+div a 4294967296
+print a
+set a 4611686018427387904
+div a 3037000499
+print a
+set a 4611686018427387904
+div a 3037000500
+print a
+set a 9223372036854775806
+div a -9223372036854775807
+print a
+set a 9223372036854775806
+div a -4611686018427387904
+print a
+set a 9223372036854775806
+div a -4294967296
+print a
+set a 9223372036854775806
+div a -2147483648
+print a
+set a 9223372036854775806
+div a -2
+print a
+set a 9223372036854775806
+div a 0
+print a
+set a 9223372036854775806
+div a 1
+print a
+set a 9223372036854775806
+div a 2
+print a
+set a 9223372036854775806
+div a 10
+print a
+set a 9223372036854775806
+div a 2147483648
+print a
+set a 9223372036854775806
+div a 3037000499
+print a
+set a 9223372036854775806
+div a 3037000500
+print a
+set a 9223372036854775806
+div a 4611686018427387904
+print a
+set a 9223372036854775807
+div a -4611686018427387904
+print a
+set a 9223372036854775807
+div a -2
+print a
+set a 9223372036854775807
+div a -1
+print a
+set a 9223372036854775807
+div a 1
+print a
+set a 9223372036854775807
+div a 10
+print a
+set a 9223372036854775807
+div a 4294967295
+print a
+set a 9223372036854775807
+div a 4294967296
+print a
+set a 9223372036854775807
+div a 3037000499
+print a
+set a 9223372036854775807
+div a 3037000500
+print a
+set a 9223372036854775807
+div a 4611686018427387904
+print a
+set a -9223372036854775808
+rem a -2147483648
+print a
+set a -9223372036854775808
+rem a -1
+print a
+set a -9223372036854775808
+rem a 1
+print a
+set a -9223372036854775808
+rem a 2
+print a
+set a -9223372036854775808
+rem a 4294967295
+print a
+set a -9223372036854775808
+rem a 3037000500
+print a
+set a -9223372036854775808
+rem a 4611686018427387904
+print a
+set a -9223372036854775808
+rem a 9223372036854775806
+print a
+set a -9223372036854775807
+rem a -9223372036854775808
+print a
+set a -9223372036854775807
+rem a -9223372036854775807
+print a
+set a -9223372036854775807
+rem a -4611686018427387904
+print a
+set a -9223372036854775807
+rem a -4294967296
+print a
+set a -9223372036854775807
+rem a -10
+print a
+set a -9223372036854775807
+rem a -1
+print a
+set a -9223372036854775807
+rem a 0
+print a
+set a -9223372036854775807
+rem a 1
+print a
+set a -9223372036854775807
+rem a 2
+print a
+set a -9223372036854775807
+rem a 10
+print a
+set a -9223372036854775807
+rem a 2147483648
+print a
+set a -9223372036854775807
+rem a 3037000500
+print a
+set a -9223372036854775807
+rem a 9223372036854775806
+print a
+set a -9223372036854775807
+rem a 9223372036854775807
+print a
+set a -4611686018427387904
+rem a -9223372036854775807
+print a
+set a -4611686018427387904
+rem a -3
+print a
+set a -4611686018427387904
+rem a 0
+print a
+set a -4611686018427387904
+rem a 10
+print a
+set a -4611686018427387904
+rem a 2147483648
+print a
+set a -4611686018427387904
+rem a 4294967296
+print a
+set a -4611686018427387904
+rem a 3037000499
+print a
+set a -4611686018427387904
+rem a 4611686018427387904
+print a
+set a -4294967296
+rem a -2147483648
+print a
+set a -4294967296
+rem a -10
+print a
+set a -4294967296
+rem a 0
+print a
+set a -4294967296
+rem a 1
+print a
+set a -4294967296
+rem a 10
+print a
+set a -4294967296
+rem a 4294967295
+print a
+set a -4294967296
+rem a 3037000499
+print a
+set a -4294967296
+rem a 3037000500
+print a
+set a -4294967296
+rem a 9223372036854775806
+print a
+set a -4294967296
+rem a 9223372036854775807
+print a
+set a -2147483648
+rem a -9223372036854775808
+print a
+set a -2147483648
+rem a -9223372036854775807
+print a
+set a -2147483648
+rem a -10
+print a
+set a -2147483648
+rem a -2
+print a
+set a -2147483648
+rem a -1
+print a
+set a -2147483648
+rem a 1
+print a
+set a -2147483648
+rem a 2
+print a
+set a -2147483648
+rem a 4294967295
+print a
+set a -2147483648
+rem a 3037000500
+print a
+set a -2147483648
+rem a 4611686018427387904
+print a
+set a -2147483648
+rem a 9223372036854775807
+print a
+set a -10
+rem a -9223372036854775808
+print a
+set a -10
+rem a -4294967296
+print a
+set a -10
+rem a -3
+print a
+set a -10
+rem a -1
+print a
+set a -10
+rem a 0
+print a
+set a -10
+rem a 1
+print a
+set a -10
+rem a 2
+print a
+set a -10
+rem a 3
+print a
+set a -10
+rem a 10
+print a
+set a -10
+rem a 3037000500
+print a
+set a -10
+rem a 9223372036854775806
+print a
+set a -3
+rem a -9223372036854775807
+print a
+set a -3
+rem a -4611686018427387904
+print a
+set a -3
+rem a -3
+print a
+set a -3
+rem a 1
+print a
+set a -3
+rem a 2147483648
+print a
+set a -3
+rem a 4294967295
+print a
+set a -3
+rem a 4294967296
+print a
+set a -3
+rem a 3037000499
+print a
+set a -3
+rem a 3037000500
+print a
+set a -3
+rem a 4611686018427387904
+print a
+set a -2
+rem a -9223372036854775808
+print a
+set a -2
+rem a -9223372036854775807
+print a
+set a -2
+rem a -4294967296
+print a
+set a -2
+rem a -3
+print a
+set a -2
+rem a 0
+print a
+set a -2
+rem a 3037000500
+print a
+set a -2
+rem a 4611686018427387904
+print a
+set a -2
+rem a 9223372036854775806
+print a
+set a -2
+rem a 9223372036854775807
+print a
+set a -1
+rem a -9223372036854775808
+print a
+set a -1
+rem a -9223372036854775807
+print a
+set a -1
+rem a -4294967296
+print a
+set a -1
+rem a -2147483648
+print a
+set a -1
+rem a -2
+print a
+set a -1
+rem a -1
+print a
+set a -1
+rem a 1
+print a
+set a -1
+rem a 2
+print a
+set a -1
+rem a 3
+print a
+set a -1
+rem a 2147483648
+print a
+set a -1
+rem a 4294967295
+print a
+set a -1
+rem a 4294967296
+print a
+set a -1
+rem a 3037000499
+print a
+set a -1
+rem a 4611686018427387904
+print a
+set a -1
+rem a 9223372036854775806
+print a
+set a -1
+rem a 9223372036854775807
+print a
+set a 0
+rem a -9223372036854775808
+print a
+set a 0
+rem a -9223372036854775807
+print a
+set a 0
+rem a -4294967296
+print a
+set a 0
+rem a -2147483648
+print a
+set a 0
+rem a -10
+print a
+set a 0
+rem a -3
+print a
+set a 0
+rem a -2
+print a
+set a 0
+rem a -1
+print a
+set a 0
+rem a 0
+print a
+set a 0
+rem a 1
+print a
+set a 0
+rem a 3
+print a
+set a 0
+rem a 4294967295
+print a
+set a 0
+rem a 4294967296
+print a
+set a 0
+rem a 4611686018427387904
+print a
+set a 1
+rem a -9223372036854775808
+print a
+set a 1
+rem a -9223372036854775807
+print a
+set a 1
+rem a -4611686018427387904
+print a
+set a 1
+rem a -4294967296
+print a
+set a 1
+rem a -2
+print a
+set a 1
+rem a 0
+print a
+set a 1
+rem a 1
+print a
+set a 1
+rem a 2
+print a
+set a 1
+rem a 3
+print a
+set a 1
+rem a 2147483648
+print a
+set a 1
+rem a 4294967296
+print a
+set a 1
+rem a 3037000499
+print a
+set a 1
+rem a 3037000500
+print a
+set a 1
+rem a 9223372036854775806
+print a
+set a 1
+rem a 9223372036854775807
+print a
+set a 2
+rem a -9223372036854775808
+print a
+set a 2
+rem a -9223372036854775807
+print a
+set a 2
+rem a -10
+print a
+set a 2
+rem a -3
+print a
+set a 2
+rem a 0
+print a
+set a 2
+rem a 10
+print a
+set a 2
+rem a 2147483648
+print a
+set a 2
+rem a 4294967296
+print a
+set a 2
+rem a 3037000499
+print a
+set a 2
+rem a 4611686018427387904
+print a
+set a 2
+rem a 9223372036854775806
+print a
+set a 2
+rem a 9223372036854775807
+print a
+set a 3
+rem a -9223372036854775808
+print a
+set a 3
+rem a -9223372036854775807
+print a
+set a 3
+rem a -4611686018427387904
+print a
+set a 3
+rem a -4294967296
+print a
+set a 3
+rem a -10
+print a
+set a 3
+rem a 3
+print a
+set a 3
+rem a 10
+print a
+set a 3
+rem a 3037000499
+print a
+set a 3
+rem a 4611686018427387904
+print a
+set a 3
+rem a 9223372036854775806
+print a
+set a 10
+rem a -9223372036854775808
+print a
+set a 10
+rem a -9223372036854775807
+print a
+set a 10
+rem a -4611686018427387904
+print a
+set a 10
+rem a -4294967296
+print a
+set a 10
+rem a -10
+print a
+set a 10
+rem a -2
+print a
+set a 10
+rem a -1
+print a
+set a 10
+rem a 1
+print a
+set a 10
+rem a 2
+print a
+set a 10
+rem a 10
+print a
+set a 10
+rem a 2147483648
+print a
+set a 10
+rem a 4294967295
+print a
+set a 10
+rem a 4294967296
+print a
+set a 10
+rem a 9223372036854775806
+print a
+set a 10
+rem a 9223372036854775807
+print a
+set a 2147483648
+rem a -9223372036854775807
+print a
+set a 2147483648
+rem a -4611686018427387904
+print a
+set a 2147483648
+rem a -4294967296
+print a
+set a 2147483648
+rem a -2147483648
+print a
+set a 2147483648
+rem a -2
+print a
+set a 2147483648
+rem a 0
+print a
+set a 2147483648
+rem a 1
+print a
+set a 2147483648
+rem a 2
+print a
+set a 2147483648
+rem a 2147483648
+print a
+set a 2147483648
+rem a 4294967295
+print a
+set a 2147483648
+rem a 4294967296
+print a
+set a 2147483648
+rem a 3037000499
+print a
+set a 2147483648
+rem a 9223372036854775806
+print a
+set a 4294967295
+rem a -4611686018427387904
+print a
+set a 4294967295
+rem a -10
+print a
+set a 4294967295
+rem a -3
+print a
+set a 4294967295
+rem a 0
+print a
+set a 4294967295
+rem a 3
+print a
+set a 4294967295
+rem a 10
+print a
+set a 4294967295
+rem a 2147483648
+print a
+set a 4294967295
+rem a 4294967296
+print a
+set a 4294967295
+rem a 3037000499
+print a
+set a 4294967295
+rem a 3037000500
+print a
+set a 4294967295
+rem a 9223372036854775806
+print a
+set a 4294967296
+rem a -9223372036854775808
+print a
+set a 4294967296
+rem a -9223372036854775807
+print a
+set a 4294967296
+rem a -4611686018427387904
+print a
+set a 4294967296
+rem a -2147483648
+print a
+set a 4294967296
+rem a -3
+print a
+set a 4294967296
+rem a -2
+print a
+set a 4294967296
+rem a 2147483648
+print a
+set a 4294967296
+rem a 4294967296
+print a
+set a 4294967296
+rem a 3037000499
+print a
+set a 4294967296
+rem a 9223372036854775807
+print a
+set a 3037000499
+rem a -9223372036854775808
+print a
+set a 3037000499
+rem a -9223372036854775807
+print a
+set a 3037000499
+rem a -4294967296
+print a
+set a 3037000499
+rem a -2147483648
+print a
+set a 3037000499
+rem a -10
+print a
+set a 3037000499
+rem a -3
+print a
+set a 3037000499
+rem a -1
+print a
+set a 3037000499
+rem a 1
+print a
+set a 3037000499
+rem a 3
+print a
+set a 3037000499
+rem a 10
+print a
+set a 3037000499
+rem a 4294967296
+print a
+set a 3037000499
+rem a 3037000499
+print a
+set a 3037000500
+rem a -9223372036854775808
+print a
+set a 3037000500
+rem a -3
+print a
+set a 3037000500
+rem a -2
+print a
+set a 3037000500
+rem a 1
+print a
+set a 3037000500
+rem a 2
+print a
+set a 3037000500
+rem a 3
+print a
+set a 3037000500
+rem a 10
+print a
+set a 3037000500
+rem a 2147483648
+print a
+set a 3037000500
+rem a 4294967296
+print a
+set a 3037000500
+rem a 9223372036854775806
+print a
+set a 4611686018427387904
+rem a -4611686018427387904
+print a
+set a 4611686018427387904
+rem a -4294967296
+print a
+set a 4611686018427387904
+rem a -3
+print a
+set a 4611686018427387904
+rem a 0
+print a
+set a 4611686018427387904
+rem a 2
+print a
+set a 4611686018427387904
+rem a 10
+print a
+set a 4611686018427387904
+rem a 2147483648
+print a
+set a 4611686018427387904
+rem a 4294967296
+print a
+set a 4611686018427387904
+rem a 3037000499
+print a
+set a 4611686018427387904
+rem a 4611686018427387904
+print a
+set a 9223372036854775806
+rem a -9223372036854775807
+print a
+set a 9223372036854775806
+rem a -4611686018427387904
+print a
+set a 9223372036854775806
+rem a -4294967296
+print a
+set a 9223372036854775806
+rem a -10
+print a
+set a 9223372036854775806
+rem a -2
+print a
+set a 9223372036854775806
+rem a -1
+print a
+set a 9223372036854775806
+rem a 0
+print a
+set a 9223372036854775806
+rem a 1
+print a
+set a 9223372036854775806
+rem a 3
+print a
+set a 9223372036854775806
+rem a 2147483648
+print a
+set a 9223372036854775806
+rem a 4294967295
+print a
+set a 9223372036854775806
+rem a 4294967296
+print a
+set a 9223372036854775806
+rem a 3037000499
+print a
+set a 9223372036854775806
+rem a 4611686018427387904
+print a
+set a 9223372036854775806
+rem a 9223372036854775806
+print a
+set a 9223372036854775806
+rem a 9223372036854775807
+print a
+set a 9223372036854775807
+rem a -4611686018427387904
+print a
+set a 9223372036854775807
+rem a -2147483648
+print a
+set a 9223372036854775807
+rem a -10
+print a
+set a 9223372036854775807
+rem a 0
+print a
+set a 9223372036854775807
+rem a 2
+print a
+set a 9223372036854775807
+rem a 3
+print a
+set a 9223372036854775807
+rem a 10
+print a
+set a 9223372036854775807
+rem a 4294967295
+print a
+set a 9223372036854775807
+rem a 4294967296
+print a
+set a 9223372036854775807
+rem a 3037000500
+print a
+set a 9223372036854775807
+rem a 4611686018427387904
+print a

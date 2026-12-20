@@ -1,0 +1,106 @@
+message 1:
+<>
+ok values=1 depth=0 sum=0
+message 2:
+<010aff>
+ok values=1 depth=0 sum=0
+message 3:
+error at byte 2: truncated
+message 4:
+error at byte 2: truncated
+message 5:
+error at byte 14: truncated
+message 6:
+""
+ok values=1 depth=0 sum=0
+message 7:
+"\""
+ok values=1 depth=0 sum=0
+message 8:
+"\\"
+ok values=1 depth=0 sum=0
+message 9:
+"\"\\\""
+ok values=1 depth=0 sum=0
+message 10:
+error at byte 2: bad text
+message 11:
+error at byte 1: bad text
+message 12:
+error at byte 3: truncated
+message 13:
+error at byte 3: truncated
+message 14:
+"abc"
+ok values=1 depth=0 sum=0
+message 15:
+false
+ok values=1 depth=0 sum=0
+message 16:
+true
+ok values=1 depth=0 sum=0
+message 17:
+null
+ok values=1 depth=0 sum=0
+message 18:
+error at byte 1: truncated
+message 19:
+error at byte 0: bad reference
+message 20:
+error at byte 0: bad simple value
+message 21:
+error at byte 0: bad simple value
+message 22:
+[
+  ""
+  ""
+]
+ok values=3 depth=1 sum=0
+message 23:
+error at byte 3: bad reference
+message 24:
+error at byte 1: bad reference
+message 25:
+[
+  "a"
+  "b"
+  "b"
+]
+ok values=4 depth=1 sum=0
+message 26:
+[
+  <00>
+  <00>
+]
+ok values=3 depth=1 sum=0
+message 27:
+[
+  <61>
+  "b"
+  <63>
+  <63>
+]
+ok values=5 depth=1 sum=0
+message 28:
+error at byte 7: bad reference
+message 29:
+{
+  "a": "a"
+}
+ok values=3 depth=1 sum=0
+message 30:
+{
+  "a": "a"
+  "b": "b"
+}
+ok values=5 depth=1 sum=0
+message 31:
+error at byte 5: bad text
+message 32:
+error at byte 4: overlong varint
+message 33:
+[
+  "a"
+  <>
+]
+ok values=3 depth=1 sum=0

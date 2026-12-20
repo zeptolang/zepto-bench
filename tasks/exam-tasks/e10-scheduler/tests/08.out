@@ -1,0 +1,14 @@
+9 p0 ended
+27 Net3: step
+74 Net1: 100%
+91 job2 ended
+121 job4 ended
+124 Net3 ended
+148 Net1: 100%
+158 Net1 ended
+p0 9 8 0 0 2
+Net1 158 42 93 10 12
+job2 91 40 32 14 11
+Net3 124 24 69 16 8
+job4 121 33 56 15 9
+core 0 147

@@ -1,0 +1,4 @@
+main.zepto:4:1: error: statements must be inside a function
+    MINI = -9223372036854775807 - 1
+    ^
+    help: put it inside `fn main() { ... }`

@@ -1,0 +1,39 @@
+query 1
+state|n|total
+lost|424|66647
+open|426|64762
+paid|430|62006
+sent|408|61245
+NULL|112|15715
+(5 rows)
+query 2
+customer|s
+NULL|1135
+-82|1007
+274|975
+249|728
+80|723
+-14|713
+243|705
+390|688
+393|687
+259|569
+71|567
+154|505
+-94|483
+40|483
+-57|475
+(15 rows)
+query 3
+size|id
+NULL|898
+NULL|850
+NULL|836
+NULL|825
+NULL|809
+NULL|801
+NULL|795
+NULL|721
+NULL|685
+NULL|661
+(10 rows)

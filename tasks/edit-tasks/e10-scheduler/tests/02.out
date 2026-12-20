@@ -1,0 +1,17 @@
+3 a killed
+3 d: y2
+3 d killed
+3 c: x
+3 c killed
+3 b: y
+3 b killed
+3 e: end
+3 e ended
+a 3 3 0 0 1
+b 3 0 0 2 2
+c 3 0 0 2 2
+d 3 0 0 2 2
+e 3 0 0 2 2
+core 0 3
+core 1 0
+core 2 0

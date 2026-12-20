@@ -1,0 +1,4 @@
+main.zepto:3:1: error: unexpected `def`
+    def shape_of(p: str) -> list[str]:
+    ^
+    help: functions are declared with `fn`

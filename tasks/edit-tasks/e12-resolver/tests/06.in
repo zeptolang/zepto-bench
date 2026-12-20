@@ -1,0 +1,29 @@
+publish a 1.0.0 b?@* c?@=3.0.0 ghost?@>=1.0.0
+publish b 1.0.0
+publish c 1.0.0
+require a *
+resolve
+list
+require b *
+resolve
+list
+require c *
+resolve
+publish c 3.0.0
+resolve
+list
+publish c 3.0.1
+upgrade
+yank c 3.0.0
+upgrade
+resolve
+drop a
+list
+upgrade
+list
+publish ghost 0.9.0
+require a *
+require ghost *
+resolve
+drop c
+resolve

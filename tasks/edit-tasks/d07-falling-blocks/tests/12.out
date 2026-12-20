@@ -1,0 +1,28 @@
+clear 4 combo 1 points 1800
+clear 4 combo 2 points 1850
+clear 4 combo 3 points 1900
+clear 4 combo 4 points 3900
+clear 4 combo 5 points 4000
+clear 4 combo 6 points 6150
+blast 0
+blast 3
+score 19952 rows 24 level 3 pieces 8
+heights 0 3 3 2 2 2 3 3 3 3
+holes 0
+held -
+clear 2 combo 1 points 900
+|I.........|
+|I##...####|
++----------+
+score 20884 rows 26 level 3 pieces 9
+heights 2 1 1 0 0 0 1 1 1 1
+holes 0
+held B
+blast 2
+|I.........|
+|I##.....##|
++----------+
+score 20980 rows 26 level 3 pieces 10
+heights 2 1 1 0 0 0 0 0 1 1
+holes 0
+held O

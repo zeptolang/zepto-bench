@@ -1,0 +1,29 @@
+and a 19
+set b -55
+shl a 1
+rem a 3512083034242023371
+print b
+mul b a
+add a 8787871513472735966
+shl a 31
+and a -4294967296
+and a a
+print b
+set b -1617309225749382902
+neg a
+hex a
+shl a 0
+set b 5003134071400952497
+mul a 3037000499
+mul b 92
+neg b
+shl a 31
+and a 4611686018427387904
+add a -1
+xor a 4294967295
+shr a 32
+add a 8086945272925203490
+print b
+add a 10
+neg b
+print b

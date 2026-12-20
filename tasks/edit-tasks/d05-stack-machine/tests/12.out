@@ -1,0 +1,27 @@
+error line 6: wrong operand count
+error line 7: bad operand a
+error line 8: undefined constant push
+error line 9: undefined constant const
+error line 11: unknown instruction consts
+error line 13: undefined constant const
+error line 16: wrong operand count
+error line 17: duplicate label Big
+error line 22: wrong operand count
+error line 29: undefined constant push
+error line 32: bad operand 1
+error line 35: wrong operand count
+error line 37: undefined constant push
+error line 38: undefined constant push
+error line 39: bad operand -a
+error line 41: bad operand loop
+error line 43: duplicate constant loop
+error line 45: duplicate constant _x
+error line 48: wrong operand count
+error line 49: duplicate constant c1
+error line 51: bad operand 256
+error line 52: wrong operand count
+error line 53: wrong operand count
+error line 54: undefined constant push
+error line 55: undefined constant push
+error line 59: duplicate constant a
+failed: 26

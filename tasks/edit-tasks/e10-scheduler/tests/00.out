@@ -1,0 +1,14 @@
+3 worker killed
+3 boss: next
+3 late killed
+3 boss ended
+3 twin: twin
+3 twin ended
+3 other: mine
+3 other ended
+boss 3 0 0 3 2
+worker 3 3 0 0 1
+other 3 0 2 0 2
+twin 3 0 2 0 1
+late 3 0 0 0 0
+core 0 3

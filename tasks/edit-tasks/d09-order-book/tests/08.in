@@ -1,0 +1,28 @@
+sell a 30 100 show 1
+sell b 5 101 show 2
+buy k1 36 101 fok
+buy k2 31 100 fok
+buy p 5 100 post
+buy q 5 99 show 3
+buy k3 34 101 fok
+book 9
+sell c 12 105 show 5
+sell c 1 1 show 1
+sell s 6 105
+buy w 3 105
+book 9
+reprice c 105
+book 9
+buy v 7 105
+book 9
+reprice c 99
+order c
+order q
+book 9
+reprice c 98
+buy t 4 98 show 2
+reprice t 97
+sell u 3 97
+book 9
+order t
+stats

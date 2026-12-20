@@ -1,0 +1,16 @@
+cursor 4 0 visible
+bells 1
+history 2
+| g.hdbbf be hfadeff.|
+|bfeb.gfdaaggh7      |
+screen
+|?25h                |
+|s -wide word listebh|
+|\fh abhaafehg ad. h.|
+|eg                  |
+styles
+0 0-3: bold underline bg=4
+1 0-19: bold underline bg=4
+2 0-19: bold underline bg=4
+3 0-1: bold underline bg=4
+3 2-19: bg=4

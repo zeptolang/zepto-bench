@@ -1,0 +1,199 @@
+(empty)
+(empty)
+(empty)
+(empty)
+|||
+|||
+|||
+||0|
+|||
+|||
+|||
+(empty)
+(empty)
+(empty)
+(empty)
+|||
+|||TRUE FALSE
+|||
+|||FALSE
+||0|
+|||
+#VALUE!|||
+(empty)
+=FALSE
+(empty)
+(empty)
+(empty)
+(empty)
+(empty)
+FALSE
+(empty)
+FALSE
+="a b"
+(empty)
+(empty)
+|FALSE||
+FALSE||TRUE|TRUE FALSE
+|||
+|||
+0|||
+1||FALSE|a b
+#VALUE!|FALSE||
+(empty)
+(empty)
+(empty)
+(empty)
+(empty)
+(empty)
+TRUE FALSE
+(empty)
+(empty)
+="a b"
+(empty)
+(empty)
+(empty)
+(empty)
+|||
+FALSE|FALSE|#REF!|TRUE FALSE
+||TRUE|
+|||
+|#REF!||
+|FALSE||#REF!
+|||
+=NOT(#REF!)
+TRUE
+#REF!
+(empty)
+#REF!
+FALSE
+TRUE FALSE
+(empty)
+(empty)
+(empty)
+#REF!
+TRUE FALSE
+(empty)
+(empty)
+(empty)
+24
+TRUE FALSE
+|||#VALUE!
+-TRUE|3|TRUE FALSE|TRUE
+|||total sum
+TRUE||TRUE FALSE|TRUE
+|#REF!||TRUE
+|#REF!|24|TRUE FALSE
+|||
+(empty)
+(empty)
+(empty)
+total sum
+(empty)
+total sum
+error: bad formula
+TRUE
+(empty)
+|||1
+|||
+41|3|21|TRUE
+||#VALUE!|41
+24|#REF!||39
+|TRUE|24|-TRUE
+|FALSE|#VALUE!|#REF!
+(empty)
+(empty)
+24
+FALSE
+(empty)
+(empty)
+#REF!
+=FALSE
+=A3+2+TRUE
+|||1
+||TRUE1|
+|3||TRUE
+||#VALUE!|
+3|#REF!|14|24
+FALSE|TRUE FALSE|24|TRUE
+|FALSE|#VALUE!|#REF!
+(empty)
+|||1
+|FALSE|TRUE1|
+|3|1|TRUE
+||#VALUE!|
+47|#REF!|46|24
+FALSE|TRUE FALSE|24|TRUE
+|FALSE|#VALUE!|#REF!
+#REF!
+(empty)
+(empty)
+24
+(empty)
+|||
+|FALSE|TRUE1|
+|3|53|TRUE
+||#VALUE!|
+FALSE|TRUE FALSE|24|TRUE
+|FALSE|#VALUE!|#REF!
+|72||
+#VALUE!
+(empty)
+(empty)
+(empty)
+53|||
+|FALSE|TRUE1|
+|3|96|TRUE
+||1.5|75
+FALSE|TRUE FALSE|-TRUE|21
+TRUE|72||
+||TRUE|
+(empty)
+error: bad formula
+TRUE
+|||
+|TRUE|0TRUE|#VALUE!
+TRUE1|3|68|TRUE
+|||
+|TRUE|1.5|75
+FALSE|TRUE FALSE|-TRUE|21
+TRUE|72||
+1.5
+(empty)
+=(MAX(C1:B1,"a")<=(A1<=A$1))
+(empty)
+(empty)
+#VALUE!
+||TRUE|
+|TRUE|0TRUE|#VALUE!
+TRUE1|3|68|TRUE
+|TRUE||
+|TRUE|1.5|75
+|||
+FALSE|TRUE FALSE|-TRUE|21
+||TRUE|
+|TRUE|0TRUE|#VALUE!
+TRUE1|3|68|TRUE
+|TRUE||
+|TRUE|1.5|75
+|||
+FALSE|TRUE FALSE|-TRUE|21
+68
+(empty)
+FALSE
+(empty)
+=(MAX(C1:B1,"a")<=(A1<=A$1))
+1
+TRUE
+-TRUE
+TRUE
+-TRUE
+TRUE
+="B,)"-NOT(D1)
+TRUE|#REF!|TRUE|1
+#REF!|TRUE|TRUE|#REF!
+FALSE|||
+|0|TRUE|
+|0|0|-TRUE
+61|#VALUE!|#REF!|TRUE
+20|TRUE||TRUE

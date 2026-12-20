@@ -1,0 +1,23 @@
+5 low: no
+5 low ended
+5 high killed
+5 rdy killed
+5 slp killed
+5 lck killed
+5 jn killed
+5 future killed
+5 k killed
+7 last: end
+9 last ended
+low 5 5 0 0 1
+k 5 5 0 0 1
+high 5 5 0 0 2
+rdy 5 0 5 0 0
+slp 5 0 0 5 1
+lck 5 0 0 5 2
+jn 5 0 0 5 1
+future 5 0 0 0 0
+last 9 2 0 0 1
+core 0 7
+core 1 5
+core 2 5

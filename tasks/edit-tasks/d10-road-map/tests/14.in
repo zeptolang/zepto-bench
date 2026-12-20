@@ -1,0 +1,7124 @@
+road 202 limit6404 173 toll limit=1
+road load3615 load5135 745
+road T3901 load3615 43
+road limit7790 8631 614
+road x1964 T4105 391 toll limit=1
+road load7348 x7277 706 limit=2
+road T4902 load2811 280
+road limit3381 limit1096 993
+road 1896 T4902 710
+road limit1497 load1510 809 toll limit=4
+road x4007 limit4997 479 limit=4
+road x5255 5274 919
+road limit5071 load5135 718
+road load4963 x3532 418 toll limit=3
+road 1342 load6605 314
+road x4772 T4488 973 toll limit=5
+road x7190 load2549 839 limit=3
+road T728 T4712 681
+road x5173 3738 395 toll
+road limit4581 T8751 20 toll
+road 8073 T8531 256 toll
+road T1403 load503 818
+road limit3558 T7001 307 toll limit=2
+road T6884 x8440 373 toll
+road 2190 T4013 827
+road x8230 limit5121 682
+road T81 1534 80
+road 4473 limit3325 80 limit=3
+road 4519 limit7148 692 toll limit=2
+road load5448 limit5501 880
+road limit2412 load4258 876
+road T4013 4610 948 toll limit=2
+road T2155 load8261 648 toll
+road T252 limit2300 982
+road T4041 limit1461 62
+road limit6747 load830 732 toll
+road T6302 T4370 270 limit=5
+road limit7413 load3630 884 toll limit=4
+road load346 x6659 3 limit=1
+road load6907 3416 922
+road load5521 load1525 587 limit=3
+road 1507 load6958 322
+road T4096 T4096 686
+road load5156 limit1960 440 limit=4
+road 2057 limit1216 47 toll
+road x4200 load4323 117
+road load5425 load2752 9 toll limit=2
+road limit526 x1948 670
+road x2956 7425 980 toll limit=3
+road T8601 x7481 63
+road load728 611 87 toll
+road limit4163 T7234 472 toll
+road x5705 x7805 113
+road x270 T8159 595
+road 1536 8639 250 limit=1
+road T6475 load1657 525
+road 6070 5274 4
+road limit1935 limit3400 792
+road 2482 limit80 562 limit=1
+road x6559 T6532 769 limit=4
+road x1231 x6659 20 toll limit=1
+road limit6418 limit6359 744
+road 1054 limit1461 696
+road limit7665 T1426 103 toll
+road load5394 limit2785 487 toll
+road 5036 x6217 340 limit=5
+road load6404 load6624 466
+road 6942 limit4051 510
+road load8641 load4575 574 limit=5
+road T5551 limit8519 561 toll
+road load4429 load6295 363
+road T3727 load4271 629
+road T1692 limit7638 967
+road x5032 T5239 327
+road load1437 limit8444 824
+road limit8760 T1692 870
+road T4537 load883 472
+road load8696 load1261 978
+road 2980 limit3942 77
+road 6314 limit4617 48
+road x5327 x1893 536 toll limit=3
+road limit3338 limit6674 128 toll limit=1
+road T397 T7942 79
+road load8291 T808 833
+road limit6758 limit3155 325
+road x4702 x7225 544 toll
+road x8807 load3028 940 limit=3
+road x2385 limit3092 189
+road x4712 load2779 255
+road load6827 limit1225 261
+road x411 x7786 106
+road T7060 7118 283
+road load3411 x6791 782 limit=4
+road x8056 load1580 406
+road T2440 limit112 493
+road load5505 5388 465
+road load1285 limit3416 39
+road load4159 load8241 762
+road x5166 limit6747 62 limit=1
+road T3030 T2306 658 limit=4
+road load6605 T7066 86
+road 717 x4112 705 limit=5
+road limit2463 x225 350
+road 1210 T4370 482
+road T803 x3658 736 limit=1
+road load2581 load6721 303 toll
+road x522 T5348 26
+road 7548 limit6327 248
+road x7805 T3040 154
+road x8354 T1971 515
+road x2029 limit7042 792 limit=1
+road T3640 load7476 40 limit=3
+road limit3037 load8291 613
+road load4235 limit1988 772
+road T7352 2335 585 toll
+road 982 load8099 283
+road 6705 x1012 988 toll
+road load1592 limit5089 705
+road 6248 limit1083 370 limit=3
+road x1622 limit669 83
+road load4231 x5572 789 toll limit=4
+road 3467 T4475 178
+road x1580 x8761 81
+road 705 limit4621 966
+road 5768 x7419 135 limit=3
+road x1167 x7773 108 limit=2
+road 4380 x2040 736
+road limit4828 limit3452 51 toll
+road limit837 limit4605 288
+road 6183 x1110 695 toll
+road T1657 load6993 946
+road T3273 T5224 396
+road x5933 6082 310
+road load6135 3738 772 toll
+road x5311 x7117 323 toll
+road limit2818 T1396 951 toll limit=5
+road limit4692 limit2881 657 limit=3
+road limit1110 load6638 154 limit=3
+road limit5633 x1201 1
+road x3282 T5251 854 limit=2
+road T5782 1566 153 limit=2
+road 6557 limit7093 60
+road load8725 T7212 180
+road T2686 limit2629 635
+road 6642 load3864 478
+road 7761 x5125 226
+road x7876 x4091 910
+road T5518 x8807 220 toll
+road limit486 x7117 287
+road T2382 limit1623 494
+road limit6143 8529 428 toll limit=2
+road x4512 limit6226 260
+road load4604 T708 10
+road limit8212 x8068 953 toll limit=2
+road x2664 limit2378 883 toll
+road load8711 T7408 38
+road load8037 x8054 250
+road x522 4529 143
+road T6475 limit6867 530
+road T5016 load6646 791 limit=4
+road 5807 limit3707 106
+road load3151 4955 59
+road T3306 load227 862 toll
+road x8435 load931 728
+road load225 6243 184
+road 1490 limit6496 496
+road load6116 x3087 717
+road load8183 load7475 792 limit=4
+road T6085 load8219 307
+road load5277 limit3843 65
+road limit7527 load2508 498
+road x8255 T8323 549
+road limit6398 load7458 603 limit=4
+road load6668 limit1513 51
+road load292 3014 95
+road T7672 load5380 571 limit=2
+road T4238 load4535 15 toll
+road load1135 limit6883 752
+road T5224 load1408 680
+road T4252 load494 423 limit=3
+road 5698 x1519 375 limit=2
+road 4301 limit3675 856
+road load3056 x3969 1000 toll
+road 8297 T1386 305 limit=2
+road T1642 1377 805
+road T7893 load4485 951 limit=1
+road limit1430 T3030 730
+road load3982 x345 824
+road T3279 7092 371
+road x211 limit80 627
+road 8470 1535 302
+road 8054 x2952 744 toll
+road x4376 load4835 129
+road 100 2349 22 toll
+road x3962 1828 59
+road load2523 load4963 99 toll
+road T3251 x6777 626
+road limit909 limit6804 403 limit=4
+road limit388 x8027 892 limit=5
+road limit4581 limit4548 786 toll limit=3
+road limit1515 limit7953 959
+road T4690 2978 672
+road x7913 limit4619 769
+road load1248 limit1379 232
+road x1308 3836 709 limit=5
+road x8354 load1354 52 limit=4
+road limit5017 limit1015 602
+road T4657 limit1192 705
+road T4951 load7882 739 limit=2
+road T6112 limit7160 883
+road T1403 x3504 537 limit=1
+road x8967 x1164 31 limit=4
+road limit5412 limit6285 387 toll limit=5
+road x6517 limit7942 769 limit=5
+road load691 8665 854 toll limit=4
+road limit4343 load6439 681
+road 3681 limit5473 881
+road load8841 T7464 764
+road 7601 T685 207
+road x5502 T5293 436 toll limit=2
+road 4614 7575 683
+road x8334 T4824 179
+road load2632 T3144 84 limit=5
+road limit552 x1828 743 limit=3
+road limit1015 T2953 639
+road limit639 x1985 908 limit=4
+road x8872 T1502 311 limit=1
+road x4016 2425 809
+road load1241 load4159 157
+road load1112 x6841 825
+road 8075 load6682 899
+road T5258 x8425 8
+road x8319 4504 540 toll limit=2
+road 5931 8405 507 toll
+road limit3391 limit4588 709
+road limit4928 7012 657 toll
+road x5403 load3705 258 limit=4
+road T7754 limit7756 122 toll
+road limit3338 T6103 890
+road load1694 limit4556 942
+road 4650 limit214 146
+road limit3689 T567 269 limit=3
+road 1959 limit6802 734
+road x8899 x7677 91
+road 5691 limit1567 692
+road 8110 T2258 370
+road load7299 load4258 406
+road x1648 load4692 932
+road load6391 limit183 687 limit=3
+road 1785 1785 241
+road T5421 x1410 968 limit=4
+road x435 x1473 311 toll limit=2
+road 2909 x3114 863
+road x1964 T4105 141
+road T4279 8665 332 limit=4
+road 6674 T1667 837
+road limit701 T4894 608
+road limit6847 x7460 467 limit=1
+road T1032 limit6932 28
+road load7662 8557 210
+road load344 load8204 945
+road load4675 load7642 391 toll
+road 2306 3319 697
+road limit3032 load5339 433 limit=2
+road 3063 limit8172 695 limit=4
+road 8073 x6574 849
+road x5502 load5991 216
+road limit4754 7761 962 limit=3
+road load7131 limit3099 159
+road limit3619 T5421 310 toll
+road x1259 limit6802 570
+road load6845 2334 519 limit=5
+road x90 8557 836
+road load6999 load8372 706
+road limit5564 limit1698 311 limit=1
+road x7717 load8081 330 limit=1
+road T5772 x4495 419
+road limit552 8221 626 limit=4
+road limit112 limit6463 865
+road load3415 limit7782 238
+road 5488 load6410 300
+road limit8287 limit6924 437
+road limit4331 T6059 117 limit=4
+road x1708 T4671 572 limit=1
+road T2629 limit2497 885 limit=5
+road limit6369 load7712 199 limit=1
+road 6150 T7375 557
+road T6261 load4505 998 limit=5
+road load8558 x6231 678
+road limit1358 x6643 149 toll limit=2
+road x3090 T8205 446 limit=5
+road limit1355 limit7438 38
+road 8628 T692 993
+road T1792 x1654 42 toll
+road T4885 load6391 824
+road load2549 T267 200
+road limit755 x260 601 toll
+road load2164 T4105 280 toll
+road 3216 x6396 599 toll
+road 3845 limit5121 956
+road load8773 limit3729 809 limit=4
+road load5318 load4692 961 limit=4
+road x7717 x4161 446 toll
+road x8479 5280 985
+road T8968 5127 576
+road T4013 2190 405
+road T4241 T6250 481 limit=2
+road load1261 x208 280 toll limit=2
+road limit3155 x294 988 limit=3
+road load4251 422 656 limit=3
+road limit7042 load562 765 limit=5
+road 725 4520 336 toll
+road load5380 1646 494
+road load6295 x5188 812
+road load8881 T5780 911 limit=5
+road load4986 load388 568
+road x5429 limit2881 706
+road load50 T4902 119 toll
+road x7433 T252 200 limit=2
+road T3285 load4587 223
+road x8872 T7375 467
+road T397 load2785 510
+road limit4588 load7799 397
+road 1124 T803 706 limit=2
+road 3654 T6723 886
+road limit1632 8772 460 toll
+road 7899 T1032 40 toll limit=1
+road 837 x8336 448
+road 4461 T2036 368 limit=4
+road x7491 limit3338 754
+road x7419 x4541 611
+road 277 8168 270 limit=2
+road x3008 load3214 893
+road x8089 5807 694
+road T8205 x4764 122
+road limit8206 load4781 505 toll
+road 6314 x1001 496
+road limit2555 limit2881 213
+road limit3142 load2040 913
+road load4332 7548 371
+road 6117 limit4953 216
+road 4428 limit6747 225
+road load6984 limit7942 695
+road load7999 x4113 294 limit=2
+road load6992 4955 484
+road load6135 3738 631
+road load2046 load5867 748 limit=4
+road x5142 load5135 529 limit=2
+road load2638 x947 939 limit=2
+road load1580 x3573 866
+road T5955 limit7200 597
+road x1186 4384 401 limit=4
+road limit5436 1908 850
+road 3802 T1926 470
+road 3882 8470 686 limit=3
+road T7639 8211 265
+road x4813 T2967 471 limit=4
+road limit245 T1551 57
+road T5518 load5136 287 limit=2
+road 543 load8940 622 toll limit=1
+road load2906 6888 947 limit=5
+road T415 limit1083 316 limit=5
+road load6404 8169 986 limit=5
+road x6667 limit5330 154
+road x5634 load7847 532 toll
+road load7799 x5634 622 toll
+road 100 limit4210 586
+road x660 limit4553 346 toll
+road limit2871 load4229 976
+road T6947 x6344 626 limit=5
+road x3065 x6392 824
+road limit4514 6038 372
+road load3534 limit2460 558
+road 2131 load3341 432
+road x1395 x5568 98 limit=2
+road 4638 limit3289 977 limit=4
+road T5781 limit2662 832
+road T1778 T3493 591 limit=2
+road T1678 x4892 260 limit=1
+road limit926 load7348 659
+road x7969 8075 622
+road 4173 limit4828 757
+road x1128 limit6932 958 toll limit=1
+road x8385 x1581 564
+road limit6883 x3065 148 limit=4
+road x5434 x5452 984
+road x2029 limit1467 996
+road load2034 T5330 556 limit=1
+road load7519 8053 294 limit=1
+road 4347 x7503 304 toll
+road x4833 load7291 902 limit=2
+road T7297 8639 528
+road load691 T7754 444 toll
+road x5058 T4492 269
+road load2057 T1507 91 toll limit=4
+road limit3608 limit8760 31
+road limit4748 x2846 348
+road 8405 T6323 869
+road limit4397 5522 382
+road x7236 limit5705 516 limit=5
+road load5870 load529 607 limit=5
+road load5104 limit701 122 limit=2
+road x6744 2349 350 toll
+road x3937 x1828 34
+road 2700 5737 561
+road load7532 x187 851 limit=3
+road T7965 x1424 191 toll
+road T3281 T7040 502 toll
+road T2244 limit214 257
+road T4013 limit6066 954
+road limit3346 4504 280
+road T1936 T1902 953
+road T3574 x194 489 limit=4
+road T4096 T7276 31
+road T3727 load4271 471
+road limit5995 6220 12 toll
+road load5131 T8066 117 toll
+road load5104 4239 610 toll
+road x5384 limit7354 805
+road limit3902 load6714 147 toll
+road x8729 5665 410 toll
+road load5224 7446 424 limit=5
+road load8748 load3489 899
+road 6812 x7372 484 limit=3
+road 956 load8987 519 limit=4
+road limit5353 load931 986
+road load3705 limit2947 309 limit=5
+road T1494 limit7769 786
+road 128 limit6127 121 toll
+road 6248 6986 463 limit=5
+road x92 T5747 237 toll limit=4
+road load5617 load2611 872
+road 2080 2080 446
+road load5093 122 738
+road 5116 load8691 758
+road 1577 T7495 981 limit=1
+road 5111 T2244 219 limit=5
+road x4113 load7999 164
+road load5366 x1410 105 limit=3
+road T5781 T3791 410
+road x4596 x2830 935 toll
+road limit4670 x8806 630
+road x1068 T8032 204 limit=2
+road x2849 limit4556 479
+road x437 991 849
+road T1396 load2736 963
+road limit7234 6141 101
+road T1084 T3440 152
+road x4376 x8027 580 limit=4
+road limit889 limit5148 771
+road T8080 T8316 179 toll limit=1
+road load1525 x6210 102
+road load8839 T3713 909
+road limit4621 T3171 59
+road x7795 limit3642 844
+road limit4037 T4020 722 toll limit=4
+road load1069 x2602 381 limit=5
+road T8779 8190 937 limit=1
+road limit7238 869 581 limit=1
+road limit4657 x6693 649
+road 6812 load4535 521
+road x1422 T8650 848
+road limit6058 x8573 818
+road T1993 T671 428 limit=4
+road T1106 load3234 105
+road load420 T6250 580
+road load1292 x5488 647 toll
+road x4772 load7463 927 toll
+road x515 load6958 788 limit=1
+road T5348 limit1015 520
+road 2211 load7897 132 limit=3
+road limit5436 1908 143 limit=4
+road load2894 7040 464
+road x3573 6873 79 limit=1
+road limit5289 x6231 383
+road x6659 6015 863
+road x211 limit1497 180
+road limit4204 1342 18
+road 1908 load1819 528
+road load3056 load4049 814
+road T784 limit5840 780
+road 8411 load2549 793 toll
+road 725 5428 512 toll limit=5
+road 5691 8053 588
+road T5277 load4963 723 toll
+road load883 6243 855 limit=1
+road load989 limit4356 372
+road load4871 load7882 168
+road x5766 load3918 440
+road limit549 1796 958
+road T2383 6498 626 limit=1
+road limit1261 T3453 618 limit=4
+road x6478 load2008 163 toll limit=4
+road x8290 x3614 306 toll
+road load7737 T8229 739 toll
+road T821 2956 66
+road x4312 T5421 557 toll
+road limit7093 1828 921
+road T5772 6919 522 limit=4
+road x515 8983 965
+road load3532 limit4512 369 limit=3
+road limit859 T124 230
+road T7375 T6344 939 toll
+road limit3438 load8704 97
+road 5756 limit8858 529
+road limit4137 load174 465 limit=5
+road x522 8631 764
+road load3534 limit2727 348 toll
+road 3467 2758 692
+road load562 x5453 638
+road T5934 load6036 335 toll
+road limit1083 load3400 296 toll
+road 611 limit6555 960
+road limit5293 98 890 toll
+road 190 5465 909
+road limit5787 x1017 408
+road 6802 x420 679
+road T63 x1259 215
+road load8519 limit3391 944
+road x2747 3014 521 toll
+road x187 T3140 147
+road limit8212 x3729 565 limit=1
+road T1093 x8312 273
+road 4519 limit6224 920
+road x7795 limit3942 796
+road T8710 x6397 939 limit=1
+road load4251 7467 617 toll limit=2
+road 3496 T7668 748
+road limit6747 load4959 415
+road x8336 8628 304
+road x4564 load7214 562 limit=2
+road load2836 1499 639 toll
+road load8360 load5030 193 toll limit=4
+road x5311 limit1776 930 limit=5
+road x4564 T5829 869 limit=5
+road limit5726 limit863 312 limit=1
+road load7999 load50 339 limit=4
+road load2025 7118 420
+road load5135 x2040 628
+road T7297 5376 211 limit=5
+road limit6222 T837 578
+road load1337 T8073 990
+road load2327 load5030 63 limit=1
+road T3350 load5885 424 limit=3
+road limit7967 load3984 255
+road load6999 limit1421 616 limit=4
+road T821 limit7446 891 limit=3
+road T5535 1042 300
+road limit7833 limit6206 877 toll
+road load1022 2397 294 limit=3
+road limit4969 2599 850
+road x2259 8297 756
+road T5577 T1902 912 limit=4
+road T1494 5465 284 limit=3
+road T6388 2818 659 limit=5
+road x8806 limit4670 267
+road limit5564 limit1698 535 toll
+road x6665 T5934 150
+road limit8505 x5481 264
+road T472 limit7941 822 limit=4
+road load5318 3654 878 limit=4
+road 4250 load5394 688
+road x660 limit4553 334
+road x7773 x2610 765
+road limit3381 T8534 45
+road load1140 limit8466 959 limit=1
+road load4663 limit3788 988 limit=5
+road limit7349 limit1593 630
+road x3742 975 441
+road 1727 load799 880 limit=3
+road T1770 T2629 568
+road load8711 8463 861 limit=4
+road T7147 x1380 624
+road 226 limit8696 402 toll
+road limit1216 x6814 562 limit=2
+road load7091 T1396 624
+road limit5489 T662 958
+road load1370 x8252 637
+road load6845 2334 532
+road T8779 T8929 728
+road T7639 T7876 328
+road 1586 load245 311 toll limit=3
+road limit6961 load7299 387
+road 6483 6483 348
+road x8385 4060 305
+road T4228 load4546 390
+road limit2332 x4493 814 limit=5
+road T8463 limit8533 314 toll limit=4
+road x7872 T570 333 limit=4
+road limit6058 T8484 407 toll
+road T6696 limit1216 66 limit=1
+road x5663 load3431 61
+road x2310 limit4894 186
+road T6085 load8219 264
+road limit2274 T6143 787
+road x4813 1473 913
+road 2528 T1905 976
+road T5150 limit349 534
+road x3027 4519 967
+road T3291 x4477 805 limit=1
+road x3471 T7561 14 toll limit=5
+road limit598 T5664 867 toll
+road limit2415 T4233 303
+road load6513 T4499 249 toll limit=5
+road 2131 T3251 211 limit=2
+road T685 412 87 limit=2
+road load4485 6789 696
+road T81 limit5330 717
+road load3957 T3281 210 limit=5
+road 954 T1294 936
+road limit488 2114 425 toll
+road limit2756 limit4367 509 limit=1
+road x4038 8100 231 limit=4
+road x7482 load3645 515 limit=2
+road load6592 load6827 429
+road 493 T4537 235 limit=1
+road 8109 x7544 585 limit=2
+road x5553 x6110 150
+road x1148 x6659 915
+road limit2443 T1984 959
+road load2578 x6068 173 limit=3
+road load4176 T567 810 toll
+road x3976 load2547 883 toll
+road T3954 load2736 411 toll limit=1
+road x1424 6959 34
+road T5336 load6721 628
+road limit4605 x2849 615 toll limit=3
+road 3792 load4793 763
+road load697 T6947 784 limit=2
+road T4013 limit6163 382
+road x3799 T1603 64
+road x3614 limit669 586 limit=4
+road 5862 T6518 957
+road 3154 limit4137 704 toll limit=5
+road load247 T6652 621
+road T3144 T6073 709
+road limit1935 limit5351 383 toll
+road x3885 8207 227 toll
+road load5478 T6466 906 limit=5
+road load5635 7764 689
+road 1109 x2754 319 limit=5
+road 1210 2159 72 limit=4
+road limit1192 T5474 839 limit=2
+road 190 x816 279
+road load2980 load8519 608
+road x7600 limit837 352
+road T81 4518 75
+road load3528 x8089 460
+road limit62 T5336 947
+road T6103 load2811 23
+road limit2336 load5617 26 toll limit=1
+road limit5378 load1145 352 limit=4
+road 4150 4349 187 limit=4
+road T8745 load6542 234
+road T6302 limit7441 45
+road 4340 limit4228 598
+road limit634 x3025 406 limit=4
+road limit2964 load8219 116 limit=1
+road limit4787 load1510 122 toll
+road T2539 x5663 567
+road load269 load4461 757
+road limit8724 limit6496 943
+road T4233 limit2415 828
+road limit1855 limit4436 610 toll limit=1
+road T2549 load8839 208
+road limit3395 limit6188 678
+road load1656 limit8043 907
+road 5691 T8968 103 limit=1
+road x4113 load7743 185
+road limit2460 load3528 53 limit=3
+road limit7438 load5174 126 toll limit=1
+road load5538 T8482 625
+road x2969 6942 195
+road load8004 T3370 312 limit=1
+road x6397 load4768 143 limit=1
+road 7118 4428 551
+road limit683 x6800 143 toll
+road load2164 limit3466 243
+road T6278 limit6231 269
+road load890 7810 23 limit=3
+road 1923 3845 742
+road 8053 6534 822
+road 3334 1923 709 limit=2
+road 1546 5535 993 limit=2
+road x8729 load4993 199
+road x6530 T5838 952 toll
+road T8745 limit5462 948 limit=1
+road limit3155 x8871 691
+road T6491 6082 671 limit=1
+road limit755 x1455 155
+road T1299 3431 470 toll limit=5
+road limit1375 248 535 limit=1
+road 5794 load8186 483 toll
+road load1379 limit957 483 limit=2
+road T3251 limit3061 571 limit=5
+road 6935 limit8466 454 toll limit=4
+road T7870 x6397 40
+road x6630 2932 80 toll
+road limit1567 6646 511 limit=5
+road limit3325 T8776 483 limit=2
+road 4655 limit4307 896
+road x8023 limit5862 374
+road limit5017 1037 709 limit=4
+road T4894 load5104 337 toll
+road x6735 x940 142 limit=5
+road load3378 limit8250 262 toll
+road T5720 limit3968 952
+road limit1379 T747 211
+road limit2845 x8355 248
+road load5569 8009 869 toll
+road limit8220 T3713 961
+road T6058 limit8696 905 limit=2
+road load145 6117 16
+road T1978 595 807 limit=2
+road 479 limit6005 309
+road load2417 287 976
+road limit2539 5846 359
+road T6143 limit6544 549 toll limit=3
+road 5508 T4400 851 toll
+road 705 349 784 toll
+road T8205 x4764 190 limit=3
+road limit2460 T6947 675
+road 3088 7787 237 limit=3
+road x660 load6910 293 limit=5
+road load8787 T864 285
+road T6356 3288 445 limit=4
+road load6952 load2164 627
+road 3780 3852 318
+road T4875 T636 339 toll limit=4
+road 2818 1001 465 limit=2
+road x5226 load6999 96
+road limit1493 x2848 800
+road load5538 T415 822
+road x0 load377 485 toll
+road x6231 5807 66 toll
+road limit6203 load8839 591
+road x1871 x8252 206
+road limit3288 8051 503 limit=3
+road x5125 limit1424 658
+road load2343 limit4514 913 toll
+road load5416 T4973 917 toll
+road load2736 load1631 266 limit=2
+road limit5359 limit8022 372
+road x7876 4809 142
+road T1740 T298 424
+road 2109 limit6058 676 limit=2
+road limit3431 limit1374 199 limit=5
+road x2385 limit3092 59 limit=3
+road T2213 7100 377
+road 956 6189 623
+road limit5719 T5781 77
+road T6783 load6721 751
+road load5848 x3349 414
+road load4049 x445 875
+road x3193 x4317 11 toll
+road x7805 T2539 634
+road T6058 limit902 441
+road x4225 x6521 165
+road load2376 limit6883 953
+road T837 3681 611
+road limit6007 load399 251 limit=5
+road load3489 limit8981 805
+road T4557 limit4758 94
+road load4807 T6462 982
+road 611 827 433 toll limit=1
+road T2250 x7544 448 toll
+road 488 1138 800
+road T4174 limit4748 96
+road load8338 x3745 134 limit=3
+road x952 x6392 46
+road limit909 3757 766
+road load6605 T6143 512
+road load3345 x3471 515
+road limit8533 1323 434
+road limit3942 1661 224
+road T4071 T4412 911 limit=4
+road x3469 limit2700 337
+road x6752 limit2818 86
+road load8183 T5277 123 toll
+road load8037 T3057 989 toll
+road limit4557 load7392 266 limit=2
+road x3575 x411 928
+road load2025 x6669 273
+road load7340 x5318 898 limit=5
+road 6674 limit8114 376 toll
+road load7596 x8807 730 limit=1
+road limit3729 limit6198 533 toll limit=4
+road T6278 load5131 669 limit=3
+road load3528 4173 769 limit=3
+road T1947 limit5023 263
+road T5277 limit4514 92
+road load6372 load2655 55
+road 8075 4240 66
+road x4635 x6278 289
+road limit4231 load7200 570
+road limit6224 load2638 793
+road limit6005 x947 679 limit=5
+road load1525 limit4071 158
+road 3014 load1453 164
+road 4610 T4013 796 limit=3
+road T6693 load3440 91 toll
+road x3745 load6295 102 toll
+road load2363 8927 862
+road load5870 limit4170 600 limit=1
+road load5635 1126 141 toll
+road 2159 load7340 474
+road T7197 T5205 806 limit=1
+road x6814 8876 923
+road load1597 load3292 877
+road limit175 load145 374 limit=5
+road 5175 190 615
+road limit5398 load3761 1000
+road x4317 limit2845 985
+road x3866 load8940 754 limit=2
+road limit7941 7092 612
+road x3025 load2078 38 limit=5
+road x947 limit663 423
+road x6464 x5572 883 limit=1
+road 8796 T8041 492 limit=3
+road x7872 543 672 toll
+road T307 4060 674
+road x3349 4151 220
+road T3103 72 213 limit=5
+road limit2662 load2282 794 limit=5
+road load7339 limit6883 321
+road T1158 4461 381
+road load2183 x6905 301
+road T1778 load5587 478 toll
+road T857 limit2811 168
+road x3866 1931 510
+road T4786 limit165 93
+road load3534 3334 455 limit=2
+road load8006 T3103 475
+road x3866 x2835 336
+road 4969 limit6357 26
+road load8099 T3735 359
+road load6116 T6957 684
+road limit8487 load7066 208
+road T6044 limit6496 955
+road T567 T6818 344
+road x6392 load3790 426 limit=1
+road load2847 T1806 543 toll
+road T7242 T2629 912
+road x6924 2159 999
+road x3716 x1128 614
+road T4192 7810 496
+road load3674 T7442 262 toll limit=1
+road load8154 limit6705 294
+road x7164 T1936 940 toll
+road 2313 load8725 816
+road load1145 457 6
+road x5507 limit5719 718 toll
+road 8168 4354 373 limit=3
+road x4856 T444 539 limit=2
+road T1617 limit5840 167
+road 1923 x5453 514
+road limit7670 T8941 46
+road limit63 x8290 9
+road limit1374 limit4692 828 limit=3
+road limit5258 4837 360 limit=4
+road x402 T97 43
+road x6731 load2473 467 toll
+road T4192 7810 201
+road x3025 limit634 851 limit=4
+road 435 6189 240 toll
+road load3816 x2310 438
+road 8534 x101 179
+road 6959 limit3715 812 limit=4
+road x5973 T4543 552
+road 5684 load1559 417
+road 1945 T6475 587 toll limit=5
+road T2397 limit8508 158 toll limit=2
+road limit7181 7505 654 limit=4
+road load4774 load1360 49 limit=3
+road T2953 7569 262 limit=1
+road limit6172 load6196 59 toll limit=2
+road limit1459 x411 367 limit=2
+road T8702 limit7757 140 limit=2
+road limit6143 limit2947 585
+road T1947 load5974 356
+road load1224 limit4137 951
+road limit2785 x660 404
+road limit4619 1646 147
+road x1012 x6744 901
+road load5505 load4672 159
+road load3028 4068 407
+road x4312 load225 43
+road load4546 limit859 440 limit=5
+road 6996 T2138 762 limit=1
+road limit2061 load2363 792
+road x4990 x4091 980 toll
+road x6397 T6073 178
+road T6696 8876 251
+road load8252 x2255 502
+road x3008 limit909 21
+road 4340 limit4228 769 limit=2
+road limit5256 limit3707 20 toll
+road 5756 T7754 495 limit=4
+road T2011 load6646 984
+road load1022 load2451 64 limit=5
+road 5116 3112 674
+road x1766 T4489 87
+road limit4792 load5656 983
+road load8785 1001 172
+road x0 limit4020 943 toll
+road T6143 x8634 585 limit=4
+road 1023 x5618 906 toll
+road 5277 load641 906
+road 1253 limit5351 550 limit=4
+road 6156 load4429 528
+road 5505 x5429 254
+road limit6208 load3790 440
+road limit3142 load2040 240 limit=2
+road load8219 limit5412 590
+road T8385 T8810 3
+road limit4553 limit3046 345 toll
+road limit7757 load3674 248 limit=3
+road T6058 8349 434 toll limit=3
+road x3440 x7109 616
+road load4781 T3194 995
+road load3308 limit6398 258 limit=5
+road x629 2114 725
+road load4663 load6323 746 limit=3
+road load6266 x8430 598 toll
+road x2040 load4202 114
+road T6143 x8573 432 limit=1
+road 8073 T8776 600 toll
+road load8668 6428 373 limit=5
+road T8973 limit349 473
+road T1938 limit8287 727 toll
+road 2721 7569 107
+road x4003 T6652 399
+road T5895 load2652 320 toll
+road load3411 load8849 465 limit=3
+road T3901 T4233 582
+road 7036 x4452 669
+road x3643 8044 772
+road 827 3063 961 toll
+road 991 load818 984 toll
+road 2482 limit1459 665 toll limit=5
+road limit4553 limit8350 463 limit=3
+road load541 x7137 289
+road limit6747 load830 833 limit=4
+road limit2818 load5093 340 limit=1
+road x6411 limit7429 891
+road T4017 8169 25
+road load6439 limit183 828
+road 4124 load119 157
+road 2934 load4718 924
+road load1952 load3790 44
+road 6189 x8435 891
+road x3895 limit6327 13 limit=4
+road x0 limit6359 57
+road limit4797 5768 910 toll
+road limit2782 x8262 725
+road T8201 3088 666
+road load5055 limit4605 518
+road T3240 5665 291 limit=2
+road T8968 limit5361 158
+road load4485 5979 838 limit=5
+road 2809 1377 409 limit=3
+road load1510 2743 668
+road limit7739 T3040 701 toll limit=3
+road limit8162 x6266 604
+road limit4051 6942 345
+road 5782 limit6327 853 toll limit=1
+road load6323 T2897 377
+road T4935 x173 353 limit=1
+road limit1467 load562 340 toll limit=5
+road T6261 x6230 177 limit=3
+road T6818 T1081 800
+road 6394 6394 894 toll
+road x2178 limit3032 514 limit=3
+road load1656 load1063 315 limit=3
+road x5120 T6108 379 toll
+road T3194 load3498 991
+road x4697 8044 458
+road T6626 x363 222 limit=5
+road T965 T1081 234
+road limit2497 x8199 539
+road x8440 T7352 325
+road x1622 x6928 641
+road load8372 94 615
+road 6030 limit2025 166
+road T5421 x5502 349
+road 5768 T5535 111 limit=4
+road load5448 1959 315 limit=5
+road load7359 8075 830 limit=5
+road limit5014 x212 688
+road x2500 4798 965
+road T2723 1838 794
+road x92 5496 15 limit=1
+road limit1515 x4602 629 limit=3
+road load728 x673 824
+road x8199 load4648 954 limit=2
+road load786 load7013 391
+road x102 load2739 321
+road T7370 8483 889
+road 4798 T2629 619 limit=3
+road 7764 limit3408 258
+road x3242 7612 399 limit=5
+road x8565 load4986 949 limit=1
+road 4872 8297 984 limit=5
+road x8262 T57 649
+road T4760 x1708 131 toll
+road load344 load8204 421
+road x420 930 291 limit=3
+road x8230 limit4436 898
+road 725 limit7963 608
+road T3735 limit3299 499 toll limit=4
+road load7519 x6905 382
+road limit8995 x5568 779
+road limit7638 limit7963 554
+road 122 T7289 108
+road 2959 1359 713
+road 2466 T3306 585 limit=2
+road 644 x1850 982 limit=3
+road limit7336 load340 884
+road 6279 x5481 148
+road load4251 load6116 896
+road x2227 limit8669 992 limit=4
+road limit6372 load3558 563 toll
+road x2332 306 398
+road load8773 2850 265
+road load5188 limit3142 626
+road load4317 limit1623 928
+road load1224 limit6372 728 limit=4
+road limit547 T2629 846 toll
+road x1186 T8534 899
+road limit4605 378 500 limit=3
+road T6723 x75 651
+road T6836 limit500 382 limit=5
+road limit63 2283 585 limit=3
+road T1507 T5250 24
+road limit1421 x3749 731
+road T2063 8483 49 toll limit=5
+road T7276 limit6674 321
+road T5840 limit7156 567 limit=2
+road x7699 limit3689 434
+road T318 5846 696 limit=3
+road 378 load8408 196
+road load4993 T5955 149 limit=4
+road limit3083 x7655 588
+road T930 load7054 181
+road load2363 load4963 622 toll limit=3
+road 2932 limit3004 726 toll
+road T6451 8983 279
+road x6296 limit5156 791 toll
+road 8463 2847 351
+road T4537 x1410 692
+road x6231 226 72
+road load6088 2932 768
+road T3103 T8760 132 limit=4
+road limit1884 2758 61 toll limit=2
+road load3864 x4387 329 limit=3
+road load5152 T8121 503 limit=4
+road T1993 load4774 731
+road limit8865 x7419 107 limit=3
+road load1901 limit8714 767
+road x5142 load3361 679 toll
+road 6066 limit891 151
+road limit4277 T2629 434
+road 3154 load1224 66 toll
+road limit2811 limit1430 705 toll
+road load4672 limit1623 492 toll
+road limit7093 T3572 173 limit=2
+road T2629 limit5705 993
+road x6344 3334 705
+road limit7639 x7454 589
+road limit4581 limit2571 998
+road 3431 6183 208
+road load691 T4279 741 limit=3
+road 8053 x260 406 limit=4
+road limit8696 limit4621 665
+road 4349 limit8444 638
+road T5535 5768 141 toll
+road x6800 limit4243 603 toll limit=5
+road T2824 3641 650
+road limit6225 T5251 345
+road load4176 load2021 86
+road load245 load4977 788
+road 4151 2029 756
+road 3654 T784 94
+road T4894 load5104 292
+road x6933 load541 101
+road limit4236 2909 974
+road x4079 load7544 45 toll
+road x8089 1930 297 limit=3
+road x4722 6705 918
+road load3603 T1218 636
+road 1507 x3614 97
+road limit6143 limit1240 7
+road load4429 6156 427
+road x2694 T6219 325
+road x5038 6852 188 limit=2
+road limit1772 load8722 581
+road limit8789 x3065 654
+road x1964 T4105 292
+road T4670 T3144 846
+road load8679 limit5121 441
+road x2569 x173 341
+road limit1580 4103 986 toll
+road T2383 T4509 854
+road x2193 x3349 543 limit=3
+road limit44 load5030 803
+road 2142 limit6705 556
+road T7880 5388 685
+road x126 975 900 toll
+road limit2845 x4899 422
+road x4019 7586 860 limit=2
+road 1323 limit4163 784 toll limit=2
+road x6588 limit4071 369
+road 7012 load7414 207
+road T6003 T4400 330
+road x8797 T6254 401
+road load2356 x0 867 toll
+road 3550 limit6404 384 limit=2
+road limit6924 limit8673 645 limit=3
+road load8408 limit902 460 toll
+road T4064 limit1935 660
+road 6314 2024 748 limit=4
+road 6557 load3560 634 limit=5
+road 4841 8349 979 limit=2
+road x3156 x5568 850
+road 5812 3622 140
+road T3227 limit1772 332 toll
+road x6233 6183 660
+road T7330 1626 592
+road load1631 load8167 457
+road x8082 limit5246 688 toll
+road T397 4980 865 toll
+road 6324 T2824 197 limit=3
+road x5125 x6296 480
+road limit4787 load8385 942
+road 6590 limit4841 513
+road x7192 x1395 613
+road 4872 limit7455 177
+road 6183 T1299 461 toll limit=3
+road 4805 limit8995 724
+road T5829 4946 313 toll
+road load1360 T8774 629
+road load562 x5453 104
+road x5311 x1380 565 limit=1
+road x7137 T1422 554
+road load4198 x430 424
+road x7404 T6245 791 limit=5
+road load4774 7010 975
+road 4638 limit2700 215 toll
+road load6907 1776 265 limit=1
+road T2833 limit472 516 limit=3
+road T8785 1958 957 limit=4
+road limit6674 limit6222 950
+road x7348 x1412 227 limit=5
+road x6277 T1426 58
+road x7480 load5175 22 limit=1
+road x8027 T3714 841 limit=2
+road limit5309 x5427 711
+road limit3872 limit49 797
+road 853 x5865 906
+road x1654 T7531 1000 toll
+road limit4657 load2591 543
+road load4429 limit4520 990 limit=5
+road T1341 load8892 613
+road load1515 x660 390 toll limit=5
+road 1566 8855 927
+road limit5428 limit5913 309
+road limit3466 load2164 733 limit=1
+road x4564 limit8054 856 toll
+road load3400 T4492 506
+road load799 limit8250 19 limit=5
+road limit1774 2278 552 toll
+road load6546 load1656 150
+road load1022 T1617 263
+road x3339 x2981 491
+road T8650 1945 45 limit=1
+road T1551 688 548 limit=5
+road T2258 T7464 660
+road load8398 T4105 912
+road limit1335 limit2498 748 limit=4
+road T8929 3792 902 toll limit=1
+road 6891 load7520 75 limit=3
+road T7040 limit7149 432
+road load3248 x425 435
+road x3962 load5681 792 limit=1
+road limit6804 x2873 781 limit=1
+road x5865 limit3092 719
+road T4174 limit4397 317
+road load4484 load2034 604 limit=2
+road load5587 x3144 621
+road 4070 load6638 601
+road load8993 x3850 947
+road limit7620 T7531 582
+road limit8346 limit3248 834
+road 3014 x5318 858 limit=4
+road load4704 load4231 325 toll limit=2
+road load5809 5376 343
+road limit8538 limit5326 852 limit=2
+road x2764 T6709 959
+road load4429 6642 947 toll
+road T3186 limit5436 41
+road load5593 4529 652 limit=2
+road T4174 limit4397 385
+road T6042 load4677 962 limit=2
+road T4885 T3629 995
+road load3361 x2040 816 toll
+road x6665 4830 479
+road x6712 limit8999 559
+road limit1769 limit7091 59 toll
+road 3802 T1926 173 limit=5
+road x8566 8772 740
+road limit2539 x7277 411 toll
+road x6802 T8067 215 toll
+road T6451 x106 900
+road load8004 load7864 139 toll limit=3
+road x7164 limit1334 951
+road load8885 limit7757 911
+road load377 load2356 886
+road 6971 limit2756 414 limit=1
+road load4335 limit1461 303
+road load5315 load5919 251 limit=2
+road limit3325 T8776 934
+road x7137 limit2025 77
+road 1546 T2897 379
+road 3444 x8591 354 limit=1
+road 4722 limit1375 420
+road x3558 T3714 750
+road 2372 x6574 458
+road 7508 1945 164
+road x8312 1473 681
+road limit4696 767 924 limit=2
+road T1426 limit6398 310
+road load5224 limit4621 703
+road x3080 T781 334 limit=2
+road 4793 limit4711 875 limit=1
+road x2552 x942 518
+road limit2332 x4493 130 limit=3
+road x102 3365 107
+road T1507 T5250 910
+road 3468 x5866 194
+road 6906 limit7354 378
+road x3976 x8495 762
+road 8044 1417 139
+road x8773 limit8714 915
+road 2466 load8154 833 limit=3
+road limit6674 T2458 871 toll
+road x8089 7712 581
+road x3716 x8262 20
+road T8751 limit4581 591 limit=5
+road 2278 load5361 958
+road 8950 limit3431 991
+road x3339 limit8184 835
+road 1342 T4594 976
+road limit3431 limit2923 29
+road T8323 limit171 934 toll
+road x6813 load8641 228
+road limit5359 load4231 571 toll
+road load8558 limit7953 612 toll
+road limit8681 load7662 613
+road x7699 x5717 290 toll
+road load36 load7864 585
+road 1657 load8849 901 toll limit=5
+road 5465 x816 435 toll limit=5
+road load5314 6646 194
+road x5038 load931 971 toll
+road x6879 load1657 152
+road 853 x5865 487
+road limit4436 limit1855 581
+road limit7773 x6517 493
+road limit8760 2142 878
+road 5092 load588 756 toll
+road T1294 x8929 851
+road limit1623 x3129 581 limit=2
+road load799 limit8250 191
+road load6827 T6080 581
+road x5380 load4202 438
+road limit3141 load4648 830
+road limit5840 x411 383
+road limit8981 4070 232
+road 3112 8628 341
+road 7118 load2025 123 limit=5
+road T3425 T4279 95
+road 3836 3603 605
+road load2581 load6721 972
+road limit2497 T6516 888
+road T7370 x8334 446 limit=1
+road limit214 load6320 308 toll
+road load4292 T525 229
+road T4760 6314 359
+road limit6492 x5909 382
+road 5127 x8578 647
+road x5507 limit6406 716
+road limit5489 8203 63 toll
+road 5880 load3400 6
+road x6879 x7144 742 toll
+road T3030 6513 720
+road 4150 x30 607
+road load1284 load4871 529
+road limit4836 T4509 30 toll
+road x420 limit3061 167
+road T4364 7246 940 limit=3
+road T3306 x3361 87
+road load7200 limit6224 296
+road T4935 1931 981
+road T5247 3425 485 limit=3
+road 8189 T3030 528 toll limit=4
+road 853 load174 343
+road limit4331 T8810 449 toll
+road x8385 x1581 216
+road T7836 x270 282
+road x5507 limit7008 777
+road limit8760 limit4356 907
+road load1437 limit930 297
+road limit6847 load4977 421
+road limit2964 limit889 162 toll limit=2
+road limit8533 limit6769 880 limit=5
+road T7014 x4866 253
+road limit8995 T6203 672 limit=1
+road 7100 3264 944
+road T6636 T8748 382 limit=5
+road x6841 load6103 593 toll
+road limit8022 x5327 127 limit=1
+road 257 limit4748 239
+road 1124 x3658 132
+road x6504 load7831 239 limit=4
+road x8255 5400 336 limit=3
+road T6783 x8048 652
+road load6546 load2034 190
+road x5866 3468 198 limit=4
+road T590 x3349 698
+road load6546 277 413
+road 4349 limit8444 166
+road 1932 x6861 128
+road x2160 x1185 391
+road limit4539 limit4163 798 toll
+road load1592 x7760 463
+road T4543 limit6492 218 toll
+road 5925 load1379 49
+road x946 limit7756 675 toll
+road load1379 limit8681 574 toll
+road limit8212 load1597 314
+road x7760 x391 810
+road x7979 limit1959 352
+road 6891 x1012 767
+road 6567 T7923 404 toll limit=1
+road T1902 limit5726 617
+road limit909 x2569 917
+road 8349 limit6847 882
+road x1622 limit669 968
+road limit5489 6874 269
+road T1396 860 361 limit=5
+road 7569 T2953 954
+road load932 load7662 551 toll
+road T6013 1778 513 toll limit=1
+road 8390 6653 648 toll limit=1
+road x7635 x1167 265 toll limit=5
+road x258 load2864 860
+road x7109 5505 858 limit=2
+road x6693 4845 171 limit=3
+road T3440 limit547 363 limit=4
+road T7870 1987 132
+road 4784 x4247 70
+road T4875 x4170 463
+road x1309 x4376 647
+road T4364 load779 81 toll
+road load6682 3867 628 limit=5
+road load3784 limit4556 105 toll
+road load2894 T1603 14 limit=3
+road load5137 T1494 992 limit=1
+road x5630 x2193 505
+road 4385 load8679 836
+road x4784 x5499 614 limit=2
+road load7532 x7188 190 toll
+road load7051 8643 341
+road limit5530 load5175 152 toll
+road limit936 3836 830
+road x7236 load37 455 limit=4
+road 1571 7012 491 limit=5
+road load2581 x8048 35 limit=2
+road x3729 load1597 672 toll
+road limit6222 8207 127
+road 3859 x5031 403
+road x1509 limit1421 253
+road 7425 limit3498 797
+road load8901 load2228 648
+road 5175 load1580 692 limit=4
+road x8871 x5570 37
+road limit3083 1127 731
+road limit5326 load1819 365 toll
+road T8856 load245 898
+road load1000 limit7008 395 toll
+road 5111 461 403
+road limit5705 load1453 832 toll limit=3
+road limit7042 limit1467 292
+road x1509 T2036 141 limit=4
+road limit1623 T2382 590 limit=1
+road load6958 3264 227 limit=2
+road load8308 load7983 49
+road 5428 8051 809 limit=1
+road limit49 x3962 928
+road T1902 x7164 998 limit=5
+road x1167 T1032 253
+road T1692 load8090 458
+road 2956 load7596 417 limit=1
+road T1507 load2057 535
+road limit5353 T8941 265
+road 5497 T7826 192
+road load7363 load7359 429 toll
+road load8142 7446 37 limit=4
+road load2652 202 943
+road x1152 limit5633 63
+road x5705 x8495 911
+road x30 limit2332 742
+road x810 limit2272 116 toll
+road load4317 1908 470
+road load8839 limit7755 587 toll
+road T2963 load3528 174 limit=2
+road limit4548 load8219 158
+road 611 load2947 124 toll
+road limit6372 x2193 471 toll
+road load2424 limit6127 113
+road x4053 load6707 431 limit=2
+road load3603 limit488 446
+road load6670 T8751 29 limit=3
+road x3728 limit3608 897
+road 6231 x8979 869
+road load8408 limit7438 786 toll limit=2
+road T8856 8745 73
+road limit5505 limit1593 526
+road x7164 5624 182
+road load3308 load6605 976
+road 1084 T4671 750 limit=1
+road load6707 x6933 546
+road 7517 x8634 255
+road T7197 T3222 593 toll limit=4
+road 644 limit4894 246 toll
+road 7012 load1861 815 toll
+road x8560 x3027 195
+road 4154 x7338 367 limit=1
+road load2581 x8048 779
+road limit5020 load2632 128
+road load1853 load2327 613
+road load8641 load1337 31
+road limit5184 3791 529 toll
+road 1214 limit5530 107
+road 3809 limit4088 937
+road T4557 1214 568
+road x3043 x5058 615
+road x6110 T6003 352
+road T8748 T6636 104
+road T3057 limit6016 570
+road T1978 load1515 717 limit=3
+road T8482 load3400 746
+road load6036 T5934 373 toll
+road limit7148 load420 37 limit=4
+road load5409 x6231 426
+road 2337 8027 124
+road T567 limit3689 839 toll
+road 4655 limit7676 312
+road x7677 limit5588 706
+road load3528 load6646 250 toll
+road x5472 limit4514 879 limit=2
+road limit7527 4837 705
+road limit6188 x2028 873
+road load629 load1370 405
+road x0 T5222 29
+road 8842 T8484 104
+road limit2272 x3114 23 limit=1
+road load36 load2864 355
+road x6463 x2764 841 limit=1
+road T4154 x4019 659 toll
+road load2021 x3491 911 limit=4
+road 1537 6413 564 toll limit=5
+road 4542 x1893 470
+road limit3299 6338 997
+road x3134 limit1791 98
+road limit2148 8432 659
+road load3308 load8839 680
+road T7060 T8144 602
+road T6327 load1506 537 toll limit=1
+road load8785 x4123 889 toll limit=4
+road load42 T5250 630 limit=5
+road limit5845 load6542 771
+road T1717 3496 761
+road load5477 limit8287 786
+road x2332 load8602 717 toll limit=2
+road limit5017 T2824 967 toll
+road T6451 x106 300
+road load691 5175 142
+road load4663 load6323 483 limit=5
+road load8691 T6491 29 limit=2
+road load7062 T7533 729
+road load5422 load4198 205
+road load5919 limit8976 608 toll
+road load1224 3154 97
+road x710 4542 854 limit=5
+road T955 x4387 250 limit=3
+road load5470 load247 796
+road x6570 T6576 189
+road x101 limit5325 924 limit=3
+road x8640 limit3031 713 toll
+road 4617 x2997 999
+road x5827 limit1374 813 toll limit=4
+road T4388 limit6163 430
+road 3060 6394 917
+road x8589 2334 984 toll
+road load6670 limit1562 535
+road T4077 limit1461 427
+road x125 load174 215 toll
+road 1333 T7408 589
+road load6205 limit8537 390
+road T8534 x1186 681 toll
+road 8745 limit8999 282 limit=5
+road x8806 limit4670 1
+road load7831 x7537 793
+road limit73 T808 779
+road limit5549 x1455 123
+road limit1083 load3694 962 limit=1
+road limit112 6906 150
+road 6030 x7137 647
+road 4466 7764 834
+road 4946 x4564 287 limit=1
+road limit8537 load66 526 limit=4
+road load269 load245 500
+road load3630 x254 992 limit=4
+road T2258 T7464 49
+road load8839 load5005 735 limit=4
+road x789 load7893 334
+road load989 x3239 387 toll limit=3
+road limit7638 limit7149 136 limit=5
+road x420 x3865 469 toll
+road load4335 limit1515 836 toll limit=2
+road x1422 x6192 10
+road limit8537 load6205 999
+road load6108 T1717 413 toll
+road load4286 x515 899 toll
+road x4697 T5829 922
+road T3208 x7454 462
+road 1648 x7831 883
+road load8885 limit1287 244
+road load5156 T3350 586
+road T7668 limit6758 635
+road 7040 load4505 419 toll
+road 4793 limit6492 952 limit=1
+road x1766 load7054 431 toll
+road 2025 T4388 808 limit=1
+road T1603 T979 763
+road 6594 limit6005 799 limit=1
+road T6203 load4231 824
+road x3129 load2917 766
+road 7829 load6509 933
+road x8385 T1049 87 limit=4
+road T1507 6252 122 toll
+road x125 load3037 294
+road 4946 limit8054 58
+road 8237 limit2666 138
+road x7979 T2397 409
+road x7131 limit2327 662 toll
+road 6996 load8722 624
+road x1057 load7913 978
+road 705 349 194 toll limit=2
+road 644 load6605 231 toll
+road x6933 x6910 979 limit=2
+road x6397 limit6386 569
+road limit4621 load4235 737 toll
+road x254 T4968 174
+road limit552 x1828 426
+road load8348 4544 227
+road x8872 load6717 606
+road load5848 load3575 950
+road 7012 6996 717 limit=3
+road limit6225 limit2327 297 limit=2
+road load4292 limit4753 428
+road x260 T8421 463
+road 1342 load3308 66
+road limit5416 5812 170
+road x1648 load4189 454
+road x1689 x6277 163
+road load50 x1871 267
+road limit4696 767 235
+road x3504 limit5156 863
+road limit7148 x2284 748
+road load6323 x7771 302
+road load7392 x6210 699
+road x8299 T4035 193
+road x6007 x2956 209 limit=2
+road T6783 x4920 146
+road limit3092 x5865 734 limit=2
+road x3239 load5152 584 toll
+road x294 T1396 821
+road T7777 T8385 545 toll
+road T708 x3361 448 toll
+road 6030 load6707 363
+road 4140 T3273 911 limit=2
+road limit3997 T5720 390
+road x4333 4068 796
+road x6970 limit5705 476
+road limit7200 load7490 424
+road T6302 3386 235
+road T857 load7818 784 limit=4
+road T6302 T6636 257
+road T7870 4617 460 toll limit=1
+road limit1960 x6217 491 toll limit=5
+road load4461 x1481 396
+road load4807 x8430 969 limit=5
+road limit6208 T837 475
+road x8189 limit1821 27
+road 5744 load989 515
+road 1214 6248 3
+road load6407 x3603 916
+road 6030 x4053 54 toll
+road limit2327 load8881 512 toll
+road x6224 5505 713
+road 1001 2818 40 toll limit=1
+road 2490 T6532 260 toll
+road limit5549 load3560 748
+road 782 4529 379
+road limit4088 load2906 470
+road T5751 load5135 768
+road limit4828 8534 70 limit=4
+road x1871 load50 920 limit=3
+road load8588 8863 201
+road 8668 limit3093 176
+road x1689 x5429 236
+road T4601 load2549 578 toll limit=4
+road T6652 load6862 732 limit=2
+road limit1497 load1510 906 limit=2
+road limit2378 1359 464 limit=1
+road 5794 load1408 454 limit=3
+road 2337 T2125 551
+road limit245 x2754 957 limit=3
+road T6783 limit682 614
+road 4546 load7051 753
+road limit4997 limit5361 6
+road T8785 T5448 985
+road x7472 load2947 692 limit=4
+road x8871 limit3155 412
+road load7256 T6080 889
+road T6964 x4833 527
+road x3440 T444 622 toll
+road T1419 load2739 303
+road limit8350 4555 878 toll
+road load4677 limit7563 915 toll
+road limit4322 limit4809 469 toll
+road limit7268 load8006 595 limit=5
+road load7054 x7913 895 toll limit=1
+road limit2272 x810 853
+road x6325 T1049 673
+road T2284 3622 437 limit=3
+road limit127 T4035 411 toll
+road load2894 x252 689 toll limit=1
+road x6841 limit4343 145
+road 8983 x515 251 limit=3
+road x3749 load2888 174 limit=2
+road load1819 x8761 481 toll limit=4
+road load6354 x7552 94
+road x4038 T5577 514
+road T8229 load8167 865
+road 7569 x6530 868 toll
+road limit8043 load8497 925 limit=5
+road 4872 8297 984
+road limit5121 limit1396 628
+road load8987 1183 151 toll
+road x1424 load2469 667
+road x6589 5571 191
+road limit8999 8432 744
+road 3467 T4475 914 toll
+road T7777 limit112 211 toll
+road load6088 x2234 667
+road limit8669 limit4343 76
+road load8219 x1689 879 limit=1
+road load5712 T2850 792 toll
+road x294 load6721 127
+road T8965 limit4953 495 limit=4
+road load3957 7787 20
+road limit1421 load8372 660 limit=1
+road load1000 x4717 810 toll
+road T4071 limit4548 331 toll
+road x1251 T7830 114 limit=5
+road x6517 limit7942 740
+road 1499 x3017 90
+road load3630 2016 99
+road T63 x2385 968
+road load3056 limit7639 741
+road load1063 limit8043 342
+road T6709 limit5726 408
+road 8053 limit1403 914 toll limit=3
+road 8411 load1453 893
+road limit3004 load6088 454 limit=2
+road limit4754 x3504 170 toll
+road x2969 load4977 477
+road load2357 load4843 319
+road T6261 x4317 412 toll
+road 6090 x6521 736
+road load3046 load7520 698
+road limit3032 load3056 385
+road x1708 x7984 17 limit=5
+road 3112 T692 773
+road x7419 limit7354 305
+road load6323 570 376
+road 1896 4463 995
+road 8051 T7040 310
+road T6451 x5371 554 limit=4
+road x522 load5593 659
+road 8628 3112 35
+road limit1505 6044 228
+road x6397 limit6386 545
+road 7452 4980 462 limit=2
+road T5222 limit8875 526 limit=2
+road T2340 x5200 926 toll
+road x7372 x4596 639 toll limit=3
+road T6143 x1828 942 limit=3
+road 6646 load7339 203
+road T2250 load5104 534 toll
+road 2547 x7773 742
+road x4697 x7460 658
+road limit4267 2271 603
+road load8892 x607 894 toll limit=1
+road x4553 x7011 860 toll
+road x5226 load8372 759
+road load5559 6141 247
+road load5277 limit5436 611 toll
+road T1796 x8255 437 limit=3
+road 1967 load6961 574 limit=1
+road 6341 load204 613 toll
+road x2846 5535 708 toll limit=3
+road x7658 7010 704
+road x4920 x6230 518 limit=3
+road 5394 4140 522
+road T6783 load6721 367
+road load1861 6038 588 toll
+road 8625 T1778 317 limit=5
+road x4387 limit3391 85
+road load4959 226 33
+road 2029 x3969 702 limit=4
+road 8529 4463 850
+road x321 2895 82 toll
+road T2953 limit8760 274 toll
+road 855 load4854 48
+road T7440 4529 941
+road load3201 x1653 103
+road T3708 T8745 801 toll limit=2
+road limit6002 853 344
+road 2980 load7976 252
+road load2532 x946 901 limit=4
+road T1778 T8385 780
+road 3654 T6723 646 toll
+road 8075 x7969 943 limit=4
+road load2980 T7319 248 limit=2
+road x703 T7001 300
+road 128 limit6127 992
+road 5984 x1971 633 toll
+road limit3093 8796 396
+road T8601 x6062 685 limit=3
+road T8810 limit3872 704 toll limit=3
+road 2798 x7997 643 limit=4
+road 6413 x425 66
+road limit486 T8229 498
+road x1148 limit2629 738 toll limit=2
+road limit7412 T5551 370
+road 5306 7036 709
+road limit5283 T979 590 toll
+road 6567 T5751 974
+road T570 x1412 400 toll
+road load3754 x1580 772
+road T443 x5648 714
+road T8986 load1000 67
+road load5867 4131 409
+road 122 T7289 212 limit=1
+road 611 3952 864
+road 1930 x420 237 limit=4
+road T2629 T1770 878
+road load3489 6502 278
+road limit3037 4793 887
+road T4252 load1261 510 toll
+road T2938 x7225 246
+road T3629 4546 563 limit=5
+road load8668 limit4605 348
+road load2417 load6266 954
+road load1725 T3842 939
+road limit8175 limit1313 641 limit=1
+road T5016 3780 735 limit=3
+road T5277 T8433 62
+road load6984 limit5621 7 limit=3
+road T3948 limit4037 108 toll
+road T4968 T3752 732 limit=2
+road limit2451 limit1424 571 toll
+road x1057 8639 430
+road limit2336 load3388 586
+road x5003 x1948 171 toll
+road limit6544 2029 181
+road T124 T7197 98
+road x1850 limit3675 916 toll limit=1
+road limit4657 load1337 495 limit=5
+road x5933 6082 454
+road x6343 T4327 31
+road limit8537 load8497 584
+road T2694 T4786 749
+road 2700 5737 572
+road load5885 limit4557 383 toll limit=1
+road limit2025 load690 385 toll limit=2
+road 6183 T1299 48
+road load8090 T7923 438 toll
+road 4670 T7876 501
+road 7464 5968 225
+road limit7149 T3281 513 toll
+road load4437 6935 799
+road limit6007 x3932 665
+road limit1791 limit7478 715
+road load541 x7460 341
+road T7413 T2036 874
+road 4955 T3222 898
+road load8725 x7338 357
+road 4151 limit6372 43
+road x940 load8385 132 limit=2
+road limit5750 limit5256 323 toll
+road limit1505 load2512 819
+road 6925 2425 851
+road x8430 load2836 517
+road 4840 x391 587 limit=1
+road limit1935 limit3400 767 toll
+road 6324 limit4440 879 limit=1
+road load388 load6395 350 toll
+road x4764 T3737 116
+road T7242 load6584 275
+road x1395 T1419 31
+road 1661 6935 32
+road limit6163 x4007 725 toll
+road 831 2425 533
+road x8054 T2925 465
+road x4856 489 869 toll
+road x3516 load6542 869 limit=4
+road load4437 8432 407
+road load4963 T5277 215
+road limit5858 x8589 969 toll limit=4
+road x710 x5572 114 limit=4
+road x7192 limit3809 957 toll
+road T7147 load890 621 limit=1
+road load3761 8207 181
+road x7969 4830 279 limit=2
+road T5946 6888 358 toll
+road load3171 1930 168 toll
+road x8797 T2311 107 limit=1
+road load5144 x5926 98
+road load7359 3014 692
+road T930 limit8681 982
+road limit5719 load1000 767
+road load4986 load388 374
+road 1546 x8929 537
+road limit4539 x212 986
+road 7612 888 761 toll
+road limit7585 3365 246 toll limit=3
+road x5685 load1694 731 limit=5
+road 2895 load1694 522
+road 7508 limit4436 395 limit=4
+road x4398 load5093 374
+road 7899 limit6932 70 toll
+road T1978 limit3046 801
+road 2313 load6108 442
+road 8628 load5635 116
+road 2700 8044 658
+road 4946 load7467 729
+road limit3279 limit5428 41
+road load3397 load6108 278 toll
+road load93 T1106 884 limit=1
+road 2866 T1971 554
+road 5571 8051 73 toll
+road load932 limit663 643
+road 3250 x3603 996
+road load247 x7144 611 toll
+road limit1567 5691 432
+road T4499 limit6404 532 limit=4
+road limit6479 6487 639
+road load344 T3614 751 limit=3
+road T6475 x3144 321
+road limit7280 T2727 277 toll
+road load4231 limit4331 237 limit=5
+road 8750 T4968 849
+road load8892 x942 169
+road 7099 x3658 236
+road 6986 x3043 365
+road 622 load7905 234 limit=1
+road load7167 limit6710 737 limit=5
+road T4241 3216 605 limit=1
+road x4543 load8004 442
+road limit598 limit1375 61
+road 7764 x8311 684 toll
+road limit5919 x2183 104
+road x3553 6888 142 limit=2
+road load2604 load5135 662 toll
+road load6714 limit4792 648 limit=2
+road x1966 T6112 412
+road limit3289 x3532 974 toll
+road T3391 T4020 230 limit=5
+road 8628 limit3288 430 limit=3
+road T4589 6478 632
+road 7704 limit1736 430 limit=2
+road 1127 T4486 345 limit=5
+road 499 T6219 838 toll
+road T646 7761 114
+road limit8755 4837 825
+road 287 load215 989
+road x6841 limit3438 586
+road x1001 load8338 488
+road T3391 limit4037 684
+road T6518 load7743 745 limit=5
+road x3468 load4292 668 limit=2
+road x4019 load6227 8
+road 3604 T4875 785
+road x5173 load6135 104
+road x7544 8109 577
+road load2357 x3601 933 toll
+road 1709 limit7137 881
+road load8748 T6883 203
+road T5671 load4447 860 limit=5
+road load6584 8383 250
+road limit5213 197 222 toll limit=3
+road 1744 limit3531 222
+road load8788 T397 682 limit=3
+road load588 load3694 97 toll limit=2
+road limit1379 T6884 509
+road x4813 load8641 147 toll limit=3
+road limit8755 limit547 145 limit=2
+road T837 T747 995 limit=1
+road limit3032 T3752 283
+road x5500 306 917 toll limit=4
+road limit7676 308 330 toll
+road limit7941 7092 447 limit=2
+road load7204 x5926 449 toll limit=1
+road load8183 T7966 623 limit=5
+road x2534 T636 337
+road 8631 x321 262
+road T7289 load7062 391 limit=5
+road limit7953 load4335 555
+road limit8250 x402 24 toll
+road T7416 T6388 805
+road x437 limit6728 963
+road T3562 limit2909 475 toll
+road 2934 T2117 488
+road 4378 limit8865 518 limit=3
+road load6053 load1292 922 toll
+road 8009 limit1375 172
+road T2967 load8785 728
+road T7001 T4400 368 limit=1
+road x4580 x8027 404
+road limit3014 2956 515
+road x3008 limit4670 30 limit=3
+road x4702 limit4784 646
+road load1526 x5029 962 limit=4
+road x1964 T2063 802 toll
+road load8308 load1952 893 limit=3
+road limit1769 limit5309 543
+road 1958 x4184 421 toll limit=1
+road x1473 limit5714 598 limit=2
+road load8072 T4712 258 toll
+road load3982 4463 439
+road limit4557 load1525 220 toll
+road x3643 8044 329
+road T8482 limit4646 188
+road 4946 T5829 180
+road x5634 limit4588 785 limit=3
+road load8773 limit3032 41 limit=4
+road load3714 x8430 253 toll
+road limit183 load1725 985
+road load5277 load749 361 limit=3
+road 7467 limit8444 90 toll limit=5
+road limit2327 limit6225 558
+road x106 load4286 176
+road load3431 T318 802 limit=3
+road limit6847 x2969 471 limit=1
+road T6003 T3793 204 toll
+road T5016 x2835 15 limit=2
+road 7467 x3653 102
+road load6195 T4077 529 limit=3
+road 3234 5400 771
+road load7607 T1294 920 limit=5
+road 72 load4235 513 toll
+road limit6386 x6588 105
+road x7892 x702 799 toll
+road 287 limit552 592
+road limit7055 287 400
+road x5909 limit2539 500
+road x7277 x2097 218 toll
+road 1930 930 560
+road x4543 x7348 735 toll limit=4
+road T5277 x3532 599 toll
+road x4161 2016 832
+road x260 7900 793 limit=4
+road 1311 7505 348 limit=3
+road T3572 T1861 334
+road x4272 limit2571 872 toll
+road 2283 4473 443 limit=3
+road x5380 x5142 261
+road T3708 5846 39 limit=5
+road limit3704 limit2463 564 limit=1
+road 2680 x8189 199
+road x7192 x4036 215
+road x6905 load2183 212
+road limit1379 T7352 827 limit=2
+road T8482 5880 68 toll limit=2
+road x2997 limit957 557 toll limit=4
+road 287 load8993 149
+road load6952 load8398 714
+road x5427 load1112 658
+road x2097 limit7756 821
+road 6502 T6883 716
+road limit488 8649 20
+road load5315 load5315 372 limit=3
+road 1838 T7430 77
+road x5865 load1515 897
+road limit62 x8893 429 toll
+road load5005 limit4754 104
+road 6906 2762 916
+road 7515 limit1493 632
+road load7310 1324 456 toll
+road T4488 x101 746 limit=2
+road 8855 4805 477
+road 3112 8628 793
+road T1730 limit5062 957 limit=2
+road T808 x5973 370
+road T7487 T7974 489 limit=4
+road 1566 x3156 191 toll
+road limit80 x75 270
+road T3892 x8899 684 toll
+road T3574 limit1473 201 limit=4
+road T7923 T5751 763 toll
+road x3976 T5955 484 limit=1
+road limit8346 6812 88
+road limit663 limit2555 805
+road load1629 T7125 256 toll limit=5
+road load5505 T3279 801
+road limit8444 x5805 952
+road 881 x2981 567
+road limit552 x1828 939 toll limit=4
+road x3469 limit1698 650 toll
+road 4518 x6276 962
+road T8941 T1993 479 limit=4
+road limit8662 T1678 510 limit=1
+road 2109 limit6058 299
+road 1124 limit7297 903 limit=4
+road load10 8470 279
+road limit1192 limit4204 968
+road 8231 T2213 473
+road 3060 4504 907 limit=3
+road limit3601 T6356 886 limit=1
+road load3532 load4484 768
+road T6058 x2028 256 limit=5
+road load896 load4159 162 toll limit=1
+road load4461 6906 493 limit=2
+road 7508 422 436 limit=1
+road x4717 load1000 742
+road load1482 T97 876
+road load8408 x793 62
+road load5277 T6957 424 limit=1
+road T1158 limit245 621 toll
+road 4546 x3196 494
+road 100 T6491 325 toll
+road 4340 T8421 320
+road T7487 x3559 300
+road limit7670 632 512
+road limit2327 limit8972 492 limit=3
+road limit6479 load896 547
+road x102 limit5238 190
+road 489 x6296 272
+road 1126 load5635 954 limit=1
+road x7997 2798 663
+road limit788 T5336 234 toll
+road 1648 limit1291 920
+road x4210 T4233 763
+road limit4605 load5055 675 toll
+road T1494 limit7769 568
+road limit5617 x225 943
+road x1948 x5316 969
+road load7359 x8054 398
+road limit5858 load2343 177 limit=5
+road 7040 limit755 720
+road load5156 limit1960 434
+road x8230 limit2272 932 limit=3
+road limit6747 load830 518 limit=1
+road x7913 T6081 248
+road x234 limit1375 293 toll
+road limit2955 T1341 900 toll
+road 197 T8531 260
+road limit2845 x1102 712 toll
+road 1930 930 607
+road limit6296 x2193 619 limit=3
+road 4103 limit8879 458 limit=4
+road limit3580 T1692 490
+road x6841 load6103 792
+road load1360 T8774 85
+road x2602 x3090 497 limit=2
+road 2910 x4003 537
+road T6080 x8634 906 toll
+road T318 T2538 418
+road limit6256 4385 434
+road load1063 limit4170 279
+road limit127 x1893 713 toll
+road T6884 T8745 202
+road 5545 3882 487
+road x6217 load8186 479
+road T4499 7810 314
+road load5137 x8835 233
+road x90 2306 309 toll
+road 3603 T4041 815 toll limit=3
+road load6934 5684 298 toll
+road load6053 load1292 765
+road limit683 1907 978 limit=5
+road x2997 4617 20
+road T2833 load4824 501 toll limit=2
+road limit1775 652 265 limit=2
+road load277 767 661
+road limit2412 limit2412 849
+road T4071 T747 351
+road x1186 x7576 489
+road T1551 1109 716
+road load893 x8425 888 toll limit=1
+road T3713 T2117 899
+road 1536 x629 195 toll
+road T3708 load6542 236
+road limit7200 load3412 604
+road x2620 4173 967
+road load5314 load4033 691 limit=1
+road limit7234 limit1358 654 toll
+road load346 load5380 645
+road x8100 T2244 33
+road limit6910 7248 764
+road load4663 T1419 188 toll limit=2
+road load7392 T1106 515 toll
+road limit3142 T8144 462 toll
+road load6870 T1507 347 toll limit=2
+road limit3250 x6343 86 limit=5
+road limit8072 x5502 11
+road x2029 limit3083 825 limit=4
+road load3694 T5840 353
+road limit277 load3705 786 limit=3
+road x85 4131 123
+road load4718 x3516 397
+road limit6101 T4894 651
+road x8023 load8186 592
+road limit2025 x4053 491
+road limit6398 x1382 269 limit=5
+road x1020 197 699
+road load7607 1824 111
+road limit6802 limit6910 949 toll limit=3
+road limit902 limit4670 329
+road 8192 limit8508 667 limit=2
+road x6192 4354 975
+road limit5156 limit8064 931 toll
+road limit6479 T8929 103
+road limit950 x5038 603
+road 8332 limit4071 852
+road limit6372 x2193 277
+road x1481 load4461 997 limit=3
+road x5488 x5453 447
+road 2271 limit5283 158
+road x5120 load3341 546 limit=1
+road load6172 x5866 386
+road load2894 x5429 472
+road T1049 load6668 474
+road x7677 limit8184 932
+road 5807 load5409 136
+road limit5726 x2764 528
+road load5137 6394 60
+road limit3027 load6624 333
+road load1523 T8702 655
+road load8037 limit6016 232
+road x7552 T2799 915
+road 5756 8668 673 toll
+road 888 T2863 894
+road x5434 T14 661
+road T86 limit6736 999
+road T2629 T1770 732
+road limit5309 2791 88
+road load50 x6266 974
+road x6752 limit2818 702
+road load2473 x4398 782
+road 3364 T3391 300
+road x8979 x8068 623 toll
+road 8534 3563 113
+road T1245 3425 963
+road x1871 load7475 529
+road limit7412 load2547 973
+road limit44 T5895 345
+road x4036 limit7175 854 limit=5
+road 3780 x4697 89 toll limit=5
+road x3866 load5238 443 limit=2
+road T1294 T6003 88
+road T8973 load8004 742
+road T955 load3864 307 limit=5
+road limit5840 load7799 114 limit=3
+road 2980 limit3642 702 limit=5
+road limit1935 limit5714 39 toll
+road x7419 limit2336 401 toll
+road load3151 T3222 797 limit=3
+road T2530 limit6285 311 limit=4
+road load5135 x5142 989
+road T8229 load1459 153
+road limit891 load641 988
+road T1730 7452 350
+road load4235 8625 270
+road x5572 x710 749
+road x6147 load529 123
+road load8725 T6532 207
+road x5038 limit3066 78
+road x4317 x5685 582 limit=3
+road x1148 T3640 201
+road limit1772 3435 39
+road load7392 T6327 863
+road x1395 8855 160
+road x2188 load1353 629 limit=5
+road 1054 limit5621 353 toll
+road load2836 4840 757
+road limit8696 limit4621 152 toll
+road load4229 limit2871 853 toll limit=1
+road 869 x7482 107
+road T3393 x962 238
+road 3791 limit1774 299
+road 4617 load2632 287 limit=3
+road x6224 4614 554
+road load7208 load8261 423
+road 8211 T4864 129 toll limit=5
+road T4174 8876 855
+road limit2909 543 292 limit=2
+road x3749 limit2086 398
+road x8640 x5572 765
+road limit3498 load7897 852
+road limit6651 T81 175 limit=1
+road load5559 4349 588 limit=4
+road limit4928 load8722 817 toll
+road x3469 x3575 883
+road x7192 5812 296 limit=5
+road load8261 limit1497 986
+road x1856 load3528 316
+road x3601 x4495 104
+road 1709 limit7137 852 limit=2
+road load2148 limit2327 975 limit=3
+road T3240 limit4210 485 toll
+road 6394 x5472 268
+road T6434 x6530 856 toll limit=4
+road T3134 982 569 toll
+road 3861 limit566 13 toll limit=1
+road 2271 load98 359 toll
+road limit4503 load2547 821
+road x4856 T5946 128 limit=4
+road x3583 T3291 185
+road x5760 load6320 939
+road load8505 T1642 483 limit=3
+road x1380 load730 24
+road load7528 load6845 769 toll limit=5
+road 3738 x6924 219 toll limit=1
+road load8004 T570 326 limit=3
+road x2534 5394 709 limit=4
+road T708 2466 133 limit=3
+road limit1289 x3601 157
+road limit7940 limit6045 414
+road x5380 x2040 899 toll limit=1
+road load7897 T5840 934
+road limit277 limit6902 593
+road 4980 1959 953 limit=1
+road T8229 T1150 852
+road load5448 x1259 949
+road x5663 T3385 415 limit=3
+road T1642 2809 433
+road 8470 load4231 638
+road x6266 limit6011 799 limit=5
+road T156 limit1593 812
+road 1342 T8760 23
+road x3558 x1309 739 limit=5
+road load3171 limit1698 825 limit=1
+road limit6463 limit4331 109 toll limit=4
+road limit80 x75 137 toll
+road x6910 load541 598 toll limit=1
+road 4301 4714 346 toll
+road 4837 load7158 566 limit=2
+road 6183 x8299 150
+road 1523 T5448 694
+road limit4277 T7242 809
+road limit6045 x3603 347 toll limit=5
+road limit5035 T803 555
+road load2785 7452 278
+road 6888 load2906 35
+road x8199 T57 42 toll limit=1
+road load5974 load2735 145 toll
+road T3727 x2566 91
+road x7699 T567 348 toll
+road 8426 5979 473 toll
+road x1948 x5003 325 limit=3
+road limit6545 load7299 240
+road x4184 3802 154
+road x6712 x6110 760
+road 2142 2466 503 limit=2
+road load5524 x1148 417 limit=4
+road load830 x6231 460
+road T8066 7036 61 toll
+road limit4619 x260 136 toll
+road T3964 8750 236
+road limit6651 8332 180 limit=3
+road T5224 T6419 542 toll
+road x2028 8837 195
+road T8323 load5366 793
+road 1333 load3356 540 limit=3
+road T1282 T7040 583
+road x5507 limit7757 841 limit=5
+road x1068 T7413 555 limit=2
+road T708 T3491 160
+road T6250 x3346 340
+road limit2622 T4670 101 toll limit=5
+road x7011 x3749 542
+road T6108 x5120 37
+road 4610 2190 53 toll
+road 6535 8332 649
+road T2212 load6714 107 toll
+road 6812 T2545 482 limit=5
+road x8835 5698 314 toll
+road limit7055 limit5886 831
+road 8470 1488 396
+road limit1524 load1241 364
+road x8054 T3057 435
+road x8967 load4835 818
+road 5280 x8479 295
+road T1861 x1017 667 toll
+road x2873 limit4609 705
+road T5277 4638 651 limit=4
+road T2244 load7857 508 limit=3
+road 4140 5394 228
+road limit2881 648 823 limit=1
+road T4400 5508 202 limit=5
+road limit6327 limit8184 629 toll
+road load8787 T7464 355
+road load6670 limit6206 991 limit=2
+road x420 x2997 587 limit=5
+road x3924 3239 567
+road load4768 T6792 648 toll
+road x8023 7323 837 toll limit=5
+road load4547 x4320 397 toll
+road limit8669 load6312 516 toll limit=3
+road 5737 x2566 318
+road x5255 T1717 874 limit=1
+road limit6327 x3339 255 toll limit=5
+road limit1424 x5125 349
+road load588 94 784
+road load3489 load8748 897 limit=4
+road load6036 load6827 800
+road 1546 T2897 19
+road x2128 load629 768
+road x4006 632 948
+road x4180 limit2467 601 toll
+road x8624 2818 886 toll limit=2
+road T5535 7990 872
+road load4663 T6532 57 limit=2
+road 8134 T1926 63
+road T4786 limit486 85 toll
+road 2847 load7882 401
+road T7812 limit5271 208
+road load215 T2686 172 toll limit=5
+road load8006 limit3141 16
+road load4575 T4486 208
+road limit4797 1042 414
+road 5950 load8183 86
+road T4786 limit486 760
+road 8349 8625 281
+road load4963 load4957 747 toll
+road T8810 limit5564 569 limit=1
+road x3689 x430 153
+road load1657 x698 566
+road limit448 load3645 464
+road limit4539 x878 105 limit=2
+road T3089 x3080 329
+road limit6359 limit6418 808 toll
+road T6108 2159 73 limit=4
+road T112 x6454 65
+road T2925 x5318 344 toll limit=4
+road load1408 limit8905 779
+road x6902 limit1954 732 limit=1
+road limit7563 T2306 400
+road load2075 595 325
+road T8205 limit5995 233 limit=3
+road limit8789 T1245 337 toll
+road limit4277 T2629 424 limit=3
+road 4151 x2193 676
+road x6296 limit2451 474 limit=1
+road x5188 x3745 533
+road 705 limit7055 963
+road x7137 1324 214 limit=3
+road limit4703 limit1773 917
+road x8871 limit3408 162
+road limit1379 load1135 635
+road load3694 x3932 806 toll
+road load6605 load7458 37 limit=3
+road load3918 load4672 552
+road load98 x6744 717
+road load8901 T4690 649
+road 1804 limit3438 438 toll limit=1
+road x4986 load4648 1000
+road limit488 load108 473 limit=2
+road T8785 1037 366
+road 3809 2425 848 toll
+road limit4605 load8679 348 limit=2
+road x4106 load8081 592
+road T3285 3852 310
+road T646 x3504 641 limit=3
+road T72 T8864 513 limit=4
+road x962 load7051 465
+road limit488 T1218 237 limit=3
+road 3468 limit106 963 toll
+road x2671 load5587 333 toll limit=3
+road T4935 T8229 55 toll limit=4
+road limit1515 limit7953 102
+road limit5289 limit7148 386
+road x258 4519 761 limit=1
+road x8591 6227 921 limit=2
+road limit7963 load2857 364
+road load3056 x7454 698
+road limit4231 x6665 796 toll
+road 8950 x2496 919
+road T2272 load932 228
+road 6986 x3932 903
+road load399 load8558 667
+road T8710 load5315 256 limit=1
+road 1776 load932 449
+road load7291 x8051 924
+road x2160 x101 897 limit=5
+road T8201 2142 933
+road load707 load3056 592 limit=2
+road load204 x4825 25 limit=2
+road limit634 7586 540
+road 4830 limit7773 555
+road load3149 limit4343 944
+road x7225 x4702 605
+road x3553 2425 104 limit=3
+road load2792 limit2269 155
+road 6314 x6928 701
+road limit4809 x4772 340
+road T7147 limit1291 251 limit=1
+road 3014 3836 62 toll
+road 4384 4544 631 toll
+road load6354 T6327 103 toll
+road load2376 x1726 463 limit=4
+road 6285 load4539 315 limit=4
+road x4038 load4257 280 limit=1
+road 1902 652 180 toll
+road 8203 limit4548 455 limit=2
+road T3964 limit2086 515 limit=1
+road x1001 load4371 858
+road 3416 load5625 478
+road load2581 T3948 387
+road x7948 x178 729
+road T3964 8750 227
+road load8558 limit6007 14 limit=2
+road x8969 2490 125 limit=4
+road x8199 x2552 408
+road T1507 x6744 393
+road T7965 load1853 996 limit=1
+road 3604 T6626 46 toll
+road x4623 7099 779
+road T2272 load1162 181
+road 7467 load4251 932 toll limit=5
+road T6081 x1766 752 limit=5
+road T4492 load3400 726
+road 8927 T4123 913 toll
+road 6082 load5927 852 toll
+road x3090 x2695 156 limit=1
+road x2830 limit5378 469 toll
+road load50 limit8519 695 toll
+road load3276 x7348 79
+road T4077 x1308 466
+road limit1334 x6800 306
+road limit6069 x1654 853
+road load3615 load3615 570 limit=4
+road 2016 T983 821 limit=2
+road limit683 x8899 219
+road limit5549 x2534 253
+road T6013 load5448 547 toll
+road x793 limit2892 661
+road x101 limit3250 190
+road load1525 load7392 227
+road x3239 x8722 168
+road x173 T7721 21 toll limit=1
+road load8257 x1586 334 toll
+road x2920 x106 1
+road 7299 T252 138 toll
+road 1377 limit3708 124
+road x8336 load5425 436
+road T7289 5508 969 toll limit=2
+road T6327 load7392 799
+road x4697 x6276 820
+road 2909 x8230 167 limit=3
+road x30 1785 235
+road 2313 limit6758 928
+road 4529 limit8422 634
+road load8372 limit2662 930 toll
+road x4387 T955 389
+road 1023 load3957 358 toll
+road 6500 T8965 572
+road load1482 1727 301 limit=2
+road limit1375 x5120 624 limit=3
+road 2850 limit3032 147
+road 1646 limit6762 176 toll
+road limit7175 limit6396 18
+road load682 limit7773 782
+road x5316 T4174 440 limit=2
+road limit2811 T857 144
+road T3892 1902 826 limit=4
+road limit6406 limit7008 866 limit=1
+road limit7867 limit1776 127 limit=2
+road load3532 load546 391 limit=5
+road load8785 4124 487
+road limit639 T2397 646
+road x5032 T5239 589 limit=5
+road 1566 T5782 108
+road load4258 load4505 947 limit=3
+road x2128 x6905 15
+road limit1287 load3361 846 limit=2
+road x4053 T397 852 limit=2
+road T8785 x6357 659 limit=1
+road x3716 limit1600 325
+road x6910 x270 616
+road T8066 x8797 571 limit=1
+road 122 1499 780 limit=4
+road limit6762 T7495 761
+road load3918 T3279 870 limit=1
+road 122 1499 982 limit=3
+road limit4548 8109 13
+road limit5862 7323 328
+road x4038 limit5714 297
+road limit2796 3416 278
+road x5316 257 793
+road T3562 load2864 725
+road T6042 limit7585 607 limit=5
+road limit3141 4385 942
+road x3643 x4184 291
+road T307 7575 347 toll
+road limit7160 T6112 875 limit=1
+road load7167 T4760 2 toll
+road load4986 x6147 837 toll
+road load8157 load3234 260 limit=4
+road limit5351 8686 60 toll limit=1
+road T5838 load4677 739
+road limit5588 4301 324 toll
+road 595 x3969 551
+road 8405 limit6206 953
+road 5400 x6933 501 limit=1
+road x8503 load1337 648 toll
+road T2830 x1473 201
+road load6372 limit4020 688 limit=1
+road load3292 T6108 591
+road limit2010 load4672 526 limit=1
+road load1112 load2549 620 limit=1
+road limit4609 T8433 818
+road load3532 load4323 949
+road load5055 load8408 21
+road load6707 x4053 970
+road limit8350 limit2947 665
+road limit7429 limit7429 127
+road load2655 load377 955
+road limit7756 3952 898
+road x8319 load1453 584
+road limit2104 limit6285 445 toll
+road x2754 limit245 508
+road 3882 load6409 91
+road 3239 load4033 237 toll limit=3
+road 644 x1850 299 limit=3
+road limit4704 530 546
+road T5891 limit4503 488
+road x6217 load1408 961
+road T7721 1778 12 toll
+road T3144 load4519 608
+road limit5505 8690 585
+road x8290 7829 494 limit=4
+road limit3325 x3924 857
+road x8108 1577 976 toll
+road limit5023 T2780 569
+road load4977 6942 57 toll
+road 8110 4670 231 limit=3
+road T781 limit4836 809 limit=4
+road load3498 x279 536 limit=4
+road limit4945 load5422 691
+road x698 x4106 820 limit=1
+road x1455 load3560 952
+road 1932 1046 348
+road limit245 688 336
+road limit8039 2721 874
+road x4541 limit1225 422
+road load6753 load225 924 toll
+road 2190 limit214 899 limit=1
+road x4813 x6813 690
+road limit936 load292 944
+road load5314 x252 379 limit=3
+road x5058 6513 25
+road x1893 load4704 215
+road load7113 T1562 242 limit=2
+road load6372 load4332 474
+road x8722 x5502 946 toll
+road T5891 2956 727
+road 6044 load2512 187 toll
+road limit2061 load3214 404 toll limit=2
+road load2562 x8027 332
+road load1108 3234 530 limit=1
+road limit6883 6646 483
+road x4764 x4833 177
+road load3201 x1128 758
+road load4292 limit4753 133 limit=1
+road load2034 limit2497 965 limit=4
+road 8165 T4509 467
+road x7472 load2947 895
+road T821 T364 899
+road limit4714 limit1736 521 limit=1
+road limit5530 limit4758 187
+road limit4363 1931 550
+road 1661 limit8999 29 toll
+road x5403 load8885 943
+road load2575 x6454 909 limit=3
+road 6534 450 33
+road 4364 limit44 251
+road T8864 T5258 338
+road load1642 x8023 287
+road T4864 T7876 512
+road limit2498 x5685 327
+road x3008 T8433 837 limit=1
+road x3282 limit8972 537 toll
+road load2604 x2385 574
+road load3400 x5058 389 toll limit=3
+road T4864 load4526 925 toll
+road 4347 limit5017 863 limit=4
+road x6970 T1282 598 toll limit=4
+road load5559 limit8444 938
+road load6116 load2424 594 toll
+road limit5028 T7284 706 limit=4
+road limit4828 load4159 523
+road 2271 limit4267 777
+road limit5549 x6231 302
+road load6404 827 946 limit=2
+road 226 7515 178
+road T72 T8864 336
+road x4376 x1309 389 limit=2
+road x8342 limit2371 539
+road x2747 T2925 693
+road T7375 x8872 971 limit=5
+road load7062 T6451 225
+road x4899 4705 697
+road x8425 1566 150 limit=2
+road x6324 limit6867 596
+road load7882 T4951 868
+road x7979 x1985 537 toll
+road T6744 load707 861
+road load1140 x6743 382
+road T4192 load3178 98
+road x6800 limit1192 494
+road T7672 T1396 1000 limit=1
+road 4385 limit6091 230 toll limit=1
+road load4319 limit7941 238
+road load6984 1023 204
+road T955 5768 396
+road T7088 x5500 499
+road limit2785 load1515 635
+road T4786 T8229 693
+road x212 1709 132 limit=1
+road load2523 load3743 730 limit=3
+road limit5326 x1382 377
+road T57 x6910 309
+road x1689 limit6285 710 toll limit=4
+road x212 limit5378 484 limit=1
+road x3440 T2471 210 limit=3
+road limit4356 T1617 942
+road 5428 8051 964
+road load5712 7246 238 limit=4
+road load4429 load2798 49
+road 98 T2155 443
+road x0 load2655 248 toll
+road 8750 x4003 996
+road 6500 435 416 toll
+road limit6011 limit8039 231 limit=3
+road x6344 T6947 719 limit=5
+road x1012 T523 630 limit=2
+road limit1334 7575 378
+road x4123 T4017 311 toll
+road limit2796 724 626
+road T1770 limit76 507
+road T5535 T955 187
+road limit8764 limit2881 585 toll limit=3
+road x5648 T5747 827
+road 4384 T6744 137 toll
+road 308 3216 431
+road 8927 8107 893 limit=3
+road T2777 T4041 167
+road x2764 x6463 572
+road T803 2956 22
+road limit7446 T2319 320 limit=2
+road x7969 T3741 33 toll
+road x7027 T4786 62 limit=2
+road x252 7900 390 toll
+road load7051 T3393 691 limit=3
+road x1110 x6233 844
+road T3713 3356 883 limit=3
+road load4178 T7531 669 toll
+road limit5359 x5766 404
+road x4376 x4580 502
+road 3060 limit7782 260
+road 1828 3364 721 toll limit=2
+road T2213 4872 324
+road T4041 x2747 890
+road x5572 load4231 271
+road 1603 T6884 685 toll
+road limit8172 x3937 447 toll
+road T4405 T2063 83
+road limit4841 T4973 983
+road T2830 T5518 840 toll
+road limit2104 load8219 776 toll limit=4
+road T97 limit5215 903
+road x7997 x7481 69
+road T6143 x8573 475
+road 7497 x3134 79 limit=4
+road x2835 6275 863 limit=5
+road T6003 8335 919
+road limit2662 limit6908 468
+road load7091 T821 851
+road T1427 load1694 994 limit=3
+road load6053 limit7234 450
+road limit3531 x7277 504 limit=5
+road limit62 T1603 474 toll limit=4
+road 7505 limit5035 663
+road limit6736 x1766 780
+road T8929 2155 892 toll limit=2
+road load7831 limit2158 296 toll
+road limit598 x3242 302
+road x8342 831 559 limit=4
+road load5870 4705 152
+road load6952 limit3466 781
+road T3572 load3705 691
+road 4845 7412 754
+road load8006 limit3438 248 limit=3
+road T671 x4180 852 limit=4
+road limit1096 limit6066 84
+road load1725 load1353 172
+road load5425 load4549 684
+road limit3707 T5237 827
+road 3836 x1308 287
+road 7010 T8774 407 limit=5
+road limit3141 5306 348
+road limit1421 T3374 62
+road 8686 limit7032 493
+road T3737 x6910 781 limit=3
+road x4320 load7596 634 limit=2
+road 4655 limit4797 219
+road limit6496 T6254 467
+road limit1701 x6559 951
+road limit7234 load8505 49
+road load1773 load1261 767 limit=4
+road x3090 T7006 107
+road x2028 x6970 491 limit=3
+road 8426 limit2818 732
+road x629 2114 17
+road 2283 load3532 285
+road limit4969 load8081 336
+road 6891 T6059 794
+road load1453 4872 960
+road limit486 T4786 616 limit=4
+road T4035 x8255 666
+road load2555 limit8875 182 toll
+road load3015 x7544 11
+road limit5858 limit2467 928 toll
+road 7787 load2057 874 toll
+road 7323 x1481 569
+road T1657 T4275 569
+road 1342 load6605 79 limit=5
+road 2866 x5648 288 limit=1
+road load7150 limit7268 987
+road 1785 x4079 545
+road T7040 T1282 780
+road load7882 limit6231 864
+road 1037 x7503 539
+road limit8724 load830 376 limit=1
+road x6276 T81 335
+road limit7336 x2937 485
+road load3498 T3194 662
+road limit8220 limit7755 804
+road x90 limit6206 425 limit=2
+road limit3391 load7799 537
+road T523 limit2785 580
+road x4272 8109 985
+road 128 load8497 775 limit=4
+road 4378 x7419 539
+road T4894 T4935 314 limit=1
+road limit837 x2428 986
+road limit1403 8053 398 limit=3
+road limit8022 T7777 22 limit=1
+road x3969 load4807 898
+road load1525 limit4557 874
+road load3415 x7283 439 toll limit=3
+road T7125 limit4322 257
+road limit6910 T3629 155 toll
+road T2306 limit5787 335 limit=4
+road 6243 T546 347
+road load1995 limit3601 730
+road load2798 load4429 214
+road 1824 1967 588
+road load6907 x1622 868 limit=5
+road limit7175 limit6206 999
+road 277 load3532 780
+road load6036 x6774 256 toll
+road limit2158 x7700 793 limit=5
+road T4035 limit127 630 limit=5
+road x5488 T5027 671
+road limit7336 2614 241 toll
+road load6509 x6669 460
+road limit5330 T4275 670
+road load546 load8722 728 toll
+road limit3580 x7699 603 limit=2
+road 1796 6937 379
+road limit63 load4202 649 limit=2
+road limit4588 x8929 719 toll limit=4
+road x4038 T5577 205
+road T5720 x7717 156
+road limit5035 T803 843 toll
+road T4017 T3735 802 toll
+road T6693 limit4131 566
+road load2947 2700 492 toll
+road load4660 load174 101 limit=5
+road T8144 5277 819
+road limit4231 limit2555 434 limit=5
+road load7359 x2747 212
+road T5840 limit7156 115 limit=5
+road x5029 x6062 382 limit=2
+road T1984 limit2443 975
+road 8665 7642 259
+road 1523 T5448 805
+road load245 limit6847 940 toll
+road load4484 load6546 898
+road T6059 load5409 959 toll
+road limit6978 load3982 879
+road load4959 8349 431 toll
+road limit6357 1037 262 limit=5
+road 8027 T6356 610
+road x5973 limit4711 17
+road load3761 load3790 562
+road limit6804 x2569 716 toll
+road x1985 T1225 584
+road load6354 load1525 267
+road x3017 T2938 44
+road 5036 7323 392 limit=1
+road 4610 load1408 710
+road 7704 4504 105 limit=5
+road T1984 load5991 898 toll
+road T72 limit2371 794 limit=4
+road T8080 limit6091 340 limit=3
+road load5135 2283 704 limit=2
+road T8760 limit6106 771
+road x5125 x6791 445 toll
+road x8354 x3130 242 limit=1
+road x1473 7629 366
+road x7552 load6354 230 toll limit=4
+road 8631 limit7790 217
+road x6278 T8981 862 toll limit=2
+road 6141 limit7234 602
+road x4036 limit7175 558 limit=3
+road T5959 T4939 716 toll
+road limit2539 x4969 265 limit=1
+road x3468 limit5309 715 limit=2
+road 4655 T6368 219
+road x5634 limit4588 861 limit=3
+road 8332 limit2555 743 limit=3
+road limit3498 T5840 227
+road limit5412 limit2964 573
+road load2906 limit1997 876
+road x5371 limit6747 29
+road 1931 load5238 196
+road 8772 load2562 641
+road limit5862 limit5148 604
+road 5505 7040 981 limit=5
+road limit1679 limit3498 69 limit=1
+road x1638 load4258 804
+road T6783 x4920 393
+road x4990 x1623 817
+road T5778 limit7542 76 limit=1
+road load103 load1482 960
+road load4251 422 512 toll
+road 8168 x6606 810
+road load8308 limit6208 992
+road limit2782 T6883 166 limit=3
+road load1583 load37 32 toll limit=4
+road 7299 limit3536 455 limit=2
+road limit2498 x2252 881
+road 7093 2798 598
+road x5380 load4202 815
+road load5144 load6295 182 limit=4
+road limit2010 7092 95
+road x3653 T3171 27
+road x4825 T6525 292
+road 2080 T2212 502
+road x2178 x7419 654
+road load8993 load8993 176
+road limit5862 7323 502 limit=4
+road x5311 load1459 179
+road 5702 limit8009 224 toll
+road 8237 limit5428 600 limit=1
+road limit2796 limit1773 981 toll limit=1
+road T5551 3882 409 limit=3
+road limit6081 x2178 600 limit=3
+road load779 x2764 671
+road load2034 T4475 265
+road T7297 T5605 588 limit=2
+road limit8393 limit472 502
+road 5127 limit1567 547 toll
+road load8901 limit3653 844 limit=2
+road T2863 x3361 383 limit=2
+road T955 limit6317 553
+road load8748 x4772 599 limit=4
+road limit5657 T6250 212
+road T3727 x2566 448 toll
+road load7459 limit3704 793 limit=3
+road T2686 load494 871 toll limit=3
+road 6502 limit5283 874 toll limit=1
+road load8235 limit5330 811 limit=2
+road load3028 x5434 597 limit=2
+road x4446 T4973 959 toll
+road x7080 limit3653 60 toll limit=1
+road T8702 T7442 85 toll limit=1
+road T5250 load2057 28 limit=3
+road T1081 T965 893 limit=1
+road limit3250 x6343 278 limit=3
+road limit1015 T1740 373
+road 1958 T2319 193
+road limit3346 x7948 857 limit=5
+road 277 2743 953
+road limit5787 T3057 682
+road load3984 load6862 926 toll
+road limit6418 T1405 86 limit=3
+road T6525 T8774 441
+road x1806 limit1396 788 toll
+road 827 2397 957
+road x8312 T808 69
+road load3305 3154 220
+road 1902 load5315 850 limit=2
+road T2306 limit3675 316 limit=3
+road 308 load1626 124
+road load6320 load2008 445
+road load1592 load1663 746 toll
+road limit4367 limit5530 589
+road load3714 load5530 511 limit=3
+road x7117 load1631 982
+road x4477 load3489 273
+road load6410 limit2792 67 toll
+road T124 T7197 336
+road 5744 load989 4
+road limit5099 2116 570 toll
+road T5386 load989 713 toll limit=3
+road T4233 T3901 786
+road limit8760 load4854 834 limit=5
+road limit8865 T1494 626
+road T2258 T4020 253 limit=4
+road limit4548 x3583 863
+road x4990 x4161 479
+road load174 load3037 758 limit=5
+road load779 4466 790 toll
+road T3208 T644 620
+road x4006 T6388 383
+road load3714 6646 767 toll
+road limit5705 load174 713
+road x2846 1546 837
+road limit1654 T4657 262 limit=3
+road load7463 limit4322 673
+road T8421 limit4228 115
+road T5421 x1623 347 toll
+road x5311 x8532 994 toll limit=3
+road limit2327 limit8972 902 limit=1
+road T6137 T708 427 limit=2
+road x5572 limit2332 161 limit=4
+road load2343 limit2467 450 limit=3
+road limit1493 limit4748 73
+road load6870 7787 558
+road T1348 limit5845 216 toll
+road 4461 688 657
+road x420 load3171 1 limit=2
+road limit1645 x2500 98 limit=4
+road 4364 load2652 359 limit=2
+road 8383 limit1334 869
+road x6928 2024 69 limit=2
+road T6112 4955 482 limit=3
+road load8291 x7454 896 toll limit=4
+road 5376 T7297 153
+road load5257 limit891 62 toll limit=1
+road limit8487 load5394 513 limit=2
+road x5766 x4512 44
+road x2566 limit4363 312
+road 1923 limit2818 507 toll
+road load2811 limit6736 413 limit=4
+road load8987 load7131 897
+road x1519 load6992 694 limit=3
+road limit5258 limit6386 219
+road T6964 T5150 689
+road 6502 limit2187 468
+road limit8972 load388 776
+road 2337 x5717 10
+road x4867 limit8039 290 limit=5
+road T1419 load2739 968
+road 8073 T8776 310
+road T8073 x8503 844 limit=2
+road 6513 x6530 95 limit=2
+road load6624 limit3027 662 limit=4
+road load5919 load8398 49 limit=2
+road T1218 705 978 limit=3
+road x793 x418 872
+road limit1701 x2188 806 toll
+road limit6372 T8159 99
+road limit6762 load1145 677
+road T7147 x7831 569 limit=4
+road limit6256 limit3141 699
+road T7974 x6268 967
+road load5559 4349 148 limit=3
+road 652 x6588 528 limit=2
+road load7359 load292 623 limit=3
+road T4415 T590 120
+road limit3689 6044 125
+road T1796 5931 764 toll limit=3
+road load6993 limit7160 31
+road load4807 7467 937
+road limit7234 load1292 757
+road x1410 load883 249
+road 5254 x1251 683
+road limit277 8983 897
+road T2777 limit1461 944 limit=3
+road 6150 x8872 283
+road limit8212 x8068 266
+road 1490 4102 693 toll limit=5
+road x4837 load1431 751 limit=2
+road x3733 6082 630
+road load8006 load8788 106
+road load1510 limit8287 139 toll
+road 7900 x8108 388 toll limit=1
+road load98 load6391 714 toll
+road load3276 x4543 759 toll limit=2
+road load6907 load5625 62
+road load6227 8470 384 toll
+road T4543 T5959 889
+road limit4243 T2629 86 limit=3
+road limit5913 x6630 263 toll
+road T6693 load4539 762
+road 4504 load890 146
+road T1084 1523 624 limit=4
+road limit2086 load6884 420 limit=3
+road x321 T1271 3
+road load8090 load1408 263
+road 632 limit8009 526
+road T1150 T718 527
+road T8785 T7876 847
+road 3435 load4660 452 toll
+road 1623 T5583 409 toll
+road 8335 load1626 96 toll limit=4
+road x4493 x4079 889 toll limit=2
+road x3643 x4184 453 limit=4
+road load4843 5280 571
+road load5175 T6518 82
+road x8591 x2255 199
+road limit2727 x6344 275
+road load4160 limit6728 218
+road T7197 7764 847
+road T6783 3088 661
+road 6279 x3976 936 limit=2
+road load5524 8557 344
+road 7704 x8872 69 limit=3
+road T252 load5524 858 limit=2
+road T964 limit4307 757 toll
+road 7605 7612 685
+road limit1593 x8485 402
+road x2764 x6463 762 toll limit=4
+road 4384 x6324 928 limit=5
+road 2142 limit898 95 toll
+road limit4748 4240 92 toll
+road 8237 limit6396 702 limit=3
+road 2836 T5605 400
+road limit2539 x1971 133 limit=2
+road load6036 T5934 438
+road limit8309 load115 805
+road 6996 load8722 530
+road x391 x7760 172 limit=3
+road limit7032 T4064 925 limit=2
+road limit7446 1824 135
+road 7575 4614 782 toll limit=4
+road x5865 x5472 804
+road limit7478 4534 989 toll limit=1
+road x3969 x7681 194 toll limit=5
+road 6004 load7096 304 limit=2
+road 6189 x5038 76
+road limit5330 4518 318 limit=4
+road load1000 x8573 688
+road 1727 load799 288
+road x4906 load7715 341 toll
+road load8696 5274 203 limit=2
+road T5605 2895 502
+road T6143 limit2274 583 toll
+road load4856 load3043 273
+road x5452 load7013 139
+road 1342 T8760 171
+road 881 x2981 422
+road x1068 308 549
+road load8773 2850 701
+road limit926 T6961 282
+road limit5243 x8835 268
+road x5851 709 774 toll limit=3
+road x8354 load5506 38
+road T8810 limit4331 760
+road limit8704 load3345 877 limit=4
+road limit634 limit8981 112
+road T4041 load6646 94
+road 2909 x3114 79
+road limit3997 4534 636
+road limit6143 1896 952
+road limit7478 limit7676 886
+road 6942 load6091 106
+road limit93 x92 775 toll
+road limit6910 limit6705 440 limit=3
+road limit7438 x793 976 toll limit=5
+road x7537 limit6069 546
+road T852 limit6747 280
+road 226 load4959 740
+road x3969 load5394 234
+road 2080 x3689 77 toll limit=1
+road limit118 limit4556 473
+road limit8054 load3984 673
+road load1527 x7658 892
+road limit4367 load4257 973
+road x6731 T2938 708 limit=2
+road limit3558 7036 339 limit=2
+road 1323 x5933 9 limit=5
+road load1063 x6147 610
+road limit4170 5979 136
+road limit6203 T662 964
+road x8051 load7291 28
+road x8655 limit7280 419
+road 3654 x211 540 limit=5
+road limit7413 limit5919 625 toll limit=1
+road x8495 x3976 28 limit=4
+road x30 x4493 279
+road x7242 x810 773
+road 489 limit6296 298 limit=1
+road 3836 3603 221 toll
+road T4035 x8255 504
+road x6392 load7463 773 toll
+road T8144 load5188 149 limit=2
+road limit8972 x6278 694 toll limit=1
+road T8534 x1186 403 toll
+road load3178 4504 268 toll
+road T1978 4555 830 limit=4
+road x4244 T8879 898
+road load1241 load8241 438
+road limit3325 8073 100 limit=1
+road load3747 x3193 202 limit=1
+road limit8714 limit3248 864
+road load1285 load562 735
+road limit547 load6584 10
+road load8785 x4006 387 toll limit=5
+road limit8681 632 50
+road T3493 x5502 138 toll
+road T6356 load1995 890 toll limit=5
+road x6735 T5671 459
+road T6059 limit6463 312 limit=4
+road T3089 limit6106 394
+road 2809 load6053 223
+road load7544 limit4039 274 limit=2
+road 831 3809 606 limit=4
+road 4520 x8336 602 toll limit=1
+road limit7589 6150 45 limit=3
+road limit1291 limit1774 915 toll
+road limit6045 limit5184 881 toll
+road load1145 x4596 47
+road load6036 x3471 730 limit=3
+road x6791 limit7542 98 limit=4
+road x2830 3836 148
+road limit889 load2183 79
+road T6792 1987 268
+road load4437 T1049 8 limit=4
+road x6667 limit5330 521 toll limit=3
+road limit7175 5812 19
+road 2397 load1506 292
+road T7330 load4718 784 limit=5
+road limit2025 6030 567
+road 3882 limit6418 223
+road load6266 T1971 598 toll
+road T2629 limit8755 200
+road load1952 1626 176
+road 982 T3134 730
+road load6611 5505 97 limit=3
+road 855 load3489 820
+road x85 5535 596 limit=5
+road limit3843 T252 151 limit=3
+road 7764 x8311 522 limit=3
+road limit8681 load2821 931 limit=1
+road T3144 x6669 855 limit=4
+road limit926 load7348 591
+road load4229 1959 706 limit=3
+road limit5241 7712 302
+road x8929 T6003 321 limit=4
+road 3563 1537 60 toll
+road 6030 x4053 145
+road load269 T8856 726 toll
+road 6535 load2638 357 toll
+road T1299 load1527 69
+road x5380 load5135 578
+road T6073 x7491 894 limit=3
+road 8051 725 442
+road load247 1930 789 toll limit=2
+road 7100 load6509 647
+road 6588 load6862 484 toll limit=4
+road load3150 6413 227
+road load4649 T3140 764
+road load5530 x4333 261 toll limit=2
+road T6783 301 283 limit=5
+road x5973 x7027 809 limit=1
+road x7786 T644 944 toll
+road x1012 T6210 474 limit=1
+road load8885 load3674 321
+road 8686 7629 41
+road T7147 595 809
+road load4178 x3282 742 toll limit=5
+road x8188 limit8879 231
+road limit80 1488 427
+road load3440 load4539 156
+road x1653 6919 980
+road x5427 T662 110 toll
+road x793 load8408 368 limit=5
+road limit7867 x1380 741
+road limit3642 load2046 684 toll
+road x2920 load8118 476 toll
+road 1046 3738 542
+road x1422 2080 443
+road 570 load2739 26
+road 7810 limit3346 926
+road load7983 limit5398 972
+road T2250 T63 237
+road load7363 x6062 707
+road x6933 load3575 798 toll limit=5
+road x6231 1054 713
+road x4697 limit5099 576 limit=1
+road 8075 load7476 580
+road T7487 T7974 101
+road T8316 8231 753 toll
+road 4301 T4228 938
+road limit4621 load4235 48
+road limit3325 T8776 664
+road load4547 load6827 340
+road load4317 x1309 107
+road load818 limit4514 868 toll
+road limit837 limit8209 137
+road load8876 load1162 671 limit=5
+road load1295 load8406 478
+road T8710 1987 880
+road T3572 x5648 995 limit=5
+road T2530 limit5148 513 toll
+road 7508 1945 537
+road T8929 limit3601 583
+road load1162 load1112 49
+road limit8538 T2284 125 toll
+road load5361 x5231 290
+road limit1513 x8299 259 limit=4
+road load2040 T6143 652
+road limit7137 x1309 219
+road load8204 T3614 866 limit=5
+road load277 8190 627
+road T7088 limit1473 617
+road T3186 limit3843 486 toll
+road T4327 T7826 632
+road load1819 x7137 307 toll
+road limit1430 T857 574 toll limit=3
+road T3134 load8291 943 toll limit=1
+road x942 T1341 259 toll
+road load1437 limit5657 591
+road 5280 load7712 422 limit=3
+road load2547 limit4503 476
+road limit1505 5376 527 toll
+road T6088 load7799 143 limit=3
+road T2117 x85 914
+road load641 load8696 860
+road 1001 T3369 191 toll limit=1
+road limit1776 limit7867 952 limit=2
+road x2160 T3887 338 limit=3
+road limit1954 load8722 743 limit=5
+road limit682 load3066 571
+road x3282 x4906 345 limit=1
+road 6487 T1657 614
+road load5188 T7060 452
+road limit245 load8668 427
+road x4717 load1000 394
+road x1057 2211 810 limit=4
+road x7348 load3276 730 limit=1
+road 4610 load6320 542 limit=1
+road 4060 x4225 728 limit=3
+road limit8696 8349 321 toll
+road T5336 T4020 238 limit=3
+road load269 7449 917 toll
+road T5780 limit2327 920 limit=3
+road 3088 limit6705 49
+road limit6143 T8463 622
+road T6278 6070 16
+road x4856 x3440 198
+road T4405 8534 861 toll limit=1
+road load629 load7743 646 limit=3
+road load3037 load174 916
+road x6669 limit5020 718
+road T1405 load1725 834
+road load4447 T8702 403
+road 2278 limit7163 661 toll
+road x4764 x3090 430
+road 3859 limit5473 487
+road T5253 limit76 817
+road T3741 x6665 407
+road T6323 limit6206 770 toll
+road x8485 6500 598
+road limit3843 load5277 701 toll
+road limit6496 limit8724 220 toll
+road x2952 limit3288 17
+road 1127 load3046 175 limit=3
+road 3088 T3491 584
+road load3415 limit1110 385 limit=1
+road 570 load4332 328
+road 1084 limit2010 29
+road load707 T6744 86
+road x6266 limit3014 41
+road x3937 611 253
+road limit4754 load2451 386
+road load3361 x5380 933 toll
+road T7413 T7238 329 toll limit=5
+road T2142 8297 320 toll
+road load7544 load574 588 limit=4
+road limit891 load1773 817
+road 3604 T156 987
+road 6030 x4053 608
+road 5880 T4492 33
+road T1946 x905 958 toll
+road 8332 limit4231 285
+road load2148 T718 263 limit=3
+road limit2662 T6434 698
+road x2496 limit8175 235 limit=4
+road limit4397 7515 732
+road 6888 x8982 781 toll limit=1
+road T5605 limit4556 860
+road load4317 load1108 791 toll limit=1
+road limit5862 x6217 349
+road 6802 limit3093 733 limit=1
+road limit7200 4239 855 limit=5
+road limit788 T3536 587 toll limit=5
+road limit6317 x7635 436 limit=1
+road limit4170 load529 903 limit=1
+road x2835 1603 211
+road x4813 x4123 782
+road T7974 limit3619 351
+road load7983 limit2845 92 toll limit=2
+road x4541 load3015 144 limit=3
+road T4824 x3080 870
+road limit194 limit3083 741
+road limit2336 limit8865 885
+road x3733 load7520 114
+road load42 T5250 467 limit=5
+road load7931 load6410 219 toll limit=1
+road x3064 x4003 574
+road x810 load4824 554 limit=2
+road limit2964 x4151 347
+road 760 limit7238 943 toll limit=5
+road T6250 limit3531 343 toll
+road load3248 8534 624 limit=1
+road T5891 load4957 782
+road 4714 T3735 368
+road load7743 limit8519 427 limit=5
+road x7109 limit1424 518
+road T2440 limit4331 172
+road 8410 load5318 62
+road x8655 4154 789
+road x4091 4809 515
+road limit6802 7452 343 toll
+road T7893 limit2818 772
+road load1145 load2021 709
+road 4354 limit5427 564 toll
+road limit3704 limit7461 527
+road 7612 x3242 332
+road load4258 load4505 290
+road 2116 x2664 913
+road limit2923 load2532 86 toll
+road T4894 load7220 650
+road T3714 load4317 7
+road load1506 load3234 284
+road T2897 1546 298 limit=1
+road 6535 8332 482
+road x5038 limit950 889
+road limit2045 6919 457
+road T4365 x1395 968 limit=2
+road limit1403 load4986 653 limit=4
+road 2909 limit2272 321
+road 6487 load8696 49 limit=4
+road 6500 6117 947
+road load5524 limit1467 783
+road load3043 T156 403 toll
+road T8067 load2779 417 toll limit=3
+road 450 limit3536 823
+road 8237 5702 749
+road T3276 limit2443 544
+road load2894 7040 196 limit=3
+road T7533 load4505 110 toll
+road T808 limit7867 82
+road limit6359 4655 760
+road load3528 limit1698 612
+road T1405 x2188 302 limit=4
+road x3349 x6933 819
+road 2334 x8589 179
+road load6668 T8879 612 limit=5
+road 8534 3563 79 toll
+road 8750 load6227 5 limit=3
+road x187 load4649 621
+road load7051 x5648 639
+road x3193 x5685 979
+road T4388 x2385 503
+road x5566 x6068 922 limit=1
+road load8090 limit8905 223 limit=2
+road x270 load6638 22
+road x1422 limit3536 450
+road T7495 2910 604
+road load2357 load4927 736 limit=1
+road x2505 T4486 552
+road limit8287 x391 586
+road limit1855 x430 130
+road load5422 2080 219
+road load7208 load7167 670
+road x8319 load1656 694
+road limit4588 load7799 345 limit=4
+road load3356 load1525 469 toll
+road limit3395 8534 501 limit=5
+road 4793 limit4711 347
+road 202 limit3099 1000 toll
+road x4112 limit1562 99 limit=3
+road T3134 limit3083 432
+road load546 load37 661
+road limit6317 x2610 473 limit=5
+road x2028 x2952 858
+road T1081 limit2061 954 limit=5
+road load1663 load314 41
+road limit2845 x4317 628
+road 831 T878 984
+road load3754 T14 187 limit=5
+road load5366 x8255 595
+road 7561 4463 321
+road x8255 T298 367
+road T930 x7913 429 limit=2
+road load3388 limit8865 353
+road x7635 x7773 316
+road T7880 T5224 430 limit=2
+road 5116 x102 865
+road T7147 x8761 596
+road T3440 T5253 280
+road T7212 T5448 854
+road limit2639 x2695 194 limit=1
+road load6513 load8360 984 toll limit=4
+road x3924 T8776 842
+road T4405 2271 466
+road limit8858 T3425 87 limit=2
+road x1870 load1727 844
+road limit7739 T1093 21 toll
+road 6082 x3733 787 limit=5
+road load4179 x6589 659 limit=2
+road limit6172 2278 501 limit=2
+road 3154 x3013 946 limit=3
+road T364 7561 311
+road limit8043 T1617 480 limit=3
+road load7299 limit6961 231
+road T864 load8787 411
+road 7704 x8872 12
+road limit1201 x8027 427
+road limit3046 x660 155
+road limit2463 T174 140 limit=1
+road 6812 T7264 673
+road x3196 x2848 843
+road T728 717 778
+road 7467 422 884 limit=4
+road load4485 x6752 784 limit=2
+road load3694 limit1083 370 limit=2
+road 6891 T7413 635 limit=2
+road x4712 limit891 549 limit=1
+road load7799 x5634 124
+road x8929 T6003 843
+road T2686 limit1261 721
+road T3057 x1017 201
+road x3553 6888 72
+road T708 load2363 956 limit=3
+road T864 x1606 649 limit=2
+road limit2978 2306 631 limit=3
+road T3453 x258 218
+road load697 T6836 486 limit=2
+road T2666 limit8490 173 toll
+road 3845 x8054 191 toll
+road load6391 T2727 381 limit=3
+road 8458 T2727 607
+road limit2785 x5120 130
+road x3282 load2917 889
+road T790 T3954 513 toll
+road limit4621 T876 59
+road limit701 load1597 672
+road T4509 1855 410
+road load2228 limit1313 711
+road x4784 x4717 455
+road x2496 4955 302 toll
+road 4240 x5316 268 limit=2
+road 8107 T4123 394
+road T1796 load5366 285
+road x6062 T3536 576 limit=3
+road 1709 limit7137 332
+road limit8704 load6592 553 limit=4
+road T955 T6516 928
+road limit194 T6254 983
+road load4675 limit4556 542 limit=4
+road 5400 x1186 234
+road 5950 load8183 950
+road load1295 x1001 69
+road load2847 limit6231 941 toll
+road load6546 load4323 221 toll limit=3
+road 1945 T8650 735
+road limit5473 limit6651 584
+road load7662 5925 205 toll
+road load1284 load8748 865
+road x7795 load1140 48
+road 2116 2334 922 limit=1
+road load4332 7548 970
+road limit8009 x1075 784 limit=1
+road limit4758 6971 373
+road x2920 load7062 954 toll
+road x3144 limit388 170
+road load8219 limit6285 230
+road limit533 limit2978 950
+road limit2115 load8081 429 limit=2
+road x1251 T7830 808
+road 1023 limit4828 339 limit=1
+road x1164 x6606 540
+road limit165 load3043 316 toll
+road 7517 T6080 268 toll
+road T3614 4610 257
+road x1586 load8257 860 toll limit=4
+road load5593 x994 902
+road limit4692 5505 173 toll
+road x5851 load8406 945
+road load6999 x5226 414 limit=1
+road T4657 limit1654 608
+road x6861 2159 778
+road load546 x7236 8 limit=3
+road x6147 load1063 976
+road T7712 load7220 300
+road limit3093 x1001 146 limit=5
+road load8725 load4526 19
+road limit7756 limit4792 160
+road load6391 T4885 558 toll
+road 2211 8649 87
+road load340 x8872 34
+road limit3174 limit8669 678 toll limit=5
+road limit8114 load682 748
+road x6276 3852 749 limit=2
+road limit755 T4594 300 toll
+road x5663 T6961 325 limit=3
+road limit7349 load277 213
+road T4824 x3080 884 limit=5
+road limit3014 T364 748 toll
+road x8969 T7639 463 toll limit=5
+road T4400 5508 24 toll
+road load5809 T8941 690
+road limit3325 1908 649
+road T6103 T2458 217
+road x102 457 692
+road x126 T5946 296
+road load5967 x1893 392 toll
+road limit245 1109 593 toll
+road load1526 T5551 232 toll
+road 4384 limit1379 193 limit=4
+road x4580 x4376 15
+road load2376 load7339 14
+road load2021 x420 907
+road T2440 limit112 574 toll limit=4
+road limit7942 x7372 133 limit=5
+road 5030 limit7238 586
+road load5967 T472 199 limit=2
+road T7830 limit8505 565
+road x7481 2758 6 toll
+road limit3381 T8534 19
+road x5384 load7066 765 toll
+road 5465 limit4267 490 toll
+road limit3498 load1595 419 limit=5
+road x1638 x6230 611
+road load4986 T5780 255
+road x6653 T6088 285 limit=4
+road T5535 1324 844 toll
+road x7969 x6665 257
+road limit4894 T4594 116
+road limit1469 T2011 955 limit=3
+road x5630 limit902 479
+road x4452 1902 947
+road 5807 T864 144 toll
+road limit3046 x660 28 toll
+road T7754 5756 725
+road limit6758 limit3689 97
+road load8337 T1218 148 limit=5
+road x3242 888 477 limit=4
+road limit7179 378 74
+road load7490 x8347 745 limit=5
+road T112 x6454 565
+road x270 limit3279 841 toll limit=1
+road x8624 1001 793
+road T567 load5530 913 toll
+road 2895 5306 204
+road limit8714 limit3248 768
+road 8837 load4535 492
+road 8410 limit6016 828 limit=5
+road load7310 1042 241 limit=5
+road 4655 T3448 529 limit=1
+road T3954 load2736 838
+road limit5657 limit3531 123 toll
+road limit1988 724 264 toll
+road limit4616 x3349 144
+road T6576 limit5330 750
+road limit2463 T174 186 toll limit=4
+road load6958 1507 18
+road limit7639 limit1821 60 toll limit=2
+road T6228 limit6205 448 toll limit=3
+road limit5886 T7450 344
+road x3346 load3378 999 limit=4
+road 4354 x6324 281
+road 930 x7144 415
+road limit5750 T5237 787 limit=1
+road 4616 x940 759 limit=2
+road load5538 limit8260 327 toll
+road limit1665 1278 258 limit=2
+road load728 x3850 304
+road limit3715 4151 945
+road 3861 limit4020 88
+road limit1665 limit277 549
+road x5032 6117 275
+road T8067 T7315 740
+road x260 x673 502 toll
+road x7372 limit7523 914
+road limit6496 x1653 323 toll
+road 1023 T3281 33 toll
+road T81 x6276 630
+road 4784 load1108 693
+road load7676 limit5505 331 limit=4
+road 5175 x8056 222
+road load6605 T8760 338
+road 5465 8695 750
+road x3924 T8776 403
+road limit1623 limit2947 845
+road T6278 6070 416
+road limit7297 T803 354 toll
+road load7544 limit701 11 limit=3
+road load6961 1967 984 toll
+road load2532 2614 507 limit=4
+road load1725 T3842 254 toll
+road limit6489 load7091 323
+road load3248 x4446 764 toll
+road 860 load5135 264 limit=1
+road load697 T7315 114 limit=3
+road T4541 3416 701
+road load8257 x3728 849 toll
+road limit3708 load1292 339 limit=3
+road load3015 limit2336 341
+road x4553 limit5428 760 toll limit=3
+road x8871 limit3408 895
+road x5645 688 631
+road load4663 5116 980
+road load2040 1311 995 toll
+road T983 x5548 27
+road limit1774 limit5184 867
+road x5003 1646 556
+road 5979 limit4051 866
+road x5507 x4717 607
+road 2335 1490 134 toll
+road limit2010 T472 330
+road x8566 limit6069 434
+road T2117 x85 255
+road T3370 load3066 129
+road x4184 8044 676
+road load4843 5280 832
+road load3151 x2496 646
+road load6668 x5926 651 toll
+road load4959 limit8696 747
+road limit1497 load7291 9
+road load2811 x6712 204 limit=3
+road x6721 limit6651 319
+road load5257 load8696 312
+road x5866 T8760 29 toll limit=1
+road limit7890 limit3416 740 limit=2
+road T3251 x8089 810
+road load7976 x6230 722 toll limit=1
+road load1995 load277 679 limit=3
+road limit1396 T4096 838
+road load4485 2850 468 limit=2
+road 2583 x3242 937 limit=2
+road x7913 x1766 881
+road limit6172 T426 558 limit=1
+road x8455 x2969 27
+road T4968 T3964 709
+road 6070 T6278 366
+road load973 T4879 704
+road 724 8169 815
+road limit7160 load4549 159 toll
+road load1353 x7997 819 limit=1
+road x8969 8211 984
+road load7062 T6451 721
+road limit3289 load2857 825 toll limit=5
+road x5766 load8679 792 limit=3
+road load2547 x5481 857 toll
+road 3836 T8041 818 limit=5
+road load2798 load8338 994 limit=5
+road x3875 x5031 850 limit=4
+road load2034 load3532 47
+road load7256 load6036 497
+road 2131 1930 152
+road 652 1902 487 limit=3
+road T955 T5535 451 limit=1
+road load989 x3468 775
+road limit2467 x4180 668
+road T1551 2278 647
+road limit4890 x6231 199 limit=2
+road x5481 x4038 954 toll limit=1
+road T2694 6285 696 toll
+road limit1094 limit7756 698
+road limit5420 load3560 34 limit=2
+road load3790 1626 372
+road limit8508 x7979 444 toll
+road T3727 8863 981 toll
+road x5630 x2193 613 limit=2
+road x8319 load8497 622 toll limit=2
+road load494 limit1261 833 toll
+road limit1791 limit902 333
+road T8032 x8312 806 toll
+road x4833 T6964 23
+road x3966 load204 486
+road x3090 x4764 749
+road T4670 load2025 339 toll
+road load4335 T4077 442
+road limit245 688 560 toll
+road load2343 limit1424 617 toll
+road T6042 2721 383 toll
+road x6996 2057 28
+road load3151 limit2666 218
+road limit4953 limit4520 512
+road limit8114 load7467 739
+road load5174 limit7093 560 toll
+road load5315 652 922 limit=2
+road limit4546 T72 747
+road 1657 limit2955 717 toll
+road x6861 load6135 428
+road x3158 x6588 764
+road x75 T784 643
+road load4649 load3397 664
+road load1515 x3745 391 toll
+road x1622 load6907 794 toll
+road limit552 load2147 434
+road load3043 load4535 258 limit=4
+road 4705 x4006 714
+road limit6769 6891 430
+road 1855 limit8444 370
+road x7283 limit7238 234
+road T1218 load1295 756 toll limit=1
+road limit8858 load691 813 toll limit=1
+road load1069 load7642 455 toll limit=1
+road x4151 x6147 64 limit=5
+road x6230 x1638 477
+road 7586 x6324 254 toll
+road load8167 3431 63 toll
+road 5394 T5224 559 limit=3
+road T2824 limit1623 464
+road load2057 limit3704 620 limit=2
+road 8411 T267 961
+road x1871 x4113 885
+road limit6736 T86 547 limit=5
+road load6205 T567 292
+road limit6463 T2440 126
+road load8497 limit8043 657
+road limit4588 x6653 946 toll limit=2
+road T7242 limit2415 601 limit=5
+road load5870 611 461 limit=3
+road x2239 x1072 233 limit=2
+road x3114 limit4711 989 limit=2
+road x85 load4692 258
+road 1507 3264 274 limit=4
+road x2234 load8142 128
+road 4068 limit8260 556 toll limit=2
+road x4272 limit6224 855
+road T11 T415 235
+road x4210 load8885 481
+road x1654 x8566 843 limit=2
+road 6705 T6961 255 limit=1
+road load7831 limit7620 210 toll
+road 1907 x126 129
+road 94 load6884 406
+road x5255 T1657 3
+road load6404 1796 525 limit=5
+road x6397 T8710 864 limit=1
+road limit6978 8529 707 toll
+road 1490 limit8724 391
+road T8748 3386 99 limit=3
+road limit6066 load3412 466 toll
+road 2712 6279 35
+road limit6002 x294 331
+road 3468 limit326 101 limit=1
+road limit5246 limit533 356 limit=2
+road 2142 T3491 548 toll limit=3
+road limit8764 T7974 215
+road limit8999 1661 204 toll
+road load98 limit4210 753 toll
+road load7062 x106 206
+road limit2158 load859 850
+road limit3093 x6802 313
+road T7440 load5366 917
+road 4173 T6884 704 limit=4
+road T983 x7876 897 toll
+road T4241 T781 363
+road 7394 T4601 524 limit=1
+road 2798 2490 97
+road limit3141 load7150 678 toll limit=1
+road T4589 x3504 419 toll limit=3
+road load3377 load3377 358 limit=2
+road limit6555 2836 336
+road x7503 limit5017 688
+road limit2371 limit868 855
+road T7876 T1084 72 limit=4
+road x5760 T3491 150 limit=1
+road T2383 x7576 672
+road load2836 load5587 328 limit=5
+road T7234 limit7179 926
+road T4412 4173 163 toll limit=3
+road 6935 T1984 154
+road T472 7092 276 limit=2
+road 5846 x1971 158
+road load5919 load7519 870
+road T5336 T2258 467
+road T1806 load7882 474
+road load7528 limit8040 11 toll
+road x3065 T2866 819
+road limit5028 load1379 437 toll limit=2
+road 2190 2025 734
+road limit2978 x6357 588
+road limit6396 T5575 280
+road limit2498 x5685 373 toll limit=2
+road limit1403 x1653 892
+road limit2571 8231 57 limit=1
+road x8578 T8968 4 limit=4
+road x4867 412 817
+road load3066 load4286 822
+road T5205 6044 850
+road x7117 limit1580 328
+road T570 x5618 440
+road load2736 limit5271 188
+road T2780 x6231 28 limit=2
+road x7576 8134 552
+road load7467 limit8662 117
+road limit4131 load3440 653 toll
+road limit2666 limit950 149
+road T1427 x1167 189
+road 3467 x4697 803 limit=5
+road T6081 x1766 742
+road 4463 T86 448
+road limit4553 T1978 160
+road limit6463 T6059 576
+road limit245 limit388 846
+road T7408 load7528 258 toll
+road 6483 T5982 847
+road load3984 limit7967 619 toll
+road limit6372 T8159 784
+road T1081 limit909 3 toll limit=4
+road load7999 x6266 782
+road 2271 x402 806 limit=1
+road limit1954 x6902 375
+road load1901 x6147 10 limit=4
+road x7131 limit1403 140 limit=4
+road limit8064 T2311 501 limit=4
+road limit3601 8190 15
+road load4854 x225 778
+road T3089 8483 210
+road x4016 x3573 156 toll
+road T4252 6066 864 toll limit=1
+road 3112 x8336 660 toll limit=3
+road limit4704 6653 368
+road load2356 T3292 425 limit=3
+road 8189 load7532 488 limit=5
+road x3865 limit3061 921
+road 4793 limit6492 691
+road limit898 T6137 562 limit=2
+road x6924 T4370 985 toll
+road 1744 x2284 860 toll
+road load6993 6487 282
+road x6268 limit4953 714
+road limit7441 1967 638 limit=3
+road limit5271 x5226 266
+road 6483 load346 344 limit=1
+road 122 4840 762 toll
+road load2953 T819 226
+road 6498 4349 469
+road T2925 T4415 89
+road 4518 T5829 931
+road limit3642 load4160 179 toll limit=3
+road x8624 T2967 462
+road limit44 991 447 limit=5
+road x1251 x211 191
+road x8979 load3292 311 toll
+road load4547 6789 230
+road x3810 x8199 948
+road T5277 x2873 386
+road load3415 x7283 162
+road x7979 x8491 169 limit=5
+road T8973 load8004 994 limit=2
+road load7167 limit6710 409
+road x1455 6557 844
+road T4228 limit290 656
+road limit3391 T7319 13 toll
+road x5384 4617 723
+road x2662 load7051 329 toll
+road 7036 991 150
+road 8745 7449 740 toll
+road 190 limit4267 542
+road x1164 T2284 564
+road load7116 load6584 624 limit=4
+road 2956 load4957 886
+road x8495 x5481 860 toll limit=2
+road x7984 x1708 740
+road 2397 611 934
+road T6103 limit7319 32
+road load8157 x6521 107
+road 8611 3791 567 limit=3
+road T1150 T4786 353 limit=2
+road x8491 T2397 317
+road 2743 load4323 685
+road T6783 limit8533 794
+road x2097 x5548 174 limit=2
+road limit3093 4349 169
+road T324 limit2025 954
+road 7323 limit5862 508 toll
+road T1046 load7596 984 toll
+road T4482 load8876 880 limit=2
+road x4867 limit5429 497 toll
+road x8967 869 356 limit=5
+road T248 T1245 668 limit=2
+road limit4758 limit2756 639 toll
+road 7517 6070 653
+road limit4703 T4541 226
+road T3448 T7234 36
+road x6665 load7051 124
+road 1183 load3134 326 toll
+road T5336 load6721 855 toll
+road x5570 load7091 52
+road limit1083 T415 305
+road 8796 T2284 572
+road limit4037 T5336 585 limit=2
+road load3603 limit4581 471 toll limit=1
+road limit2818 load6108 459 limit=1
+road load7339 limit6883 98
+road 1923 limit2818 825 toll
+road T5380 limit1192 316 toll
+road load7976 load8118 21 limit=1
+road load2040 load799 69
+road x2602 1377 224 toll
+road x4006 x8624 686
+road x6454 limit8393 524
+road 5665 x7188 612 limit=2
+road x2830 T3292 685
+road limit2061 x2873 240
+road limit122 load1580 84
+road T983 x5548 52
+road T1905 limit3452 545
+road limit7757 T7442 536
+road limit3452 x75 484
+road T546 T1426 188
+road load4179 limit6902 238
+road load588 T3964 478
+road limit6205 x5989 403 limit=4
+road T4475 3467 577
+road 1796 8169 956
+road limit8260 T14 130
+road limit7833 x90 63 toll
+road 1124 T2452 534
+road x5572 x8640 835 limit=2
+road load8839 load4251 626 limit=1
+road x1382 limit76 524
+road limit8054 limit6205 743 toll
+road 8557 load7054 961
+road 6812 limit8995 248
+road load3498 x8495 5
+road x5572 x8640 602 limit=2
+road load4692 T7430 860
+road load1525 limit4071 930 limit=5
+road limit4894 T7066 764
+road 3681 T6103 192 limit=4
+road limit3408 T174 935 toll
+road limit2923 load4535 492
+road x7984 T4760 10 toll
+road 1311 limit8009 748
+road x8435 x2569 666
+road limit5023 T1947 21 limit=5
+road T4786 limit598 350 limit=3
+road 770 2712 128 limit=1
+road load8691 x7786 66 toll
+road load4447 limit4787 735 limit=4
+road T5421 x1410 68
+road x5142 2114 726
+road x5572 x6230 936 limit=2
+road x4541 load7066 890 limit=1
+road T8041 load292 722 limit=1
+road 5571 load2037 108 limit=5
+road x6630 T3134 577
+road T7754 T1403 947
+road limit3408 limit488 828
+road limit7008 x4784 18 limit=3
+road x6277 limit2104 718
+road T1938 4616 840
+road x2846 1546 71 limit=1
+road x8494 limit4784 366
+road 1126 limit5014 154
+road 5665 T7923 739 limit=5
+road T644 limit1473 94
+road limit1473 x5500 472 toll
+road x810 x7242 461 toll limit=3
+road T4537 T2458 963
+road 4996 limit1782 213 limit=4
+road load4049 load2836 409
+road x6752 T7893 285
+road limit5436 load5277 969
+road T7668 limit6758 283
+road limit5271 1805 756
+road load1515 load2798 147
+road limit8350 limit1240 721
+road load4198 load6624 950
+road x8761 6030 493 limit=1
+road T2250 x742 700
+road load4660 3435 33
+road 869 1902 129 toll
+road load8849 3603 624 toll limit=3
+road x7481 T8601 726
+road T718 load1631 197
+road 3845 T5772 532
+road 2866 x3559 864
+road limit8220 T3171 973
+road limit2881 648 221
+road 8027 3444 471
+road 2809 limit3708 441 limit=1
+road T5518 5794 719 toll limit=3
+road 4250 limit2871 962
+road load5681 3364 943
+road limit3642 6935 652
+road limit1679 4980 558 limit=1
+road 5931 T4035 572 limit=1
+road 5684 8927 163
+road x3080 x8334 34
+road limit7200 limit7438 521 limit=5
+road load8497 T4670 814
+road 301 T5336 144 limit=3
+road 6004 limit2871 443 limit=1
+road x3282 limit8972 905
+road T6003 T1294 931
+road x435 4239 578 toll limit=2
+road 2909 x3114 588
+road T3493 load5416 520
+road load4856 load6088 199
+road load5656 T6818 664 toll limit=5
+road T2538 5846 868 limit=4
+road load2559 T714 99 toll
+road load1559 x3209 524
+road limit7620 load8257 165
+road T3713 4617 638
+road T1225 limit5427 426
+road load4649 6567 227
+road 4555 limit4553 527
+road 3431 T1299 554
+road limit165 load145 667
+road x7892 T7040 568 toll
+road limit7911 202 213 toll
+road T7495 1577 859
+road 6874 load8619 830
+road 226 load5409 519
+road x3742 827 593 toll limit=2
+road x3239 load989 521
+road x8491 T2319 396
+road 8349 T6058 427 limit=4
+road 4946 3780 793 limit=3
+road T2471 x3440 491
+road T7836 limit3279 645 limit=2
+road 5376 x2952 829 limit=3
+road x5685 6080 546 toll limit=3
+road T7289 T7706 198
+road x8068 load1597 727 toll
+road T6961 6705 399
+road T8779 T3425 318
+road T1158 x7544 650 toll
+road x5705 7712 187
+road load115 load2148 493
+road T4041 limit1461 723
+road load7339 6646 757 limit=1
+road load8308 1626 681
+road x7109 489 687
+road load989 T1692 611 toll limit=1
+road load3431 T318 521
+road 8686 1253 111 limit=1
+road x4019 1535 692 limit=1
+road T7876 x6357 642 toll
+road T7533 limit2412 169 toll limit=4
+road 8203 limit5489 238 limit=5
+road 3444 6227 152 limit=1
+road x208 limit5014 937 limit=5
+road 2547 T1427 63
+road load3575 4151 93 limit=2
+road limit194 limit3416 614
+road x3749 x7011 817 limit=2
+road T8534 limit3381 954 limit=1
+road load1694 x2849 203
+road T1341 7752 114
+road load4649 load3603 774 limit=4
+road load119 limit788 579
+road load4179 x6589 177
+road x816 x8982 79
+road limit7268 limit3141 489
+road x1001 load2779 452
+road 6082 limit4539 733 toll limit=4
+road 6220 T6964 521
+road 5545 x5029 913 limit=1
+road T2250 3060 562 toll limit=4
+road load1022 6839 491 limit=2
+road limit5014 4784 520 limit=3
+road 8557 load932 576 toll
+road load2611 x6454 613
+road load8993 349 187
+road x7979 x8491 92 limit=5
+road load973 limit4784 502
+road limit6203 x437 451
+road limit4714 4529 860 limit=5
+road 5607 x3339 668 toll limit=1
+road load1510 limit8287 321 limit=4
+road limit6398 644 252 limit=3
+road limit5489 x3583 61 limit=1
+road T3425 load691 701 limit=3
+road T5231 load4409 695 toll
+road load5712 limit3395 50
+road 6535 limit4231 48
+road 8745 limit4051 86
+road x6344 1923 63
+road 3882 load10 520 limit=1
+road 248 x234 59 toll
+road limit5621 x2664 900 limit=3
+road 4272 T1667 367
+road limit2467 x3134 439
+road 5984 load3431 68
+road load7066 x4541 871 limit=1
+road T6219 499 390 toll
+road load3151 T7739 172
+road x6905 7752 264 toll
+road limit3780 load6622 62 limit=5
+road load7051 x962 466
+road limit1374 x3799 590
+road load4337 T7812 2
+road T3791 5274 933
+road x4113 limit2539 241 limit=4
+road x2602 limit2892 853
+road load1459 load1592 995
+road limit5429 load1292 571 limit=1
+road x363 limit1782 424
+road T7876 T7212 796
+road T3482 T5720 780
+road limit2086 x212 997
+road 7810 T7836 253
+road 6220 T3737 238
+road load4198 load6624 570
+road load2906 limit4163 314
+road load2632 8534 138
+road T5671 x6735 700 limit=4
+road T4951 T6302 378
+road load4986 x8565 784
+road load4159 5111 387
+road load7066 T3270 95
+road load6707 x8354 899
+road load7913 x629 50
+road limit5035 T2452 4
+road limit5241 T5386 217 limit=3
+road 7412 load2376 344
+road load8885 load1523 698
+road load2652 limit3099 574
+road load3046 x8188 385
+road load4675 4555 917
+road 8410 2934 778 toll
+road x173 3757 273 limit=2
+road load1608 load4549 861 limit=2
+road limit6705 limit566 35
+road load2025 x6669 51 limit=3
+road load340 T7370 592
+road load7054 load2183 985 toll
+road x1806 x2923 475
+road load2792 limit7280 679
+road 7271 load931 9
+road x5255 5274 796
+road load2917 3264 492
+road T708 limit4670 949 toll limit=4
+road T6245 x8230 750 limit=3
+road limit7773 load8261 122
+road load1995 x8347 504
+road load2652 load6513 691 toll
+road limit8184 4103 602
+road 5665 T3140 907
+road 2758 x3242 599
+road limit1355 limit7438 784
+road load7712 2910 66
+road load2532 8772 568
+road x8319 load6205 342 limit=2
+road limit5243 T7739 118
+road x2500 limit1997 716 limit=2
+road T3640 load5524 632
+road load2183 x6905 972
+road load8154 T8201 41
+road limit1736 limit8422 715
+road T1971 x2505 817
+road limit6396 limit5428 561 limit=3
+road x3733 1323 387
+road x5452 load1224 910
+road load5093 load1727 574 limit=3
+road x4702 load42 666 toll
+road limit1459 T784 426
+road T3089 8483 681
+road load4677 T2953 400 limit=4
+road T4279 8665 483
+road load4292 x3468 500
+road 6231 x8979 471 toll limit=3
+road 1253 limit6386 900
+road load6952 T4105 945 limit=5
+road load7818 5274 241
+road 7093 x8188 310 toll
+road limit3080 5698 62
+road load6513 limit8175 335 limit=2
+road 7761 x5125 342 toll
+road 632 limit5353 625 limit=1
+road limit5351 8100 908 toll limit=4
+road limit5705 x816 315
+road x437 7036 456
+road 4349 1855 178
+road x3966 limit8714 352 toll
+road load7359 x5318 887 toll
+road limit5416 x4036 376
+road load5030 load5137 989 toll
+road limit4243 x6800 69 toll limit=3
+road 632 7271 747
+road load1773 limit891 275
+road limit4969 x698 467 toll
+road T6961 x2178 886 toll limit=3
+road 489 limit1424 281
+road 4354 x6192 996
+road limit7659 T5781 340
+road T8421 x260 853
+road limit8064 T646 294 limit=3
+road load3308 limit4894 704
+road limit5351 x4038 592 limit=3
+road load1069 T1502 774
+road load119 T5336 141
+road limit8519 x7433 41
+road 3234 5400 546 toll
+road T7440 load4180 672 limit=2
+road T14 limit3288 541 toll
+road T2397 x1985 972 limit=5
+road T5772 595 634
+road load4547 5488 702 toll
+road 3222 load7310 920 limit=2
+road 5698 limit4267 972
+road x4038 load4257 297 toll
+road x8056 8695 376 toll
+road T6451 x3826 64
+road T112 load3276 939 limit=3
+road x3144 limit388 676 toll limit=1
+road x4697 limit6847 82
+road limit701 load7544 914
+road 6015 limit1467 994
+road load4957 2956 197 limit=1
+road limit4556 5376 929
+road x4722 load4082 224
+road load1431 load1337 663 toll limit=3
+road x279 x8495 641 limit=3
+road load3345 x8355 988 toll limit=3
+road 4060 limit1645 286 toll
+road limit8444 T2383 736 toll limit=2
+road x2747 load7359 175 toll
+road load7743 x6667 139
+road x8634 x905 1000
+road limit2782 T2727 963
+road T3240 3416 73 toll
+road load1408 load8186 988 limit=4
+road load4675 2614 909
+road load707 x7188 635
+road T8776 2372 537 toll limit=3
+road load3754 T14 953
+road limit6492 limit4711 295
+road limit670 x2662 628
+road x6224 limit957 284 limit=1
+road x7011 x3749 85 limit=1
+road T5253 limit76 522 limit=2
+road 4840 122 117
+road limit6081 x5663 34 toll
+road limit1775 T5751 227
+road limit1289 limit2045 245 toll
+road limit3093 6802 823
+road T6626 load4781 324
+road T5277 limit4609 698
+road 4103 T3574 623
+road 3435 load4660 581 limit=4
+road x3282 T5251 896
+road x6278 T8654 852 toll
+road x8634 T6080 879
+road T5772 limit2045 211 toll limit=4
+road 4250 limit8662 89
+road load1942 3641 541 toll limit=2
+road limit863 limit5726 244
+road limit1216 T3374 109
+road 1931 x3866 397 limit=3
+road x6392 limit8072 251
+road 3239 limit2881 861
+road 3386 x2920 387 limit=3
+road limit4928 7012 833
+road T3713 x4623 898 limit=2
+road x411 limit80 751
+road x5058 T415 655
+road x1473 limit5714 201 toll
+road T6532 T4573 395 limit=2
+road 3112 8628 18
+road limit8466 x8199 372
+road 1959 1778 563
+road T8776 T636 530
+road 4240 7515 46
+road T1902 T5474 81
+road T3279 x5766 473
+road limit3452 T1905 675 limit=2
+road x2239 T6250 589
+road T3194 limit1782 211 toll
+road load6952 limit3466 586
+road load7127 load7642 564
+road limit3346 limit8260 503
+road x3134 load2343 892 toll
+road x5766 5104 648
+road load2604 x2385 999 toll limit=4
+road limit93 load6103 478 toll
+road load3178 limit3346 167
+road load5394 load4807 5 toll limit=2
+road x7188 x187 991 limit=4
+road x1001 load4371 694 toll limit=5
+road x3008 limit4088 367 limit=5
+road load6088 load8398 924 toll
+road 6141 load7414 164
+road load2164 x1964 296
+road x1110 x8967 690
+road x3349 x3013 249
+road load8252 2614 850
+road T3222 load5144 944
+road T6884 4173 469 limit=5
+road x1455 load818 769 limit=2
+road x8532 T718 490 toll
+road x1622 T4541 506 toll limit=4
+road T5575 load6532 571 toll limit=1
+road limit194 limit3416 295
+road T7668 load3397 823
+road x4867 x952 542 limit=2
+road limit4440 x4867 795 limit=2
+road 5394 limit5549 826
+road x2664 x5618 950
+road limit1225 T5934 788 toll limit=4
+road load914 load8788 289 limit=5
+road load6542 T1348 584
+road load8497 load529 636 limit=2
+road load3046 2131 896
+road limit7032 x1473 481 limit=4
+road limit4210 x1012 921 toll limit=5
+road x2255 x3491 828
+road x660 limit2785 509
+road x5481 x3976 83
+road limit8393 load4539 781 toll limit=1
+road x6068 7990 122
+road x6110 x6396 704 limit=4
+road limit5858 T4499 112
+road limit663 limit6005 915
+road load8787 load1559 190
+road T2833 x6454 561
+road T1551 T2036 2
+road x6276 T5829 835
+road load8154 3088 121
+road limit1469 load2508 743
+road x173 T1081 729
+road 3112 limit5238 392 toll
+road T7197 load6638 354 limit=5
+road limit5657 x5971 833 toll
+road limit4670 limit5035 281 limit=3
+road 3154 x2183 412
+road T6137 2466 984
+road load5885 T1806 985 toll
+road load1629 x3440 45 toll limit=4
+road load2947 limit8172 151
+road load1559 T2036 699 toll
+road T6326 4816 306 limit=4
+road x7503 limit6357 642 limit=3
+road x607 x607 1000
+road 1311 x3603 527
+road limit2796 T8067 964 toll
+road limit5412 x6570 653 toll
+road T1657 x5032 15
+road 493 T6466 742 limit=4
+road x4553 8237 955 limit=3
+road limit837 5111 628
+road load8257 limit7620 573
+road 6789 load6410 753 limit=2
+road x1152 x1893 300 limit=4
+road 6285 x4247 260
+road T7966 limit4609 208 limit=3
+road load3864 x4446 529 limit=2
+road 4301 x3802 680
+road load1431 3425 699 limit=5
+road load7976 x6230 584 toll
+road limit8858 limit3004 905 toll
+road load3292 limit6802 141
+road limit7268 4385 541 toll
+road limit6544 x7236 479 limit=3
+road 4638 limit4609 786
+road x7491 x6669 220
+road 8631 x7892 841
+road limit5246 T2723 800 limit=3
+road x994 T7440 681 toll
+road 6500 x8485 970 toll limit=1
+road 5846 x4969 577 toll
+road limit4621 load5224 515
+road 3431 limit8669 198 limit=4
+road x4170 x101 289 toll
+road load6584 limit4243 174
+road load108 limit488 799
+road x8655 limit2148 518
+road T6278 load3397 708
+road 3239 T2238 13
+road T1507 7787 595 limit=4
+road T5577 limit5351 828 limit=1
+road load2779 x4712 834 limit=5
+road T6709 load5712 281
+road T7205 limit6544 776 limit=4
+road T7375 limit472 607 limit=5
+road T1403 T4589 476
+road 530 T3727 504 limit=2
+road limit3961 load7893 790 toll
+road load1285 limit1313 243
+road 7449 T6693 740
+road T318 limit6005 610 limit=2
+road load2469 x3885 899
+road 306 x4200 445
+road load3603 T1218 958 limit=1
+road limit4539 load5927 242
+road load4258 load4505 124
+road x7080 x345 338
+road load3214 x3532 186
+road limit4792 load3308 786
+road limit488 load2917 498
+road x2602 T3737 217 limit=2
+road T7966 load8183 136
+road x2189 load3982 445
+road 5522 x5003 103
+road limit4758 limit2756 218
+road 7100 load6958 471
+road x3043 6986 600 toll limit=4
+road x6589 T693 995
+road T1678 T644 7 limit=1
+road x1971 5846 748
+road load1566 T1422 427
+road 8192 1824 980
+road load340 load1069 211
+road 6082 limit6091 858 limit=3
+road limit118 limit1505 609
+road limit3707 load1192 40 limit=2
+road 3250 8611 922
+road load7127 limit7336 459 limit=3
+road 7505 1311 361
+road x4317 x5685 500
+road T7464 T3536 915 limit=1
+road load5559 x1455 742
+road T4238 limit1097 158
+road T1245 3425 515
+road T8785 x6743 170 limit=2
+road load8241 limit5937 864
+road limit7755 load4251 725 limit=4
+road load3630 4809 392
+road limit683 975 352 limit=3
+road limit8422 x994 374
+road T3186 limit3843 442
+road load2785 8332 942 limit=2
+road x7786 T1720 821
+road T5016 3681 492 toll limit=2
+road 2335 T7297 210 toll limit=4
+road T3350 load5625 463 limit=1
+road x7482 limit4331 142 toll
+road 7900 2910 457
+road load6993 load6108 827
+road 760 limit7238 965
+road T3572 T443 383
+road limit4088 load2906 103
+road limit889 3250 678
+road T1049 x4244 244
+road 8639 limit4928 415
+road x3346 1727 141
+road 1323 x7614 467 limit=1
+road x6277 x6570 399 toll
+road T3640 T5082 696 limit=5
+road x6879 load247 619
+road T8601 load6091 937 limit=4
+road 4070 limit6867 932 toll
+road limit1782 limit8206 986 toll
+road limit1791 7497 996 toll
+road load8219 x6570 858 toll limit=3
+road T3251 x420 790
+road T3493 T7777 726
+road 4340 x5827 75
+road 8009 3444 522
+road load8099 load8006 803 toll
+road T7238 load2638 931
+road T4589 5756 811 toll
+road x5472 load2604 112
+road limit950 x1871 348 limit=4
+road T2863 load388 254
+road load4159 461 218
+road load2578 T857 978 toll
+road T1405 x4151 969
+road x173 T965 144
+road limit1272 T8463 161
+road load8987 load3134 12
+road x187 T7242 611
+road x2552 T4475 747
+road 1902 x5032 966
+road limit3608 limit2696 178 limit=1
+road 2283 x5380 767 toll
+road 5984 limit2539 981
+road T5253 4140 925 limit=1
+road T7370 load2164 107
+road load2864 T3562 929
+road 6986 load399 667
+road limit3381 4384 253 toll
+road load5712 T2850 960
+road load6407 1311 22
+road x211 limit80 851 toll
+road x4512 load8679 200 toll limit=2
+road limit4307 T3448 460
+road T4760 x6928 617 toll
+road x3196 4461 664
+road x5429 x2189 469 limit=1
+road limit6317 x7635 363
+road load772 T2727 616
+road 2466 T8201 909
+road x7544 T8080 173
+road load3134 load3234 295
+road x7552 x1231 111 toll limit=4
+road load6205 load1453 326
+road 7394 load2888 840 limit=1
+road load6638 load6532 868
+road 6189 5155 678 toll
+road x1152 6252 780 limit=3
+road x7277 T6884 979
+road limit5326 T2284 951
+road 308 load1015 994
+road 5794 load1408 726
+road 8426 T1396 44
+road load3694 T415 945
+road T3574 load5625 248 limit=2
+road 5794 x8023 861
+road 8458 T6219 763
+road load2638 limit6005 393
+road T1422 T2727 781 limit=5
+road T4996 6674 924 limit=1
+road 3882 load10 791 toll limit=1
+road x4866 1499 802 limit=5
+road 3802 x3643 225
+road T4690 2978 89 limit=1
+road x3937 T7212 914
+road T7966 limit4609 486
+road T2734 98 304 limit=3
+road x8354 T1971 776
+road 5925 x5298 998
+road load4648 limit8707 947
+road T3892 4798 674
+road load3714 x952 451
+road 1546 T1419 501
+road load2864 limit349 700 limit=1
+road T4973 x1455 827
+road 1210 T4370 930 limit=5
+road load896 load4159 56 toll
+road T3040 load1192 723 toll limit=2
+road 6243 T5421 107 limit=1
+road T8229 1037 479 limit=3
+road limit3093 T1697 226
+road 8207 x1424 232 toll
+road limit8981 x3025 292
+road x2695 x962 69 toll
+road T7040 226 914
+road x4635 x354 496 limit=1
+road 5737 2700 134 limit=2
+road limit5351 x1473 15
+road limit7963 limit7149 334 toll limit=5
+road x3132 x7080 414
+road load6714 T2212 863
+road load6605 x710 801 toll
+road limit6222 T837 438 toll limit=3
+road load2847 limit6231 68
+road limit3788 T7616 318
+road x5384 T3270 594 toll
+road load3151 load5144 876 toll
+road T3276 1805 624
+road T8864 x8342 698 limit=2
+road T4123 limit7769 903
+road 8796 x1382 985 limit=2
+road 3222 x6068 136 limit=1
+road T5895 T4499 657 toll limit=4
+road limit3014 limit7200 373
+road x5429 limit4692 764 toll limit=4
+road x5827 648 178
+road x4596 limit4619 760
+road x710 x5572 981 toll
+road T6709 x6463 690 limit=4
+road x660 x8532 991
+road limit634 x1985 197 limit=5
+road x7771 load2857 834 limit=1
+road 306 load4484 721 toll
+road limit4953 limit175 61 toll
+road T5330 x710 287 limit=4
+road T3171 7467 751 limit=5
+road T864 4124 427
+road T5224 x4320 256 toll
+road x6630 T3842 944 limit=5
+road x1057 x5989 830
+road load3377 load4824 90
+road x4170 x2160 861
+road T1494 x816 331 limit=1
+road limit2571 x4272 294 limit=1
+road T3948 load6721 515
+road x437 x5805 502 toll
+road T546 load7905 58
+road limit5089 load1592 660 toll limit=5
+road load5569 8190 251
+road limit2892 7612 647 toll
+road limit6231 T4951 921 toll
+road load6307 load8788 670
+road 8463 load3356 970 toll
+road x1186 T6818 78 limit=2
+road limit670 1930 190
+road load3560 limit5862 455
+road limit2909 load36 928
+road x4512 x5766 155
+road 4650 load1727 45 toll
+road 4655 T7234 658 toll
+road x2969 load245 451
+road load5919 load8398 904 toll
+road x8230 limit1396 198 limit=4
+road load432 3234 542
+road 1342 T8760 584
+road load896 load8241 474 limit=1
+road limit663 limit6005 1
+road 8383 x6800 864
+road 6557 limit5549 767 toll limit=4
+road T2471 x6296 936
+road 4463 limit2947 964
+road limit8724 limit6496 919 toll
+road limit6463 limit3325 476
+road 8625 T6058 604 limit=5
+road 8221 limit552 204 limit=4
+road x5434 1776 743
+road T6792 x5429 534
+road limit214 T2244 871
+road limit8505 limit3080 23 toll limit=1
+road T6344 limit5817 64
+road limit7179 4655 642
+road 306 load3532 185
+road 6502 load2792 893 toll
+road x5572 load4231 755
+road 1785 x4493 732
+road T5518 x1947 469 toll
+road limit277 limit1665 385
+road 4151 load3575 51
+road 4068 x178 514 limit=4
+road load6091 6000 599 toll limit=1
+road 3425 load1145 558 toll limit=5
+road 1473 x5032 883 toll
+road load6714 T2296 831 limit=5
+road limit6762 T7495 485
+road x8835 limit3080 607
+road x5064 T7205 979
+road limit8466 6935 731
+road T7870 x8474 836
+road load6714 T2212 245 toll
+road T2925 x8054 561
+road limit1772 x7236 600
+road load8219 limit6285 609 toll limit=3
+road T7060 T4670 257
+road T4537 T6466 784
+road limit5633 load6707 358 toll
+road load4189 x3875 680
+road limit290 x7677 216 limit=1
+road load5635 limit5238 276
+road 3444 limit4696 193
+road limit4170 x6147 506
+road limit3708 x8230 758
+road 8643 T3393 415 limit=4
+road load8004 T5664 111
+road T426 load1819 17 toll
+road x7948 T7375 715
+road limit4588 T3134 276
+road limit7890 8009 312 toll
+road limit3843 T6957 35
+road limit8346 x8312 311 limit=5
+road x258 T3562 933 toll
+road limit4928 load7414 228
+road x8311 7764 553
+road 652 limit2846 689
+road load5927 limit4539 544
+road 3882 load6227 547
+road limit194 x7655 763
+road T3735 limit3299 748
+road T7533 load4505 452
+road 4384 4544 258 toll
+road 6891 load7520 734
+road x3114 load4824 940
+road T525 limit1769 263
+road load7392 x7552 274
+road 4529 limit8422 576
+road T3391 T2258 387
+road load3305 limit4616 254
+road limit1097 T5747 540
+road load2847 load2847 324
+road load6870 x5472 465
+road limit6226 x4512 68
+road limit6404 3550 701 limit=4
+road 4655 4534 429 limit=5
+road load4159 limit837 461
+road load3520 2306 222
+road limit1613 limit4836 144 toll
+road T6081 7099 131
+road T4879 T1049 560
+road x7771 5535 500 limit=4
+road T2549 4466 890 limit=1
+road limit245 limit388 876
+road T1806 2114 318
+road 7629 8686 945
+road T8385 5277 288 toll
+road limit4520 6156 886
+road limit3099 T4499 830
+road load5681 limit3642 387
+road x6910 571 849
+road 7601 x4320 808 toll
+road x5188 limit7563 527
+road x3129 load4660 836
+road T86 limit8009 494
+road load2894 T8421 500 limit=5
+road T7450 load8788 205
+road limit1497 load7291 686 toll
+road load1580 limit8714 889
+road load1224 limit4137 689 toll
+road 4546 x2695 688 toll
+road x6396 308 823 toll limit=5
+road x6504 T7531 61
+road limit2158 load5318 650
+road x5255 5274 227
+road load4202 limit63 325
+road x5705 limit549 21
+road load5093 T7706 941 toll limit=4
+road T5247 limit3174 850
+road load1534 837 100 limit=1
+road 450 x1251 633
+road limit7773 load7291 627
+road x3866 1931 4
+road load7214 T5829 556 toll
+road load1140 x7795 443 toll
+road T7923 load4649 378
+road 4103 limit1531 858
+road x7144 x6879 130
+road x4697 limit8054 742 limit=4
+road load4505 T7533 904
+road x878 load8348 900
+road 8044 limit5258 823 limit=2
+road x4813 load5318 567
+road T6368 load3292 559
+road limit859 limit1313 413
+road load890 load5055 97
+road load8787 5979 59 limit=2
+road T440 load2752 21
+road x5663 5984 696 limit=4
+road x5553 648 975
+road 1536 x6902 823
+road 4872 T2142 15
+road T3374 2057 863
+road x7481 x2552 837
+road limit1623 x7503 317
+road T8973 T570 600 toll
+road T5747 5496 460
+road T397 7452 303 limit=2
+road limit1513 T8879 855
+road limit5530 limit4758 700 limit=1
+road 3563 1537 215 toll
+road x2128 limit4588 648 toll
+road x4697 T6137 132
+road limit6256 limit8707 307
+road limit5184 3791 818 limit=4
+road x8982 2425 60 toll
+road 7629 limit4027 921
+road x4053 limit1776 468
+road limit5325 T6636 626
+road T1282 T3281 506
+road T5575 load6638 39
+road x8252 limit6011 423
+road x6743 load2046 990
+road 6150 T7375 121
+road load883 load6753 804 limit=2
+road 6996 x6902 408
+road x1581 T8879 895
+road x7984 limit4617 267
+road x703 T324 395 limit=5
+road T1792 limit5330 224
+road T6964 T7006 571 limit=5
+road load1952 limit5213 867
+road 1037 6324 911
+road x6861 1932 784
+road load6439 load1353 374 limit=3
+road x363 T6278 823
+road x5827 limit4692 89 limit=2
+road limit4503 T364 874
+road 2425 6925 511
+road 3060 6394 177
+road limit5617 x225 872 limit=4
+road x6813 load8785 466
+road x8056 T4541 635 toll limit=3
+road limit7542 4617 956
+road limit106 x3064 695
+road limit1261 T3453 604
+road limit5429 load8505 335 limit=1
+road x7771 load2779 315
+road limit8662 load1834 883
+road T5356 limit533 267
+road T7974 limit3619 397 toll limit=1
+road limit4754 limit8064 948 toll limit=1
+road limit7967 T3089 905 limit=4
+road x816 limit4267 465 toll limit=5
+road 7810 load3178 214
+road T8463 8053 935
+road 3088 limit755 819
+road 8027 767 243 toll
+road T7234 4655 547
+road 1785 4150 675
+road limit6172 limit6710 119
+road x8474 T6792 144
+road limit1654 load3307 949
+road load1595 limit1679 718 toll
+road limit8039 limit2792 904 limit=2
+road x5572 limit5359 627 toll limit=2
+road 3681 T2458 893
+road limit6454 x2028 195
+road 7605 x6814 713 toll
+road load292 x2747 607 limit=3
+road x7831 3845 655 toll limit=1
+road x8311 x5553 621
+road load3984 T3089 478
+road 3234 5400 106 toll limit=3
+road x1012 T6210 574
+road load8406 load8406 783 toll limit=2
+road x5384 x4541 836 toll limit=4
+road 5571 5497 939 limit=4
+road limit5617 limit8379 818 toll limit=3
+road limit1296 load3489 626
+road 499 load8602 253
+road limit6005 8054 437
+road load8788 T1046 436 toll
+road x4151 limit4170 117
+road limit3653 T1422 438 limit=3
+road 5030 x7348 879
+road 1324 x4387 811
+road 6189 limit5743 620 toll limit=3
+road T4968 T3964 711
+road limit8175 T3222 109 toll
+road x1382 3239 328 toll
+road 1661 6935 313
+road x702 load8582 787
+road T4492 5880 995
+road 1661 limit8466 327 limit=3
+road load6707 571 324 limit=5
+road limit4605 load8408 462
+road x8082 x6517 224 toll
+road limit349 T1360 602
+road limit6357 4969 370 limit=5
+road T4543 x5909 128
+road limit4514 T4973 45
+road 7092 T3279 497
+road T1657 6487 418 toll limit=2
+road limit3902 T2296 585
+road T7739 T8751 679 toll
+road limit7620 T2824 820
+road x1606 8107 993 limit=4
+road x789 x8722 73 toll limit=2
+road load4317 x4376 218
+road x6574 T3629 452
+road limit73 limit1291 51 toll
+road load8261 T2155 437
+road limit3250 5036 528 limit=2
+road T8482 load5538 533 toll
+road 6252 load6682 28
+road load4159 load4235 531
+road x2937 load2040 758
+road x1481 T1947 278
+road T1348 3906 956 toll
+road 5306 T8066 11
+road 2057 limit5062 884
+road 1253 limit5351 275 limit=2
+road x7144 x7144 233
+road x4602 limit6007 82
+road load3305 6996 863 limit=2
+road 1796 load7150 19 limit=3
+road x3346 x54 629
+road x5371 load2343 18
+road T6278 T6003 208 limit=4
+road 6015 x1148 343 limit=4
+road T57 5756 261
+road T8774 load1527 159
+road load8722 limit4928 223
+road limit4071 load7392 450 limit=4
+road T124 T5205 848 limit=5
+road load5156 x8023 499 limit=4
+road load7532 T3140 768 toll
+road load5315 1902 471
+road load1942 load1431 217 toll
+road limit3438 load4718 676
+road T876 869 311
+road T1240 x3769 221 toll
+road 8432 limit4956 579
+road x3653 7467 308
+road load741 T1720 158
+road x5634 T4603 327
+road 1945 4070 296 toll
+road x6659 x4772 278
+road limit1461 T2777 161
+road x1057 2211 63
+road load8773 load1656 807 toll limit=5
+road T2382 T2824 303
+road x3008 T8433 717 toll
+road load7642 T1502 256 toll
+road limit1774 limit6045 444 toll limit=3
+road load2652 load5030 182
+road x6800 8383 611
+road T4939 x1412 748
+road 1054 load3957 293
+road T1093 load204 540 toll limit=1
+road limit788 T3948 408 limit=3
+road load8785 x3282 905
+road 4837 2700 189
+road load5361 T426 37
+road T112 T2833 614
+road T964 limit6188 863
+road 4555 1124 439 limit=2
+road T2833 8668 692 limit=1
+road load1145 x208 856
+road T8774 T8484 514
+road load4535 T156 350 toll
+road x1251 2190 635
+road 493 T6466 345
+road x1985 limit639 56
+road T3629 x962 877
+road 5702 T4839 910
+road 2818 4705 204
+road limit4894 limit6398 230
+road T2530 limit2964 797
+road limit549 T5386 776 limit=1
+road T3842 load1353 386
+road load4774 4546 648 limit=4
+road x6743 load2046 284 limit=3
+road x6530 x6530 645
+road limit3066 T590 287
+road limit8865 T8810 82
+road x6731 6285 186
+road load6670 x515 73
+road x7164 limit4243 246 limit=2
+road limit4733 T714 316 toll
+road T7088 x4200 962 toll
+road 6141 limit5429 612
+road T4670 T7060 576
+road x2620 limit7078 345
+road T3251 x6777 728
+road T81 x6667 466 limit=1
+road load8619 T662 904 limit=4
+road 1333 load7528 721 toll
+road load6753 6243 70 toll limit=4
+road load8186 load1642 796 limit=5
+road 5756 limit8858 325
+road limit1772 load6984 542 limit=4
+road limit5858 limit3419 599 toll
+road load3248 8534 740 toll limit=2
+road x6530 limit7563 89
+road x1473 limit7032 391
+road load4229 limit2871 750 limit=2
+road T174 limit2463 901 toll
+road T6792 1987 396
+road T4241 load1942 478 toll
+road T1778 T3493 469
+road load6624 limit1988 200 limit=1
+road load2147 705 422 limit=5
+road limit5293 load6116 419 limit=2
+road x2534 4140 485
+road limit1467 T252 618
+road load7113 limit2498 483 toll limit=5
+road 1138 T2866 565 toll
+road x4866 x6731 360
+road limit1201 6971 447
+road limit6058 x2838 445 toll
+road x1259 4471 355 toll
+road load2451 x7658 720 limit=3
+road x7892 x1806 246 limit=2
+road T97 x3969 300 limit=4
+road 3435 T8965 718 limit=4
+road x2028 x2952 51 limit=2
+road x8048 T3948 489
+road limit3400 T5577 672
+road T5150 limit349 174
+road limit2785 limit3046 359 toll limit=3
+road load682 x6233 161
+road load5448 T6013 630
+road T443 T5747 200
+road x1129 limit1459 540
+road limit63 limit448 742 limit=2
+road limit5283 load3489 38
+road T6451 T6261 655
+road 3468 x3064 614
+road T8745 limit2332 469 limit=3
+road 1566 4840 239 toll
+road 8211 x5384 780
+road T2011 limit106 47 limit=3
+road limit2955 7752 459 limit=4
+road x8591 limit4696 797
+road T7375 x4123 174
+road x3144 limit1192 625 toll
+road 122 load5093 716
+road 4385 x4986 108 limit=1
+road 4103 x6693 698
+road T7830 450 966 toll
+road T6013 limit6357 783 limit=3
+road T1427 x7773 755 toll
+road T8654 x3282 605 toll
+road limit1096 x418 490 limit=5
+road T4192 limit3346 747 toll
+road 4461 T2036 411
+road limit3715 limit93 373 limit=5
+road limit4236 x810 436 toll
+road load7414 7012 684 limit=2
+road x3729 T2452 296 limit=4
+road T3186 x1382 759 toll limit=1
+road limit1935 T4064 352
+road load690 T7965 274
+road limit4363 2334 963 limit=1
+road x742 x6813 300
+road x3658 1124 554 toll limit=5
+road x1251 x211 879
+road limit2901 load4317 218 toll limit=4
+road 1042 limit4797 64
+road x8761 limit1291 307
+road limit5017 limit1623 285
+road limit6924 limit1497 782 limit=3
+road limit4621 load5416 581
+road T729 x2937 865
+road limit3092 x5865 857 limit=1
+road load5315 1902 298 toll
+road x8566 T1792 282
+road T6709 x8806 699 limit=5
+road x425 T397 208
+road limit4131 4784 221 toll
+road x4320 T685 501
+road load3411 limit1600 295
+road load7857 3906 414 limit=3
+road T1494 limit4367 905
+road load4774 limit5353 16 limit=4
+road T7197 load6638 942
+road 4798 T819 766
+road 4385 limit6256 351 limit=2
+road 4614 limit957 484
+road T2694 load4539 549
+road load4198 limit2892 464 limit=3
+road load115 T4879 167 toll
+road 6590 x4446 970 limit=3
+road load1408 5794 250
+road limit1379 T4412 769
+road limit7620 x3013 901
+road T5237 T646 98
+road load1261 load641 164
+road 3845 limit1291 968
+road limit5121 x8479 769
+road T1697 limit3653 484
+road limit8755 load6584 381 limit=1
+road load2811 limit6978 298
+road limit4588 load7799 104
+road T2458 limit7238 333 toll
+road limit8999 limit4956 280
+road T97 1727 177 toll
+road 3780 4518 723 limit=4
+road load5656 x4333 228 limit=2
+road load7091 limit6489 199
+road limit6327 7548 675
+road x5427 2791 959 limit=5
+road x1606 limit5633 306
+road x1654 x7537 321 limit=2
+road x3937 x1828 333 toll
+road x4200 load4547 836 toll
+road 2895 limit7940 622 toll limit=1
+road limit5271 limit3250 644 toll
+road limit7967 x3080 499 toll
+road T1678 x90 65 toll
+road x5566 load8588 584
+road 8100 T4064 181
+road x5488 limit2629 486
+road x5717 x2835 204
+road T7893 limit4890 117 toll limit=2
+road T4105 load8704 297
+road 8211 limit1513 727
+road T1403 T7754 68 limit=1
+road load3046 x3865 917
+road 493 x1410 553 limit=3
+road load3694 limit4969 229
+road 1959 T1730 378
+road limit2498 load3747 102 limit=2
+road 5794 limit8905 498
+road 3063 limit1459 947
+road limit6206 T2258 858 toll
+road T3171 load7167 216 toll
+road limit118 5376 160
+road 1023 limit7638 876 toll limit=5
+road x2259 T1386 218 limit=5
+road x3468 T1720 311
+road 2743 T7088 404
+road limit1935 1253 826
+road 6812 5503 149 toll limit=1
+road 8649 limit3704 514 limit=1
+road x2848 x2671 982 limit=1
+road x2602 x4764 760
+road limit2115 2599 99
+road 3906 x905 292
+road load3397 T2125 608
+road limit7354 limit6106 198
+road 3882 T5551 93 limit=4
+road load5848 T7197 198
+road limit1821 load3056 676
+road limit4969 x4553 105 limit=2
+road x7677 4301 76 toll
+road x8578 7561 70 limit=4
+road load7872 load4824 609 limit=4
+road load8691 457 723
+road T8776 x6574 95
+road limit1355 load5174 236
+road T6278 8054 500
+road 2850 load707 590 toll
+road load5055 x1966 307 toll limit=4
+road load5188 limit3142 625
+road T7533 T6261 998 toll
+road 3836 load247 269
+road x1164 x8967 9 limit=3
+road limit2460 load7013 168 limit=3
+road x1001 T1697 787
+road load4774 load1360 965 limit=2
+road x6841 6646 360
+road T5895 limit7911 331
+road limit3708 x4764 702
+road limit7149 limit7638 596
+road x4712 load4371 443 limit=1
+road x5231 T930 300
+road load277 8190 78 toll
+road 1127 load7208 655 toll
+road 378 limit4605 391
+road T6356 limit3601 765
+road 2425 x8982 402
+road T7495 x2830 766
+road 7248 T5231 848 limit=5
+road load4835 x8967 953 toll limit=1
+road x5766 load7905 486 limit=2
+road x8430 load6266 929
+road limit7200 limit7179 677
+road x4019 x4825 464
+road limit7148 5400 882
+road x5973 x4106 192 toll
+road load8183 load5422 782 toll
+road 2372 x4170 909 toll
+road 2057 T3741 116 toll
+road T6693 limit4131 771
+road limit4051 load1135 624 toll
+road x3468 load8876 74 limit=1
+road T1158 limit245 395 limit=4
+road 5175 limit7769 277
+road T965 limit909 6
+road T7974 T4670 532 limit=5
+road load5681 limit49 905
+road load7676 T4492 654 toll limit=1
+road T4885 T5982 942 toll
+road limit1261 load494 593
+road load8602 8458 190 limit=1
+road T3292 limit5378 912
+road load7999 limit8162 42
+road limit566 limit6910 752 limit=4
+road T1225 7586 534 toll limit=4
+road x1152 x1893 667
+road limit8714 x2952 3
+road limit7093 202 40 toll
+road T1642 limit5913 792
+road load1370 limit6011 218 limit=2
+road 837 770 242 limit=1
+road limit5621 limit7963 558
+road x7614 T6491 945
+road x7876 4809 388
+road x7225 load2148 690
+road load4587 T81 350
+road limit6208 limit6454 545 toll limit=3
+road load2037 T8856 586
+road x5403 4782 814
+road T8067 x6802 887
+road limit5416 x4036 39
+road T4973 T4973 513
+road 1785 load7544 325 limit=2
+road x1689 limit2104 391
+road x411 load3594 46
+road load4807 limit5289 982 limit=4
+road limit2756 6971 724 toll limit=1
+road limit7585 2721 866
+road x7876 2016 173 toll limit=2
+road load8787 limit6398 158 limit=2
+road load2075 limit7156 181 toll limit=4
+road limit5412 limit5148 654
+road x5865 5497 566
+road x5255 5274 56 limit=5
+road limit2443 load116 941 limit=1
+road limit2412 load8118 205 limit=5
+road 1323 x7614 815 toll
+road T1796 limit3642 104 limit=1
+road x3643 1958 96 limit=2
+road load741 limit1600 249
+road T6245 x3653 905
+road x3196 load3307 743 limit=4
+road x4899 x4317 704
+road T3440 limit76 451
+road limit44 T6254 667
+road limit5617 load8252 842 toll
+road limit7461 x1152 284
+road 8053 x8342 430 limit=5
+road 4272 T4996 399
+road 457 load6323 27 toll limit=5
+road 457 x3193 563
+road x1985 4675 605 limit=5
+road load7299 x1638 380
+road 2025 T3574 617
+road limit3438 limit3466 584 limit=1
+road limit183 load1725 226 limit=1
+road load247 load5470 512
+road T5551 3882 183
+road load5152 3757 460
+road x8589 limit3419 279 limit=1
+road load4663 limit3788 196
+road T124 T7836 546
+road x6344 T7315 151
+road limit2272 load8582 911 limit=3
+road limit8981 4070 908
+road load2562 8950 436 toll
+road 2537 x7482 737
+road x2873 8483 274
+road 2372 T8531 789
+road limit4356 limit8760 541
+road 7990 x5566 403
+road 8876 T6696 468 limit=5
+road T7668 2313 230 limit=3
+road limit8669 x2227 983 toll
+road T7830 T7276 136 limit=2
+road T4279 6478 816 toll
+road T1947 load741 334 limit=2
+road limit8714 T7784 142
+road 4070 1945 472
+road limit552 load8993 87
+road load6391 limit183 126
+road T440 8842 784
+road limit5428 x4553 896
+road 595 x7236 722 limit=4
+road T8968 5127 786 limit=5
+road x994 4529 727
+road T6080 2847 542 limit=1
+road limit1461 T4041 791 limit=3
+road load749 limit5326 645
+road 3088 T8316 5 limit=1
+road x7913 x2189 561
+road T4077 226 653 toll limit=1
+road load7392 limit4557 212
+road limit5473 limit6463 503 toll
+road T8463 limit8533 482
+road limit80 x211 841
+road x5568 x1395 43
+road T3208 load707 16
+road x7011 T3752 37 toll
+road 1785 load7544 204
+road x7997 limit2947 750
+road T6302 limit7441 465 toll
+road T7639 limit755 931
+road load4587 T2238 749
+road 1377 2809 69 limit=3
+road load3790 load1952 345 limit=2
+road limit1289 x3601 754 limit=1
+road 4250 limit8662 120 toll
+road T2029 x8262 773
+road limit5428 limit8054 699
+road limit837 461 520
+road T5577 T4064 258
+road load4677 T2306 135
+road load5867 T6112 112 toll
+road 3654 2482 791 toll limit=5
+road x7795 limit3642 410 toll
+road load2581 x1638 302
+road limit4617 1084 857 limit=4
+road limit2955 load8892 336 limit=4
+road T8965 6500 503 toll
+road 956 load8987 186 limit=4
+road 760 limit7238 645 limit=2
+road 860 limit2818 651 toll limit=5
+road load8881 limit8972 332 toll
+road 202 3550 254 toll limit=5
+road T2833 limit472 589
+road T2953 3365 693 limit=3
+road load3292 load1597 165 limit=3
+road 4837 limit5258 131 toll
+road limit2901 limit7148 906 limit=5
+road limit5028 5925 965 toll limit=3
+road T7754 load691 429 limit=2
+road T4657 x7164 413 limit=1
+road T7923 x4452 389
+road T443 limit3832 385 limit=1
+road load5569 767 436 limit=1
+road T2117 limit2955 469
+road T2125 x5255 369 toll
+road x7269 limit1769 417
+road x3729 limit2443 391
+road x5125 limit4956 268 toll limit=1
+road x8532 x8967 805
+road load4959 limit8696 999 toll
+road x345 T324 207 limit=4
+road T7639 T8785 293 toll
+road 72 x7544 600
+road x4247 x6654 73
+road load4323 8168 51 toll
+road x345 x7080 507
+road 2583 7612 79
+road x345 load8901 446
+road 782 x994 43 limit=5
+road T3374 x6814 913 limit=3
+road load2424 991 190
+road x425 load3248 315 toll
+road limit1358 x6643 904
+road load377 x0 882
+road T5583 x3209 510 toll
+road limit6718 T2029 127
+road x4866 4840 104 toll limit=3
+road x4376 x8027 848
+road x4036 limit7175 109
+road x3603 3791 644 toll limit=1
+road x3144 x2671 100
+road T8650 8110 298
+road load1241 limit837 624
+road T3186 load6116 825
+road x1152 limit127 551 limit=5
+road limit3080 5698 417
+road load2037 load7167 226 limit=2
+road limit1291 x7831 884
+road x6970 limit3288 856
+road load4176 limit6758 597 limit=4
+road T3350 limit4703 325
+road 3467 x8199 219 limit=3
+road 6676 T2549 228
+road T318 T318 641
+road T7416 6534 656 toll
+road 7010 load2451 634
+road x8729 5665 287
+road T63 4239 380 toll
+road limit2378 1054 400
+road 2934 T1240 128
+road x1020 1626 412 limit=4
+road load5505 load4672 687 limit=3
+road x1259 load5005 983 limit=1
+road load2736 limit5271 722
+road 3536 limit3155 508
+road 6189 435 664
+road limit5271 T4327 523
+road 4124 T7464 419 limit=4
+road 8534 limit3395 289 toll limit=4
+road 3364 4650 23
+road x6800 x1020 655
+road x4151 3859 45
+road x7454 5109 577 limit=1
+road limit6203 x7134 487 toll limit=4
+road x3065 8165 137
+road x7269 x4825 193
+road limit3142 load3378 302
+road x6752 limit898 253
+road load2021 limit5325 11
+road x4247 limit7137 58 toll
+road load7715 load4871 534
+road load8072 limit4704 341
+road load6546 load3532 348
+road x4543 x7348 738 toll
+road load2578 x4112 846
+road x2249 x2249 166
+road limit7659 8075 205
+road limit6961 x4920 799
+road T1225 T6475 901 limit=1
+road load8940 x5866 749 limit=5
+road load37 x3810 916 toll limit=2
+road load7991 limit8875 348 toll
+road x1057 limit6718 474
+road load3064 load7913 885 toll
+road T6080 limit2274 275
+road x2097 limit4539 740
+road limit7179 x8872 695
+road load2040 limit1096 87
+road T6783 x8048 135 limit=2
+road T5577 limit3400 179 toll limit=2
+road 8686 x1473 24
+road x3601 6919 962
+road limit3141 x4986 236
+road limit488 load4519 989 toll
+road x660 limit4553 265 toll
+road x1128 T644 232 limit=5
+road 4675 3791 27 limit=3
+road 3425 1138 947
+road load8711 load3356 737
+road x3469 load3984 234
+road limit1094 limit6369 181 limit=3
+road limit6143 T523 149
+road load8668 load3784 150
+road 8690 limit1613 102 toll
+road x2310 1342 15
+road 3681 T7276 629 toll
+road x3826 T1294 215 toll limit=3
+road 1546 x2846 363 limit=4
+road 122 load5093 330
+road T4935 2334 488 toll
+road load799 x402 102
+road T444 x702 274 toll
+road 1278 limit7670 532
+road load3714 6646 617
+road 1534 load7116 657 toll
+road limit7585 T2306 638
+road x3614 x8290 246 toll
+road x3017 3536 243 toll
+road load2623 T546 950
+road x8347 1046 185
+road x5255 3496 80
+road load3388 x1319 839
+road T8810 limit6463 184 limit=2
+road limit5937 461 708
+road load4286 x106 643
+road T692 x7786 786 limit=3
+road 930 x2952 814
+road limit5429 limit7890 51 limit=2
+road 8110 x6068 535 limit=1
+road limit6961 load7976 812 toll limit=3
+road T1348 x258 115 limit=5
+road 2490 622 821 toll
+road 6839 limit6555 893 limit=4
+road x6924 T4370 843 toll
+road 8534 x1185 649
+road 3264 load6907 60
+road T7754 limit4754 553
+road load4774 x1075 547
+road limit4137 load3150 646
+road T790 x6184 545 limit=1
+road limit926 x5663 542
+road T4885 7248 820 toll limit=1
+road x7269 limit3780 227 limit=5
+road limit8707 limit7268 761
+road 3467 2758 3
+road x8773 limit44 236 limit=2
+road 8796 limit4027 421
+road 6000 8297 55 limit=2
+road 7764 x8311 100
+road load2655 limit6418 901
+road x3471 T5934 990 toll
+road load1015 3216 246
+road 724 T7672 212 toll
+road load2078 load2037 486
+road T4603 limit4588 445
+road x3749 limit5621 954
+road 4364 T5895 763
+road 5036 load5156 502
+road load7339 limit8789 960 toll limit=1
+road 725 T1282 263 toll
+road 6248 limit7953 285
+road T7495 1577 103
+road load8788 limit7542 101 limit=1
+road load7715 T6302 770
+road x1075 limit8009 254 toll
+road x3904 load2356 877 limit=2
+road load5175 T6518 606
+road T4489 load932 52
+road T1562 load7113 472 toll limit=4
+road x5311 limit1776 394 limit=4
+road limit2796 limit4703 835
+road x6693 load2591 735 limit=1
+road limit7055 287 16
+road x8761 1648 908
+road 2278 limit7940 332
+road limit2539 x5909 340
+road load7291 x8051 25
+road load5505 load7905 591 toll limit=5
+road 6259 x1966 836
+road 4650 T2244 958 limit=5
+road x1689 load8235 747 toll limit=1
+road limit4170 x5031 526 limit=2
+road x54 limit8172 56 limit=2
+road limit3299 load730 429 toll
+road x3559 T1971 816
+road limit5436 1908 149 limit=5
+road x7283 1657 45 toll
+road limit6188 limit7478 811
+road 4301 5702 513 limit=4
+road x5760 limit8114 976
+road x8729 x7188 269 limit=4
+road x4867 T4875 70 limit=4
+road 3622 x8967 466 toll
+road load98 x6744 646 limit=3
+road T590 x6933 311 limit=5
+road load5927 x2189 925
+road T7205 3435 802
+road limit1954 load7414 599
+road limit3037 limit6492 341
+road limit2796 T3240 690
+road load6172 limit106 464 toll
+road 2700 limit5258 158 toll
+road limit2443 1805 459 limit=4
+road load3489 T5231 846
+road 8750 x5851 339 toll
+road 652 x3158 533
+road limit6359 limit2443 447 toll limit=2
+road load5885 limit62 572 toll limit=2
+road load2547 load3498 992
+road load4179 limit4343 207 limit=5
+road x3969 limit5289 217 toll
+road load3822 T5222 3
+road 6812 T7264 907
+road load4835 869 369
+road limit533 2306 292 limit=5
+road limit755 x260 192
+road limit1505 limit4733 191
+road 3792 limit7349 53
+road load546 load2148 915 toll
+road x3361 T3306 683 limit=2
+road x7537 T1386 242 limit=1
+road T3901 T729 807
+road x5038 load931 492
+road 831 T878 868
+road 5979 limit2818 795 limit=3
+road limit2811 load2578 567
+road load7520 4124 752
+road T8779 limit7349 996 limit=3
+road limit7523 limit7942 240
+road x294 load7091 643
+road T6013 T7721 486 toll
+road x8262 1537 218 toll
+road load8704 limit3466 316 toll limit=3
+road limit3061 x7188 680 toll
+road load8348 x2234 333
+road T590 x6933 750 toll
+road limit8350 limit1959 764 limit=5
+road 2211 load7913 398
+road load4854 x225 644 toll
+road 930 load3171 789
+road T2138 limit6007 750
+road 8631 x7892 100
+road load1285 x7655 318 limit=4
+road load8691 limit5238 417 limit=3
+road 6534 limit2845 333 toll
+road load4202 x5380 602 limit=4
+road load145 8837 197 toll limit=2
+road T8929 x6007 168 toll
+road limit2465 3319 479
+road limit2666 limit3004 132
+road limit6226 load5505 235
+road 5400 limit7148 792
+road load4526 x6357 925 toll limit=1
+road T3103 x7544 733 limit=5
+road T3453 T2686 590 toll limit=3
+road x7717 T3482 570 toll
+road T821 load7999 740
+road load932 T930 632
+road 8690 T5955 636 toll
+road x294 load7091 306 limit=3
+road limit8444 4150 790 toll
+road 4722 T2340 435 limit=1
+road limit6463 T8810 50
+road load4781 T3194 248 limit=5
+road load7931 2721 3 limit=3
+road T2723 T5356 55
+road 5812 limit3809 558 toll
+road load4519 load8337 595
+road limit3250 T1984 121 limit=5
+road x8089 limit549 529 limit=4
+road load5174 T6693 943
+road 3861 limit3715 453 toll
+road 8231 T3103 271 limit=5
+road load6227 load10 411 toll
+road limit4609 T8433 363 toll
+road load2581 x7773 943
+road T4035 x1152 267 limit=1
+road limit7225 load5366 712
+road limit388 688 786 limit=4
+road x4867 T685 516
+road 4289 x6777 339 toll
+road T6419 limit76 774 limit=5
+road x8334 T3089 877
+road load8876 load1162 706 limit=4
+road limit6978 T4902 120
+road x4317 load3790 181 limit=5
+road 3780 4946 394 limit=5
+road load5055 x793 532 toll
+road x2234 load6088 314
+road load4461 7323 529
+road x3573 x3553 492
+road load5315 load6992 493
+road x7576 load8348 925 limit=1
+road limit7225 T4370 593 toll limit=1
+road load3411 2959 122
+road x8027 load4317 799 toll
+road limit488 load4519 144 limit=3
+road 7467 3641 135
+road T3227 5508 457
+road load6354 load7392 158
+road x8773 limit8714 132 limit=3
+road limit1623 T2824 203
+road limit4621 x8252 284 limit=5
+road load914 x6791 14 limit=4
+road limit8064 x5125 573
+road load6584 T7242 636 toll
+road limit8662 load6907 394
+road limit1421 709 868 toll limit=3
+road x3468 load1162 382
+road 4840 T979 241 limit=2
+road 6513 limit1430 275 limit=5
+road limit3093 6802 821 toll
+road load818 6642 788 limit=1
+road 4060 x1017 225
+road T6323 limit6398 741 limit=2
+road x673 x1828 835
+road 1333 load3356 146 limit=3
+road 709 limit1421 983
+road load1515 T1427 665 limit=1
+road load7258 load344 654
+road x8589 load6845 385
+road limit7354 T6964 827 toll
+road limit3968 T6368 327 toll limit=2
+road x6996 2057 614 toll limit=5
+road load4604 T708 376 limit=1
+road x5429 5505 110
+road load6646 T2011 872
+road load2638 x947 434
+road T7830 2528 23
+road T7238 6594 648
+road load225 x1623 939
+road T8941 limit8009 125
+road x8311 load1629 569
+road load5593 T5348 685
+road x3937 x1828 709
+road 2959 T5959 10 limit=4
+road T4482 x8290 532
+road 2080 load5422 101 limit=1
+road 277 load4484 200 limit=5
+road x1020 x3885 766
+road load2523 412 219 limit=2
+road load8004 x1412 482 toll
+road T3954 load6312 69
+road limit5283 T979 473 limit=4
+road T4601 load6295 685 toll
+road x2534 T6696 913
+road x1893 limit127 665 toll
+road x411 T784 910
+road 1571 6996 682
+road 8432 load5487 412
+road T1642 load4986 508
+road limit5241 limit1988 667
+road x1806 x702 295 toll
+road 8134 1958 731 limit=1
+road load5470 x7144 898 toll
+road 461 x1382 443
+road 4301 4714 479
+road 3063 limit8250 158
+road T6883 limit2782 704
+road 3641 T6245 921 limit=4
+road load1108 3234 491
+road x2189 T86 205
+road 6971 limit2756 766 limit=2
+road 4638 T5277 921 toll
+road load6999 limit2662 243
+road limit2639 limit2639 588 toll
+road load3761 x3885 434
+road limit6369 6646 645
+road 7323 6653 137 toll
+road load4993 5665 675 toll
+road limit73 load8841 566
+road T8654 T2382 400
+road T3350 x8893 113
+road limit2467 T2863 751
+road x437 x6308 287 toll
+road limit2247 7425 998
+road x1689 limit2104 524
+road 488 T819 159
+road limit1524 load1135 84 toll
+road T3171 1173 332
+road limit8422 x1806 400 limit=5
+road x4702 x7225 748
+road load4660 x7236 225
+road x4764 x3090 687 limit=2
+road load4271 x4112 463 limit=2
+road 6590 T955 339
+road 8335 x6396 420
+road load7983 x1020 179 limit=5
+road load8901 T324 316 limit=4
+road limit3498 limit8346 48 limit=1
+road limit5714 limit5351 584
+road 7629 limit4027 129
+road 3792 2155 248 limit=4
+road T6261 load4505 6 limit=1
+road 8165 x437 96 limit=1
+road load2183 x2128 731 toll
+road T8229 load1459 259 toll
+road T1551 x2754 310
+road 1626 load1952 102 limit=2
+road T876 load116 806
+road x4717 T8986 294
+road 837 x4702 767
+road limit6651 limit2555 293
+road load277 T8779 7 limit=3
+road 202 limit3099 915
+road limit6296 6483 295
+road x3904 limit4020 542 limit=4
+road limit5840 1488 859
+road x5003 x7419 501 toll
+road limit6101 load7544 108
+road limit547 load6584 824 toll
+road limit3968 x8189 845 limit=4
+road 8075 T693 915 limit=4
+road load4854 limit8760 302
+road limit7319 load7490 424 toll
+road T6203 limit8995 506
+road x3239 limit1110 773
+road 5127 limit4997 886
+road limit6203 T6323 398
+road T3440 load7991 688
+road limit6069 x1654 709 toll limit=1
+road load1015 x6396 36
+road T4071 T4035 104
+road load8668 T5605 653 limit=4
+road 7764 load5635 378 limit=4
+road T1282 T7040 537
+road T2397 x8491 118
+road x3966 limit8714 439 limit=3
+road load3440 T5222 141
+road T2306 T6042 318
+road 855 6839 216
+road x4856 4239 166 toll
+road x4833 limit2892 777
+road x126 limit1997 534 toll
+road T6042 load4677 435 limit=1
+road 869 load3528 62
+road T4973 6557 361
+road limit526 1173 765 toll
+road x6344 load377 765
+road 8383 T2629 518 limit=5
+road limit5862 T6491 872
+road limit2909 load4271 155
+road x1308 load6195 76
+road x3339 limit8184 307 toll limit=5
+road T5239 5274 597
+road 308 load1626 568 limit=3
+road limit1855 x430 633 limit=2
+road limit3961 x3239 10 toll limit=5
+road T1730 4980 567 limit=4
+road x7635 limit6317 963
+road load6323 457 761
+road limit4228 4340 264 limit=2
+road 8044 limit5258 483 limit=3
+road load5315 load8072 627 toll
+road T412 T7238 259
+road x1259 limit6802 692
+road T1993 7010 434
+road limit7756 limit8072 13 limit=4
+road T6059 T2440 153
+road 4529 782 266
+road T876 3467 669 limit=3
+road x6147 limit2040 706
+road limit7319 1046 865
+road limit76 T3440 186
+road 6117 T8433 737 toll limit=5
+road 6676 limit4322 912 limit=1
+road x5989 x5989 814
+road x5125 7761 469 toll
+road load5974 load377 883 limit=5
+road load2046 1661 58
+road limit5359 x6464 708 limit=3
+road limit7911 limit44 181 limit=1
+road x54 x673 169
+road 1323 6082 796
+road 6534 6080 919 toll
+road load103 x3969 586
+road 7118 x6841 227
+road T4105 limit8212 53 limit=4
+road 4840 122 772
+road load1995 limit4696 714 toll limit=5
+road load7607 x3826 106 toll limit=2
+road load6605 limit8064 2
+road load7359 T2925 672
+road limit3832 4546 701 toll
+road T2440 T8810 625 limit=4
+road load7330 8611 56
+road 6183 x1110 313
+road limit8209 x2428 5 limit=5
+road limit5289 T3134 854 toll limit=4
+road 5109 x7454 379
+road load7091 x6192 598 limit=5
+road load818 6557 134 limit=2
+road 3681 T6103 24 toll
+road limit2539 5984 8 toll limit=1
+road limit3014 x6266 184
+road limit4928 T8663 89 toll
+road 4705 T6388 436
+road load2562 limit1632 536
+road T2029 7899 535
+road load1370 x6266 735 limit=1
+road load546 load37 377 toll
+road load4229 x354 24 limit=4
+road limit8681 x1068 83
+road limit7782 load2604 457
+road limit2909 x1455 492
+road T4400 load4178 486 limit=5
+road 6117 limit165 207 limit=2
+road load8252 2614 12 toll
+road load1510 load8385 360 limit=1
+road load4807 limit5215 18 limit=4
+road limit1493 x5316 215
+road limit5705 limit1959 768
+road limit8707 T7319 969
+road x4596 x2830 809
+road 1023 load6984 755
+road load5425 T692 511 toll
+road x420 limit3061 832
+road limit4609 4638 336
+road T3735 T3735 225 toll limit=1
+road limit670 load247 388 limit=4
+road T7205 load174 287
+road load2555 6942 710 limit=3
+road limit2086 709 537
+road 2791 T2272 798 toll
+road limit6932 limit5283 20
+road T7276 T4096 517 limit=2
+road load6845 limit5099 307 toll limit=5
+road load1241 limit837 423
+road 7446 x6589 756 toll limit=3
+road x4697 3780 488
+road limit245 688 983 limit=4
+road 2762 T8810 296
+road 8855 x3156 947 toll limit=3
+road x1586 load8257 795
+road limit175 limit165 346 limit=1
+road limit8212 8643 981 toll
+road T7929 8432 145 limit=3
+road limit4322 4466 774
+road x1572 load3043 368
+road T7060 limit3142 297 limit=5
+road 128 limit3408 137
+road load4519 limit1379 37 toll
+road T2452 T1896 507 limit=4
+road load7475 x1871 824
+road x2178 load7348 556 limit=1
+road T1902 T2963 677
+road limit7160 T8745 555 limit=2
+road limit7169 limit6463 434 limit=4
+road 2528 x1251 312 limit=1
+road x2754 T1158 637 toll
+road 7012 load37 127
+road limit4137 load3248 230
+road load2611 x6454 179
+road T8654 T2382 746 limit=3
+road x1167 limit6317 909
+road T8981 limit2327 687
+road x3132 load8901 564
+road x2969 T8856 619 toll
+road load8987 5155 671
+road x7460 1586 597
+road x6277 T6085 355
+road x5566 3222 915 toll limit=4
+road limit2785 T3306 815
+road load5712 6044 140 limit=3
+road load4539 7586 157
+road x4225 x5316 558
+road T112 T2833 312
+road 4070 7712 526
+road T8941 limit8858 14 limit=3
+road load2655 limit1015 133
+road x4553 2932 984 toll limit=2
+road T1403 T646 358
+road limit5213 load6391 363
+road T5772 limit4792 711
+road x5717 load4176 642
+road limit2955 x942 793
+road x4580 x4376 164 toll
+road x2552 load2417 944 limit=2
+road T6626 limit7091 471
+road T5780 x7131 905 limit=4
+road x4772 limit4809 849 limit=4
+road T7319 limit3395 313
+road 2271 limit4267 742
+road load7062 x2849 900
+road load204 limit7639 45 limit=2
+road load1725 limit183 42
+road 4471 x2332 936 limit=4
+road x4161 2700 487 toll
+road T1049 T7929 9
+road x92 T5747 430 limit=1
+road load115 T4879 645
+road limit7319 limit7200 796
+road limit7659 limit1567 750
+road limit3395 limit4137 877 toll
+road T2296 limit3902 700 toll
+road load5559 4349 315 limit=5
+road limit2881 x6268 958 toll limit=4
+road 881 load4332 344 limit=1
+road limit7156 load2075 239 toll
+road limit3715 6959 470
+road x1623 x4990 875
+road T2830 limit7032 676
+road load914 limit7542 820 toll
+road T8748 T4412 27 toll limit=3
+road 6502 load8748 44
+road x1186 T8534 100 limit=5
+road 6642 T4973 272
+road T5946 load859 446
+road T1093 x7460 773
+road 4068 x1947 131
+road x2764 limit5726 728 limit=3
+road load277 8190 414
+road 4816 x6224 414
+road 3435 load1583 752 toll
+road 956 T1396 514
+road load4416 T7531 651
+road T8663 limit1954 80
+road limit6396 x270 565
+road x5805 load8558 786 toll limit=5
+road T8323 x8255 221
+road T5780 load4927 405 toll
+road 8470 x4019 271 toll
+road T8066 7036 314
+road limit1855 limit4436 223
+road x4623 1173 745
+road T7754 T8973 838
+road T6388 6534 123 limit=5
+road 688 T1158 793
+road x6392 T81 682 limit=2
+road load2040 T7060 377
+road load7983 1916 815 limit=2
+road x2923 x1806 990
+road load5156 limit1960 747 toll
+road x4825 load1901 617 toll
+road 7394 load2888 891 limit=3
+road 1824 1931 479
+road limit2460 load2655 955
+road T1936 limit1654 191
+road limit8162 limit8162 909
+road 4616 limit4787 683
+road limit7676 T964 428
+road 1796 limit1988 172
+road 2349 limit4210 475
+road x8797 T6254 266 limit=4
+road x2332 T6219 463 toll limit=5
+road x6933 load3575 186 limit=4
+road limit5184 limit1884 758 toll
+road T955 limit4797 376
+road 100 1709 697
+road limit1769 4996 675
+road limit3997 4655 680 toll
+road x6643 load2578 489 limit=3
+road x3134 x5634 795 limit=1
+road T747 T6884 689
+road T7495 T3292 278
+road T1971 load4575 599
+road limit3092 3060 183
+road 5691 x8082 446 toll limit=5
+road load7339 load6266 609
+road T4071 limit1296 830
+road load10 8470 502
+road load1597 load3292 251 toll
+road limit669 load6907 238
+road load4675 T1502 695 toll
+road x1308 limit936 700 toll
+road load5030 T8482 286 limit=5
+road limit8346 limit3780 179
+road load2228 x703 720
+road x2620 load7113 922
+road T8965 limit4520 627 toll
+road limit3325 T2073 628
+road load377 x3242 882 limit=3
+road 6906 load5416 578
+road x2234 2932 865 toll
+road x3468 limit5309 108 limit=2
+road x4123 load5506 678
+road 4996 limit4753 671
+road limit5817 limit2010 832 limit=2
+road T4096 x3471 233
+road 7248 limit6705 847 toll
+road 257 limit6222 661
+road 982 load8099 453
+road 5375 x3468 659 toll limit=1
+road T6783 load6721 458 limit=2
+road limit3642 load2046 144
+road limit5750 T2780 204 limit=2
+limit load5712 T2850 none
+limit load3341 2131 4
+limit x6841 7118 1
+close 3496 T7668
+limit load4768 T6792 none
+limit load5156 5465 5
+close limit2040 x6147
+limit limit1334 8383 none
+limit x4016 x5429 1
+road x178 x7948 44
+close 5846 x4969
+limit limit7148 limit2901 2
+close 5880 T4492
+road 6066 T4252 157
+road limit3788 load4663 98
+close T6245 x3653
+close load6195 T4077
+open load7476 T3640
+remove x8485 limit1593
+close load5422 load4198
+open x2028 limit6454
+open limit3642 load4160
+road limit486 T4786 582
+close 4140 T3273
+limit 4068 limit8260 4
+close limit6910 7248
+limit limit2846 652 4
+close T415 load3694
+remove x4106 T1271
+limit 435 6189 4
+limit x1382 8796 4
+close limit1430 6513
+limit load4957 T5891 3
+road x6933 T590 915 toll
+close limit1769 x7269
+open x2178 load7348
+limit limit2785 T3306 3
+open T2925 x5318
+limit T5251 limit6225 none
+open x1380 T7147
+close x2160 T3887
+limit limit6226 load5505 none
+road load377 x6344 540 toll
+limit load37 load546 1
+limit x411 limit80 3
+limit limit6802 load3292 3
+limit T6058 8625 1
+close x8334 T3089
+remove T662 x5427
+limit load4824 T2833 1
+limit 2791 T2272 2
+limit x8082 x6517 1
+close x4553 limit5428
+road x2846 limit4748 413 limit=4
+remove limit5719 load1000
+close x8425 1566
+road T3536 x6062 690
+close limit3619 T7974
+road 7092 T472 463
+limit 8332 limit6651 none
+limit T819 load2953 1
+close load3918 T3279
+limit load8881 limit8972 4
+limit 4610 T3614 2
+limit limit80 2482 3
+limit limit4557 load7392 5
+limit x4772 load7463 none
+road 1214 T4557 785 limit=5
+limit limit8422 4529 none
+remove x270 T8159
+remove x211 limit1497
+close load2357 load4927
+limit x4899 4705 1
+remove load2343 x3134
+limit T4968 x254 2
+limit 8044 x4184 5
+limit x3802 4301 4
+remove 6150 limit7589
+route 6324 T636 load=5
+open x3242 7612
+limit x5572 x6464 4
+limit 8470 1488 4
+close T4935 x173
+limit 1342 x2310 4
+limit T397 4980 none
+open T8751 load6670
+road T3306 2466 79
+limit limit5351 x4038 2
+open load2798 load4429
+close 3845 x7831
+close 7990 x5566
+road x260 limit755 663
+limit 6839 855 3
+close load7983 1916
+open x3471 T4096
+road T1396 load2736 341
+open limit4367 limit5530
+road load8183 x6392 269
+limit load1626 8335 none
+close x7699 T567
+road x2952 limit3288 285 limit=5
+limit 1377 limit3708 5
+close 2211 x1057
+road x4184 x3643 193
+road limit7148 4519 920 toll
+road load6391 limit5213 298 limit=3
+open load1525 limit4557
+close limit7942 limit7523
+road load3037 load174 745 toll
+close load7363 x6062
+open x1893 x1152
+limit T5934 x6665 5
+close x660 x8532
+limit x8355 load3345 4
+limit T7974 T7487 4
+close limit1461 T2777
+close x8312 1473
+open 8470 1535
+close limit6285 load8219
+close load2906 load4672
+open limit6651 x6721
+limit limit8981 4070 2
+limit T5277 x3532 1
+limit load691 5175 3
+road load1261 x208 59
+close x8532 x660
+road limit863 limit5726 830
+close load4189 x3875
+limit limit6256 limit3141 5
+limit T6344 limit5817 none
+limit T3281 T1282 1
+close T2629 limit2497
+road x6928 6314 753
+limit limit6101 load7544 3
+limit load4539 limit8393 1
+close load5867 4131
+limit x2969 6942 none
+road T8421 load2894 295 toll
+close x5568 x3156
+road limit8350 limit1240 264 limit=2
+remove limit7055 287
+road limit5028 T7284 698
+limit x703 T324 5
+remove limit1421 709
+open 1709 x212
+road T1678 x90 486 limit=2
+remove x4764 x3090
+road 2425 x4016 735
+close load4677 T5838
+limit load8748 load3489 2
+limit T3482 x7717 none
+road limit4236 x810 84
+remove 3014 load292
+limit limit6203 x437 5
+limit 4466 7764 4
+limit T8929 x6007 none
+open limit3997 T5720
+remove x1072 x2239
+limit 6513 T3030 none
+limit x4320 T685 4
+close load3248 x4446
+remove x8262 x3716
+limit T4935 x173 2
+remove T5237 limit3707
+road x2534 T6696 618
+limit limit1988 limit5241 2
+limit limit7179 limit7200 1
+close T6696 x2534
+open 450 limit3536
+limit x3601 limit1289 2
+limit load6907 limit669 4
+open 1967 load6961
+road x3937 T7212 399 limit=1
+limit 7612 x3242 none
+limit T3574 load5625 2
+road limit2662 T5781 903 toll
+limit x8027 x4376 5
+remove limit6372 load1224
+limit 5624 x7164 1
+close 5665 T7923
+limit 4610 2190 3
+limit 827 2397 5
+road load3528 869 113
+close T5535 1042
+limit load3276 x7348 2
+limit load4854 limit8760 2
+remove load2611 x6454
+road x6902 limit1954 803
+road limit2700 4638 7
+remove 3467 T4475
+limit 3861 limit3715 2
+remove load730 x1380
+limit limit7769 T1494 2
+limit limit5062 T1730 1
+close 724 8169
+limit T965 T1081 none
+open T6081 x1766
+close limit2845 x4899
+limit load7359 8075 2
+close 5691 8053
+road x5502 x8722 432 limit=5
+limit limit4363 2334 5
+limit x411 x3575 5
+limit T7060 load2040 5
+limit T4041 T2777 none
+remove T7830 450
+remove load7214 x4564
+road x4906 load7715 681 limit=2
+open 2895 limit7940
+limit x2602 x4764 5
+limit 1896 limit6143 none
+open limit73 load8841
+close x3885 load3761
+limit limit2756 6971 none
+remove x3144 limit388
+open 2798 x7997
+road load4549 limit7160 384 limit=4
+limit load1295 load8406 1
+remove T4879 load115
+limit 6044 load5712 none
+road limit1497 limit6924 534
+close x3932 6986
+open load225 x1623
+road x4200 T7088 842
+limit T1396 load7091 none
+remove x6343 limit3250
+limit 422 load4251 3
+road load7256 T6080 419
+close x5380 x5142
+open load8668 limit245
+limit limit2923 T983 2
+open load6391 T4885
+limit load8261 T2155 none
+road x3658 T803 92
+open T6013 1778
+close T8779 T3425
+limit load1337 T8073 5
+limit T8968 5127 3
+road load2046 limit3642 232 limit=2
+open load377 x3242
+close limit73 limit1291
+close x4053 limit2025
+road limit6404 T4499 748 toll
+close limit1192 x3144
+road T5205 T124 492 limit=5
+limit T781 T4241 2
+critical load=2
+limit load546 load37 2
+remove x75 limit80
+close load6103 x6841
+open load2906 limit4163
+limit x3134 limit2467 3
+road 6513 x5058 905
+road x6813 x742 774 toll
+open limit891 6066
+open x5766 limit5359
+road limit7967 load3984 409
+limit 652 1902 1
+close limit3619 T5421
+limit x1309 limit7137 none
+road 2024 x6928 968
+open 8190 limit3601
+remove T3134 load8291
+close load6845 limit5099
+close load1459 load1592
+limit limit3704 8649 5
+road 3845 1923 209 toll
+limit x2040 load3361 5
+limit limit290 x905 5
+open x1308 T4077
+remove limit5017 T2824
+close limit349 T5150
+limit 8470 1488 none
+limit limit488 load4519 5
+limit 4980 1959 3
+road 1727 load799 276
+road limit5436 limit8009 357
+remove T6491 100
+close load4604 T708
+limit x4446 T4973 3
+limit T5605 load8668 4
+limit load6205 limit8537 5
+close 3154 load1224
+limit x4053 limit1776 2
+open T4035 T4071
+remove x8385 x1581
+close limit5241 limit1988
+open load6605 T8760
+road x660 load1515 521 toll
+limit 3060 limit3092 1
+close T3629 T4885
+limit x5500 limit1473 3
+open x1622 load6907
+close limit3099 202
+close limit4027 7629
+close x4553 limit4969
+limit x2764 limit5726 5
+limit load6958 1507 1
+limit limit4231 limit2555 5
+open 8231 limit2571
+close T3171 x2188
+limit load2894 T1603 5
+open x1309 x3558
+open T4041 T2777
+remove x5553 648
+remove 6413 load3150
+open limit2955 load8892
+limit limit165 load3043 5
+critical load=3
+limit load8725 2313 1
+close load7414 7012
+road x8056 load1580 63
+road T1657 load6993 729
+limit load546 load37 none
+close limit5330 T6576
+road T6783 load6721 891
+close x7027 T4786
+limit load7662 8557 1
+limit limit127 x1893 none
+limit T5551 limit7412 none
+limit limit1769 4996 5
+close load8849 load3411
+close x5311 x1380
+close load1952 load8308
+open 1323 6082
+open 4638 limit3289
+close 5465 190
+open x1828 x3937
+limit 1916 load7983 1
+limit limit3248 limit8714 1
+limit T2458 T4537 2
+open limit6902 load4179
+close load7528 limit8040
+remove 1902 652
+remove T5535 7990
+close load6714 limit4792
+limit 4466 limit4322 1
+limit T8385 T7777 3
+limit load8787 T864 1
+open 6802 x420
+open 8628 x8027
+remove T2440 limit112
+close T124 T7197
+close T2897 1546
+road T4096 limit1396 431
+close 7452 limit6802
+limit T4973 load5416 1
+limit 4463 7561 4
+road 5036 load5156 906 toll
+open T6451 8983
+limit x8967 x1164 3
+limit x420 load2021 2
+open x1828 limit3400
+limit limit1461 T2777 none
+road 3882 5545 174 toll limit=3
+limit T662 x5427 none
+close 2334 T4935
+limit limit49 limit3872 5
+limit T5840 limit7156 1
+road 8054 x2952 204
+road 1931 x3866 372
+road load1506 load3234 577 toll limit=4
+close T443 T3572
+limit 3063 limit8250 1
+open x1410 T5421
+road limit6058 limit889 635
+limit limit2782 T6883 none
+limit 6279 2712 none
+limit 4349 limit8444 5
+limit limit7953 load1408 none
+close x1473 limit7032
+limit x4007 limit4997 4
+limit 2847 8463 1
+limit load1353 T3842 4
+close 2932 x2234
+limit limit6396 x270 2
+road limit1374 limit3431 135 toll
+limit limit8162 x6266 1
+limit 2024 6314 4
+limit 5109 x7454 none
+remove load1354 x8354
+open x4596 limit4619
+limit limit7297 T803 none
+road T4096 T7276 405 toll
+road load2183 x2128 246 limit=2
+limit T8702 load1523 none
+limit 1311 load6407 none
+close x6813 load8785
+route load8505 T7205 3
+open 8863 T3727
+road limit3580 T1692 5
+open x3749 5497
+limit T4786 limit486 5
+limit load1337 load1431 5
+limit 4529 782 none
+limit limit6188 limit3395 3
+open T7197 T5205
+road load3276 x7348 543
+limit limit3466 load6952 none
+limit load247 x7144 1
+limit load2228 limit1313 1
+limit load6227 8750 3
+route limit4696 T965 load=4
+limit x294 T1396 5
+road T318 T2538 973 limit=5
+limit load6116 T3186 none
+remove load1353 x2188
+limit x1473 T2830 none
+remove 8686 7629
+close T546 load2623
+close limit6058 1967
+close limit3408 x8871
+remove load3178 7810
+limit load890 7810 5
+close x1766 x7913
+limit x3134 7497 none
+road x411 limit80 1 limit=1
+road load7799 limit5840 340 toll
+remove x3239 limit1110
+remove 5388 load5505
+remove 202 limit7911
+open load4429 6156
+remove 5274 T3791
+open limit8444 4349
+limit 4461 688 4
+road limit1355 limit7438 862
+limit load3575 x6933 4
+close x8640 x5572
+limit x2952 x2028 5
+limit x1638 load7299 2
+close x2830 3836
+close T4894 limit6101
+limit x6693 4103 2
+limit limit245 T1158 4
+road limit2629 x5488 89 toll limit=4
+close x85 T2117
+road 853 x5865 385
+remove limit3653 load8901
+limit load7062 x2920 2
+open x3027 x8560
+close limit8054 x4697
+road limit3066 T590 800 limit=5
+close 3757 limit909
+open load4286 x106
+limit 8168 x6606 3
+limit load779 T4364 4
+limit x3653 7467 none
+close limit3299 6338
+limit 7040 5505 none
+road limit6758 load4176 86 toll
+limit limit682 T6783 1
+close x4333 load5530
+road load8186 load1408 705 toll limit=2
+remove x3008 T8433
+close T81 limit5330
+road x2505 T4486 897
+road limit2463 T174 29 toll limit=3
+close limit8393 limit472
+limit 248 limit1375 4
+road x5572 x8640 485 limit=2
+limit load247 load5470 2
+limit x212 limit2086 3
+limit x1689 load8235 3
+limit limit1015 limit5017 1
+limit 4675 x1985 3
+limit limit6203 T6323 5
+close load6546 load1656
+road x354 x4635 189 limit=4
+limit T590 x3349 5
+open x54 limit8172
+remove T1348 limit5845
+close load8849 load3411
+remove x8578 7561
+open load2811 limit7412
+limit T7040 2599 none
+limit limit3408 128 5
+close 2016 x7876
+road 2016 load3630 875
+route x6802 1173 0
+limit T2530 limit2964 4
+limit limit8220 T3713 5
+open T174 limit2463
+limit x5058 T415 3
+close x211 x1251
+limit load3489 855 4
+remove limit5213 197
+close limit3141 5306
+limit load5867 load2046 1
+road limit7234 limit1358 71
+road load8885 load3674 14
+remove x5973 limit4711
+close T8041 3836
+limit load3645 limit448 none
+near load8348 2981 load=6
+road limit4051 load1135 904
+limit T7297 8639 5
+open x254 T4968
+limit limit1261 limit4071 1
+limit 3060 6394 3
+close 2614 limit7336
+road limit1497 load7291 215
+limit T2530 limit2964 3
+close limit8879 4103
+limit limit8707 load8257 none
+close load8725 x7338
+remove T784 x411
+open limit6127 128
+close T415 limit1083
+limit x6277 x1689 4
+road limit4243 T2629 790 toll
+road limit7670 1278 526
+close x3745 load6295
+close limit4619 x4596
+open x411 limit4027
+open 4655 limit6359
+route x1675 T4951
+close load247 x7144
+close 5968 x7137
+limit x5142 load5135 3
+limit 8876 T6696 none
+limit x1708 x7984 3
+open load3674 load8885
+limit limit1997 x126 none
+limit 8639 1536 2
+close T7205 load174
+remove load8372 x5226
+limit 4529 x522 4
+remove x6007 x2956
+close limit4367 load4257
+remove 8231 T2213
+limit load3489 limit5283 none
+close T3948 limit788
+limit x5173 3738 4
+close limit171 T8323
+remove 277 load4484
+remove limit8865 limit2336
+road 8432 load4437 210 limit=3
+limit x8479 limit5121 5
+limit limit2272 load8582 5
+open T3572 T443
+open 6986 load399
+limit limit552 8221 none
+road 6044 load2512 627 limit=4
+close 3435 load4660
+road x260 8053 82 toll
+close load3276 x7348
+open limit682 x5502
+close limit76 x1382
+close x3209 load1559
+open x6743 load1140
+close limit8669 x2227
+road 827 611 986
+remove T4233 x4210
+limit x5685 limit2498 5
+limit 5698 limit3080 none
+open load6372 load4332
+close load7062 x2920
+limit T3144 load2632 3
+open 2313 T7668
+open T1730 7452
+limit load7712 limit6369 1
+road 5665 T3240 480
+limit 688 limit245 5
+limit load3532 load4484 1
+close 4840 122
+limit limit7093 6557 2
+close x4596 limit4619
+open T876 3467
+road x2255 load8252 6
+road 6935 limit3642 507
+open limit8022 T2213
+limit limit6188 limit3395 3
+road T444 x702 629
+limit 6812 T7264 4
+limit x6062 T3536 3
+near limit7268 3275 load=2
+road T8776 limit3325 548 limit=2
+road load1453 3014 466 toll
+road x6268 limit2881 857
+close T2830 T5518
+remove 5968 7464
+open limit1334 x7164
+close x75 limit80
+limit T955 T5535 none
+open x2671 x2848
+close x5120 load3341
+close load1819 1908
+open x2249 x2249
+close x3875 x5031
+limit x4053 load6707 3
+open x8835 load5137
+limit T7639 8211 3
+close T1299 3431
+close 306 load3532
+route T8663 limit5719 2
+near x5499 84 load=3
+road T7876 4670 407 toll
+close load1145 457
+limit limit1623 T2824 3
+limit 5698 x8835 5
+limit 1824 1931 none
+remove x660 limit3046
+road 8054 7467 369
+close T7531 load4178
+road 2866 x5648 489
+close load1663 load1592
+remove load3214 limit2061
+limit 4385 limit6256 1
+close load3043 limit165
+limit T5605 T7297 2
+road T4670 T7060 867
+limit load2947 x7472 none
+close T4902 load2811
+road load6542 T1348 275
+limit 2159 x6861 none
+road limit4267 2271 74
+open 4955 limit7585
+road load3056 x7454 248
+limit T8531 2372 4
+limit 1566 T5782 4
+limit T1667 4272 none
+close x4867 limit8039
+limit 3319 limit2465 none
+close limit8533 T8463
+road load4649 6015 227
+limit load5093 limit2818 none
+close limit3027 load6624
+route T7416 limit1580 load=4
+limit 1377 T1642 none
+limit load3388 limit2336 4
+limit load730 x1380 3
+limit load5315 load5315 3
+limit x6910 T3737 5
+limit 5505 limit4692 none
+limit limit1567 5127 2
+road load7544 limit701 265 limit=2
+limit x4825 x4019 1
+limit T7040 T1282 none
+limit x3810 x8199 5
+limit x2193 limit6296 2
+road T4973 x1455 857 limit=4
+close 5400 limit7148
+road T2471 x6296 637
+close T4279 8665
+close load7096 6004
+limit 8426 T1396 3
+limit load1631 load8167 2
+open load5030 limit44
+open load4535 T156
+limit x6643 limit1358 5
+limit T6792 x5429 3
+open x2671 load5587
+limit load8582 limit2272 2
+limit x2747 load7359 5
+limit x6813 load8641 3
+road 1054 limit5621 101
+limit T4013 4610 5
+limit 5274 6070 none
+close load1000 x4717
+remove limit4692 limit2881
+limit x363 T6278 none
+remove 5104 2547
+limit load4429 6642 5
+limit load931 7271 1
+limit limit5549 load3560 none
+limit T2833 x6454 4
+limit x2332 load8602 5
+open x7117 x5311
+open limit4792 load6714
+limit 8750 x4003 1
+open load4824 load3377
+close limit3093 T1697
+limit 6942 limit4051 none
+limit x7979 x4079 5
+road 8470 load4231 734
+road 5400 limit7148 713
+remove 122 4840
+close limit7769 T1494
+close 7299 limit3536
+road T8229 T1150 404 toll
+open x4906 x3282
+road 5984 limit2539 539
+limit T6884 4173 2
+limit limit4553 limit8350 none
+limit x1251 2528 5
+open 2271 load98
+close 5254 6252
+road limit1473 T7088 910
+close limit8972 limit2327
+limit 4385 limit3141 2
+limit x5380 x2040 4
+open limit6069 x8566
+limit x6574 8073 4
+close x6296 limit5156
+limit load8291 limit5156 2
+limit T6042 2721 1
+limit 5665 x8729 3
+close limit950 2680
+limit x5058 T415 none
+road x6068 x3966 814 limit=2
+close load4049 load2836
+road x8773 x8503 566
+close limit4956 8432
+road x2830 x4596 295
+limit x225 load4854 5
+limit T7706 load5093 none
+close 5794 load1408
+limit load2578 limit2811 none
+road T4786 limit486 700 toll limit=3
+remove 3791 limit5184
+road x5865 limit3092 982 limit=4
+close limit4692 x5429
+limit load7392 limit4557 1
+road limit3032 2850 910 limit=1
+limit 6935 T1984 1
+remove T6058 8349
+limit limit4556 load4675 none
+limit load8183 T5277 3
+limit T955 T5535 3
+limit limit4828 8534 none
+road T5016 3780 233
+limit load6961 1967 5
+close x6841 limit4343
+road load7051 T3393 692 limit=4
+limit limit598 T5664 5
+road 1838 T7430 54
+open 6891 x1012
+limit 4610 T4013 2
+road 3425 T5247 209 toll
+limit x878 load8348 5
+limit 2313 limit6758 none
+close x1586 load8257
+limit 3780 4946 4
+limit T8067 x6802 1
+limit limit63 limit448 none
+road x7225 x4702 315
+close 6653 8390
+close limit4621 load4235
+close 8349 limit8696
+limit 4840 x4866 5
+open load8558 x5805
+limit limit6418 3882 2
+road T2458 x3282 419
+close load6721 T6783
+remove load2798 load1515
+limit x3282 load4178 none
+limit load7882 2847 1
+open T4013 4610
+open 3416 limit2796
+remove load4672 load3918
+road 4378 x7419 302 toll
+open limit1083 T415
+remove limit5505 limit1593
+limit x1186 T8534 none
+close limit5412 x6570
+limit T5251 T6532 none
+remove x1102 limit2845
+road T7212 limit6867 923
+limit 8950 limit3431 none
+close x30 1785
+close load1526 x5029
+limit limit5750 T2780 4
+limit load8940 x5866 none
+limit 6259 x1966 3
+road 122 limit663 17 limit=5
+close x3080 limit7967
+open T4509 T2383
+road load3397 T2125 861
+limit x4200 load4547 3
+open load174 load4660
+remove limit4520 6156
+remove load1597 limit701
+limit load7799 x5634 1
+close limit2539 x4969
+road x8311 load6053 338 limit=3
+close 4070 limit8981
+road T8041 8796 758
+open load7596 x8807
+limit x8425 7040 2
+limit load2578 x4112 5
+limit limit1562 limit2629 2
+limit T1657 T4275 4
+close x3242 7612
+limit T3194 load4781 1
+close x101 limit5325
+limit 4461 x3196 3
+close T5782 1566
+limit T685 x4867 3
+limit limit891 x4712 2
+limit load399 limit6007 5
+road T979 limit5283 45
+open load7715 x4906
+route limit7638 6231 10
+close limit3099 202
+limit x6454 load2611 1
+road 4714 T3735 494
+close x6192 4354
+close load4526 x6357
+road 4969 limit6357 697
+close 4946 3780
+limit limit5858 limit2467 5
+close T685 7601
+road load5104 T2250 602 limit=3
+open limit7670 1278
+limit load1408 limit8905 5
+remove load7127 limit7336
+limit load7913 x1057 4
+close limit4581 limit4548
+road x6814 T3374 209 toll
+road limit3608 x3728 98
+open T8810 limit6463
+remove limit4548 load8219
+road 3416 T3240 909
+remove limit6406 limit7008
+limit 7712 x5705 3
+road T2397 limit639 845 limit=3
+road x4495 T6475 875
+road limit8537 load6205 834 limit=2
+limit 2278 x2849 3
+limit x5142 x5380 1
+route load3214 T3370 1 load=6
+road load2343 x3134 510
+limit 6802 x420 2
+limit x4764 T8205 2
+road load1527 T8774 729 limit=5
+road limit4809 x4772 890 toll limit=3
+limit x7131 T5780 3
+close load2792 limit2269
+open T3306 limit2785
+limit limit7179 T7234 4
+remove limit663 T7974
+limit load8849 1657 3
+road limit7268 load8006 886 limit=5
+close 3356 T3713
+close T1678 limit8662
+critical load=5
+limit 1278 limit7670 4
+limit load6323 457 5
+road 1987 T7870 699 toll
+limit T124 T7197 3
+limit T2530 limit2964 none
+limit load3918 x5766 none
+open 1577 T7495
+close 8470 load10
+road limit7942 x6517 186
+close T6103 3681
+close limit6651 8332
+remove 2466 load8154
+close T8080 limit6091
+close 5277 T8385
+road limit547 T3440 390
+close load174 x125
+road load3560 limit5862 444 limit=3
+close T5747 x5648
+close limit7585 load1725
+road 8686 7629 887
+road load4429 load6295 800 toll
+road x3603 3250 227
+limit T8760 1342 5
+open x4106 x5973
+road x5255 T2125 499
+open load4505 T6261
+close load5175 T6518
+open x437 x6308
+road T1348 3906 803 limit=4
+close load4323 x4200
+road limit7542 load914 77
+road T2125 limit5020 778
+limit x1893 load4704 2
+limit x515 8983 4
+open limit8220 limit7755
+remove x8100 T2244
+limit T5016 3780 none
+close limit7336 load7127
+open 6285 x4247
+limit load5569 8190 5
+limit 378 limit4605 4
+close limit2463 T174
+road limit4037 T4020 507
+road 6653 limit4704 874 toll
+road 5846 x1971 237 limit=3
+open x4006 load8785
+close T8534 x1186
+limit 7764 x8311 3
+close limit6651 8332
+limit 2016 T983 2
+open load3046 load7520
+road limit76 T5253 219
+road limit8858 T3425 650
+road limit1772 3435 978
+limit T7533 load4505 1
+open x6861 load6135
+remove load989 5744
+road T4973 load5416 292 toll
+road 4385 limit6256 459 toll limit=3
+close load1459 T8229
+close load4648 x8199
+limit T1427 2547 none
+limit x5031 x3875 5
+limit 4555 limit4553 none
+remove 8983 limit277
+limit T7352 limit1379 1
+open load3645 x7482
+remove T8205 x4764
+open load4505 x1726
+limit load3248 x425 none
+limit 5428 8051 3
+road T7370 8483 453 limit=1
+open limit5588 x3008
+close load562 x5453
+road T5934 load6036 941
+close 6000 8297
+limit limit7782 3060 2
+close load2581 T3948
+limit load6638 4070 1
+road T2953 7569 13
+close load8876 load1162
+road x8967 load4835 452 limit=5
+close T6203 limit8995
+limit 6487 limit6479 5
+limit limit2700 4638 none
+road T4760 x6928 493
+open T2063 T4405
+limit limit4670 x8806 4
+limit limit1515 load4335 3
+road 5768 T5535 834
+open load7976 load8118
+close load4856 load3043
+limit limit8206 load4781 1
+close x5827 limit4692
+close limit1960 load5156
+close limit6369 6646
+limit limit5705 x7236 none
+road T8965 limit4520 69
+road load7476 499 317 toll
+limit limit1097 T5747 5
+close T808 x8312
+remove load1631 load2736
+limit x8573 T6143 1
+limit 1311 7505 2
+road T7040 8051 317
+open load5314 x252
+limit 6919 x1653 2
+limit load7882 T1806 2
+route 1626 5807 1 load=5
+remove 5535 4980
+route load8219 load5416 load=4
+limit 930 T8986 none
+remove x3866 load8940
+limit x7699 T567 5
+close 5812 3622
+limit x6344 T2063 3
+limit 1959 T1730 5
+open limit3531 T6250
+road 6935 1661 505
+close x8056 load1580
+limit x7277 x1871 2
+close x6933 x6910
+open 3536 limit3155
+close load8183 T7966
+open limit3250 T1984
+limit limit5293 98 4
+open 4784 x4247
+close load7983 limit2845
+limit x6970 limit5705 1
+open x5989 x1057
+close limit5017 1037
+limit limit62 load5885 none
+limit load4271 limit2909 none
+road limit1997 load2906 244 limit=3
+road limit1632 8772 743
+limit T3901 load3615 1
+road load5422 2080 498
+road limit1623 x3129 608 toll
+limit 8695 x8056 5
+close T6961 6705
+remove 7761 x5125
+close limit6978 T4902
+limit limit7756 limit1094 3
+road limit349 T1360 409
+remove T2319 limit7446
+close 4638 limit2700
+close load8497 load529
+open x90 T1678
+road limit1379 T4412 758
+limit x660 load6910 4
+open T7416 6534
+limit 6252 T1507 none
+route limit6091 6676 load=2
+limit x254 T4968 1
+road limit8972 limit2327 527
+remove 1626 load1952
+limit load7339 load2376 2
+close 3809 831
+road T4041 3603 802 toll
+limit limit7093 T3572 2
+open x1871 x8252
+limit limit4553 limit8350 5
+limit load3056 limit1821 4
+remove x1966 T6112
+road limit6011 x6266 581 limit=1
+limit limit5361 limit4997 5
+road 5488 load4547 880 limit=1
+road x2849 limit4556 43 limit=1
+limit x211 limit80 none
+limit x8189 limit3968 none
+road 3780 4946 823 limit=1
+close load2343 limit5858
+close limit3027 load6624
+close 5306 T8066
+remove load5712 T6709
+open limit6932 x1128
+road T747 T6884 735 toll
+open 4872 load1453
+limit x4866 x6731 4
+remove T3292 load2356
+remove T2799 x7552
+close T8965 limit1192
+road 5497 5571 609 limit=5
+limit x4038 limit5351 none
+limit load6992 load5315 2
+route 4617 load1694 2 load=4
+close limit7911 limit44
+close load4959 limit6747
+limit load388 limit8972 5
+road 2278 6015 252 limit=5
+limit T1422 8053 3
+limit 3563 1537 3
+limit limit6651 x6721 2
+open x5032 1473
+limit x7576 8134 3
+road 8405 T6323 897
+limit limit4514 6038 none
+close 3791 4675
+limit load5593 T5348 4
+limit x8068 limit8212 1
+road load2980 load8519 718
+road x4016 x3573 793 limit=4
+open load6622 limit3780
+road load4774 limit5353 286
+limit limit670 1930 2
+remove x4376 x1309
+open x5120 limit2785
+close limit4969 load8081
+limit limit6285 load8219 1
+road T1603 x3799 547 limit=3
+close load4854 x225
+open limit909 3757
+limit 2335 T7297 2
+limit x7979 x1985 4
+route load6721 load8406 10 load=6
+road T7088 2743 725 limit=2
+limit x252 load5314 1
+road T8702 load4447 825 limit=2
+remove load2357 load4843
+limit T6059 6891 2
+limit limit4714 limit1736 5
+close x101 limit3250
+limit load3397 T2125 3
+limit x2385 load2604 3
+close 1323 x7614
+close limit6224 x1128
+close x629 load7913
+road 4650 load1727 638 toll limit=5
+remove x101 limit3250
+open 7508 422
+close x2193 4151
+limit load4229 1959 4
+remove x1017 T3057
+open load4505 T7533
+close load2894 7040
+open limit6463 T8810
+remove limit127 x1152
+limit x5120 T6108 none
+limit x8474 T6792 3
+limit load4704 x1893 4
+road load5870 611 331
+limit T1386 x7537 none
+limit limit1396 T4096 1
+critical
+limit x5384 8211 4
+limit 6487 load8696 1
+open 8927 load2363
+close limit5862 x6217
+limit 4102 1490 none
+limit T3572 load3705 1
+limit load8348 x878 4
+road load7976 load8118 368
+close T3453 x258
+open 6513 x6530
+limit load7299 x1638 5
+close limit3092 x5865
+road load5093 122 552 limit=4
+limit x4170 2372 1
+road limit5378 x2764 833
+open limit6867 x6324
+open T1778 T3493
+road load6088 x2234 517 limit=3
+close T803 277
+limit limit93 x92 none
+limit T1427 x7773 2
+remove T2629 T1770
+limit limit8114 6674 4
+close 3014 x5318
+limit x6665 T5934 4
+limit x3080 limit7967 4
+road 122 4840 313 toll limit=3
+limit T4077 load6195 none
+limit limit7268 limit8707 5
+close T1158 x7544
+limit x6902 6996 3
+limit T2063 T4405 2
+regions
+regions load=3
+regions load=5
+regions load=6
+critical
+critical load=3
+critical load=5
+critical load=6
+network
+network load=3
+network load=5
+network load=6

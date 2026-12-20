@@ -1,0 +1,102 @@
+stopsell s0 5 16
+reduce s0 6
+sell Y2 2 26 show 5
+stats
+buy X4 10 15 show 3
+book 2
+sell X6 180 18 show 18
+book 5
+sell X8 8 21
+sell Y9 35 23 show 3
+sell b10 10 18 show 1
+stats
+buy Y12 8 22 show 8
+sell a13 10 21 show 1
+stopbuy s14 8 26
+buy b15 36 16
+sell b16 20 20 show 2
+buy X17 40 19 show 43
+buy a18 3 16 show 1
+sell b19 20 21
+sell a20 15 25 show 15
+stopbuy s21 10 20
+stopbuy s22 4 20
+reduce a13 6
+stats
+buy a25 16 18 show 5
+sell Y26 7 20 fok
+buy X27 3 14
+stopsell s28 8 20
+sell b29 40 21 show 20
+buy a20 20 21 show 6
+reprice a18 24
+buy b32 5 21
+buy a33 9 19 post
+cancel a25
+stopbuy s35 1 19
+sell a36 80 26 show 8
+sell Y37 5 24 show 1
+reprice Y2 18
+reprice s35 19
+stats
+buy X41 3 16
+cancel b15
+reduce X8 3
+book 2
+sell Y45 4 21
+sell b46 6 21
+reprice X17 19
+buy b48 2 17
+buy a49 2 21 show 1
+sell a50 5 19
+buy Y51 8 14
+buy a52 24 17 show 2
+sell Y53 1 18
+sell a54 1 25 show 1
+stopbuy s55 9 23
+order a25
+cancel Y2
+buy a58 8 21 show 11
+buy Y59 25 22 show 25
+buy a60 6 22 show 3
+buy a61 3 15 show 1
+buy a62 4 market
+buy Y63 8 19 fok
+buy a64 5 20 show 5
+order a36
+stopbuy s66 1 19
+stats
+stopbuy s68 5 22
+buy b69 9 15
+reduce a18 27
+buy Y71 60 18 show 63
+reduce Y12 16
+buy Y73 15 14 show 7
+order a33
+sell b75 9 19
+reduce X41 10
+reduce a64 4
+stopsell s78 7 21
+sell Y79 3 23
+reduce a58 4
+stopsell s81 8 17
+cancel Y51
+stopbuy s83 10 20
+sell Y84 12 26 show 12
+sell Y85 8 23 ioc
+order b75
+order s55
+order X27
+reprice b15 25
+sell a90 10 market
+buy Y91 6 20 show 1
+buy X92 14 20 show 14
+sell X93 16 20
+buy b94 40 19 show 4
+buy a95 9 20 ioc
+buy Y96 4 19 show 1
+book 8
+sell X98 10 19 show 5
+sell X6 45 20 show 15
+book 100
+stats

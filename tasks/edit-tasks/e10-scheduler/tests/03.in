@@ -1,0 +1,26 @@
+cores 1 quantum 1000
+proc p1 0 1
+lock a
+run 10
+unlock a
+run 10
+proc p2 2 2
+lock b
+lock a
+run 10
+unlock a
+run 5
+unlock b
+run 5
+proc p4 4 4
+run 20
+proc p5 5 5
+lock b
+run 1
+unlock b
+run 1
+proc p3 5 3
+run 100
+proc p0 6 0
+lock b
+say p0

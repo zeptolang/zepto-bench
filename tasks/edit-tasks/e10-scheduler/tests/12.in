@@ -1,0 +1,294 @@
+cores 3 quantum 5
+proc p0 26 2
+lock m3
+lock m4
+unlock m3
+yield
+sleep 16
+unlock m4
+run 20
+say hi
+yield
+lock m1
+sleep 6
+run 6
+run 14
+run 16
+run 22
+run 4
+run 14
+yield
+run 2
+unlock m1
+proc p1 26 3
+sleep 8
+lock m4
+say hi
+unlock m4
+proc job2 36 4
+run 20
+say a:b
+yield
+run 6
+run 2
+lock m3
+run 14
+lock m4
+unlock m3
+unlock m4
+proc io_3 28 3
+lock m1
+run 18
+say step
+run 22
+yield
+run 4
+wait job2
+unlock m1
+proc Net4 26 0
+run 10
+run 16
+yield
+run 2
+lock m3
+lock m4
+run 12
+unlock m3
+unlock m4
+proc Net5 4 3
+proc p6 4 0
+yield
+lock m3
+say a:b
+prio 0
+unlock m3
+proc p7 12 3
+run 18
+say step
+lock m1
+unlock m1
+sleep 2
+yield
+run 14
+lock m2
+run 2
+run 8
+run 8
+run 20
+run 4
+say hi
+run 18
+unlock m2
+lock m0
+unlock m0
+proc p8 30 1
+run 18
+lock m4
+run 4
+run 12
+unlock m4
+prio 2
+run 8
+say hi
+prio 0
+run 4
+run 16
+yield
+run 20
+yield
+sleep 26
+proc Net9 36 4
+run 16
+yield
+run 18
+lock m2
+unlock m2
+say hi
+run 18
+run 18
+run 4
+prio 2
+lock m0
+lock m2
+run 18
+run 2
+unlock m0
+run 2
+wait p1
+run 22
+say 100%
+prio 0
+unlock m2
+proc job10 6 4
+yield
+say a:b
+say step
+run 8
+run 16
+run 8
+run 20
+lock m1
+run 20
+run 24
+say hi
+run 12
+run 22
+say hi
+run 10
+unlock m1
+run 18
+say hi
+proc p11 22 1
+yield
+sleep 10
+say a:b
+sleep 12
+run 12
+yield
+yield
+prio 3
+lock m0
+sleep 12
+run 12
+wait Net9
+run 18
+unlock m0
+proc Net12 34 1
+say a:b
+run 4
+proc io_13 36 1
+wait p1
+run 10
+wait job2
+sleep 26
+say step
+run 8
+prio 4
+lock m1
+lock m4
+run 16
+run 16
+sleep 6
+run 14
+say a:b
+unlock m1
+unlock m4
+proc job14 34 4
+say hi
+sleep 10
+run 2
+prio 1
+lock m3
+sleep 8
+prio 4
+run 12
+run 4
+run 24
+lock m4
+kill io_15
+unlock m3
+unlock m4
+proc io_15 0 2
+run 2
+yield
+lock m2
+unlock m2
+run 16
+kill job2
+run 14
+run 20
+run 10
+kill Net17
+run 16
+yield
+lock m3
+run 20
+run 8
+yield
+lock m1
+yield
+unlock m3
+unlock m1
+proc io_16 12 3
+run 6
+lock m1
+kill Net20
+wait p1
+run 10
+unlock m1
+proc Net17 4 1
+run 6
+proc io_18 0 3
+kill io_22
+run 16
+run 18
+lock m2
+unlock m2
+proc io_19 28 3
+say hi
+lock m2
+unlock m2
+proc Net20 18 2
+lock m4
+run 22
+run 24
+run 2
+run 20
+wait io_16
+yield
+wait io_13
+run 22
+prio 0
+unlock m4
+proc io_21 38 0
+sleep 20
+lock m3
+run 2
+yield
+run 18
+say a:b
+run 22
+yield
+sleep 8
+unlock m3
+proc io_22 32 4
+run 10
+run 2
+yield
+say a:b
+sleep 22
+run 6
+run 2
+run 20
+prio 3
+say hi
+prio 1
+run 22
+say hi
+wait io_15
+kill p11
+wait p1
+proc job23 24 2
+say step
+run 6
+run 14
+yield
+lock m0
+run 10
+run 18
+sleep 4
+unlock m0
+proc job24 40 0
+run 18
+run 18
+say hi
+run 18
+run 20
+yield
+sleep 14
+run 22
+sleep 26
+run 10
+run 12
+prio 4
+run 18

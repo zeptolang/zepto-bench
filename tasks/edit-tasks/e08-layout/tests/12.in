@@ -1,0 +1,252 @@
+screen 48 15
+row border align=end margin=12 max=12 justify=start grow=1
+  row justify=end w=7 min=2 id=n1 gap=0 border
+    col gap=2 max=3 justify=end border grow=7 hidden
+      row margin=3 align=start justify=start h=0
+        text align=end h=6 "100%\n# ok"
+        text align=start margin=1 id=n2 "x y z"
+        text w=8 align=center hidden min=2 id=n3 "[ ]"
+        text h=3 align=start id=n4 "100% cancel\n\nscreen"
+      text id=n5 align=end margin=2 "# ok"
+      text align=start id=n6 margin=0 "status "
+    text align=center grow=0 "name: Lorem ipsum dolor"
+  row justify=center w=9
+    text align=end "total 15"
+screen 57 19
+row pad=2 grow=2 align=center border id=n1 gap=0
+  row margin=1 min=6 gap=1 max=7 grow=3 w=9 id=n2 align=center border
+    col align=end justify=start
+      text grow=2 align=start margin=1 id=n3 "~"
+      row align=stretch margin=2 w=2
+      row margin=2 id=n4 hidden border align=center
+        text grow=2 margin=1 "name: cancel"
+        text id=n5 align=end w=4 "~ ~"
+        text grow=2 margin=12 "total 15"
+    row id=n6 pad=1
+      row gap=3 margin=3 justify=between
+        text align=end id=n7 "~"
+      col gap=1 justify=start w=8 margin=12 grow=7
+        text margin=3 align=start grow=1 "x y z"
+        text id=n8 align=end h=4 min=3 "ok total 15"
+        text id=n9 align=start "name: ok\n~"
+        text grow=3 max=4 "total 15"
+      col gap=0 align=center
+        text align=start id=n10 min=5 "a"
+        text max=6 grow=7 id=n11 margin=2 "[ ]"
+        text align=end margin=0 "~"
+        text margin=12 id=n12 "#"
+screen 31 35
+row grow=1 id=n1 justify=center border
+  col min=2 justify=center border
+    col max=1 justify=end border grow=2 align=stretch
+      row justify=end id=n2
+        text align=end id=n3 "#"
+        text w=12 h=1 margin=2 align=start "a"
+      row pad=0 min=2 gap=3 grow=2 h=3 border
+        text margin=1 min=4 id=n4 "status cancel"
+        text min=0 h=5 "screen"
+      text "name:\n~ name:"
+      col gap=3 id=n5 justify=center margin=12
+        text align=end id=n6 "100% ok"
+        text margin=3 "name: a"
+    row pad=0 id=n7 margin=1
+      text ""
+      text align=end id=n8 "~\nname: cancel"
+      row max=9 justify=start id=n9 grow=7 border
+        text margin=12 align=start "#"
+      row gap=3 w=2 justify=between margin=3 id=n10
+  col margin=3 align=end id=n11 gap=2
+    text hidden "status"
+  col id=n12 align=stretch grow=3 w=8
+    text id=n13 align=end "[ ]"
+    text align=center w=3 "name:"
+    row id=n14 pad=0 border justify=center
+      col align=end id=n15 justify=between w=11 grow=7
+        text min=4 align=end id=n16 "[ ] name:"
+        text hidden grow=2 "screen screen"
+      row margin=12 border justify=between
+      row gap=0 pad=2
+        text align=start "cancel Lorem ipsum dolor"
+        text align=center id=n17 w=8 "~"
+  col pad=2 margin=3
+    text margin=2 align=start min=3 "[ ] cancel\n~"
+    col id=n18
+      col max=0 align=stretch grow=0 justify=center border
+    col justify=between gap=0 grow=1 id=n19 border align=center
+      row id=n20 align=end w=12 pad=2 grow=1 border gap=0
+        text id=n21 min=3 "x y z"
+        text w=5 align=end ""
+      text align=start "x y z status\n~"
+    text grow=1 max=8 w=7 id=n22 "100% "
+screen 69 30
+col border align=center grow=0 w=8 justify=end margin=2 hidden
+  row justify=start hidden
+    text grow=1 margin=1 max=6 align=start "# #\nx y z name:"
+    row id=n1 hidden justify=between margin=2 align=stretch
+      text "a"
+      text id=n2 w=10 align=center max=12 margin=12 grow=1 "total 15\n"
+      text grow=0 "status ok\n#\nscreen screen"
+    text margin=2 id=n3 align=end "total 15"
+screen 78 14
+row w=3 border align=stretch
+  col justify=between align=center border id=n1
+    row pad=1 w=10 hidden grow=2 justify=between
+      col justify=between align=start id=n2 border
+        text grow=1 max=7 "\nscreen status"
+        text align=start id=n3 min=1 "x y z"
+    text align=end "#"
+    row align=start id=n4 border
+      text align=start "~ status\n#\na total 15"
+      row justify=end align=center
+  text "Lorem ipsum dolor\n"
+  row align=stretch h=6 w=6
+    text margin=1 id=n5 "100% 100%"
+    row id=n6 align=end grow=0 pad=2
+screen 60 23
+row gap=1 border justify=between grow=7 align=center hidden
+  text id=n1 margin=2 "~"
+  text grow=3 margin=1 align=end "screen"
+screen 48 25
+col id=n1 grow=2 margin=12 align=stretch gap=1
+  text margin=1 "ok status\n100% total 15"
+screen 65 11
+col justify=start border align=start min=0 grow=0 id=n1
+  text margin=1 hidden id=n2 align=start "~\nstatus"
+  text align=end "100%"
+screen 39 10
+col align=end border gap=0 id=n1
+  row align=start pad=0 gap=3
+screen 63 23
+row grow=1 justify=end hidden
+  col max=9 justify=end id=n1 gap=2 grow=7 border
+    col grow=1 margin=12 justify=center border max=4
+      text align=start "#\ncancel #"
+    row align=start gap=1 id=n2
+      row justify=start id=n3 margin=1 gap=1
+        text id=n4 hidden "cancel total 15\n~\nLorem ipsum dolor"
+        text id=n5 "cancel x y z"
+        text min=4 "Lorem ipsum dolor\ncancel x y z"
+      text min=1 w=5 align=center hidden " screen\n\n100%"
+      text id=n6 "[ ] status"
+    col justify=end gap=2 id=n7
+      text grow=3 margin=1 "[ ]\na ~\n[ ] a"
+      row hidden margin=1 justify=end id=n8 grow=1 align=center max=4
+        text align=end id=n9 "a"
+        text grow=7 margin=1 "cancel Lorem ipsum dolor"
+      text "a screen\na total 15\nx y z"
+    text grow=0 align=center id=n10 min=4 h=1 "total 15 x y z\n# status"
+screen 76 27
+row justify=between gap=3 w=9
+  col justify=between gap=3 pad=0 margin=0 id=n1 w=4 align=center
+    row align=stretch gap=2 w=6 id=n2 border
+      text align=start grow=7 "a"
+    row justify=between
+    text align=end w=4 min=6 id=n3 "Lorem ipsum dolor 100%"
+    col id=n4 pad=0 gap=1 border grow=2
+  row grow=7 w=4 id=n5 max=6
+    col align=center margin=3 justify=between id=n6
+      row hidden border grow=1 margin=2 align=end justify=between
+        text id=n7 align=start h=0 "x y z\nname: ~\n# a"
+        text align=start "~"
+        text id=n8 min=0 "100%\nok cancel"
+        text align=end id=n9 "cancel a"
+      text "screen Lorem ipsum dolor"
+      row grow=1 justify=end id=n10 align=stretch margin=1 gap=2
+        text align=end id=n11 grow=0 max=5 min=4 "Lorem ipsum dolor"
+        text "cancel cancel"
+    text align=center "x y z status\n~ ok\ncancel total 15"
+  row justify=between border gap=1 id=n12 grow=1
+    text align=start margin=2 "ok x y z"
+    col justify=between margin=12 min=5 align=center
+      col max=9 pad=0 align=start min=3 grow=2
+        text max=5 align=center grow=1 "~\nLorem ipsum dolor [ ]\nx y z"
+        text "a Lorem ipsum dolor"
+  text grow=3 align=end "total 15 [ ]\ncancel"
+screen 75 21
+row pad=1 align=stretch min=0
+  col id=n1 pad=2 gap=2 align=center justify=end grow=1
+    row h=1 pad=2 w=1 id=n2
+      row align=end grow=1 border max=11 justify=between hidden
+        text "total 15 name:"
+        text w=2 align=start id=n3 "[ ]"
+        text align=end "~"
+      col justify=center
+        text h=3 grow=3 "a"
+      col max=6 gap=2 id=n4 margin=2 grow=0 align=center
+        text align=start id=n5 grow=3 "~ ok"
+  col h=2 align=start id=n6
+    text margin=2 "screen"
+    col justify=start id=n7
+      col gap=0 margin=2 id=n8 min=0
+      col justify=start id=n9 grow=2 w=5
+        text grow=2 align=start id=n10 "name: #\nstatus\na"
+      col margin=1 align=end border grow=2
+        text align=start id=n11 "a ok\n100% ok\nLorem ipsum dolor"
+        text "status total 15\nx y z\nx y z Lorem ipsum dolor"
+      text id=n12 "[ ] #"
+    col id=n13 align=end margin=0 pad=2 gap=1 justify=end
+    row border margin=1 pad=2 align=start
+      row justify=center align=start grow=7 gap=1
+        text id=n14 grow=1 "ok [ ]\nLorem ipsum dolor [ ]"
+        text align=start "cancel name:"
+        text grow=0 id=n15 align=end " ~"
+      col grow=1 align=stretch margin=1 min=6 id=n16
+        text h=4 margin=12 id=n17 "ok Lorem ipsum dolor\nok\nok ok"
+        text margin=0 hidden grow=0 "a"
+screen 50 28
+row align=start justify=start
+  text grow=1 id=n1 "~ x y z\nx y z #"
+  col align=center grow=7
+    col grow=1 max=2 align=stretch gap=3 id=n2
+      col hidden border margin=2
+        text grow=3 id=n3 "x y z"
+      row w=3 gap=2 id=n4 border pad=0 justify=start min=2 grow=2 max=12 align=start
+        text grow=0 "\nscreen total 15"
+        text align=start margin=2 grow=2 " #"
+        text id=n5 "100%"
+        text "screen "
+      text align=end h=0 "100% screen"
+      text w=12 hidden margin=0 align=center "screen a"
+  row id=n6 align=start gap=2 justify=between
+    col grow=1 id=n7 hidden border min=0 max=10
+      row border justify=start grow=7 margin=1 gap=2 align=center
+        text align=end grow=2 margin=2 min=1 id=n8 "ok"
+        text min=5 "a"
+        text w=7 "100%"
+      col justify=center align=end gap=1
+        text align=end id=n9 max=4 margin=3 hidden grow=2 min=4 "ok screen\n100% "
+        text align=end "total 15"
+        text min=2 grow=1 "#\n100% ~"
+        text w=5 id=n10 grow=7 align=end margin=0 "total 15 a"
+      col gap=0 border pad=2 grow=0 max=1
+    col border
+  row align=end gap=1 max=8 h=6 grow=0 border
+    text "~\nok ok"
+    row id=n11 border margin=2 w=9 align=start
+      col grow=2 id=n12 justify=end
+        text h=5 align=start w=11 "ok a"
+        text margin=12 align=center id=n13 "x y z"
+        text align=end id=n14 "x y z\n# ok"
+        text margin=2 id=n15 grow=3 "ok\nstatus\na status"
+      col margin=3 grow=7 justify=between gap=3 pad=1 h=1
+        text id=n16 align=start margin=3 "cancel"
+        text id=n17 grow=7 align=end margin=0 "~ [ ]"
+      text align=center id=n18 "x y z"
+    row gap=1 pad=1 grow=1 hidden border
+      text min=2 id=n19 grow=0 align=center "status\nstatus\nname: Lorem ipsum dolor"
+screen 49 23
+row gap=3 id=n1 border justify=between pad=1 grow=3
+  text margin=12 h=0 "ok"
+  text grow=7 max=12 "status"
+  text margin=2 grow=1 align=end "screen"
+  text min=3 id=n2 "100%\nscreen\nname:"
+screen 80 28
+col max=12 grow=7 id=n1 gap=3 pad=1
+  row pad=0 id=n2
+    col h=1 id=n3 align=start border gap=2
+      row align=stretch grow=1 gap=1 pad=0 border max=6
+        text "Lorem ipsum dolor"
+        text hidden "cancel"
+        text align=center "100%"
+      text id=n4 align=end w=12 "x y z"
+      text max=7 grow=7 id=n5 h=6 "# 100%\nok 100%\nscreen #"

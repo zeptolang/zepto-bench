@@ -1,0 +1,12 @@
+5 b: b
+5 b ended
+5 a: a
+6 d ended
+7 a ended
+8 c ended
+a 7 6 1 0 3
+b 5 2 3 0 2
+c 8 2 1 5 4
+d 6 5 0 0 3
+core 0 8
+core 1 7

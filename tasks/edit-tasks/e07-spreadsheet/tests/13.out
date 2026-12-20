@@ -1,0 +1,366 @@
+(empty)
+(empty)
+(empty)
+(empty)
+(empty)
+(empty)
+(empty)
+(empty)
+(empty)
+(empty)
+(empty)
+(empty)
+(empty)
+(empty)
+(empty)
+(empty)
+(empty)
+(empty)
+(empty)
+(empty)
+(empty)
+(empty)
+(empty)
+(empty)
+(empty)
+(empty)
+(empty)
+(empty)
+(empty)
+(empty)
+2
+(empty)
+(empty)
+error: bad formula
+(empty)
+0
+a
+(empty)
+(empty)
+(empty)
+(empty)
+TRUE
+=1
+(empty)
+(empty)
+(empty)
+53
+(empty)
+(empty)
+(empty)
+(empty)
+TRUE
+#VALUE!
+FALSE
+#VALUE!
+(empty)
+(empty)
+(empty)
+(empty)
+(empty)
+(empty)
+(empty)
+(empty)
+=COUNT(SUM(C$4:B20))
+(empty)
+(empty)
+(empty)
+(empty)
+=(NOT($G1)*2=(FALSE<=FALSE))
+(empty)
+#VALUE!
+(empty)
+(empty)
+(empty)
+(empty)
+98
+(empty)
+3
+|20|||TRUE|12a||-8
+a||76|-TRUE||0||
+|TRUE|3|#VALUE!||||59
+2||75|#VALUE!|||6|
+||1|||||
+|#VALUE!|#VALUE!|TRUE||||-1
+|#VALUE!|0|||#VALUE!||
+|-5||||||
+98|||FALSE|43|TRUE1||TRUE
+TRUE||||53|#VALUE!||0
+|1||#REF!||total sum||#VALUE!
+#VALUE!|||TRUE|TRUE|FALSE|#REF!|
+|||||||
+86|||TRUE|TRUE|total sum|#VALUE!|
+TRUE||||30|86||
+6|||TRUE||#VALUE!||
+3||TRUE||FALSE|a|#VALUE!|
+|#VALUE!|||12a|84||
+|22|||||0|#VALUE!
+||||#REF!|#REF!||-20
+|||-4|FALSE|||2
+||#VALUE!|||||47
+|||68||FALSE|TRUE1|
+#VALUE!|||#VALUE!||TRUE FALSE||#VALUE!
+||||FALSE||#VALUE!|#VALUE!
+TRUE||0|||||#VALUE!
+|||#VALUE!|#VALUE!|||#VALUE!
+|||0||||
+|||||#VALUE!||FALSE
+28||TRUE|3|||0|TRUE
+(empty)
+(empty)
+(empty)
+(empty)
+-20
+86
+53
+#VALUE!
+(empty)
+=((B3=10)=TRUE/TRUE)&7
+#VALUE!
+#VALUE!
+error: bad formula
+(empty)
+error: bad formula
+(empty)
+#REF!
+(empty)
+1
+20
+(empty)
+31
+(empty)
+TRUE
+TRUE
+(empty)
+(empty)
+(empty)
+(empty)
+TRUE FALSE
+TRUE
+=NOT(MAX(7))+B6
+(empty)
+30
+(empty)
+(empty)
+TRUE
+#REF!
+61
+#VALUE!
+error: bad formula
+(empty)
+TRUE
+(empty)
+8
+(empty)
+=IF(TRUE/4,"a b"+3,IF((1=2),IF(3,3,9),(FALSE<>8)))
+=F$27
+FALSE
+#VALUE!
+TRUE1
+(empty)
+(empty)
+(empty)
+(empty)
+5
+=((IF(C1,F1,B1)<>NOT(1))<>NOT((29)))
+(empty)
+FALSE
+9
+(empty)
+(empty)
+TRUE
+(empty)
+=-COUNT(D11:$D8,F13:B11)
+(empty)
+#VALUE!
+0
+=#REF!
+(empty)
+86
+-5
+|11|6||#VALUE!|3||-8
+a||52|-TRUE|#VALUE!|total sum|FALSE|#VALUE!
+TRUE|TRUE|TRUE|-TRUE|TRUE|||59
+|FALSE|FALSE|FALSE|59|0|0|TRUE
+a|59|#REF!|TRUE|1|||
+|#VALUE!|0|||#CYCLE!||
+9|-5|TRUE||0|||59
+FALSE|-51||FALSE|43|||TRUE
+#VALUE!|91|||a|#VALUE!|TRUE|#REF!
+|-TRUE|TRUE|5||TRUE||
+2||#CYCLE!||||#VALUE!|41
+86|||-TRUE|0|TRUE|#CYCLE!|
+TRUE||||30|0|a|
+|||||||
+3||TRUE FALSE||FALSE|TRUE|0|
+|8|31|TRUE||||
+|FALSE|#VALUE!|a||84||#DIV/0!
+||||66|||
+|#VALUE!|TRUE|13|#CYCLE!|a b|61|-20
+||||3|||
+TRUE||78|TRUE|TRUE|||2
+86|TRUE|-19|||TRUE||47
+|#REF!|TRUE|21|83|FALSE|TRUE1|FALSE
+#REF!||TRUE FALSE|#VALUE!||TRUE FALSE||FALSE
+||||53|TRUE1|#VALUE!|0
+TRUE|||TRUE|#VALUE!|||
+TRUE||FALSE|total sum||||
+||66||||7|16
+|||11|#REF!|FALSE||
+TRUE|TRUE|#VALUE!||#REF!||-18|TRUE1
+(empty)
+(empty)
+(empty)
+31
+(empty)
+84
+-TRUE
+(empty)
+FALSE
+0
+43
+(empty)
+(empty)
+(empty)
+(empty)
+=(MAX((FALSE<D$2))<-$F5)
+(empty)
+66
+3
+(empty)
+-TRUE
+a b
+a b
+(empty)
+(empty)
+-TRUE
+84
+2
+=2
+TRUE
+(empty)
+|11|||#VALUE!|||84
+a||52|-TRUE|#VALUE!|total sum|FALSE|#VALUE!
+TRUE|TRUE|TRUE|-TRUE|TRUE|||59
+|FALSE|TRUE|FALSE|59|0|0|TRUE
+a|59|TRUE|TRUE|1||#VALUE!|
+|#VALUE!|0||#VALUE!|#CYCLE!|2|FALSE
+9|-5|TRUE||0|||59
+FALSE|-51|TRUE FALSE|FALSE|TRUE FALSE|||TRUE
+|||||54||
+|||||||
+#VALUE!|91|||a|#CYCLE!|TRUE|#REF!
+|-TRUE|TRUE|5||TRUE||
+2||#CYCLE!||1.5||#VALUE!|41
+86|||42|0|TRUE|#CYCLE!|
+TRUE||||30|0|a|
+|||||#CYCLE!||
+3||0||FALSE|TRUE|#VALUE!|
+-17|8|31|80||||
+TRUE FALSE|FALSE|#VALUE!|a||84||#VALUE!
+TRUE||||66|||
+FALSE|TRUE|TRUE|TRUE|#CYCLE!|a b|FALSE|-20
+|||11|3|||
+TRUE|#VALUE!|-TRUE|TRUE|TRUE||-TRUE|2
+86|TRUE|-19|#REF!||TRUE||47
+|#REF!|TRUE|21|83|FALSE|TRUE1|TRUE
+#REF!|#REF!|7|#VALUE!||#DIV/0!|#VALUE!|FALSE
+|||total sum|53|TRUE1|#VALUE!|0
+TRUE|||TRUE|#VALUE!|#CYCLE!||
+||FALSE|total sum|74||0|
+a||66|||0|7|16
+FALSE
+(empty)
+(empty)
+59
+(empty)
+TRUE
+(empty)
+-19
+TRUE
+a
+2
+TRUE FALSE
+TRUE FALSE
+(empty)
+TRUE FALSE
+total sum
+(empty)
+TRUE
+TRUE
+error: bad formula
+total sum
+(empty)
+=TRUE
+=0
+26
+a
+#VALUE!
+-17
+(empty)
+TRUE
+TRUE
+TRUE
+|11||#REF!|FALSE||7|84
+a||52|-TRUE|FALSE|total sum|FALSE|1
+TRUE|TRUE|5|#REF!||TRUE||59
+|FALSE|TRUE|FALSE|58|0|0|TRUE
+-TRUE|#REF!|TRUE|TRUE|1||#REF!|
+|0|3|47|#REF!|#CYCLE!|2|FALSE
+9|-5|26||0||| ,)
+FALSE|47-50|#VALUE!|FALSE|1|||TRUE
+|||||FALSE||
+||FALSE|||||
+#VALUE!|91|FALSE||a|TRUE|TRUE|FALSE
+FALSE|-TRUE|TRUE|5||TRUE||
+60||#CYCLE!||1.5||#VALUE!|41
+86|0||42|0|-4|#CYCLE!|7
+TRUE||TRUE|TRUE0||0|a|FALSE
+TRUE|-19||||#CYCLE!||
+3||4||FALSE|TRUE|#VALUE!|
+-17|8|31|80||||
+#CYCLE!|FALSE|0|a||84|#CYCLE!|#REF!
+TRUE||FALSE||66|||
+FALSE|TRUE|TRUE|TRUE|#CYCLE!|a b|FALSE|-20
+#REF!||TRUE|11|3|||TRUE
+#REF!|#VALUE!|#VALUE!|3|TRUE||7|FALSE
+10|TRUE|-19|#REF!||TRUE||47
+|#REF!|TRUE|21|83|a|TRUE1|TRUE
+#REF!|#REF!|7|||#DIV/0!|2|FALSE
+|||total sum|53|TRUE1|#VALUE!|0
+#CYCLE!|||TRUE|#CYCLE!|#CYCLE!||
+||FALSE|total sum|74||0|
+#DIV/0!||66|||0|#CYCLE!|16
+(empty)
+error: bad formula
+16
+|11||#REF!|FALSE||7|84
+a||52|-TRUE|FALSE|total sum|FALSE|1
+TRUE|TRUE|5|#REF!||FALSE||59
+-TRUE|#REF!|TRUE|TRUE|1||#REF!|
+|0|3|47|#REF!|#CYCLE!|2|FALSE
+9|-5|26||0||| ,)
+FALSE|#REF!|#VALUE!|FALSE|1|||TRUE
+|||||FALSE||
+#VALUE!|91|FALSE||a|0|#REF!|FALSE
+FALSE|-TRUE|TRUE|5||TRUE||
+60||#CYCLE!||1.5||#REF!|41
+86|0|TRUE|42|0|#VALUE!|#CYCLE!|7
+TRUE||TRUE1|TRUE0||0|a|FALSE
+FALSE|29||10||#CYCLE!||
+3||4||FALSE|TRUE|#VALUE!|
+-17|8|31|80||||
+#CYCLE!|FALSE|0|a||84|#CYCLE!|#REF!
+TRUE||FALSE||12a|||
+FALSE|TRUE|TRUE|TRUE|#CYCLE!|a b|FALSE|-20
+#REF!||TRUE|11|3|||TRUE
+#REF!|#REF!|#VALUE!|3|TRUE||7|FALSE
+10|TRUE|-19|#REF!||#VALUE!||47
+|#REF!|TRUE|21|83|a|TRUE1|TRUE
+#REF!|#REF!|7|||#DIV/0!|2|FALSE
+|||total sum|53|TRUE1|#VALUE!|0
+#CYCLE!|||TRUE|#CYCLE!|#CYCLE!||
+||FALSE|total sum|74||0|
+#DIV/0!||66|||0|#CYCLE!|16
+TRUE|TRUE|#REF!||#REF!||a b|TRUE1
+|-5||||||

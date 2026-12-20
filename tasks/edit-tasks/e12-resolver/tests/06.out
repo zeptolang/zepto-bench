@@ -1,0 +1,26 @@
+ok 1
++ a 1.0.0
+a 1.0.0 by project
+ok 2
++ b 1.0.0
+a 1.0.0 by project
+b 1.0.0 by project,a?
+conflict c
+ok 3
++ c 3.0.0
+a 1.0.0 by project
+b 1.0.0 by project,a?
+c 3.0.0 by project,a?
+ok 3
+conflict c
+ok 3
+a 1.0.0 by -
+b 1.0.0 by project,a?
+c 3.0.0 by project,a? (3.0.1 available)
+ok 2
+- a 1.0.0
+~ c 3.0.0 -> 3.0.1
+b 1.0.0 by project
+c 3.0.1 by project
+conflict a
+conflict ghost

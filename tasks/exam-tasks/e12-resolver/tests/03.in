@@ -1,0 +1,23 @@
+publish a 1.0.0 b@*
+publish a 2.0.0 b@=1.0.0
+publish b 1.0.0 a@*
+publish b 2.0.0 a@=1.0.0
+publish c 1.0.0
+publish c 2.0.0 a@*
+require a *
+require b *
+upgrade
+list
+drop a
+require a *
+resolve
+upgrade
+drop a
+drop b
+list
+require c <2.0.0
+resolve
+require c *
+resolve
+upgrade
+list

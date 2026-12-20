@@ -1,0 +1,10 @@
+cursor 3 2 visible
+bells 1
+history 0
+screen
+|ab        |
+|efgd      |
+|hij       |
+styles
+1 1-2: bold
+2 0-2: bold

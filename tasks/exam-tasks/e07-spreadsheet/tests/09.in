@@ -1,0 +1,401 @@
+get A999
+set C994 =Sum($E991:E995,D997:E997)
+clear C991
+set B997 =-B$991+ ""
+set C996 =IF(0-E993,IF($E997,B996,C998),3)
+formula A991
+formula E997
+copy B993 C992
+clear B994
+formula D993
+set D996 =3-e995+"a b"
+copy C993 C999
+formula C992
+set B991 51
+copy C998 A995
+get E997
+get E995
+copy C995 B992
+set A991 =(E994)
+show A991:E999
+delete 997
+clear A993
+delete 991
+clear C999
+set A995 -18
+set E993 -
+clear E996
+clear E991
+get E993
+set A998 7
+formula A992
+get B993
+set E995 64
+show A991:E999
+clear C995
+copy D995 A994
+get B998
+delete 997
+insert 993
+delete 996
+set B997 11
+get C999
+show A991:E999
+set A998 =($a$992&c997<D992)
+set E993 =IF(1,b991,"B,)")/E$997+"B,)"
+set A999 = B994
+insert 994
+clear A997
+set D998 67
+formula A994
+set A999 =((0<=C995))
+copy E997 A999
+formula A997
+set D998 = "a b"
+set A995 =(43>=0)+D995/3
+formula B994
+get B999
+set C999 61
+set E994 =3
+set C992 34
+copy D993 C998
+copy E994 D997
+clear A991
+formula E997
+get C996
+formula E995
+delete 996
+set E995 84
+get B995
+clear D995
+set B997 #REF!
+get D995
+get B994
+clear A996
+set B999 =B996
+set D996 -19
+formula A993
+set B997 40
+set C991 total sum
+formula D999
+set C991 =COUNT ((D$991>=0),C998:D$994)
+copy C992 D999
+set E991 =$B997
+set D994 90
+get D992
+set B991 =D995
+get D994
+set A995 76
+formula E994
+formula C996
+set E991 58
+clear B994
+formula A994
+get A991
+get D993
+clear A996
+clear C998
+clear B999
+get E996
+set D999 =-C993
+get D991
+get C998
+clear D996
+clear C996
+clear C992
+get A998
+set A997 =SUM(b$999:C998)
+set E996 =MAX (E999:B991,B999:E994)
+clear D997
+formula B999
+set A991 =MAX(C$997:A994)
+formula D993
+clear B992
+copy E997 C997
+set E996 =if(E999/$D$991,$c996/10,"a")
+set E991 =C997
+set E993 =E$997+(C998)
+set A998 =COUNT(a996:A$992,C997:$A996)
+clear E994
+clear E991
+show A991:E999
+get C997
+set C994 =(7)+MAX(D$996:B999,$B998:d992)
+get A996
+get C992
+clear C997
+copy C993 C998
+get C994
+get C996
+set C992 =28-C$995
+copy C997 E996
+insert 997
+show A991:E999
+get E997
+set B997 67
+clear B992
+set E996 = MAX($B996:b994)
+get C996
+clear A997
+copy C996 A994
+clear B998
+set D998 =(78)
+copy E993 E991
+set E996 =0
+clear A991
+get D991
+delete 999
+set C994 =(c993<=C994)-10* C997
+get B993
+get D997
+clear C999
+clear E994
+formula A998
+formula E998
+set E992 =Sum(B996:d996,$D992)
+get C999
+delete 998
+copy B991 B993
+get C994
+copy E994 D994
+formula D993
+set C995 =(0+D998>(E996<>2))
+insert 996
+set C996 =1
+get E994
+set A997 =B$999
+set A992 =SUM(E$996:D991,B999:$A993)
+formula A994
+show A991:E999
+formula D995
+get A999
+copy A998 D991
+formula B996
+clear B991
+insert 997
+set A999 =A$996-A998
+copy D997 B992
+get A992
+copy C991 B995
+delete 994
+clear E992
+copy E995 E991
+formula A999
+set B998 =a993&MIN($A992:A993)
+set A997 =C992 -(3<> E$993)
+set E999 3
+set D996 67
+formula B998
+get D991
+insert 995
+formula E999
+clear E998
+formula E992
+set A998 ="a"+e991-$E$998*B$995
+copy A994 C994
+formula E999
+set A992 =Sum(Sum(E995:E995))
+clear E991
+set D995 82
+set A997 =B$998
+set C993 75
+copy C992 C999
+delete 997
+formula C994
+insert 995
+clear D993
+get B996
+set B998 =0+B997
+delete 996
+copy B991 D997
+set A993 -
+copy D992 A994
+get E994
+set B993 =IF(A991/2,0,b996)
+get C995
+copy D992 B995
+delete 994
+copy A997 E992
+get E993
+get A998
+insert 994
+formula A992
+set C997 =$B995
+set E992 =-2+C997/0
+clear D995
+set E992 =Sum(C994:D997)
+set E997 =A999/C994-IF(E998,C995,"B,)")
+formula E997
+formula A996
+copy D992 C994
+copy B997 C995
+set D997 = E997&10*$B998+ 2
+formula A993
+clear D992
+set E996 =((1>=0)>B$995+7)
+set A991 =MIN("a b",A$996)-31
+formula D994
+set D993 =(e992<="B,)"+#REF!)
+formula E993
+set A992 = D$994
+set E996 =(Sum(E991:A991)<>e$991-E999)
+get A996
+copy B998 B998
+formula C993
+formula A999
+copy C994 E994
+formula C995
+get E996
+set D998 68
+formula A991
+copy B996 A999
+set D992 =Sum(C$993:A999,B$995:A994)*c991
+formula D995
+get A994
+get C993
+set E995 =($D993>a991)/10 +$D992
+clear E996
+copy D999 B998
+get E997
+set E998 74
+copy E991 D996
+formula C995
+clear D995
+formula D997
+delete 998
+clear D994
+formula D999
+get C999
+set E998 =e992
+formula B992
+copy A991 E992
+copy C996 C996
+copy A996 B994
+formula B992
+get C999
+copy B997 D995
+get D994
+set D995 -0
+get D997
+set B996 =E994
+formula B995
+clear D996
+copy B997 A992
+insert 999
+formula C991
+set B993 =$C998
+get E992
+get B995
+set E994 =(3>=D$998)
+copy E999 A996
+set A999 27
+set A999 17
+set A993 =(D995=(C992=c994))
+get D994
+set C994 94
+clear E997
+show A991:E999
+set E999 =-"B,)"-3
+copy C991 A994
+set E999 =7
+set D995 =E994
+formula E995
+copy E997 D998
+set C993 =d993
+set B996 11
+set A998 93
+formula B993
+get B999
+formula E997
+set B999 =IF($C996,C992,E997) -c998& E996
+copy C995 A996
+show A991:E999
+set D992 a
+set A994 -15
+get E994
+formula B993
+show A991:E999
+copy A991 C992
+clear C998
+set B998 74
+copy C995 B991
+formula D998
+set C997 =MIN(B998:D$999)
+get A998
+formula A998
+clear B994
+set C997 1.5
+formula D997
+set D998 =Sum($C995:B993)
+set B992 8
+set C993 = IF(Sum(e996:D991),$A999,C994)
+formula D992
+show A991:E999
+set A998 =(10)
+set C996 =IF(B$991,B$993,B999) -MIN($D999:D991)
+get C992
+set B991 =if(b994,E995,"B,)")+0-B999
+formula A996
+get B997
+formula C996
+set B992 =3
+delete 998
+get C999
+get E998
+set A999 =("a b">"a b")*2
+copy A999 C992
+set E994 =$A994
+set D993 43
+set E992 = (3-75<="B,)")
+clear D999
+formula E998
+copy E991 D993
+get C991
+get C992
+copy D995 B995
+get A997
+get D999
+set A993 =IF((C996),Sum(d994,b$997),-"B,)")
+get A996
+set A999 =7
+clear B998
+insert 995
+clear C999
+formula C997
+clear E994
+formula B992
+get B999
+set B996 =2 &"a b"/(10>="B,)")
+set C995 =""
+get C992
+copy C993 C998
+copy B999 B994
+delete 998
+show A991:E999
+get E994
+set C991 =(c995<>1)
+set A998 =3/""*$E997
+set A997 =A995
+formula A998
+get D992
+get B996
+get C995
+get B996
+set A992 =((1<=10)<> D999)
+insert 992
+copy D993 B998
+set A992 =((B997< C996)>(1<26))
+get B992
+formula D997
+set C991 1
+copy B992 D995
+copy A997 C997
+set E998 77
+formula B994
+copy C996 E998
+insert 994
+set D995 =SUM(B$992:E993)
+set D994 #REF!
+copy D995 A995
+set C997 =0
+show A991:E999

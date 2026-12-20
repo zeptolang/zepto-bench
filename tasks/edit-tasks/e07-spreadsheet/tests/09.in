@@ -1,0 +1,81 @@
+set B5 TRUE
+copy C3 B2
+formula A1
+set A3 TRUE
+set B1 =true+$A1+ A3
+show A1:C5
+set C5 =NOT((1>=TRUE))
+clear A2
+get B3
+copy A2 A2
+set A1 47
+set A4 =COUNT(SUM(A2:A$2,$A2:a$3),B2:C5)
+set B1 =NOT(FALSE)
+set C5 #REF!
+set A4 true
+set B3 =Sum(A$4 +0,C4:B2)
+get C2
+set A4 TRUE
+set A3 TRUE FALSE
+copy A1 C2
+get B5
+show A1:C5
+formula C4
+get C4
+get A1
+get A2
+copy A1 C5
+formula C1
+insert 5
+formula A4
+clear C3
+copy B3 B1
+formula A1
+get A2
+set A4 1.5
+set C3 TRUE FALSE
+formula A4
+get C3
+set C1 TRUE FALSE
+formula C1
+copy C5 C2
+set B2 TRUE
+set B2 =COUNT($C5:A1)
+clear C1
+formula B2
+formula A5
+get C5
+formula C4
+copy A5 C2
+copy A1 C5
+clear C3
+copy B3 A5
+get B2
+get A2
+set C5 fAlSe
+insert 3
+clear B4
+copy C3 B4
+show A1:C5
+get A4
+clear A3
+set B4 007
+formula B1
+delete 1
+get A2
+formula B1
+set B4 =IF(3,a2,3) /B4
+set A2 =A1/2&0
+get B2
+get C3
+formula A5
+set C2 TRUE
+insert 2
+show A1:C5
+delete 2
+set B5 -6
+set A3 =B1
+set A3 =((0>=False)>3)
+copy B3 A2
+set A5 TRUE
+show A1:C5

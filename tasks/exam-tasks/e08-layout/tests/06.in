@@ -1,0 +1,73 @@
+screen 25 7
+col align=center justify=end gap=0 min=1
+  row gap=3 id=n1 align=start border
+    text "name:\nx y z x y z"
+    text grow=2 align=end "a #"
+  row justify=between align=center id=n2
+  text grow=0 h=0 id=n3 max=3 align=center "total 15\ncancel\nstatus #"
+screen 16 7
+row w=0 h=0 id=n1
+  text max=2 min=0 grow=7 id=n2 "~\nscreen\ncancel"
+  text grow=0 max=5 h=3 "cancel \n #\nx y z"
+screen 22 2
+row justify=end
+  text id=n1 align=center grow=3 "name: [ ]"
+screen 12 2
+col border min=2 gap=1 pad=0 align=start
+  row border id=n1 justify=between align=start
+  text max=3 grow=1 id=n2 "a ok\n#\nstatus"
+screen 14 2
+col gap=0 pad=1 grow=3 justify=center align=stretch
+  col w=2 justify=between border id=n1
+    text id=n2 "total 15\nname:"
+    text grow=0 align=end h=4 "100%\ntotal 15\ntotal 15"
+    text grow=7 "ok ~"
+  col grow=1
+    text grow=0 "100% total 15"
+    text max=7 id=n3 grow=0 "name: total 15\n#\n[ ] x y z"
+screen 20 3
+col id=n1 justify=end grow=7
+  col justify=between align=center border gap=0 id=n2
+    text align=start "total 15 cancel\ntotal 15 \nname:"
+    text id=n3 w=5 "status"
+    text id=n4 "total 15\n100% x y z\n# [ ]"
+screen 18 4
+col min=3 border gap=1
+  text min=0 grow=2 align=start "[ ]\n 100%\n100% [ ]"
+screen 11 5
+row align=end id=n1 grow=1 pad=1 border max=4
+  col gap=2
+  col align=stretch pad=1
+    text align=start max=0 grow=7 "cancel\na status\nstatus ok"
+    text min=1 h=0 "cancel #\ncancel"
+screen 5 9
+col id=n1 min=1 align=center
+  row min=0 w=6 justify=center
+  text grow=7 align=start "x y z"
+  col justify=between pad=1 grow=2
+    text "100% x y z\ntotal 15 screen\nname: name:"
+screen 16 4
+row border justify=between min=0 align=stretch id=n1
+  col grow=1 align=stretch
+    text align=start "a\nstatus a"
+    text grow=0 id=n2 "[ ] \ntotal 15"
+  text id=n3 grow=1 "name:\n[ ] x y z\n~"
+  col gap=2 max=8 align=stretch min=4 grow=0
+    text "# x y z\na cancel"
+    text "~ name:"
+screen 6 2
+col align=end gap=1 justify=start id=n1
+  row border id=n2 w=4 align=end pad=2
+    text align=center min=1 id=n3 "\n100%"
+    text "cancel\nok cancel\nx y z"
+  row justify=center gap=2 align=end grow=3
+    text min=4 "x y z\n~"
+    text grow=0 "a\n~"
+    text id=n4 h=2 align=center "a\n[ ]\nx y z"
+  text grow=2 "status Lorem ipsum dolor\n~ Lorem ipsum dolor\n"
+screen 6 4
+col border gap=1 align=center pad=0
+  row align=center max=1 grow=2 id=n1
+    text align=start "name:\nstatus"
+  row id=n2 gap=2 h=4 justify=center
+    text "total 15"

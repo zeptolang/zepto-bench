@@ -1,0 +1,23 @@
+cores 3 quantum 4
+proc a 0 1
+run 9
+sleep 2
+run 3
+proc b 0 1
+run 5
+sleep 1
+run 3
+proc c 0 1
+run 12
+proc d 1 1
+run 6
+proc e 2 7
+run 1
+sleep 1
+run 1
+sleep 1
+run 9
+proc f 3 8
+run 2
+proc g 3 1
+run 1

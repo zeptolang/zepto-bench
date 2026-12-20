@@ -1,0 +1,4 @@
+main.zepto:1:1: error: unexpected `import`
+    import sys
+    ^
+    help: there is nothing to import: everything is built in

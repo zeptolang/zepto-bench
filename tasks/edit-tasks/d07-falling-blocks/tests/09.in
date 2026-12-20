@@ -1,0 +1,10 @@
+6 4
+drop O !
+drop J <<<h
+drop S >>>r!
+garbage 1 0
+show
+drop B <<vh!
+stats
+drop T
+show

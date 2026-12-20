@@ -1,0 +1,8 @@
+4 4
+show
+stats
+garbage 5 3
+show
+stats
+drop I
+garbage 1 0

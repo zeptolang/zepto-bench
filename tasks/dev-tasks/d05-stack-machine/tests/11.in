@@ -1,0 +1,8 @@
+ push 49998
+l: push -1
+ add
+ dup
+ jnz l2
+ halt
+l2: jmp l
+---

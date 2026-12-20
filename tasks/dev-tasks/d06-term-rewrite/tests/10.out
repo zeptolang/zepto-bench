@@ -1,0 +1,63 @@
+rule 1
+0: (f b 2)
+no match
+0: (g a ((a () -3 2) ((2 a f) (b 1 f)) ()))
+0: (f ((-3 1 -3 a) b) ((2 (g f 2 a) (b b b) b) (a 2 f) ((a b))))
+dropped 1
+rule 2
+no match
+no match
+rule 3
+1: a
+match ?x=(() ((g 1 f) (2 2)))
+0: (g ((-3 1) (2 f) 1) ())
+no match
+no match
+error: no rule 1
+0: (g f g)
+no match
+0: (g (b) ())
+0: (g a (() (b b b ())))
+0: (g a (()))
+no match
+match ?z=(a f)
+1: a
+no match
+#2 a
+1: a
+no match
+match ?*r=[1] ?x=((a) g (-3 2))
+error: no rule 1
+#2 a
+1: a
+0: (g 2 ((() g (-3)) g))
+1: a
+1: a
+match ?*r=[1 b] ?x=((a 2) (2 2 2 1) (2 f))
+0: (g 2 ((b g ()) (b (a a 1) (g f)) 1))
+0: (g (b (g 2 1) (1 -3 1)) b)
+no match
+0: (g g ())
+match ?*r=[] ?x=1
+no match
+1: a
+error: unbound variable ?y
+no match
+0: (g (2 1 b) (-3 g b ((1) (2))))
+match ?z=a
+error: no rule 1
+no match
+#2 a
+1: a
+no match
+no match
+no match
+rule 4
+no match
+error: no rule 1
+no match
+no match
+0: (g ((1 b f f) (-3 f) g 2) ((g g) () b))
+0: (g ((g 1) 2 g) ((g 2) ((1 1 -3) f)))
+1: a
+match ?*r=[(2 b (g) 1)] ?x=b

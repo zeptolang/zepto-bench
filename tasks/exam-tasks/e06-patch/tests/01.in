@@ -1,0 +1,10 @@
+file a.txt 2
+1
+2
+patch
+--- a.txt
++++ a.txt
+@@ -1,2 +1,2 @@
+ 1
+-2
+--- a.txt

@@ -1,0 +1,112 @@
+query 1
+n0
+(0 rows)
+query 2
+val
+NULL
+(1 rows)
+query 3
+c
+it's
+a_b
+a b
+blue
+(4 rows)
+query 4
+c0|?
+(0 rows)
+query 5
+val|c1|n2|v3
+50%|-8|NULL|Green
+it's|-8|NULL|Green
+Green|-8|3|Green
+9|-8|-2|Green
+NULL|-8|12|Green
+(5 rows)
+query 6
+id|val|id|v3
+(0 rows)
+query 7
+error: ambiguous column id
+query 8
+val|?|v2|b
+(0 rows)
+query 9
+n0
+(0 rows)
+query 10
+n0|id|a|c3
+(0 rows)
+query 11
+?|?|val|c3
+4|it's|4|it's
+(1 rows)
+query 12
+error: ambiguous column val
+query 13
+c
+it's
+a_b
+a b
+blue
+(4 rows)
+query 14
+?|n1
+(0 rows)
+query 15
+?|val|?
+9|NULL|5
+(1 rows)
+query 16
+error: unknown column nope
+query 17
+val
+(0 rows)
+query 18
+?
+(0 rows)
+query 19
+?|b|n2
+(0 rows)
+query 20
+c0|n1
+(0 rows)
+query 21
+val|n1|?
+(0 rows)
+query 22
+?|c1|c2
+6|10|Green
+11|10|Green
+16|10|Green
+13|10|Green
+(4 rows)
+query 23
+id|a|c
+3|3|a b
+2|9|a_b
+4|12|blue
+1|12|it's
+(4 rows)
+query 24
+error: unknown column t9.id
+query 25
+c0|n1|n2
+a_b|1|NULL
+a_b|1|NULL
+a_b|1|NULL
+(3 rows)
+query 26
+b|n1
+(0 rows)
+query 27
+n0|c
+(0 rows)
+query 28
+?|n1
+(0 rows)
+query 29
+?|n1|val|c3
+(0 rows)
+query 30
+error: ambiguous column b

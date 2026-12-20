@@ -1,0 +1,25 @@
+cursor 5 4 hidden alt
+bells 4
+history 8
+|?25bff df|
+|eg.ecagga|
+|         |
+|         |
+|         |
+|         |
+|  c. ~eg |
+|         |
+screen
+|fdde     |
+|         |
+|         |
+|a.f c.a ~|
+|ls -la   |
+styles
+0 0-3: bold underline bg=4
+0 4-8: bg=4
+1 0-8: bg=4
+2 0-8: bg=4
+3 0-8: bold underline bg=4
+4 0-5: bold underline bg=4
+4 6-8: bg=4

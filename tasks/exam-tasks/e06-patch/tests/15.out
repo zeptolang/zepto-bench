@@ -1,0 +1,2716 @@
+modify doc/f0.txt
+hunk 1 ok
+hunk 2 failed
+hunk 3 ok fuzz 1
+hunk 4 ok offset 1 fuzz 2
+modify A/f1.txt
+hunk 1 ok offset 2
+hunk 2 ok offset -1 fuzz 1
+hunk 3 failed
+hunk 4 failed
+modify doc/f2.txt
+hunk 1 ok
+hunk 2 failed
+hunk 3 failed
+hunk 4 ok
+modify src/f3.txt
+hunk 1 failed
+hunk 2 ok offset -3
+hunk 3 ok offset -2
+hunk 4 ok offset -2
+modify A/f4.txt
+hunk 1 ok offset -3
+hunk 2 failed
+hunk 3 failed
+modify A/f5.txt
+hunk 1 ok
+hunk 2 ok offset -2 fuzz 1
+hunk 3 failed
+hunk 4 ok offset 2 fuzz 1
+hunk 5 failed
+hunk 6 failed
+modify doc/f6.txt
+hunk 1 ok
+hunk 2 ok fuzz 2
+hunk 3 ok offset 1
+hunk 4 ok offset 4 fuzz 2
+hunk 5 failed
+delete A/f7.txt
+hunk 1 failed
+not deleted
+modify src/f8.txt
+hunk 1 ok offset 2 fuzz 2
+hunk 2 failed
+hunk 3 failed
+hunk 4 ok offset 9
+rename doc/f9.txt doc/f9.txt.new
+hunk 1 failed
+hunk 2 failed
+modify A/f10.txt
+hunk 1 ok offset 2 fuzz 1
+hunk 2 failed
+hunk 3 ok offset 14
+hunk 4 ok offset 14
+rename A/f11.txt A/f11.txt.new
+hunk 1 ok offset -2
+hunk 2 failed
+hunk 3 ok offset 9
+hunk 4 ok offset 7 fuzz 1
+create doc/f12.txt
+hunk 1 ok
+modify A/f13.txt
+hunk 1 ok fuzz 2
+hunk 2 ok offset 2
+hunk 3 ok offset 4
+hunk 4 ok offset 10
+modify doc/f14.txt
+hunk 1 failed
+hunk 2 failed
+hunk 3 ok offset 3
+rename src/f15.txt src/f15.txt.new
+hunk 1 failed
+hunk 2 failed
+hunk 3 failed
+rename doc/f16.txt doc/f16.txt.new
+hunk 1 failed
+hunk 2 failed
+hunk 3 ok offset -5
+hunk 4 failed
+modify doc/f17.txt
+hunk 1 ok fuzz 1
+hunk 2 failed
+hunk 3 failed
+modify doc/f18.txt
+hunk 1 ok
+hunk 2 ok offset 3 fuzz 1
+hunk 3 failed
+hunk 4 ok offset 3
+create A/f19.txt
+hunk 1 ok
+delete doc/f20.txt
+hunk 1 failed
+not deleted
+modify doc/f21.txt
+hunk 1 ok offset -3
+hunk 2 ok offset 2 fuzz 1
+hunk 3 failed
+create A/f22.txt
+error: file exists
+rename src/f23.txt src/f23.txt.new
+hunk 1 ok
+hunk 2 ok
+hunk 3 ok offset 1
+modify doc/f24.txt
+hunk 1 ok offset 4 fuzz 2
+hunk 2 failed
+hunk 3 ok offset 4
+hunk 4 failed
+modify doc/f25.txt
+hunk 1 failed
+hunk 2 ok offset 10 fuzz 1
+modify src/f26.txt
+hunk 1 ok fuzz 2
+hunk 2 failed
+hunk 3 ok offset -1
+modify src/f27.txt
+hunk 1 failed
+hunk 2 failed
+modify doc/f28.txt
+error: no such file
+modify doc/f29.txt
+hunk 1 failed
+hunk 2 failed
+hunk 3 failed
+modify A/f30.txt
+hunk 1 failed
+hunk 2 failed
+modify src/f31.txt
+hunk 1 ok
+hunk 2 failed
+hunk 3 ok offset -5
+hunk 4 ok offset 1 fuzz 1
+hunk 5 ok offset -3 fuzz 2
+modify src/f32.txt
+hunk 1 failed
+hunk 2 failed
+hunk 3 ok offset 5 fuzz 1
+hunk 4 ok offset 5
+modify src/f33.txt
+hunk 1 failed
+hunk 2 ok offset 2
+hunk 3 failed
+modify doc/f34.txt
+hunk 1 ok
+hunk 2 failed
+hunk 3 ok
+hunk 4 ok offset 4 fuzz 2
+create doc/f35.txt
+hunk 1 ok
+rename src/f36.txt src/f36.txt.new
+hunk 1 ok fuzz 2
+hunk 2 ok offset 2
+hunk 3 ok offset 3 fuzz 2
+hunk 4 failed
+modify src/f37.txt
+hunk 1 failed
+hunk 2 failed
+hunk 3 failed
+modify doc/f38.txt
+hunk 1 ok offset 60 fuzz 2
+hunk 2 failed
+hunk 3 failed
+hunk 4 ok offset 1
+modify doc/f39.txt
+hunk 1 failed
+hunk 2 failed
+file A/f1.txt 62
+return v4 v5
+v4 loop
+else x=1 v0
+v6
+delta
+v3 else v10
+-- v0
+v10
+y=2
+v0 return
+v9 v3
+alpha loop
+v7
+v9
+v1
+return v14 v0
+v13
+v3 v2 @@
+@@ -- x=1
+@@
+v9 -- if
+v7
+v12 beta
+else
+v8
+v4 return
+end v5 delta
+if v13
+
+v14 gamma
+v9 else begin
+v2 v1 v14
+v0 v3
+
+v14 loop gamma
+v8
+--
+begin ++
+else v7
+loop
+v13
+} x=1
+v6 y=2 delta
+v9
+v12 loop alpha
+++
+v1 v13
+v0 @@ v0
+return v3
+v6 ++
+end v4
+{ begin v1
+y=2 v10
+gamma {
+{
+v5 v10 v7
+} end @@
+v11 alpha
+delta v1 ++
+v4 else
+v12
+v7 x=1 y=2
+file A/f10.txt 83
+-- else x=1
+v14 return end
+loop gamma
+v0 y=2
+v1 v8 v3
+gamma --
+return
+v6 gamma
+@@ alpha
+}
+v3
+v5 v3
+
+v9 delta delta
+v3 end v12
+{ alpha
+v5 v7 v1
+gamma ++ --
+v13 v9 return
+x=1 loop v0
+@@ v10
+alpha v0
+v9 v8 v9
+if
+else v1
+++ v10
+v11
+v2
+v9
+v13 else v8
+beta
+v2 if y=2
+if
+return ++ v5
+{ v9
+v3 }
+++ begin v6
+-- --
+v5 v3
+@@ } loop
+v8
+v12
+v0 ++
+v5 {
+++ { --
+gamma end alpha
+v10 if
+end -- v10
+-- v2
+v8 if
+v10
+
+alpha v3
+v14 v0 beta
+v8 v2 --
+v13 --
+loop --
+v2 return
+return
+v7 end
+-- x=1
+v3 beta
+{
+{ v10 v13
+beta
+v9 x=1
+v0 loop
+v14 v2
+beta end
+v14
+v8 alpha
+x=1 v3 @@
+{ v6 @@
+gamma v2
+beta v1
+v12 v7 v4
+@@ v9 v7
+v3
+--
+return
+else v7 begin
+v6
+v11 v9 v12
+file A/f11.txt.new 77
+gamma v7
+delta
+if beta v9
+v4
+y=2 beta
+x=1 return gamma
+v14 {
+@@
+} v12 x=1
+v10 v14 }
+v9
+v9 end v0
+v0
+v8
+x=1 @@
+else v1 {
+v9 v2 y=2
+++ beta v9
+v10 v2 v9
+
+v4 v2
+alpha if x=1
+v0 delta beta
+else } x=1
+v13 v11 v11
+v7 { v5
+v1
+beta
+v0 v8
+loop
+++ else
+if else
+v11 v3 v10
+else
+delta v6 v0
+v3
+v3 } ++
+++ v14 {
+else
+++ --
+v7
+v12 y=2 {
+-- v6 v6
+v1
+}
+v1
+} v4
+v10
+v9 beta
+x=1 v11 }
+--
+
+v9 v13 v2
+v12 v5
+v3 delta
+v2 v11
+} beta v14
+{ v14
+}
+end v4
+if v12
+v4 v4 ++
+v4
+v10 v10 x=1
+beta
+delta else v10
+v13
+v1
+return {
+v12
+v6 beta v0
+v4 v3 v2
+v10 v3
+@@
+else v8 beta
+x=1 v9 }
+gamma ++
+file A/f13.txt 64
+v0 ++
+v3
+y=2
+else
+v12
+return v2
+v13
+v6 v8
+loop v3
+{ v1 begin
+if v7 beta
+v10 v7 v6
+v1 if
+{ return loop
+v11
+v10 delta v0
+} v14
+v7 v14 if
+return gamma }
+v11 { {
+return
+++ v9 return
+{ beta x=1
+v5 v11
+v9 alpha beta
+gamma v6 v3
+y=2 v12 if
+v5 ++
+v3 return end
+v7 end
+v1
+gamma
+v6 gamma
+++ if
+alpha } v6
+beta end
+v4
+-- v4 v11
+else
+x=1
+v4 else
+v9 loop v1
+v14 v13
+--
+v9 v2
+y=2 v10 gamma
+
+return {
+v3
+++ beta v2
+else x=1
+beta else
+v1 beta
+++ v4 x=1
+if
+v3 v9 --
+v13
+v6
+v7 gamma v1
+if
+delta begin
+v7
+v6 v12 v12
+beta @@
+file A/f19.txt 52
+v8 y=2
+v14 beta v4
+else y=2 v6
+begin return
+v10
+y=2
+v0
+-- v10 beta
+begin delta loop
+--
+v0 -- @@
+begin v9
+v12 v7
+if
+end
+v9 v1
+v3 y=2 --
+v3
+v9
+@@ alpha
+v9
+if end v14
+alpha delta
+alpha
+if x=1 v2
+{ v5
+v7
+v3 {
+v3 v0 v8
+++ }
+{ v5 delta
+x=1 alpha v13
+v0 v3
+x=1 loop
+alpha v0 x=1
+v8 gamma v6
+return v3
+v11
+@@
+alpha v13
+@@ }
+++
+++ x=1 v10
+x=1
+delta
+++ v6
+v10
+++
+v2 x=1 x=1
+v14 v6 v6
+++
+v5
+file A/f22.txt 1
+in the way
+file A/f30.txt 60
+if -- {
+++ if
+else { v13
+v8 v14
+v2 v8 v7
+@@ else beta
+if }
+v12
+v1 return v4
+loop
+y=2
+v7
+++
+{ delta v5
+v10 alpha
+v8 y=2 v2
+v13 alpha
+-- delta
+return v12 v6
+alpha { v13
+v14
+return v8
+v10
+{
+} ++ v13
+loop
+if ++
+v1
+end if v14
+end
+v1 v11
+x=1
+{
+gamma v3
+v12 loop
+v6 x=1
+v13 gamma else
+v9
+v10 @@
+return v8
+
+v10 v11 loop
+gamma }
+v1
+begin
+v4
+begin
+v2 v12
+-- loop v0
+v8 begin begin
+alpha
+beta
+gamma if
+v5 v5 v9
+gamma if @@
+begin
+else v13 return
+v7 v13 }
+v10 v7 v4
+alpha end @@
+file A/f4.txt 61
+v11 alpha v2
+v5 return v7
+x=1 x=1
+{ v1 @@
+v0
+@@ v13 v1
+v10 v11 v13
+v13 ++ y=2
+loop
+v13
+alpha v6 else
+if {
+x=1
+++
+@@ ++
+{
+v11
+
+v0
+++ else ++
+{
+return v1
+v10 v1 }
+v10
+@@
+v14 @@ begin
+y=2
+beta --
+v2 if v14
+beta
+return
+v8 gamma delta
+v12 v8
+{ end
+end
+v3 v11 begin
+end v5
+delta
+--
+gamma v2 v4
+} -- beta
+v1 v11 v11
+v5 v8 --
+v10
+begin
+begin
+v10
+}
+delta
+v7 x=1
+v11
+v8
+-- v1 v7
+return @@ v4
+loop
+y=2 v14
+v9 return beta
+delta }
+}
+begin
+{
+file A/f5.txt 79
+
+v12 v12 alpha
+v13 v0 v4
+v4 v7 beta
+v4 loop v4
+end v5
+v1 begin delta
+-- v4
+v4 v3 x=1
+{ loop --
+v2 v11 v7
+v10 else
+{ v13
+@@ v11 @@
+v13
+}
+v10
+v0
+{ v0 v10
+v12 v8
+delta ++
+delta
+{ v3
+++
+
+end delta {
+v12
+return
+v8 loop
+v10
+v8 gamma
+begin
+v9
+else alpha if
+v1
+
+v4
+end
+v0 ++
+return v0 gamma
+loop v4
+y=2
+@@ gamma
+} v10 v4
+begin else
+return
+
+v2 alpha else
+v1 v14
+x=1
+
+y=2 v0 v1
+else delta
+v10 v7
+v2 v4 v14
+delta loop
+return { v5
+y=2
+gamma v11 }
+@@ v13
+{
+++ {
+++ v1 }
+end
+beta
+v12 return v7
+
+v5 --
+v4 loop
+v11 y=2 y=2
+end } if
+--
+++
+v12 } v9
+alpha
+++ v0 beta
+v11 v11
+v0 begin
+v9 v5
+file A/f7.txt 69
+end if
+v11 v3
+v9 {
+++ v12
+v14 v12 v14
+v10
+v3 y=2 ++
+begin v8
+}
+v14 delta
+v13
+
+v0 v9
+else --
+-- gamma
+x=1
+++
+v9 v13 v13
+-- v14 v9
+return v11
+x=1
+v0
+else return
+v6
+beta v4
+x=1 }
+v5 x=1 delta
+{ v13 else
+v13
+x=1
+-- alpha {
+delta loop else
+
+x=1
+} ++
+v9 begin
+else x=1
+++ loop
+y=2 v8
+v7 v13 --
+if v8 x=1
+v1 v4 v2
+loop v0
+v5
+gamma v14 loop
+v14 v4 v5
+v4 x=1 v11
+v13 else
+begin
+v4 else v7
+v4 loop v11
+v0 ++
+return v14 else
+v7
+v3
+if
+v7 v7
+y=2 v4
+return v9 v14
+v5 v1 end
+v1 if v1
+} v6 {
+v9 v2
+v12 v2 v11
+x=1
+if { x=1
+else @@
+beta v8
+if
+file doc/f0.txt 85
+v12 v13 else
+delta
+begin delta }
+++
+v3
+else v2 x=1
+delta end
+v14
+v7 delta
+alpha
+x=1
+else v3 y=2
+v3 -- }
+x=1 else
+if
+v13
+++ } loop
+
+if delta v9
+@@
+v1 v10 ++
+beta
+@@
+
+alpha }
+delta v5 v14
+return v6 begin
+-- v2 x=1
+v8 v13
+v3 delta
+return
+v7 {
+return v6
+v14 v0 v12
+begin v13 v2
+v6 v13
+v12 v3 v5
+v7
+v14
+{ y=2
+v14
+v13 delta v1
+v5 v5 }
+v8 @@ loop
+v3 end loop
+x=1 loop
+y=2 @@
+v7
+v10 if
+v12 v9 }
+y=2 v12 v6
+v9 v10
+v0
+y=2 x=1 v4
+v2 ++ y=2
+v6 v2 ++
+begin else v10
+y=2 gamma else
+v0 v0
+return ++
+v1 y=2 v14
+v13 @@
+v4 v7 v1
+beta } y=2
+end
+end @@ v6
+v1 v2 beta
+v3
+v10
+v10 v1 v1
+v10
+v12 loop
+v12 gamma begin
+{
+v10 alpha }
+v11
+end
+return v7 delta
+loop
+@@ beta
+v5 return return
+v0
+v6
+v8 v0 v3
+v2 y=2 v10
+file doc/f12.txt 56
+x=1
+beta else end
+end
+v4
+gamma v14
+v12
+v4 alpha
+}
+@@
+} v10 v7
+v3 v3 v11
+v8 v13
+gamma
+return end
+v0 return
+v7 {
+gamma v0 begin
+alpha
+v4
+v11
+v7 v7 v14
+x=1
+v10 gamma
+v3
+-- v7 v1
+v9 if
+return loop
+v2 v12
+--
+if v10 v10
+delta
+gamma
+v0 v3
+v7 v5 v2
+end v13 @@
+return
+-- v6 v13
+v0 v0 v12
+v8
+begin v1 y=2
+end
+if return
+alpha loop return
+v2 beta
+++
+loop delta
+v2 v4
+v12 v4 v0
+@@ gamma
+x=1
+v8 beta x=1
+@@ v11 v6
+v0
+v4 alpha
+begin v2
+v13 v12
+file doc/f14.txt 65
+--
+v4 loop
+v3 loop beta
+else v4 alpha
+v14
+v9
+end v6
+v12 v10
+v9 v6
+x=1 delta delta
+return
+loop if
+v2 v14 v14
+v10
+} v6 end
+gamma
+} v4
+++ v0 v3
+
+v1 y=2 return
+{ delta
+v14
+return v5
+v7
+loop
+v6
+y=2 v8 --
+v8 v0 else
+if v8
+v7 gamma end
+v10
+v4 v2 }
+begin
+v4
+v7 v5 v1
+end
+begin
+v6 { x=1
+v9 begin v12
+v4 v0
+v2
+v10 v4 if
+v5 x=1
+beta v14
+else v9
+v1 v14 @@
+v8 v11
+x=1 ++
+else beta
+v1 v14
+v11 v0
+v11 delta
+delta delta
+v12 v0 delta
+
+beta v5
+v9
+} } v0
+v13 v1
+v12
+v9 -- v7
+v1
+v3 v9
+{
+v1 return
+file doc/f16.txt.new 48
+v13 loop
+v8
+end } delta
+begin v3
+alpha
+@@ }
+++ @@
+{ v0
+delta else
+v13
+v12 end
+end @@
+@@ v8 begin
+v8
+v7 end
+y=2
+}
+v13 loop v4
+@@
+return return
+gamma }
+y=2 alpha beta
+++ v4 x=1
+else
+++
+gamma v7
+end ++
+v2 v0
+y=2
+if
+v11 x=1
+alpha v7 return
+y=2 v9
+v10 return
+v14 v8 {
+delta -- v12
+v1 return
+end x=1
+v2
+v1
+v5 --
+v12
+v5 v12
+v2 v11
+{
+v6 v3
+loop
+v1 v2
+file doc/f17.txt 53
+v7 delta
+v8 ++ begin
+v5
+v10 v10 v14
+else end
+v9 } v11
+v4 v11 v11
+beta v0 {
+v9
+delta { loop
+v1 v1 v3
+alpha
+end v3 {
+} v14 else
+v8 delta
+y=2 v11
+v4 loop
+v12
+++ v7 if
+begin v1
+
+alpha
+v6 begin v10
+v12 gamma {
+v0
+v9 }
+-- v10
+v7 if begin
+} gamma }
+v13
+v9
+{ @@
+v9
+v6
+v12
+v3 @@ v1
+v0
+v13
+y=2 loop
+v4
+v1 v9 beta
+end v8 v9
+v13 {
+alpha
+v10 --
+++ v11 v12
+gamma v8 v0
+y=2
+
+v12
+v9 v9 v1
+v10
+v0 --
+file doc/f18.txt 87
+v8 delta
+v6 v9
+gamma v7 v1
+else v10 v13
+v7 v10
+if
+begin end
+v3 v1 alpha
+++ v9
+v13 gamma
+v9 v14 v2
+y=2
+v6 delta
+else
+y=2
+if
+v2 delta v7
+delta v4 return
+delta v4
+loop
+x=1
+v12
+v8 v1 alpha
+delta alpha begin
+if x=1 @@
+v13
+v5 v5 delta
+v11 v5
+begin
+v12
+if v3 v13
+v5 v1 v11
+beta
+{
+return
+v14
+end v10
+return ++ --
+v13 }
+gamma end }
+v9 v14
+} alpha
+v12 v9
+loop v7
+if x=1 }
+v9
+v11 return
+v6 }
+if begin beta
+end
+alpha v3 v1
+v9 y=2
+v13 delta v7
+v5 v12
+begin alpha
+v13 loop beta
+v5
+end
+delta
+if
+v3 loop v8
+gamma v0 end
+v14 v6 v13
+v2 v0
+v10 alpha v7
+++ ++
+-- v13 gamma
+-- x=1
+v7
+v12 { gamma
+else
+++
+{
+v13 }
+v13
+loop
+v4
+-- }
+
+delta
+++
+v4 v13 v11
+v5 y=2
+v4 y=2
+loop
+v10 v14
+v8
+file doc/f2.txt 81
+else v7
+return @@
+@@ {
+v6
+beta
+if y=2
+v11 v11 v3
+v12 @@ v9
+v12 v7 v12
+end end v4
+alpha gamma loop
+v1 v7 v8
+delta v14 @@
+end
+x=1 v11 x=1
+++ v5
+v9 if gamma
+{ @@ --
+v0 -- v10
+y=2
+end v6
+loop gamma
+v5 v8
+v4
+alpha
+v7 v11
+++ v2
+v0 v10 v2
+v4 v8
+y=2 v3
+v4 v2 v13
+loop loop
+-- if
+loop begin
+v11 {
+v7 v5 v9
+loop
+begin v7
+x=1 y=2
+++ end
+v8 } alpha
+v4 v0
+return gamma v12
+end -- if
+v14 v7 v13
+if v7
+if
+gamma @@ v6
+v7
+if v6
+beta alpha
+x=1
+v4 v2 return
+v6 beta
+v10 v12
+if v2
+} gamma
+alpha v6 }
+v13 ++
+v7 begin
+v8 begin
+v3
+v6
+v12 v11
+v13
+loop ++ v9
+delta
+v14 y=2
+v0 x=1
+end delta end
+}
+v5
+v3 if
+end ++ v7
+loop else end
+{ end
+v4 if v8
+v6 v11 {
+v11
+return v4 alpha
+
+file doc/f20.txt 50
+} v10
+alpha
+delta
+v8 alpha
+x=1 } v12
+-- end
+-- x=1
+@@
+y=2 @@
+x=1 v5
+else v7
+@@ end begin
+@@
+++ -- gamma
+end y=2 loop
+return beta v12
+v7 if v10
+v2 v11
+-- v4
+v4
+{ if
+v6 {
+v6 v8
+v11
+-- end v1
+
+@@
+loop gamma v5
+beta v10
+if end
+--
+v7 alpha
+v12 v3
+gamma v3 v12
+return y=2 {
+++ { v8
+return @@ v10
+v14
+delta
+{ ++ v5
+begin --
+v7
+else
+v12
+v8 v14
+else
+v1
+v10
+v9 x=1 v6
+begin
+file doc/f21.txt 74
+@@ delta end
+v2 v8 ++
+v4 loop
+y=2
+if
+v5 delta loop
+v8 v4 v4
+v7
+else
+else v11
+-- gamma
+v6 v14 v2
+loop v12
+v7 {
+@@
+if
+delta ++ v6
+v6
+v2
+loop v2 v2
+v13
+v14 begin
+v14 } v14
+v11 v11
+end v14 }
+v3
+}
+v10 delta
+v9 alpha v8
+v10 v5
+++
+delta v10 v7
+v7 }
+@@ v11 beta
+{
+v3 else
+x=1 --
+v11
+else
+
+-- alpha
+beta
+v7
+alpha v8 v10
+v14 y=2 delta
+v3 v14 return
+v0 return
+y=2
+v13
+{
+v10
+v2 v1
+v2 @@
+end
+
+v10 if v13
+@@ v2 begin
+@@ v13 @@
+return
+v9 v7
+beta v4
+else } alpha
+begin delta
+return
+x=1 y=2
+v6 @@ v12
+alpha
+v5
+x=1 x=1 y=2
+v4
+v13
+-- -- @@
+--
+
+file doc/f24.txt 82
+v9
+++ } begin
+return delta
+v11
+v6
+{
+++ x=1 end
+v7 delta
+v13 x=1 v6
+v0 begin v14
+x=1
+v0 {
+v3
+else v6
+begin beta x=1
+v10
+gamma v0 loop
+v6
+v11 beta
+gamma begin begin
+v10 }
+v4 v3 loop
+end end v3
+delta v7
+v14 v12
+v5 gamma v11
+gamma v5 ++
+v9 @@ v12
+gamma
+{
+beta
+v13 v12 v3
+v8 gamma v10
+{
+@@
+
+v7 v14
+delta
+
+}
+v1 v13
+++
+v0 v14 v5
+v10
+v14 v10
+gamma v6
+v0 v8
+loop gamma y=2
+v14
+v13 {
+v0 v7
+return
+v9
+x=1 v12
+begin delta
+@@ return
+++ v0 end
+{
+alpha
+delta
+v7 v7 v7
+++
+gamma alpha v12
+v12 loop
+v10 if
+v6
+v13 v5 v0
+
+else {
+gamma
+v12
+return
+return else v2
+delta v13 v3
+v9
+return x=1
+v12
+v9 else v6
+delta
+v4 return
+loop v12
+v10 end
+file doc/f25.txt 52
+v11 else v12
+v11 ++ delta
+++ y=2 v6
+{ v1
+alpha v8
+v1
+v12 v11 begin
+delta beta
+v12 v0 beta
+v0
+v7
+if
+v3 v6
+v4
+v1 v5
+v8 v4 v5
+v8 v4 end
+v2
+alpha v14
+begin v6 v5
+y=2 v13
+delta @@ }
+v1
+v9
+v9 begin v14
+if v2 @@
+v9 alpha --
+@@ v3 begin
+v14
+}
+else
+return {
+alpha v11
+v1
+else
+} v13 delta
+v13
+end
+else v7
+v14 alpha v5
+v1 @@
+alpha {
+if v6 if
+v2 alpha
+v8 end v7
+v7 v3
+@@
+v3 -- --
+v12 return
+v5
+}
+v5
+file doc/f29.txt 64
+v3
+{ gamma
+gamma v6
+v14
+--
+if {
+x=1
+}
+++ v7
+v8 ++ v2
+v12 beta
+delta
+v11
+else beta
+v2 v9
+v10 end v3
+v5 delta delta
+if begin
+y=2 } v13
+x=1 v13 v5
+v11
+gamma v4
+v12 else else
+v0
+else
+@@ beta v4
+beta return }
+gamma
+{
+if
+v1
+begin @@ loop
+{
+v12 v6 v10
+loop v6
+v7 v4
+
+y=2
+delta
+v8
+v0
+v2
+v4 ++ x=1
+v4 v10
+-- v1 v10
+{ } v5
+v11 return
+else }
+v4 return
+v6 ++ v11
+v1 else --
+v6
+v2
+loop v7 delta
+v9 @@ v13
+x=1
+alpha delta
+end
+v8 v0
+--
+alpha begin
+beta loop
+return end
+beta
+file doc/f34.txt 56
+@@ v1
+v5 v4
+return
+else alpha
+gamma gamma
+delta
+else {
+v4
+{
+delta
+return
+v5 else @@
+v6 v12 v14
+v11
+return v1 v9
+return
+loop } v1
+v8
+v1
+v1
+v7
+@@ beta
+v1 } v11
+end { alpha
+++
+v1 v8 v9
+end
+v11 v14 loop
+v9
+v2 v7
+v13 loop
+beta
+else begin
+gamma v14 begin
+beta v12
+v14 v13
+beta
+v14
+alpha {
+v7
+v11 v2
+v3 v7
+v11
+gamma v1 alpha
+alpha
+v5 ++
+
+loop loop --
+v5 x=1 v5
+v6
+alpha v13
+v10 v2
+delta
+-- v9 v0
+v4 y=2 @@
+y=2 {
+file doc/f35.txt 46
+-- v3 y=2
+v6 else
+v13 x=1
+v9 x=1 return
+alpha
+{ v7 v13
+v5
+v11 {
+alpha v4
+++
+gamma
+v8 v4
+else v9
+y=2
+v13 v1 x=1
+v6
+@@ -- v11
+v13
+v11
+v2 @@ ++
+v0
+v4
+v11
+alpha
+begin return v6
+v7 v6 v5
+beta gamma return
+v2
+y=2
+y=2 v7
+gamma {
+@@
+loop begin y=2
+v14
+} v4
+v8
+v14 v5
+{ @@
+loop v0 v12
+gamma v14 v8
+loop
+v8 end
+v12
+
+++
+delta if
+file doc/f38.txt 80
+v11 else
+v7 {
+delta @@
+return
+}
+v11 v9
+v13 {
+v2
+y=2 --
+end
+return v9
+v11
+v9
+end end v9
+v7 beta
+if {
+y=2
+beta }
+{ @@ x=1
+v3
+begin
+v14 beta
+v10 v6
+v14 loop }
+
+v9
+v3 y=2 v8
+v9 loop }
+delta @@
+v2 v7
+v12
+y=2
+alpha
+v2 else v2
+loop y=2
+v13
+v1 v0 end
+delta if
+v10
+x=1
+} v2
+v2 v9
+v10
+else @@ v12
+begin v11
+else v5 return
+v6
+x=1 else
+loop ++
+else v12
+end --
+v10 v13
+v12
+v6 begin
+v6
+v5 { v9
+v1
+v3 v12 ++
+v6
+v3 begin y=2
+beta delta y=2
+v6
+{ {
+
+@@
+x=1
+v5
+return
+v14 beta
+-- v6
+--
+++ v12 ++
+v12
+v9 v4 gamma
+else } return
+end
+v0 ++
+v12 v13 loop
+else
+v1 v2
+file doc/f39.txt 33
+alpha
+v8 v1
+v11 alpha
+delta
+v13 alpha beta
+else loop
+v14
+v7
+delta v6 v2
+@@ alpha }
+v1
+v0 } v1
+v14 v7 loop
+v1 x=1 delta
+v8 v2
+v14
+beta v2 @@
+v8 end
+delta v4 {
+@@
+v3
+{
+v3 v0 v3
+delta
+@@ v11 {
+x=1 else if
+if
+v4 v14 v11
+--
+if
+v8 v14 ++
+{ v7
+else
+file doc/f6.txt 98
+v6 v12
+v4
+v11
+if
+v9
+begin
+x=1 loop v6
+y=2 else v5
+v3 v2
+{ v1 v14
+v12
+v2 }
+x=1
+{ if
+@@
+v1
+{ --
+v14
+gamma
+v4 return
+{ @@
+y=2
+v2 loop end
+v10 begin delta
+
+v10 v13
+v14 return begin
+return v14 if
+v9 delta
+x=1 v8 v13
+v11 delta v9
+v11 alpha beta
+v14
+end v10 v13
+
+y=2 end
+y=2 delta x=1
+else end @@
+loop else end
+v9 delta v13
+++ v0
+end v6
+v8
+v14
+v11
+v13
+x=1
+v5 v0
+v13
+loop
+v5
+v9 { v3
+v0 v10 else
+loop
+++ v7
+end
+v10 if v5
+v12 begin ++
+delta
+@@ alpha
+alpha gamma
+@@ ++
+y=2
+begin v13 v3
+v1 v10 loop
+v13
+v14 }
+if v10
+v14 v0
+@@
+y=2
+v9 {
+{ delta
+v5 v3
+v5
+return ++
+{ v3
+v10 v8
+beta beta v13
+delta } v14
+}
+} v10 v6
+v0
+else v14
+
+++
+v13 { return
+return
+v8 v2 if
+if
+begin
+v12 delta v8
+{ v3 end
+end v2
+x=1
+if else
+v14 v10
+v8 -- x=1
+file doc/f9.txt.new 41
+return
+v11
+++
+v12 v7 else
+delta v5 v9
+else v2
+else begin alpha
+v8 loop
+v3
+v5 v8
+v1 } v6
+v14 v10 v3
+delta v5
+v4 v11 v0
+--
+v2 v2
+v8 loop v3
+v8 y=2 v6
+{ {
+++
+v5 alpha
+v11 v1
+v8 begin
+gamma }
+v14
+v7
+{
+v11 v10
+v13 v14
+@@ v2
+gamma v7
+end
+v5 --
+v2 gamma begin
+v5
+++
+v4
+if if else
+
+y=2 if }
+v12 v14 gamma
+file src/f15.txt.new 58
+v14
+else
+v14 } loop
+x=1 v13 v11
+v6 v0
+delta v4 begin
+v7 } }
+v3
+begin { v4
+-- v7
+begin v7
+} v10 v2
+loop
+v4 delta
+y=2
+else
+v6 @@ }
+
+v6 return
+v13 v3
+v13
+return
+else { begin
+x=1 x=1 v12
+v14 y=2 loop
+delta {
+v7 delta v7
+{ v3 @@
+if {
+gamma
+v7 v1
+v7 v8
+
+end
+loop v2
+alpha
+begin x=1
+} } v8
+begin v3 v13
+
+v1
+begin v8
+v1 v10 y=2
+v4 v7 @@
+y=2 v3 --
+-- v1 v13
+beta v6 ++
+else
+return delta
+
+v10 v0
+if
+++ beta
+delta return
+v7
+v7 v2
+v10 v12 v0
+v9
+file src/f23.txt.new 85
+alpha gamma }
+v5 v0
+{ beta alpha
+v5
+v9 @@ v5
+} if gamma
+v4
+v1 v8
+++
+@@
+{ v7 gamma
+v10 v1
+} end return
+v5 v1
+x=1 ++ v13
+} v13
+loop
+v4 v7
+v9 v11 beta
+v2 v4 v12
+v6 loop
+end v13 }
+v5 v11
+} @@
+{ v14 else
+gamma v1
+begin x=1
+else v8
+x=1 delta
+v6 v12
+{ x=1
+++ v5 v11
+v5 if v13
+v6
+v12 v5
+v10
+v11 v0 v13
+loop
+v6 ++
+v7 x=1
+beta
+v0 ++
+} end --
+return x=1 ++
+v7 @@ beta
+if
+v4 v10
+v2
+v0 end loop
+v14 v14 @@
+
+++ v6 v5
+v14 v14 --
+v13
+v2 --
+v3 y=2
+else v5
+v3
+v9 --
+end v10
+@@ v13
+x=1 y=2
+v5 v12
+return
+v7 end
+v14
+v4 v3 gamma
+gamma
+v11
+v9
+v13 beta v13
+v11 ++ return
+return v9 v8
+v3 v0 @@
+alpha else
+v2
+v12 v3 y=2
+begin v5
+return v0
+alpha gamma beta
+--
+{
+alpha v14
+-- v11
+v13 v2
+file src/f26.txt 74
+alpha
+-- begin begin
+-- v10 {
+v11 v1
+if v13
+} v12
+beta return v8
+return gamma gamma
+v7 {
+{ v13
+else v10
+v12 y=2
+delta v14 --
+begin beta v1
+-- v11 v6
+v13 -- gamma
+v4 v3
+v3
+gamma v1
+v8
+{ { v14
+else
+{ return
+return v8
+beta v5 begin
+v2
+v10 @@
+v13 v4 if
+v14 --
+return v2 v5
+
+v5 -- v10
+v4
+return return v3
+alpha
+v5 return --
+v13
+if ++ v11
+v10 alpha beta
+v10 v9
+v11 loop
+v2
+{
+v2 alpha
+y=2 v10
+v11 v7
+v0
+v4 ++
+alpha } delta
+v1
+-- v10 delta
+end v6 }
+v1
+gamma
+v14
+end y=2
+v4
+v3 v9 delta
+v2 v6
+else
+v5 v8 }
+else
+alpha x=1 v0
+v0
+} } v5
+gamma
+loop
+v2
+y=2 v14 v2
+v2
+gamma
+v9 end
+end ++ v4
+@@ v4 loop
+file src/f27.txt 52
+v11 x=1
+else @@
+alpha
+v5 v9
+v2 v8
+v10 alpha gamma
+v4 v2 v11
+v12
+return v8
+v6
+else
+v14 v8
+v8
+end x=1
+v2
+-- else v6
+beta return v9
+v6 v4
+v0 v13
+v4
+-- else v6
+v1 v12
+v4 if v5
+v8
+loop v13
+v7 v7
+} x=1
+end v6
+v12 else v14
+v14 alpha v2
+v11 }
+v2 delta v1
+loop @@
+v6 v2
+beta v1
+v11
+begin delta
+else x=1
+v7 loop
+v12
+y=2 if end
+-- v13
+beta delta
+loop @@
+v10 v9
+v11 }
+v3 v1
+alpha v14
+v5 beta
+v9 v13
+end
+v14
+file src/f3.txt 78
+alpha ++ if
+delta v2 v12
+v3 v8
+begin
+v3 begin
+}
+v1 end
+++ {
+v8 begin
+v6 v5 x=1
+y=2
+v8 -- @@
+@@ end
+loop end v10
+v11 { v7
+} v10
+v7
+v5 @@
+v12 v0
+++ gamma
+v3 v9 v5
+v5
+x=1 if
+v2 x=1 --
+v12 v5 v5
+v10
+alpha v9
+++ y=2
+++ v3
+loop v2
+else loop
+++ begin @@
+v2
+++ x=1 loop
+gamma
+alpha beta v2
+v5 return
+v5 delta
+v8 @@
+end beta return
+v0
+v4 --
+v10 v11
+{ } alpha
+return
+v14 ++ alpha
+v10 x=1 v14
+v14 v12
+v0 delta x=1
+alpha
+gamma x=1
+v14 v11 v1
+}
+end
+else alpha
+alpha v1
+v9
+v3
+delta v12 v0
+return if alpha
+v12 y=2
+v6 v14
+v9 v5 loop
+gamma v5 v14
+v3
+@@
+v4
+v10
+v2 ++ else
+v5 delta
+v4
+else
+v11
+v1
+++ loop y=2
+begin
+v6 v7 v3
+v0
+file src/f31.txt 83
+{ v0 v13
+v7
+v6 } begin
+y=2
+
+v14 v13 v13
+v10 v6 {
+v7 v10
+x=1 v7 v11
+v4 end else
+
+x=1 v11 v4
+v12 @@ v5
+@@ @@
+
+v11 v11
+v4 v6
+begin
+v4 return delta
+v7 v12 beta
+v8 if x=1
+v2 v2 ++
+alpha loop loop
+v2
+} alpha v11
+begin
+v8 v6 v12
+
+v14
+@@
+gamma
+v12 x=1 v4
+begin begin v11
+v5 v11
+}
+{
+v3
+alpha {
+v0 v11
+alpha v4
+delta v7 alpha
+v3 ++
+{ alpha v3
+@@
+else v11 ++
+v4 x=1
+}
+v9
+--
+v14 v3 {
+{
+v13 v10 v9
+@@ }
+else v4 begin
+v14
+alpha y=2 v10
+v2
+y=2 gamma
+} v9 v8
+beta
+} delta end
+begin v5
+v6 v8 v13
+v5 v10
+delta beta v8
+v13 ++
+v13 v12 delta
+
+loop
+v14 v2 v9
+v10
+v7
+v1 loop
+++
+loop else v4
+delta
+v2
+alpha loop beta
+
+v10 v5
+v9 --
+v12 if v10
+v11 --
+file src/f32.txt 66
+v13
+++ alpha
+v3
+delta
+v11 @@ delta
+@@
+beta v3 v2
+++ v12
+v10 v4
+else x=1
+v11 v8 v4
+loop v10
+v7
+gamma v7 v12
+return gamma
+v11 ++
+v14
+v1
+v14
+loop delta
+-- ++
+}
+v3
+x=1 v6
+else v2 --
+v11 v5
+++ v1
+v4 loop
+++
+@@ @@ v13
+v14
+x=1
+v0 x=1
+x=1 v7
+v14 delta alpha
+y=2 y=2 else
+{ v10
+v9 v7 ++
+v12 --
+if
+v14
+v11 v7 v13
+v14 v10 ++
+}
+--
+v7 {
+beta v3
+v5 -- beta
+} v5
+v1
+v0
+begin v2 if
+v6
+v2
+-- gamma
+v10
+loop return --
+y=2 { v3
+v10 v11
+v14 v13
+v10 delta v13
+v12 v9
+v4 loop
+alpha
+v12
+delta v7 if
+file src/f33.txt 66
+return
+v5
+v4 } gamma
+
+{ v3 loop
+{ beta
+x=1
+v0 alpha v11
+if v11
+begin --
+v12
+v4 beta
+return v12 y=2
+} v8 v13
+-- {
+v0 v0
+y=2 x=1
+@@
+y=2
+@@ loop
+v9 ++ v6
+v11 x=1
+v14 {
+@@
+v8 loop begin
+alpha
+{
+v11
+v10
+v1 begin x=1
+v14 gamma
+else
+v8
+v3
+v11 v10
+v3 gamma
+x=1 begin
+v9 v4 v1
+-- v12 begin
+return if
+v5 gamma v6
+loop v3
+{ v1 begin
+gamma v6 v5
+alpha v0 @@
+y=2 delta v12
+v13 gamma x=1
+else
+v8 v8 gamma
+x=1 v8
+{ v11 delta
+v1
+alpha
+v12
+v3 alpha else
+if begin @@
+v13
+alpha
+v0
+{ v14 v8
+v5
+v9
+v9 --
+x=1 y=2 delta
+} else
+{ alpha if
+file src/f36.txt.new 69
+delta return else
+delta v14 v0
+v7
+v14
+v5 y=2
+v4
+v3 v12
+y=2
+v3 v7
+v11 else
+if begin y=2
+
+v7 else
+v1
+}
+v3 y=2 beta
+
+++ x=1
+--
+v11 v13
+v12 v9 @@
+beta v8 v7
+v11 v3 loop
+begin else
+v14 ++
+v7
+v9
+y=2 loop
+v13 x=1 v13
+v12 beta y=2
+@@
+
+v14 begin
+v2 ++ if
+y=2
+v2 return
+v1 v6 y=2
+end v9 --
+v9 v14
+delta y=2 }
+v12 v5
+v3 @@ v1
+@@
+v14 beta
+end v8
+v0 return
+v7
+alpha v4 {
+return v8
+v14
+v14
+begin
+v12 v7 v8
+v5 {
+@@
+v12 v14
+v7
+v14
+gamma
+v3 v3
+else
+{ x=1
+v14 { v14
+v4 @@ v9
+delta loop
+v10
+v7 x=1
+v14 y=2
+++
+file src/f37.txt 48
+++
+++ loop
+end gamma
+v2
+-- v5
+gamma
+return
+v1
+v2 return loop
+v4
+return v10 v4
+gamma
+v11 return
+loop v1 begin
+v13 v11 v2
+loop x=1
+return } gamma
+} if v8
+if end
+v12 v0 v6
+v6 v2
+v10 -- loop
+y=2 gamma
+return
+v2 v8
+} alpha
+v8
+else {
+v13 } v6
+}
+v5 delta begin
+v10
+v0 ++
+v10
+} }
+v8 v12
+v0 ++
+if
+v12 }
+v0 v11
+v13 @@
+y=2
+v13 v1
+delta loop
+return
+alpha -- loop
+v2 {
+} end v6
+file src/f8.txt 74
+y=2 v14
+{
+v14 loop v13
+v5 begin
+alpha v12 gamma
+{ { begin
+v3
+beta
+v11
+--
+{ x=1
+x=1
+y=2
+v4 v6
+alpha
+v3
+} gamma
+v6 v9 y=2
+v3 ++ v14
+v11 loop v6
+@@ x=1 v6
+--
+loop v14 begin
+v3 loop
+++
+else v11 v9
+v3
+v1 v5
+v13 v6
+v12
+else
+v8
+if v10
+v11 return else
+v11 return
+v4 v0
+alpha if
+else alpha
+y=2 v9
+v8 x=1 v5
+v12 v13 y=2
+if v14
+@@
+end ++ v14
+{ end v13
+v7
+
+alpha alpha return
+
+-- v12 v9
+if alpha gamma
+alpha x=1 v3
+v4 v8
+
+y=2 y=2 v11
+v14 end
+end alpha v10
+v10 } v8
+v3 v10 v10
+v1 return v13
+v4 v14
+else
+loop ++ ++
+}
+delta } ++
+x=1
+{
+
+v13
+v9 }
+if
+v2 v10
+v11 loop
+-- v0

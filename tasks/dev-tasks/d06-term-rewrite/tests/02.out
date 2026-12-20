@@ -1,0 +1,44 @@
+error: unexpected end
+error: expected =>
+error: expected =>
+error: unexpected end
+error: unexpected )
+error: unexpected )
+error: unexpected end
+error: expected =>
+rule 1
+no normal form after 300 steps
+error: trailing input
+error: bad left side
+error: bad left side
+error: misplaced sequence variable ?*x
+error: misplaced sequence variable ?*x
+error: misplaced sequence variable ?*x
+error: unbound variable ?x
+error: unbound variable ?*x
+error: bad variable ?X
+error: bad variable ?*
+error: unexpected end
+error: unexpected end
+error: trailing input
+error: misplaced sequence variable ?*a
+error: misplaced sequence variable ?*a
+error: variable in term ?c
+error: bad variable ?
+error: unexpected end
+error: variable in term ?x
+error: variable in term ?*b
+error: trailing input
+error: trailing input
+error: unexpected end
+error: unexpected )
+error: unexpected end
+1: => => =>
+no normal form after 300 steps
+error: no rule 2
+dropped 1
+error: no rule 1
+rule 2
+2: a => a
+no normal form after 300 steps
+0: b

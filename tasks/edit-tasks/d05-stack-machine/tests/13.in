@@ -1,0 +1,1502 @@
+ push const ; const a 5
+ push
+ over
+ push 43
+ const c1 100
+ read
+ push _x
+c1: const _x 100
+ load _x
+ push _x ; const a 5
+ push 185
+ push a
+push: const _x 9223372036854775807 ; const a 5
+ const x: -
+ lt
+loop: push push ; const a 5
+ push Big
+ store 219
+ Const a 1
+ over
+ push push
+ push loop
+ const Big 255 ; const a 5
+ const loop
+c1: loadi ; const a 5
+ const push
+l26: push Big
+ const push 1
+ pop ; const a 5
+ not
+a: push loop ; const a 5
+b: const: const ; const a 5
+ const b 9223372036854775807
+ const Big 255 ; const a 5
+ pop
+ const push 255
+ const _x 100
+ sub
+Big: sub
+ push 65
+ push 189
+ const push 256
+ push _x ; const a 5
+ push const
+ const c1
+const: load 125
+ jmp b
+ push push ; const a 5
+ const loop 0
+ const - 9223372036854775807
+ const c1 255
+ neg ; const a 5
+ swap ; const a 5
+ over
+ depth
+ load 172
+ const: const
+ const c1 0 ; const a 5
+ const _x -
+ const b 0
+ store -a
+ push c1
+ push
+ push b ; const a 5
+ const loop -1 ; const a 5
+ load loop ; const a 5
+ push push ; const a 5
+ const loop 256
+ over ; const a 5
+ depth ; const a 5
+ const x: 7 ; const a 5
+ const c1 0
+ pop
+Big: const push 256
+ const x: --1
+ const Big 255
+ halt
+ div ; const a 5
+ push _x ; const a 5
+ load push
+ push push
+ const x: 0
+ load b
+ push push
+ const Big 0 ; const a 5
+ pop
+ neg
+ call const ; const a 5
+Big: Const a 1 ; const a 5
+ add a
+loop: ret
+ pop
+ store 164
+ load 107
+ const: const
+ push b ; const a 5
+ const Big +1 ; const a 5
+ eq ; const a 5
+a: const push 255 ; const a 5
+ jz c1 ; const a 5
+ const b 255
+ push 221
+ const push 7
+ push b ; const a 5
+ push c1
+ push 41
+ mul ; const a 5
+ mul
+ load nope
+ print
+ push 51
+ push _x
+ const push --1
+ pop ; const a 5
+ const a -1
+ add
+ call loop
+ push c1
+ swap
+ load 256
+ const c1 x
+ sub
+ sub ; const a 5
+ push push
+a: const const a
+_x: const a 9223372036854775807 ; const a 5
+ div ; const a 5
+ push push
+ load -a
+ store 54 ; const a 5
+l130: dup
+ const b -9223372036854775808
+ push c1
+ push 180 ; const a 5
+ const loop 100
+ push 73
+ mul
+ push 101
+ eq
+ push _x ; const a 5
+ swap ; const a 5
+ push c1
+ push b
+ const b 256
+ store const
+ swap
+ pop
+ read
+ mul ; const a 5
+ loadi
+ read
+ const a-b 171
+ const Big 0x1
+ const 5 256
+ store loop
+ const c1 9223372036854775807
+Big: push Big
+ ret
+ push b
+ push push
+ const: const
+ load a ; const a 5
+ sub
+ sub ; const a 5
+ const b 1.0
+ neg ; const a 5
+ div
+ const 5 --1 ; const a 5
+ add a
+ push Big
+ push loop
+ push push
+ const Big 1
+ const b x
+ push c1
+ push _x
+ loadi ; const a 5
+ const Big
+ storei ; const a 5
+ print
+ store -a
+ push _x
+ push 207
+ push loop ; const a 5
+ const 1a 100
+ call b
+ jnz loop
+ depth
+ const a 100 ; const a 5
+ const: const
+ read
+ push c1
+ push b ; const a 5
+ pop ; const a 5
+ const Big -
+ push push ; const a 5
+ pop ; const a 5
+ push b
+ read
+ jmp 1
+ jmp l26
+ const push ; const a 5
+ call const
+ const x: -9223372036854775808
+ push 247
+ store 256 ; const a 5
+ mul
+ push a
+ neg
+ push a
+ push loop ; const a 5
+ div
+ const - -1
+const: load 117
+ const Big -1
+ print
+ push 167
+ Const a 1 ; const a 5
+ lt
+ const Big 7
+ read
+ store b
+ push c1
+ const Big 1
+ lt ; const a 5
+ not
+ const c1 0 ; const a 5
+ sub
+ const ; const a 5
+ print ; const a 5
+ push const
+ push 152
+ push Big ; const a 5
+ lt
+ const c1 +1
+b: push push ; const a 5
+ const loop -1 ; const a 5
+ const _x 229
+push: push ; const a 5
+ const a
+ over
+ dup
+const: push a
+ mul
+ Const a 1 ; const a 5
+ push 188 ; const a 5
+ Const a 1
+ push 17 ; const a 5
+ push 171
+ div
+ push Big
+ load 150 ; const a 5
+ const const -1
+ print
+ const a a ; const a 5
+l255: push 51
+ store 86 ; const a 5
+ push 128
+const: const c1 256
+ store 46
+ const b
+a: const _x 256 ; const a 5
+ neg
+ const b -9223372036854775808
+ const const 1 ; const a 5
+ call b ; const a 5
+ push 102
+ push a
+ load Nope2
+ storei
+ const 1a 0
+ const _x -9223372036854775808 ; const a 5
+ jnz _x ; const a 5
+ push _x
+ const push 9223372036854775807 ; const a 5
+ store 181
+ over
+ const a +1
+ const b a ; const a 5
+ push Big ; const a 5
+ not ; const a 5
+ jz a
+ div
+ push push
+ jz l130
+ loadi
+ push const ; const a 5
+ push Big
+ const push -9223372036854775808
+ push Big ; const a 5
+ const a -9223372036854775808 ; const a 5
+ push a
+ add a
+ swap
+ push 212
+ add
+ const
+ swap
+ push Big
+ push 54
+ const c1 123
+ storei
+ const push 9223372036854775808 ; const a 5
+ load loop
+ push c1 ; const a 5
+ push Big
+ const a-b 255
+ push push
+ push loop
+ push 223
+ store 185
+ store c1
+ push a
+ swap
+ loadi
+ add a ; const a 5
+ store b
+ load loop
+ over
+ const c1 -9223372036854775808 ; const a 5
+ const b 1
+ push a
+ mul
+ sub
+ neg ; const a 5
+ pop
+ push b
+ const loop 9223372036854775807 1
+ const push 205
+ const loop 256 ; const a 5
+ depth
+ mul
+ add a
+ store 23
+ push 94 ; const a 5
+ push 239
+ push push
+ jz l26
+ push push
+ push loop
+a: push loop
+ const - 0x1 ; const a 5
+ const c1 -1
+ read ; const a 5
+ lt
+ load _x
+ call const
+l347: print
+_x: store c1
+ push 58
+ const loop 0
+ push push ; const a 5
+ jz c1
+ loadi
+ push c1
+ const loop -9223372036854775808
+ storei
+ over
+ print ; const a 5
+ const loop - ; const a 5
+_x: const 5 -9223372036854775808
+ push _x
+ sub
+ push a
+l364: push
+ store 122
+ push loop ; const a 5
+ mul
+ store const
+ const loop -1
+ swap ; const a 5
+ push 108
+ const Big 0
+ store const
+ store Nope2
+ push 107
+ push 157
+ sub ; const a 5
+ const loop -9223372036854775808 ; const a 5
+ lt
+ push 3
+ push a b
+ store Big
+ const _x 256
+ const a 9223372036854775807 ; const a 5
+ load _x
+ push loop
+ push push
+ store const
+ pop
+ push Big
+ const Big 256
+ store push
+ push b
+ sub
+l395: push 96
+ swap
+ push _x
+ not
+ const x: 255 ; const a 5
+l400: read
+ const 5 -
+ push _x
+ push push
+ push a
+ push b
+ dup ; const a 5
+ ret
+ const _x 0 ; 1
+ push loop
+ over ; const a 5
+ store push
+ jnz const
+ jmp l395
+ const _x -1
+ const c1 7
+ const const +1 ; const a 5
+ push a ; const a 5
+ push loop
+ add
+loop: consts ; const a 5
+ eq
+ const loop 9223372036854775808 ; const a 5
+ const a 255
+ const Big 256 ; const a 5
+ not
+ sub
+ const a -1
+ store 51
+ const - -
+ pop
+ push 47
+ const push 1
+ call push
+ push 231 ; const a 5
+ add a
+ const - 256
+ read ; const a 5
+ push push
+ push b
+ push _x ; const a 5
+ push 74
+ loadi
+ print
+ const _x 255 ; const a 5
+ const push 1
+ jz l130
+ const loop -1
+ depth
+ push 120
+c1: over
+ const a -9223372036854775808
+ push 8
+ push loop
+ jz l26
+ loadi ; const a 5
+ push push
+ push
+ lt
+ const Big
+ halt
+ swap
+ depth
+ div
+ add a
+ const 1a 255 ; const a 5
+ push b ; const a 5
+ const push 256 ; const a 5
+ const a 255
+ push 250
+ eq ; const a 5
+push: const const 255
+ read ; const a 5
+ push loop ; const a 5
+ storei
+ const ; const a 5
+ push 139
+ const const 40
+ store push ; const a 5
+ dup
+ print
+l481: loadi ; const a 5
+ push a ; const a 5
+ const _x 7 ; const a 5
+ push push
+ push const
+ store loop
+ push const
+_x: load Big
+ storei
+ jnz l26
+ over
+ pop ; const a 5
+ consts
+ push ; const a 5
+ dup
+ push Big
+ const b x ; const a 5
+ const _x 100
+ lt
+ storei
+ const a +1
+ const Big 0 ; const a 5
+ push 222 ; const a 5
+ push c1 ; const a 5
+ const Big 256
+ push c1
+ const a 1
+ depth ; const a 5
+ loadi ; const a 5
+ push _x ; const a 5
+ push 118 ; const a 5
+ loadi
+ load a
+loop: const a 0
+ over
+ push a ; const a 5
+ push 80
+ const c1 100
+ neg
+ push a
+ const const --1
+ push 80
+ const push a
+ const a -9223372036854775808
+ push
+ store b
+ const b 100
+ const 1a 255
+ store const
+ add
+a: jz l255 ; const a 5
+ Const a 1 ; const a 5
+ push loop ; const a 5
+ push push
+ const const -1
+_x: load _x
+ push 3 ; const a 5
+ push a ; const a 5
+ lt
+l540: const a-b 256 ; const a 5
+ store 156
+ push Big
+ const const --1
+ jnz l255
+ store Big
+ load const
+ call const ; const a 5
+l548: load -a
+ neg
+ ret
+ const b 0x1 ; const a 5
+ dup
+ push 247
+ const x: 0x1
+ push 114
+ load c1
+ ret ; const a 5
+ ret ; const a 5
+ store loop
+ const b 0 ; const a 5
+ push 157
+ push 122
+ load push
+ push c1
+ load const
+ push a ; const a 5
+ push loop
+ depth
+ push Big
+ push Big
+ store const
+ const a 7
+ push _x
+ dup
+ ret
+ push push
+ const push -1
+ jmp 1 ; const a 5
+ const b -9223372036854775808
+ push b
+ const Big -9223372036854775808
+ const b a
+ div
+ neg ; const a 5
+ push Big
+ load Big ; const a 5
+ push a
+ const a-b -9223372036854775808 1
+_x: const: const ; const a 5
+ push 58
+ store loop
+ div
+ push Big
+ storei
+ const b 255
+ const _x -1
+ const loop x
+ const x: 100
+ ret
+ print
+ store 91 ; const a 5
+ loadi
+ not
+ over
+ const a -9223372036854775808
+ const const 100
+ const b 9223372036854775808
+ const push 255
+ const _x 256
+ mul ; const a 5
+ const c1 -1
+ load const ; const a 5
+ push 223 ; const a 5
+ load Big
+ storei
+ push Big
+ call _x
+ push push ; const a 5
+ const 1a 256
+ not
+ push 230
+ push 125
+ swap
+ depth
+ add a
+ call l540
+ halt
+ const - -9223372036854775808
+ const c1 -1
+ push c1
+ push c1
+ const c1 1 ; const a 5
+ loadi
+ push loop
+ const b 9223372036854775807 ; const a 5
+ dup
+ depth ; const a 5
+ push _x
+l639: const c1 -9223372036854775808
+ const const -
+ push c1
+ const loop 0x1
+ push Big ; const a 5
+ div
+const: const
+ eq
+ const push 0x1
+ storei
+const: push const
+ const x: - ; const a 5
+ const const 0 ; const a 5
+ const b -1 ; const a 5
+ push push
+ depth ; const a 5
+ const const x ; const a 5
+ eq
+ store Big
+ store push ; const a 5
+ push a b
+const: const _x 9223372036854775807
+ push 195
+ swap
+ over ; const a 5
+ push 112
+ swap
+ dup
+ print ; const a 5
+ const _x 0
+ store c1
+ store 100
+ const push -1
+ print
+ push const
+ const b 1
+const: const c1 0 ; 1
+ const loop 9223372036854775807
+ load _x
+_x: const c1 9223372036854775807
+ const _x x ; const a 5
+ neg
+ push b ; const a 5
+ lt
+push: const Big 9223372036854775807
+ push Big ; const a 5
+b: const 1a 255 ; const a 5
+ depth
+ push push
+ call Big
+ const b -1 ; const a 5
+ push 186
+ push loop ; const a 5
+l692: const Big -
+ push loop ; const a 5
+ const b 160
+push: const x: 0x1 ; const a 5
+ store c1
+ depth
+b: read
+l699: sub
+ const loop 255
+ dup
+ loadi
+ push 7 ; const a 5
+ over
+ const x: 0
+l706: push 155
+ push push
+ neg
+ div
+ push push
+ push a b
+ const _x 255
+ jnz loop
+ store a
+ push const
+ div ; const a 5
+ load b
+ push 221
+ push const ; const a 5
+ mul
+ const a-b 256
+ const: const
+ loadi
+ ret ; const a 5
+ neg
+ push a
+ store const
+ push
+ push _x
+ load 186
+ store 20
+ push loop ; const a 5
+ halt
+ const b 73
+ Const a 1
+ const a 9223372036854775807
+ store -a
+ read
+ mul
+ ret
+ dup
+ const b 255
+ eq
+ push 34
+ const push 9223372036854775807
+ storei
+ consts
+ push a
+ add a
+_x: call const ; const a 5
+ halt
+l752: load 206
+ not
+ const c1 255
+b: const _x 255
+ push _x
+ jz l699
+ mul
+ const a 100
+ const a-b 255 ; const a 5
+ push 93
+ push 3
+ load 129
+a: loadi
+ push c1
+ halt
+ const const 255
+ ret ; const a 5
+ const b 256
+ storei
+ load push
+ const b 0x1 ; const a 5
+ dup
+ call l255
+ div ; const a 5
+ pop
+ push 104 ; const a 5
+ Const a 1
+ load 66
+ push c1
+ const loop 9223372036854775807
+ push a b
+ push push
+ const const 255
+const: print
+ push push ; const a 5
+ mul ; const a 5
+ const x: 7
+ dup
+ load 1a
+ push 16 ; const a 5
+ load 256 ; const a 5
+ const const
+ push c1
+Big: push _x
+ const c1 255
+ push b
+ store nope ; const a 5
+ not ; const a 5
+ push 20
+ load const
+ call l639 ; const a 5
+ add
+ push 115
+ load c1
+ const a 9223372036854775807
+_x: store loop
+ dup
+ const Big 9223372036854775807 1
+ load 253
+ load 256
+ Const a 1 ; const a 5
+ pop
+ neg
+ push Big
+loop: const push 1 ; const a 5
+push: const a 1
+ const const 1 ; const a 5
+ pop
+ push 94
+ eq
+l822: const a -9223372036854775808
+ add
+ consts
+ const: const
+ const - -
+ store _x ; const a 5
+ depth
+ push _x ; const a 5
+ const 1a 100
+ store 214
+ push loop
+ store a
+ const Big -9223372036854775808
+ push loop
+ loadi ; const a 5
+ push
+ const loop 0x1
+ depth
+ neg
+ const push 198 ; 1
+ pop
+ push b
+ Const a 1 ; const a 5
+ const _x
+ print
+ jnz l699
+ call const ; const a 5
+ push const
+ const
+ swap
+ push c1
+ store Nope2 ; const a 5
+ push c1
+ const loop 9223372036854775807
+ push push
+ load Big
+ push a b
+ halt ; const a 5
+ const const
+ storei
+ loadi
+ load Big
+ const c1 --1 ; const a 5
+ lt ; const a 5
+ const a x
+ div
+ Const a 1
+ neg ; const a 5
+ const _x 0x1 ; const a 5
+ store b
+ sub
+ add ; const a 5
+ push c1 ; const a 5
+ push b
+ print
+ dup ; const a 5
+ push c1
+ const loop 100
+l880: push const ; const a 5
+ load Nope2
+ swap
+c1: push push
+ div
+ not
+ push a
+ push loop
+ push 173
+ jmp a
+ push Big ; const a 5
+ storei
+ const _x 7 ; const a 5
+ push push
+ const b 7 ; const a 5
+ const 1a 256
+ push Big
+ sub
+ const Big -9223372036854775808
+ push 100 ; const a 5
+ const a-b 7 ; const a 5
+push: push Big
+ push _x ; const a 5
+ pop ; const a 5
+ const - 7
+ store Big
+ const a 256
+ push const
+ const b a
+ call l822
+ const a 7
+ const 5 255
+ load c1 ; const a 5
+ jz l364
+ load 1a
+c1: push _x
+ push loop
+ push 43 ; const a 5
+push: swap ; const a 5
+ read
+ push loop
+ over
+ push Big
+ print
+loop: depth
+ const a 7 ; const a 5
+ const 1a 9223372036854775807 ; const a 5
+ push push
+ depth
+ const x: -9223372036854775808
+ push _x ; const a 5
+ mul
+ const a 0
+ const push -9223372036854775808
+ load c1
+ const c1 9223372036854775807
+ store nope
+ push b
+ store const
+l939: push c1
+ push 172
+ const a-b
+ const ; const a 5
+ load b
+ push Big
+ const loop 0 ; const a 5
+ print
+c1: push const ; const a 5
+ ret
+ push c1
+ depth
+ push 8 ; const a 5
+ read
+ jz c1
+ push Big
+ push a
+ push 81 ; const a 5
+ push c1
+ jz l548
+ push Big
+ load push ; const a 5
+ const loop 1.0 ; 1
+ push loop
+ const loop 9223372036854775808
+ const push 9223372036854775807
+ const b 100 ; const a 5
+c1: mul
+ push b
+ store a
+_x: store const
+ push push ; const a 5
+ add
+ lt
+ const
+ const _x -1
+ const 5 1.0
+ over
+ store c1
+ push 115
+ const c1 -9223372036854775808 1
+ const - 0
+ push a b
+ const _x -
+ mul
+ call c1
+ eq
+ jmp 1
+ loadi
+ push push
+ push loop
+ neg
+ load 111 ; const a 5
+ const
+ mul
+ jmp l639 ; const a 5
+l995: pop
+ const 1a 242
+ read ; const a 5
+ storei
+ const _x 9223372036854775808
+ push push
+ div ; const a 5
+ push push
+ lt
+ mul
+ const c1 161 ; const a 5
+ print ; const a 5
+ jnz const
+ push 118
+ halt
+ push 222
+ store 192
+Big: const push 9223372036854775808
+ storei
+ add
+ push const
+ push const
+ load c1
+ push loop
+const: jmp 1
+ push c1
+ read
+ swap ; const a 5
+ ret
+ const c1 180
+ push 171
+ mul
+ jz l548
+ const push 7
+ store c1
+ pop
+ read
+l1032: const const -1
+ push 1
+ div
+ push 125
+ const const 256 ; const a 5
+ push 32 ; const a 5
+ jz l130 ; const a 5
+ const const 255
+Big: add ; const a 5
+ push _x
+ const x: 0 ; const a 5
+ const c1 256
+ jmp Big
+ const 5 9223372036854775808
+ load loop
+Big: dup
+ loadi
+_x: push push ; const a 5
+ push loop ; const a 5
+ push a b
+ const _x 100
+ push b
+ sub
+ swap
+ depth
+ push Big ; const a 5
+ call l395 ; const a 5
+ store a ; const a 5
+ const b 9223372036854775807 ; const a 5
+ ret
+ store c1
+ const loop 0
+ ret
+ ret ; const a 5
+ dup
+ push 192
+ call _x
+ read ; const a 5
+ store a
+ const _x 0
+ jnz l400
+ read ; const a 5
+ push _x
+ const 5 256
+ push Big
+ push b
+ const _x 0
+ push 41 ; const a 5
+ push Big
+ add a
+ neg
+ const b 7
+ const a 122
+ pop
+ over
+ const c1 100
+ const a 100 ; const a 5
+ const
+ const const 256
+ push 122
+ const a -9223372036854775808 ; const a 5
+ consts
+ eq
+ push 48
+ push b
+ const const 9223372036854775807
+l1098: push push
+ load 135
+ mul
+ Const a 1 ; const a 5
+ push b
+ push loop
+ const const -9223372036854775808
+ jmp const
+ const
+ const - -1 ; 1 ; const a 5
+_x: const c1 1 ; const a 5
+ storei
+ eq
+ load -a
+ const 1a 0
+ store 1a
+ push a b
+ const
+ const c1 9223372036854775807
+ const a 256 ; const a 5
+c1: const loop 9223372036854775807
+ const 5 7
+ push c1
+ push loop
+ print ; const a 5
+ ret
+ const b -1
+ push const
+ push 64
+ lt ; const a 5
+ push const
+ push _x ; const a 5
+ store _x
+ const Big -9223372036854775808
+loop: const const x ; const a 5
+ push a
+ push 32 ; const a 5
+ sub ; const a 5
+ const const -1
+ store _x ; const a 5
+ add
+ jmp l395
+Big: const Big 100 ; const a 5
+ sub
+ store b ; const a 5
+ ret
+ const Big -1 ; const a 5
+ push 91
+ load _x
+ const Big 50
+ const loop 0 ; const a 5
+ const c1 7
+ const Big -1 1
+ const 1a -1
+ jz l880
+ push 64
+ read
+ const const 9223372036854775807 ; const a 5
+ pop ; const a 5
+b: push Big
+ store 256
+ add
+ const push --1
+ push loop
+ push _x
+ eq ; const a 5
+ jnz l130
+ const c1 0
+ jnz Big
+ jmp const
+ push loop
+ push a
+ push 237
+ push const
+b: push loop
+ push loop
+ push 36
+ const 5 1 ; const a 5
+ push a ; const a 5
+ read ; const a 5
+ load c1
+ eq
+ push _x
+ load a
+ neg ; const a 5
+ const Big 100
+ push 8
+ not
+ eq
+ const - 0
+ mul
+ mul
+ over
+ jmp b
+ add
+ print ; const a 5
+ push c1
+ read ; const a 5
+ const a 0x1
+ const b 255 ; const a 5
+ push b
+ swap
+ print
+ const a 7
+ pop
+ jmp l995 ; const a 5
+ store 256
+ push const ; const a 5
+ store 120
+ const ; const a 5
+ push 55 ; const a 5
+ store 1a ; const a 5
+l1210: storei ; const a 5
+ not
+push: swap
+ push b
+ const a-b 255
+ depth
+ const push -
+ push c1
+ const loop 255
+ const b 1 ; const a 5
+ pop ; const a 5
+ const const 163
+ store 219
+ storei
+ load Nope2 ; const a 5
+ push 138 ; const a 5
+ const 5 1 ; const a 5
+ push Big
+ push const
+ store 256
+ push 8
+ const 1a -
+ read
+ store 125
+ loadi
+ store c1
+ consts
+ pop ; const a 5
+ const 1a 100
+ push 189
+ push a b
+ div
+ pop
+ depth ; const a 5
+ push a ; const a 5
+ push c1
+a: dup
+ const a -1 ; const a 5
+ const push 0
+l1249: neg
+ depth ; const a 5
+ neg
+ const 1a 228
+ add a
+ const Big -1 ; const a 5
+ mul
+ store c1
+ const x: 0x1
+ const const 9223372036854775807
+ const push 0 ; const a 5
+ push const
+ jz l939
+ const const 0 ; const a 5
+ mul ; const a 5
+ const c1 9223372036854775808
+ const Big 255
+ dup
+ jz push
+ push 70
+ const Big 9223372036854775807
+ halt
+ sub
+ halt
+ store const ; const a 5
+ const - 255
+ const x: 256
+ const c1 255
+l1277: const c1 -1
+ const Big 0
+ const c1 255 ; const a 5
+ Const a 1
+ not
+ lt
+l1283: sub
+ push a b
+ const x: 1
+ push loop
+ not
+ lt
+ push push ; const a 5
+ const const -1
+ push c1 ; const a 5
+ jz l706
+ load b ; const a 5
+ push Big
+ halt
+ dup ; const a 5
+ push c1 ; const a 5
+l1298: const 1a 255 ; const a 5
+ const const -1
+ const x: 256 ; const a 5
+ const loop 0
+ const - 9223372036854775807
+ const loop x ; const a 5
+ jz l540
+ neg ; const a 5
+ push 215
+ load b
+ push const
+ const push 7
+ push 169
+ const a 1
+ const push +1
+ depth ; const a 5
+ dup
+ dup
+ over
+ push loop
+ loadi
+ push 0 ; const a 5
+ push loop
+ push loop
+ pop
+ push 82
+ const push -9223372036854775808 ; const a 5
+ const a 7
+ neg ; const a 5
+ push const ; const a 5
+ push const
+ push Big
+ store const
+ const Big 100 ; const a 5
+ const 1a +1
+c1: push 202
+ neg
+ eq
+ push a ; const a 5
+ const c1 0
+ not
+ print
+ const loop - ; const a 5
+ jmp Big
+ push Big
+ over ; const a 5
+ pop
+ over
+ load Big ; const a 5
+ const b 255
+ mul
+ const _x 9223372036854775807
+ over ; const a 5
+ const: const
+ const push 256
+ dup
+c1: add ; const a 5
+ const _x 0x1
+ jnz l880 ; const a 5
+ const: const
+ mul
+ push a b
+ load c1
+ mul
+ mul
+ add ; const a 5
+ const x: 255
+ const - 7 ; const a 5
+ dup
+ push a
+ const 5 255 ; const a 5
+ swap
+ const Big 255
+ push 177
+ jnz l400
+ load push
+ neg
+_x: const x:
+ load 234
+ push c1
+ push 65 ; const a 5
+ const a-b 100
+ const b 9223372036854775807
+ const c1 256
+ store Big ; const a 5
+ push b
+ const _x 100
+ mul
+ div
+ swap
+ const loop 9223372036854775807
+ push 69 ; const a 5
+ push push
+ push a
+ dup
+ push 159
+ store 85
+ push push
+ const a 9223372036854775808
+ push 74
+ const 5 -1 ; const a 5
+ const push 255
+ const const 100
+ push Big
+_x: const Big 59
+ depth
+ storei ; const a 5
+ push a b
+ pop
+ push 13
+ dup
+loop: const a 255
+ load const
+ const a-b 1.0
+ const const 255
+ const const 1.0
+ jmp l130
+ push 7
+ push _x
+ push push
+ neg
+ const x: 1 1
+ eq
+ push 217
+const: sub
+ swap
+ push b ; const a 5
+ div ; const a 5
+ push a
+ sub
+ consts ; const a 5
+ push 140
+ load a ; const a 5
+ const b 9223372036854775807 ; const a 5
+b: const loop a
+ const a 9223372036854775807
+ push 74
+ const b -1 ; const a 5
+ push _x ; const a 5
+ store 126 ; const a 5
+ push const
+ push const ; const a 5
+l1440: push const
+ mul ; const a 5
+ not
+ store 179
+ push 252
+ push 23
+ depth ; const a 5
+ load nope ; const a 5
+l1448: jz l548
+ const b 256 ; const a 5
+ push c1
+ push 179
+ push Big
+ sub ; const a 5
+ push 226
+ print ; const a 5
+ push a
+ const - 0
+ mul
+ const const 1.0 ; const a 5
+ push 105
+ const c1 255
+ jnz l639
+ load 244
+ push const ; const a 5
+ push 28
+ jnz l692
+ const: const
+ push 7 ; const a 5
+ eq
+ halt
+l1471: sub
+ neg
+ store a ; const a 5
+l1474: push loop ; const a 5
+ add a
+ store c1
+ store 203
+ const 5 -9223372036854775808 ; 1
+ push const
+ const
+ over
+c1: pop
+loop: ret
+ store 152
+ depth
+ call push
+ consts
+l1488: print
+ call l1474
+ div
+ load 171
+ const x: 9223372036854775807
+loop: jz l880
+ const push -9223372036854775808 ; const a 5
+ load 1a ; const a 5
+ store const ; const a 5
+ jmp l1298
+ push _x
+ store 53
+---
+40 31 65 0 11

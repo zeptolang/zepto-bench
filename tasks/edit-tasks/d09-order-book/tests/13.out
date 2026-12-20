@@ -1,0 +1,4859 @@
+open a0 731
+reduced a0 571
+trade Y2 a0 571 4981
+expired Y2 354
+pending s3
+reject a0 not active
+open Y5 826
+open b6 235
+open Y7 566
+open a8 10920
+trades 1 volume 571 notional 2844151 last 4981 vwap 4981.0000
+open X10 120
+trade b11 a8 1308 4994
+open a12 754
+S 5008 75 1
+S 4994 9612 1
+B 4940 566 1
+pending s14
+order Y5 open filled 0 remaining 826
+trade X16 a8 984 4994
+S 5039 120 1
+S 5038 826 1
+S 5035 235 1
+S 5008 75 1
+S 4994 8628 1
+B 4940 566 1
+cancelled s3 793
+open a19 978
+reject b11 not active
+killed X21
+open Y22 487
+killed Y23
+reject b11 not active
+open a25 201
+order X21 cancelled filled 0 remaining 0
+open Y27 568
+S 5039 321 2
+S 5038 826 1
+S 5035 235 1
+S 5034 56 1
+S 5024 487 1
+S 5008 75 1
+S 4994 8628 1
+B 4974 978 1
+B 4940 566 1
+open X29 3780
+expired a30 523
+reject a0 not active
+S 5008 75 1
+S 4994 8628 1
+B 4983 3780 1
+B 4974 978 1
+open b33 715
+order a25 open filled 0 remaining 201
+open Y35 9300
+open a36 300
+pending s37
+open a38 3924
+cancelled b6 235
+open Y40 341
+open X41 541
+trade X42 b33 500 4985
+open a43 2984
+open b44 415
+open b45 1276
+open b46 360
+open Y47 804
+trade b48 b33 215 4985
+trade b48 a8 119 4994
+trade Y49 a8 1336 4994
+pending s50
+trade X29 b51 880 4983
+open X52 880
+trade a53 a8 1064 4994
+order b45 open filled 0 remaining 1276
+order Y40 open filled 0 remaining 341
+reduced a38 3313
+open X57 600
+open a58 328
+cancelled Y35 9300
+open a60 212
+trade a61 a8 1730 4994
+trade X29 a62 119 4983
+open Y63 1526
+open a64 448
+open b65 1252
+trade Y66 a8 1282 4994
+open X67 827
+trade a68 a8 727 4994
+reject Y35 not active
+reduced Y63 1016
+reject a53 not active
+pending s72
+open a73 286
+trade b65 a43 125 4989
+trade b65 a43 125 4989
+trade b65 a43 125 4989
+trade b65 a43 125 4989
+trade b65 a43 125 4989
+trade b65 a43 125 4989
+trade b65 a43 125 4989
+trade b65 a43 125 4989
+trade b65 a43 125 4989
+trade b65 a43 125 4989
+trade b65 a43 2 4989
+trade X29 a43 1732 4983
+open a75 3744
+open Y76 18000
+open a77 1725
+open X78 4640
+open Y79 3104
+open b80 248
+open Y81 821
+trades 25 volume 13819 notional 68961927 last 4983 vwap 4990.3703
+open X83 958
+open Y84 379
+order Y27 open filled 0 remaining 568
+open a86 745
+order a36 open filled 0 remaining 300
+open Y27 568
+trade X29 a86 745 4986
+trade X29 a77 172 4991
+trade X29 a77 132 4991
+open b90 215
+reduced Y63 217
+open X92 2830
+open X93 230
+trades 28 volume 14868 notional 74193761 last 4991 vwap 4990.1642
+reject Y35 not active
+pending s96
+cancelled X92 2830
+pending s98
+expired X99 338
+cancelled s96 603
+reject Y66 duplicate
+open b102 480
+pending s103
+open Y104 2288
+reject s96 not active
+trade b106 Y104 667 4986
+open Y107 1925
+open Y108 1566
+reject b65 not active
+open b110 924
+trade Y111 Y104 62 4986
+S 4994 2785 2
+S 4991 40 1
+S 4986 33 1
+B 4984 215 1
+B 4975 827 1
+B 4974 1008 2
+pending s113
+trade b90 Y114 215 4984
+trade X67 Y114 694 4975
+triggered s14
+trade X67 s14 33 4975
+triggered s113
+trade X67 s113 100 4975
+trade a19 s113 56 4974
+open b115 74
+pending s116
+triggered s116
+trade a19 s116 650 4974
+order X16 filled filled 984 remaining 0
+reject X16 not active
+open b119 786
+open a120 566
+open Y121 899
+trades 36 volume 17345 notional 86526084 last 4974 vwap 4988.5318
+open a123 330
+cancelled b80 248
+killed Y125
+trade a19 a77 272 4974
+trade a36 a77 30 4974
+trade a36 a77 30 4974
+trade a36 a77 30 4974
+trade a36 a77 30 4974
+trade a36 a77 30 4974
+trade a36 a77 30 4974
+trade a36 a77 30 4974
+trade a36 a77 30 4974
+trade a36 a77 30 4974
+trade a36 a77 30 4974
+open a77 849
+trade b127 a77 172 4969
+trade b127 a77 172 4969
+trade b127 a77 148 4969
+open a128 836
+pending s129
+trade Y130 a77 24 4969
+trade Y130 a77 172 4969
+trade Y130 a77 161 4969
+trade Y130 b115 74 4984
+trade Y130 Y104 33 4986
+trade Y130 Y104 762 4986
+trade Y130 Y104 762 4986
+trade Y130 Y104 2 4986
+trade Y130 a8 1325 4994
+reject Y66 not active
+order b115 filled filled 74 remaining 0
+killed Y133
+open b134 3760
+reject a86 not active
+reduced a38 2878
+open Y137 910
+open a138 4735
+open b139 1970
+cancelled Y63 217
+killed a141
+open X142 465
+reject Y114 not active
+reject s116 not active
+S 5004 1265 2
+S 5002 1276 1
+S 5000 836 1
+S 4995 1069 2
+S 4994 1933 3
+B 4968 786 1
+B 4967 465 1
+B 4966 448 1
+B 4964 91 1
+B 4954 901 2
+open a146 801
+killed Y147
+open X148 598
+trade X149 X148 216 4990
+open Y150 345
+open X151 925
+open a152 53
+expired Y153 512
+killed a154
+cancelled Y150 345
+open b156 414
+open Y157 514
+open a158 776
+order X92 cancelled filled 0 remaining 0
+open a160 679
+open a161 1146
+open X162 1028
+open b163 1602
+cancelled b110 924
+S 4990 382 1
+B 4974 1602 1
+cancelled a158 776
+trade Y167 X148 382 4990
+trade Y167 a152 53 4992
+trade Y167 a8 440 4994
+killed a168
+order s98 pending filled 0 remaining 657
+trades 63 volume 22815 notional 113794889 last 4994 vwap 4987.7225
+order b139 open filled 0 remaining 1970
+killed a172
+order X162 open filled 0 remaining 1028
+open X174 566
+trade b163 X175 90 4974
+cancelled a161 1146
+order b163 open filled 90 remaining 1512
+open Y178 18
+open a179 10240
+open Y137 910
+trades 64 volume 22905 notional 114242549 last 4974 vwap 4987.6686
+reject Y104 not active
+open X183 1928
+open X184 671
+order a158 cancelled filled 0 remaining 0
+trade b186 a179 817 4985
+open b187 2936
+open a188 358
+open a189 272
+open b190 374
+trade b190 a191 374 4980
+trade b163 a191 101 4974
+expired b192 952
+cancelled Y107 1925
+open Y194 33
+order X92 cancelled filled 0 remaining 0
+reject a172 not active
+open X197 134
+open a198 128
+expired a199 118
+cancelled b187 2936
+open Y201 40
+reject b186 not active
+open b203 119
+order Y194 open filled 0 remaining 33
+reject X92 not active
+reject Y104 not active
+open Y207 461
+killed b208
+open Y209 24
+trade a210 a179 1640 4985
+trade Y211 a179 349 4985
+trade b203 X212 119 4980
+trade b163 X212 1411 4974
+trade b119 X212 406 4968
+open Y137 910
+open a214 965
+open b215 1620
+order a138 open filled 0 remaining 4735
+open Y217 191
+trade Y218 b215 412 4982
+open Y219 267
+open Y220 2192
+trade X221 b215 232 4982
+open b222 574
+open Y219 267
+open b224 656
+open a225 667
+order a161 cancelled filled 0 remaining 0
+open a227 6744
+open X228 78
+reduced b139 1775
+open b230 281
+killed a231
+trade a232 b215 538 4982
+pending s233
+killed Y234
+reject Y235 would trade
+cancelled b156 414
+reject b187 not active
+trades 75 volume 29304 notional 146112019 last 4982 vwap 4986.0776
+trade X239 b215 438 4982
+trade X239 a179 162 4985
+trade a240 a179 438 4985
+killed X241
+open a242 896
+open X243 397
+trade X244 a179 157 4985
+open a245 91
+open X246 644
+trade Y247 a179 153 4985
+pending s248
+open b249 70
+trade a250 a179 47 4985
+trades 81 volume 30699 notional 153064780 last 4985 vwap 4985.9859
+cancelled X243 397
+trade X253 a179 937 4985
+open Y254 4875
+trade X255 a179 284 4985
+open Y256 232
+pending s257
+triggered s257
+trade Y256 s257 232 4983
+trade a225 s257 241 4971
+triggered s233
+trade a225 s233 70 4971
+expired a258 2964
+order X228 open filled 0 remaining 78
+open a260 128
+trade b261 a179 136 4985
+trade b261 a179 1328 4985
+open Y262 316
+trade b263 a179 796 4985
+trades 89 volume 34723 notional 173119602 last 4985 vwap 4985.7329
+open b265 497
+trade b266 a179 118 4985
+open b267 380
+open b268 18660
+open Y269 221
+trade a270 b267 380 4982
+trade a270 a179 2220 4985
+reject a250 not active
+reject Y247 not active
+open b273 741
+open a274 2965
+reject b267 not active
+open Y276 2084
+order a260 open filled 0 remaining 128
+open a278 808
+reject X239 not active
+reject b186 not active
+killed b281
+reject a161 not active
+expired X283 932
+trades 92 volume 37441 notional 186667692 last 4985 vwap 4985.6492
+order b268 open filled 0 remaining 18660
+open a286 773
+reject X283 duplicate
+cancelled b230 281
+open Y289 1284
+open a290 513
+open a291 508
+open Y292 8
+order Y157 open filled 0 remaining 514
+order b261 filled filled 1464 remaining 0
+killed b295
+trade X296 Y276 325 4981
+open X297 51
+open b298 1990
+open Y220 2192
+open a300 99
+cancelled Y219 267
+open b302 928
+reduced Y262 133
+open Y304 1048
+S 4991 2 1
+S 4990 134 1
+S 4989 1800 3
+S 4986 191 1
+S 4985 658 1
+S 4981 1759 1
+S 4980 928 1
+B 4974 6220 1
+B 4971 356 1
+B 4968 1051 2
+B 4967 465 1
+B 4966 1189 2
+B 4965 773 1
+B 4963 995 1
+order X239 filled filled 600 remaining 0
+open X307 1736
+cancelled a227 6744
+open Y309 2090
+cancelled Y220 2192
+trade a311 b302 60 4980
+open Y312 136
+trade Y313 b302 365 4980
+open b314 13680
+order a242 open filled 0 remaining 896
+open a316 104
+open a317 914
+trade b318 b302 203 4980
+trade a319 b302 300 4980
+trade a319 Y276 264 4981
+open Y320 537
+open Y321 1266
+killed b322
+open Y323 922
+trade X324 Y276 300 4981
+trade a316 a325 104 4976
+trade b268 a325 1980 4974
+trade b268 Y326 60 4974
+killed Y327
+open X328 682
+trade Y329 Y276 99 4981
+reject b261 not active
+reduced a278 497
+open b332 6
+trade X333 Y276 720 4981
+trade X334 Y276 171 4981
+trade b335 Y276 205 4981
+trade b335 a179 658 4985
+trade b335 Y217 191 4986
+trade b335 X228 78 4989
+trade b335 Y304 1048 4989
+trade b335 X197 134 4990
+trade b335 Y209 2 4991
+trade b335 Y209 2 4991
+trade b335 Y209 2 4991
+trade b335 Y209 2 4991
+trade b335 Y209 2 4991
+trade b335 Y209 2 4991
+trade b335 Y209 2 4991
+trade b335 Y209 2 4991
+trade b335 Y209 2 4991
+trade b335 Y209 2 4991
+trade b335 Y209 2 4991
+trade b335 Y209 2 4991
+trade b335 b332 6 4993
+trade b335 a8 248 4994
+open a336 244
+open a337 552
+open b338 3528
+open a339 152
+reject b340 would trade
+trade b341 a8 357 4994
+trade b341 b44 415 4994
+trade b341 a138 227 4994
+order b314 open filled 0 remaining 13680
+open X343 872
+trade Y344 a138 246 4994
+trade Y344 a138 236 4994
+order a311 filled filled 60 remaining 0
+killed X346
+reject Y66 duplicate
+order X297 open filled 0 remaining 51
+open b349 443
+open b340 2716
+order Y321 open filled 0 remaining 1266
+open X352 255
+open X353 189
+trades 130 volume 46465 notional 231637098 last 4994 vwap 4985.1953
+trade a355 a138 237 4994
+trade a355 a138 473 4994
+trade a355 a138 214 4994
+open b356 408
+cancelled Y292 8
+open X358 200
+order X307 open filled 0 remaining 1736
+order b314 open filled 0 remaining 13680
+order b314 open filled 0 remaining 13680
+cancelled X352 255
+open X363 1432
+open Y364 2140
+open b365 6888
+cancelled X353 189
+open X367 611
+order b338 open filled 0 remaining 3528
+open X369 772
+cancelled Y364 2140
+trade a339 Y371 152 4988
+trade b356 Y371 75 4984
+open Y372 267
+open Y373 932
+killed b374
+order Y262 open filled 0 remaining 133
+open Y376 548
+open X377 329
+trade Y378 a138 259 4994
+trade Y378 a138 473 4994
+trade Y378 a138 473 4994
+trade Y378 a138 473 4994
+trade Y378 a138 130 4994
+open Y379 278
+order Y364 cancelled filled 0 remaining 0
+trade Y381 a138 343 4994
+trade Y381 a138 473 4994
+trade Y381 a138 473 4994
+trade Y381 a138 5 4994
+trade Y381 a73 286 4995
+trade Y381 Y108 630 4995
+reduced Y376 471
+trade X383 Y108 153 4995
+trade X383 Y108 519 4995
+open b384 564
+reject a319 not active
+open b386 870
+open Y387 398
+open b388 738
+open b389 74
+trade Y390 Y108 264 4995
+trade Y390 Y194 33 4996
+trade Y390 a128 470 5000
+cancelled a337 552
+open a392 756
+open X393 1824
+order a300 open filled 0 remaining 99
+trade Y372 b395 70 4991
+open b396 7456
+order Y381 filled filled 2210 remaining 0
+open b398 135
+order Y309 open filled 0 remaining 2090
+open a400 912
+trades 152 volume 53143 notional 264989896 last 4991 vwap 4986.3556
+open Y402 3775
+trade b403 a128 366 5000
+trade b403 a317 91 5000
+trade b403 a317 91 5000
+trade b403 a317 91 5000
+trade b403 a317 91 5000
+trade b403 a317 91 5000
+trade b403 a317 91 5000
+trade b403 a317 91 5000
+trade b403 a317 91 5000
+trade b403 a317 91 5000
+trade b403 a317 91 5000
+trade b403 a317 4 5000
+trade b403 b45 1276 5002
+trade b403 a189 272 5002
+trade b403 Y40 48 5004
+open a404 158
+open X405 944
+cancelled Y376 471
+open Y407 292
+order X363 open filled 0 remaining 1432
+trade b396 Y409 216 4997
+reject Y410 would trade
+trade b411 a404 158 5002
+trade b411 Y40 94 5004
+pending s412
+trade X413 Y40 199 5004
+trade X413 X246 644 5004
+trade X413 b365 688 5004
+trade X413 b365 688 5004
+trade X413 b365 688 5004
+trade X413 b365 549 5004
+trade b396 a414 35 4997
+open Y415 1580
+open Y416 17
+trade b417 b365 139 5004
+trade b417 b365 249 5004
+reject a337 not active
+reject X346 not active
+order Y415 open filled 0 remaining 1580
+trade X421 b365 60 5004
+trade b396 b365 379 5004
+trade b396 b365 688 5004
+trade b396 b365 688 5004
+trade b396 b365 688 5004
+trade b396 b365 688 5004
+trade b396 b365 688 5004
+trade b396 b365 8 5004
+trade b396 Y121 899 5005
+trade b396 a198 128 5006
+trade b396 Y27 56 5007
+trade b396 X151 925 5007
+trade b396 a336 244 5007
+trade b396 Y27 56 5007
+trade b396 Y27 56 5007
+trade b396 Y27 56 5007
+trade b396 Y27 56 5007
+trade b396 Y27 56 5007
+trade b396 Y27 56 5007
+trade b396 Y27 56 5007
+trade b396 Y27 56 5007
+trade b396 Y27 56 5007
+trade b396 Y27 8 5007
+trade b396 a12 75 5008
+trade b396 b139 539 5008
+open b423 276
+open X424 275
+order Y390 filled filled 767 remaining 0
+open a426 2380
+reduced X363 583
+pending s428
+killed X429
+open a430 290
+open b431 855
+open a432 337
+reject X353 not active
+killed b434
+open b435 1012
+trade Y436 X424 275 5004
+trade Y436 b139 446 5008
+trade Y436 a12 75 5008
+trade Y436 b139 790 5008
+trade Y436 a12 75 5008
+trade Y436 a12 75 5008
+trade Y436 a12 75 5008
+trade Y436 a12 75 5008
+trade Y436 a12 75 5008
+trade Y436 a12 75 5008
+trade Y436 a12 75 5008
+trade Y436 a12 75 5008
+trade Y436 a12 4 5008
+trade Y436 a58 328 5009
+trade Y436 a274 222 5010
+triggered s72
+trade s72 a274 962 5010
+pending s437
+reject b365 not active
+open b439 39
+trade Y372 a440 71 4991
+pending s441
+cancelled Y415 1580
+trade Y372 b443 126 4991
+trade b389 b443 74 4986
+open b443 1855
+trades 223 volume 71604 notional 357379784 last 4986 vwap 4991.0589
+trade b445 b443 1520 4985
+open a446 1002
+killed X447
+open b448 672
+trade b356 a446 129 4984
+trade b356 a446 204 4984
+trade b340 a446 669 4983
+reject b389 not active
+open Y451 1568
+trade b452 b443 204 4985
+killed Y453
+open b454 22
+open X455 369
+killed a456
+trade b457 b443 131 4985
+trade b457 Y451 1568 4990
+trade b457 a274 298 5010
+trade b457 a274 127 5010
+triggered s441
+trade s441 a274 765 5010
+open Y458 4705
+killed X459
+trade Y458 X460 189 5001
+killed b461
+open Y462 118
+open Y463 1325
+trade Y458 Y464 393 5001
+reduced Y402 3206
+reject X383 not active
+pending s467
+open X468 1368
+open a469 2404
+open a470 961
+trade Y458 a471 88 5001
+open Y472 897
+open a473 488
+trade Y458 X474 109 5001
+trade Y458 b475 789 5001
+trade Y458 b475 1251 5001
+trades 239 volume 80038 notional 399504297 last 5001 vwap 4991.4328
+S 5017 633 3
+S 5016 3528 1
+S 5014 880 1
+S 5013 1716 3
+S 5012 348 2
+S 5011 682 1
+S 5010 590 1
+S 5004 2404 1
+B 5001 317 1
+B 4983 827 2
+B 4980 1650 2
+B 4979 118 1
+B 4974 6383 4
+B 4972 583 1
+B 4971 356 1
+B 4970 932 1
+trade b478 a469 766 5004
+open X479 4135
+pending s480
+order Y415 cancelled filled 0 remaining 0
+cancelled Y458 1886
+S 5004 1638 1
+B 4983 827 2
+open a484 88
+reject a188 duplicate
+reject b475 not active
+open b487 1142
+cancelled a432 337
+trade b487 b454 22 4998
+open X490 138
+open a491 332
+trade b487 Y492 92 4998
+trade b487 Y492 114 4998
+trade b487 Y492 114 4998
+trade b487 Y492 114 4998
+trade b487 Y492 114 4998
+trade b487 Y492 114 4998
+trade b487 Y492 114 4998
+trade b487 Y492 80 4998
+killed X493
+open a494 865
+order X490 open filled 0 remaining 138
+killed X496
+trade b497 a469 255 5004
+cancelled a470 961
+trade b487 X499 34 4998
+trade b487 X499 114 4998
+trade b487 X499 114 4998
+trade b487 X499 2 4998
+trade a491 X499 332 4992
+open X499 1804
+expired X500 938
+open a494 865
+open a502 80
+trades 255 volume 82533 notional 411978441 last 4992 vwap 4991.6814
+reject a471 not active
+trade X505 X499 240 4987
+trade X505 X499 240 4987
+trade X505 X499 240 4987
+trade X505 X499 240 4987
+trade X505 X499 240 4987
+trade X505 X499 176 4987
+cancelled b423 276
+open Y507 862
+open a508 366
+open Y509 1464
+open a510 340
+trade b340 X511 689 4983
+trade b340 X511 1358 4983
+trade b388 X511 217 4980
+open a512 1225
+pending s513
+triggered s513
+trade b388 s513 521 4980
+trade a400 s513 255 4980
+order Y453 cancelled filled 0 remaining 0
+S 5001 340 1
+S 5000 366 1
+S 4997 865 1
+S 4987 64 1
+B 4980 657 1
+B 4979 118 1
+B 4974 6046 3
+B 4972 583 1
+trade Y516 X499 64 4987
+trade Y516 X499 240 4987
+trade Y516 X499 124 4987
+open Y516 484
+order s467 pending filled 0 remaining 165
+trade a518 a494 185 4997
+trade b519 a494 575 4997
+open Y520 4460
+trade Y520 b521 14 4994
+cancelled a510 340
+open X523 3592
+open b524 1768
+open Y525 15320
+open Y526 707
+open a527 836
+pending s528
+open X529 908
+open a530 591
+trade Y520 X531 142 4994
+open a532 843
+open b533 2148
+trade X523 Y526 235 4996
+trade X523 Y526 235 4996
+trade X523 Y526 235 4996
+trade X523 Y526 2 4996
+trade X523 a494 105 4997
+trade X523 a508 366 5000
+trade X523 a469 1383 5004
+trade X523 Y525 1031 5006
+trade a535 Y525 484 5006
+killed X536
+trade b537 Y525 373 5006
+open X538 959
+reject X499 not active
+trade Y520 b540 290 4994
+trade b533 b540 14 4994
+open a541 291
+trade X542 Y525 442 5006
+reject b318 duplicate
+trade b533 Y544 2134 4994
+trade Y520 Y544 446 4994
+trade Y520 Y544 446 4994
+trade Y520 Y544 446 4994
+trade Y520 Y544 76 4994
+open Y545 772
+trade Y520 b546 308 4994
+open X547 1536
+expired X548 186
+killed b549
+trade Y520 a550 62 4994
+trade Y520 a550 354 4994
+open Y551 243
+open a552 756
+open Y553 2024
+open a554 3068
+trade b555 Y525 643 5006
+killed b556
+expired Y557 3068
+expired Y558 806
+open Y559 481
+reduced X547 1299
+trade Y561 Y525 3495 5006
+open Y562 1370
+trade X563 Y525 385 5006
+trade b564 Y525 431 5006
+open a565 353
+killed a566
+reject b487 not active
+killed b568
+reject b568 not active
+cancelled a532 843
+reject b564 not active
+open X572 632
+order b564 filled filled 431 remaining 0
+trades 298 volume 102714 notional 512820751 last 5006 vwap 4992.7055
+trade Y575 Y525 5 5006
+cancelled a565 353
+reject b540 not active
+order X505 filled filled 1376 remaining 0
+open a579 2775
+killed Y580
+trade a552 a581 75 5000
+trade a552 a581 60 5000
+reject X536 not active
+open a583 2600
+open X584 883
+trade b585 a583 345 5003
+reject X523 not active
+order a579 open filled 0 remaining 2775
+trade b588 a583 144 5003
+pending s589
+triggered s589
+trade s589 a583 845 5003
+open Y590 175
+S 5013 2576 5
+S 5012 348 2
+S 5011 682 1
+S 5010 590 1
+S 5006 371 1
+S 5005 925 1
+S 5003 1266 1
+B 5000 15 1
+B 4994 92 1
+B 4989 484 1
+B 4987 291 1
+B 4983 591 1
+B 4980 657 1
+B 4979 118 1
+trade a552 a592 15 5000
+trade a552 a592 75 5000
+trade a552 a592 75 5000
+trade a552 a592 75 5000
+trade a552 a592 75 5000
+trade a552 a592 75 5000
+trade a552 a592 75 5000
+trade a552 a592 75 5000
+trade a552 a592 75 5000
+trade a552 a592 6 5000
+open a592 1185
+open b593 219
+trade Y520 Y594 92 4994
+trade Y520 Y594 446 4994
+trade Y520 Y594 446 4994
+trade Y520 Y594 216 4994
+open Y595 525
+killed X596
+trade X597 a592 602 4995
+trade X597 a592 583 4995
+trade X597 a583 555 5003
+open b598 3720
+open b599 562
+killed Y600
+open Y601 771
+open Y602 219
+open a603 956
+trade b598 a604 1860 5000
+trade b598 a604 1860 5000
+trade Y520 a604 230 4994
+trade Y520 a604 446 4994
+trade Y516 a604 484 4989
+trade a541 a604 291 4987
+open a604 29
+trade Y605 a604 29 4984
+open Y605 1679
+open Y606 3256
+open Y607 60
+trades 328 volume 112949 notional 563974696 last 4984 vwap 4993.1801
+cancelled X572 632
+open X610 3636
+expired X611 19
+trade a612 Y607 60 4996
+open a612 394
+trade a612 b613 36 5000
+open a614 412
+open b615 42
+open Y616 399
+open X617 8
+open Y618 4285
+order Y606 open filled 0 remaining 3256
+open a620 3
+open a621 3775
+open a622 318
+open Y623 2625
+open a554 3068
+trade a612 a625 262 5000
+open Y626 95
+trade X627 a583 711 5003
+trade X627 a579 925 5005
+trade X627 a579 925 5005
+trade X627 a579 925 5005
+trade X627 Y525 371 5006
+trade X627 Y525 108 5006
+killed b628
+S 5010 590 1
+S 5008 318 1
+S 5006 7552 1
+B 5000 495 2
+B 4997 3 1
+B 4984 170 1
+S 5008 318 1
+S 5006 7552 1
+B 5000 495 2
+B 4997 3 1
+open b631 353
+open X632 792
+trade a612 Y633 96 5000
+trade Y616 Y633 238 5000
+open Y634 495
+open b635 507
+expired Y636 269
+open Y637 278
+killed b638
+cancelled Y551 243
+order a604 filled filled 5200 remaining 0
+trade Y616 Y623 161 5000
+trade Y637 Y623 278 5000
+trade a620 Y623 3 4997
+trade Y605 Y623 170 4984
+trade Y605 Y623 170 4984
+trade Y605 Y623 170 4984
+trade Y605 Y623 170 4984
+trade Y605 Y623 170 4984
+trade Y605 Y623 170 4984
+trade Y605 Y623 170 4984
+trade Y605 Y623 170 4984
+trade Y605 Y623 170 4984
+trade Y605 Y623 149 4984
+trade a530 Y623 504 4983
+pending s642
+open Y643 374
+trade a530 X644 87 4983
+trade a400 X644 605 4980
+pending s645
+reject Y637 not active
+open b647 110
+open Y648 248
+pending s649
+triggered s649
+trade a400 s649 52 4980
+trade a621 s649 145 4980
+reject Y594 not active
+reject X627 not active
+pending s652
+open a653 510
+pending s654
+pending s655
+open a656 2130
+S 5013 2576 5
+S 5012 348 2
+S 5011 682 1
+S 5010 590 1
+S 5008 318 1
+S 5006 7552 1
+B 4980 1742 1
+B 4979 118 1
+B 4978 1370 1
+B 4977 792 1
+B 4974 6046 3
+B 4972 583 1
+open X658 661
+open Y659 371
+cancelled Y618 4285
+trade a661 Y525 4696 5006
+open a662 207
+order Y602 open filled 0 remaining 219
+reject a430 duplicate
+reject a612 not active
+order b635 open filled 0 remaining 507
+open a667 374
+cancelled a621 3630
+open Y669 3790
+open Y670 756
+open a671 839
+open a672 1988
+open X673 832
+open b674 781
+open a675 594
+open X676 738
+cancelled a675 594
+trade b678 Y525 685 5006
+reject a621 not active
+reduced X632 754
+trade a667 X681 187 4985
+trade a667 X681 187 4985
+open X681 154
+trade a682 X681 154 4984
+trade a682 Y525 817 5006
+open b683 1132
+reduced Y606 2983
+S 5011 682 1
+S 5010 590 1
+S 5008 318 1
+S 5006 1354 1
+B 4984 113 1
+B 4980 390 1
+B 4979 118 1
+B 4978 1370 1
+open Y686 472
+open Y687 952
+trade b688 Y525 508 5006
+killed a689
+open X690 579
+trade Y686 b691 421 4992
+pending s692
+triggered s692
+trade Y686 s692 51 4992
+trade X690 s692 579 4991
+trade b683 s692 113 4984
+trade b683 s692 78 4984
+open b693 434
+open Y694 190
+order X644 filled filled 692 remaining 0
+order Y618 cancelled filled 0 remaining 0
+open a697 302
+killed X698
+trade Y694 b699 190 4988
+trade b683 b699 35 4984
+trade b683 b699 113 4984
+trade b683 b699 113 4984
+trade b683 b699 113 4984
+trade b683 b699 113 4984
+trade b683 b699 113 4984
+trade b683 b699 22 4984
+expired Y700 458
+reject b691 not active
+trade b702 Y525 463 5006
+open a703 1012
+S 5015 738 1
+S 5014 1186 2
+S 5013 2576 5
+S 5012 348 2
+S 5011 682 1
+S 5010 590 1
+S 5008 318 1
+S 5006 1395 2
+B 4984 91 1
+B 4980 390 1
+B 4979 118 1
+B 4978 1370 1
+B 4977 754 1
+B 4974 6046 3
+B 4972 583 1
+B 4971 356 1
+open X705 108
+killed X706
+trade X705 a707 108 4995
+open a707 6996
+reduced a697 195
+trade a709 a707 1514 4987
+open X710 842
+order Y618 cancelled filled 0 remaining 0
+S 5008 318 1
+S 5006 1395 2
+S 4987 5482 1
+B 4984 91 1
+B 4980 390 1
+B 4979 118 1
+reduced b674 270
+open a714 962
+open b674 270
+open a716 232
+trade Y717 a707 475 4987
+trade b718 a707 1664 4987
+open a719 3995
+trades 382 volume 134632 notional 672318014 last 4987 vwap 4993.7460
+open a721 300
+open X722 112
+trade a723 a721 30 4986
+trade a723 a721 30 4986
+trade a723 a721 30 4986
+trade a723 a721 30 4986
+trade a723 a721 30 4986
+trade a723 a721 30 4986
+trade a723 a721 30 4986
+trade a723 a721 30 4986
+trade a723 a721 30 4986
+trade a723 a721 30 4986
+trade a723 a707 895 4987
+trade b683 Y724 91 4984
+trade b683 Y724 113 4984
+trade b683 Y724 113 4984
+trade b683 Y724 2 4984
+trade Y462 Y724 118 4979
+trade Y562 Y724 459 4978
+triggered s652
+trade Y562 s652 719 4978
+open Y725 837
+trade b726 a707 472 4987
+open X727 3410
+reject s692 not active
+order a671 open filled 0 remaining 839
+order a671 open filled 0 remaining 839
+open Y731 997
+open Y732 2912
+trade Y643 a707 374 4987
+trade a734 a707 188 4987
+killed X735
+trade Y736 a707 1136 4987
+open b737 4168
+open a738 6336
+trade a672 a707 278 4987
+trade a672 a714 962 4989
+trade a672 a738 633 4991
+trade a672 a738 115 4991
+pending s740
+open a741 2415
+trade b737 Y742 390 4985
+trade b737 X743 26 4985
+trade b737 X743 166 4985
+order b674 open filled 0 remaining 270
+open b745 586
+open X746 1384
+order Y731 open filled 0 remaining 997
+reduced Y731 698
+expired X749 2428
+open a750 7780
+open X751 2440
+trade a752 a738 518 4991
+trade a752 a738 633 4991
+trade a752 a738 337 4991
+trade X753 a738 296 4991
+trade X753 a738 64 4991
+killed X754
+open Y732 2912
+order Y732 open filled 0 remaining 2912
+pending s757
+triggered s757
+trade b737 s757 250 4985
+trade b737 s757 229 4985
+reject a709 not active
+open b759 575
+reduced X710 813
+open b761 1074
+trade b737 Y762 187 4985
+trade b737 Y762 416 4985
+trade b737 Y762 350 4985
+reject a734 not active
+open a764 938
+order a752 filled filled 1488 remaining 0
+trade Y766 a738 564 4991
+open Y767 3252
+trades 422 volume 146026 notional 729137625 last 4991 vwap 4993.2041
+pending s769
+open a770 236
+trade a771 a738 5 4991
+trade a771 a738 432 4991
+reject Y742 not active
+trade a773 a738 201 4991
+trade a773 a738 633 4991
+trade a773 a738 238 4991
+open a774 542
+trade a775 a738 395 4991
+trade a775 a738 633 4991
+trade a775 a738 633 4991
+trade a775 a738 6 4991
+open a775 2643
+open Y776 232
+killed a777
+pending s778
+reject a721 not active
+reject X753 not active
+open a781 988
+S 5008 550 2
+S 5006 1395 2
+S 5005 1384 1
+S 5004 99 1
+S 5000 586 1
+S 4999 938 1
+S 4996 244 1
+B 4993 431 1
+B 4985 66 1
+B 4984 2912 1
+B 4978 192 1
+B 4977 754 1
+B 4974 7377 4
+B 4972 583 1
+reject b718 not active
+open b784 600
+killed a785
+order a774 open filled 0 remaining 542
+pending s787
+triggered s787
+trade a775 s787 431 4993
+trade a775 s787 95 4993
+trade a775 Y788 336 4993
+trade a775 Y788 401 4993
+open Y789 58
+open X790 3490
+open Y791 14820
+S 5008 550 2
+S 5006 1395 2
+S 5005 1384 1
+S 5004 99 1
+S 5000 586 1
+S 4999 938 1
+S 4996 244 1
+B 4993 30 1
+B 4985 66 1
+B 4984 7852 2
+B 4978 192 1
+B 4977 754 1
+B 4974 7377 4
+B 4972 583 1
+reject a721 not active
+order a723 filled filled 1195 remaining 0
+trade a795 X751 244 4996
+trade a795 X751 244 4996
+trade a795 X751 64 4996
+pending s796
+open Y797 1776
+open a798 1400
+S 4999 938 1
+S 4996 180 1
+B 4993 30 1
+B 4985 66 1
+trade X800 X751 180 4996
+trade X800 X751 244 4996
+trade X800 X751 244 4996
+trade X800 X751 82 4996
+pending s801
+open Y802 465
+open Y803 197
+open X804 3468
+open a805 1936
+open Y806 197
+killed X807
+cancelled a770 236
+trade a809 X751 162 4996
+trade a809 X751 10 4996
+reject a770 not active
+open a811 784
+order a723 filled filled 1195 remaining 0
+killed b813
+trades 444 volume 151939 notional 758659304 last 4996 vwap 4993.1835
+open Y791 14820
+pending s816
+open b817 643
+trade b817 X818 643 4995
+trade Y791 X818 220 4994
+killed X819
+reduced b761 367
+killed b821
+open a822 2080
+open a823 313
+trade Y791 X824 3920 4994
+order a764 open filled 0 remaining 938
+pending s826
+trade Y791 b827 800 4994
+trade Y791 b827 788 4994
+cancelled a774 542
+trade Y829 X751 234 4996
+trade Y829 X751 235 4996
+triggered s826
+trade s826 X751 9 4996
+trade s826 X751 244 4996
+trade s826 X751 244 4996
+trade s826 a764 403 4999
+open a830 3292
+open a831 166
+trade Y832 a764 527 4999
+reject b190 duplicate
+order b737 open filled 2014 remaining 2154
+order Y829 filled filled 469 remaining 0
+open a836 5808
+cancelled Y732 2912
+killed a838
+trade b839 a764 8 4999
+trade b839 b745 586 5000
+trade b839 Y731 99 5004
+trade b839 Y731 99 5004
+trade b839 Y731 99 5004
+trade b839 Y731 99 5004
+trade b839 Y731 99 5004
+trade b839 Y731 99 5004
+trade b839 Y731 99 5004
+trade b839 Y731 5 5004
+trade b839 X746 452 5005
+open b840 179
+pending s841
+trade X804 X746 932 5005
+trade X804 Y525 383 5006
+trade X804 a703 1012 5006
+trade X804 a622 318 5008
+trade X804 a716 232 5008
+trade X804 a274 590 5010
+trade X804 a274 1 5010
+triggered s480
+trade s480 X328 135 5011
+triggered s778
+trade s778 X328 98 5011
+open Y843 936
+open b844 246
+killed b845
+trade Y791 X790 3490 4994
+triggered s841
+trade Y791 s841 158 4994
+reduced Y791 2868
+open a848 333
+order Y802 open filled 0 remaining 465
+reject Y742 not active
+open a851 157
+order X790 filled filled 3490 remaining 0
+open Y791 2868
+trade Y803 X328 197 5011
+order Y829 filled filled 469 remaining 0
+open X856 719
+open a857 292
+trades 479 volume 169496 notional 846413153 last 5011 vwap 4993.7058
+pending s859
+open Y860 243
+open Y861 2812
+S 5015 738 1
+S 5014 1186 2
+S 5013 2634 6
+S 5012 348 2
+S 5011 1501 3
+B 4997 2868 1
+B 4993 814 2
+B 4985 66 1
+B 4983 179 1
+B 4978 192 1
+trades 479 volume 169496 notional 846413153 last 5011 vwap 4993.7058
+open a864 867
+open b865 1564
+trade b865 a866 640 5009
+open a867 438
+open a868 7144
+trade Y869 X328 252 5011
+trade Y869 a823 139 5011
+trade a870 a823 174 5011
+trade a870 Y843 936 5011
+trade a870 a123 206 5012
+reject Y742 not active
+trade b865 b872 885 5009
+open Y873 1180
+open a874 2444
+open b875 1332
+open a750 7780
+open a877 193
+killed X878
+open b879 16520
+trades 486 volume 172728 notional 862605861 last 5009 vwap 4994.0129
+open X881 112
+order a867 open filled 0 remaining 438
+open X883 3345
+open a836 5808
+open b885 7960
+pending s886
+trade X887 a123 124 5012
+trade X887 Y178 18 5012
+trade X887 Y201 40 5013
+trade X887 Y254 910 5013
+trade X883 Y888 366 5010
+trade b889 Y254 715 5013
+trade b889 X297 51 5013
+trade b889 a484 88 5013
+pending s890
+open b891 3790
+open a892 19520
+open a822 2080
+trade X883 b894 749 5010
+trade X883 b894 1115 5010
+trade X883 b894 944 5010
+trade X883 X895 171 5010
+trade b865 X895 39 5009
+trade a867 X895 124 5005
+open X896 70
+open a805 1936
+trades 500 volume 178182 notional 889935438 last 5005 vwap 4994.5305
+trade a867 X899 22 5005
+trade a867 X899 146 5005
+trade a867 X899 146 5005
+trade a750 X899 321 5001
+open X900 3916
+killed Y901
+open X902 2130
+open Y903 791
+open X904 772
+trade a905 Y545 633 5013
+trade a750 b906 457 5001
+trade a750 b906 219 5001
+cancelled X902 2130
+reject s886 is a stop
+open X909 204
+killed b910
+order X899 filled filled 635 remaining 0
+killed a912
+S 5014 1186 2
+S 5013 2689 4
+B 5001 559 1
+B 4997 4131 2
+open b914 938
+open b915 406
+open X916 542
+killed a917
+trade b914 b918 241 5010
+trade b914 Y919 697 5010
+trade a750 Y919 114 5001
+open a920 265
+order a798 open filled 0 remaining 1400
+order X887 filled filled 1092 remaining 0
+reject b889 not active
+trade a750 X924 445 5001
+trade a750 X924 475 5001
+pending s925
+killed a926
+open X927 9120
+order b885 open filled 0 remaining 7960
+trade a750 X929 303 5001
+trade a750 X929 778 5001
+trade a750 X929 778 5001
+trade a750 X929 778 5001
+trade a750 X929 778 5001
+trade a750 X929 13 5001
+open X930 929
+open b931 112
+trade b932 X927 503 5005
+open X933 1200
+open X934 2376
+reject X924 not active
+open a936 80
+open b937 265
+expired Y938 152
+reject b918 not active
+open Y940 653
+open b941 577
+open X909 204
+trade a750 Y943 765 5001
+trade a750 Y943 778 5001
+trade a750 Y943 661 5001
+pending s944
+open a945 4735
+killed Y946
+cancelled X934 2376
+open b937 265
+killed a949
+trade a750 b950 117 5001
+trade Y791 b950 1195 4997
+order b931 open filled 0 remaining 112
+S 5013 2689 4
+S 5005 9194 2
+B 4997 3743 4
+B 4993 814 2
+open b953 810
+trade b953 Y954 333 5004
+reject s890 is a stop
+open a956 1128
+open b931 112
+trade b953 a958 296 5004
+reject b910 not active
+order X916 open filled 0 remaining 542
+open X961 2368
+reject a912 not active
+reject b963 would trade
+cancelled b879 16520
+trade b953 Y965 128 5004
+killed a966
+S 5013 2689 4
+S 5005 9194 2
+B 5004 53 1
+B 4997 3743 4
+trade b953 Y968 53 5004
+trade Y791 Y968 660 4997
+trade X969 X927 1844 5005
+open X970 414
+open a971 4630
+trade Y791 b972 244 4997
+open Y973 971
+open a974 902
+pending s975
+open a976 411
+open Y977 378
+open a978 874
+reject Y938 not active
+trade Y791 Y980 764 4997
+open Y981 102
+killed Y982
+order Y977 open filled 0 remaining 378
+trade Y791 Y984 5 4997
+trade b891 Y984 743 4997
+open X985 1978
+killed b986
+trade b987 a976 176 5004
+open b988 676
+open b989 2808
+trade b891 a974 520 4997
+trade X916 a974 382 4997
+order X934 cancelled filled 0 remaining 0
+open Y992 449
+open b993 685
+order X883 filled filled 3345 remaining 0
+open a995 720
+open Y996 768
+trade Y997 a976 235 5004
+trade Y997 X927 2161 5005
+expired a998 109
+reject b963 unknown
+open b1000 201
+pending s1001
+trade X916 a1002 160 4997
+trade b937 a1002 265 4997
+trade b891 a1002 238 4997
+reject a958 not active
+open X1004 495
+order X934 cancelled filled 0 remaining 0
+trade b891 a1006 427 4997
+open a1007 965
+open b1008 215
+trade b1009 b1008 215 5001
+trade b1009 a1007 965 5003
+trade b1009 X927 2076 5005
+S 5015 1083 3
+S 5014 1186 2
+S 5013 2689 4
+S 5006 378 1
+S 5005 3113 2
+B 4997 598 1
+B 4993 814 2
+B 4992 463 1
+B 4990 720 1
+B 4985 66 1
+reject b972 not active
+open a1012 19
+trades 546 volume 202435 notional 1011251502 last 5005 vwap 4995.4381
+trade b891 Y1014 290 4997
+killed Y1015
+reject b1009 not active
+cancelled a892 19520
+open b1018 302
+open X1019 268
+reduced X985 1573
+open X1021 965
+cancelled X1019 268
+reject b950 not active
+reject b972 not active
+reject b972 not active
+open b1026 645
+S 5011 645 1
+S 5006 378 1
+S 5005 3113 2
+B 4997 308 1
+B 4993 814 2
+B 4992 463 1
+trade X1028 X927 255 5005
+S 5014 1186 2
+S 5013 2689 4
+S 5011 645 1
+S 5006 378 1
+S 5005 2858 2
+B 4997 308 1
+B 4993 814 2
+B 4992 463 1
+B 4990 720 1
+B 4985 66 1
+open a1030 772
+killed X1031
+pending s1032
+open Y1033 394
+trade Y1034 X927 2281 5005
+trade Y1034 b941 577 5005
+trade Y1034 Y977 378 5006
+open Y1034 14564
+open Y1035 17
+open Y1036 697
+S 5018 510 1
+S 5017 1585 4
+S 5016 3536 2
+S 5015 1083 3
+S 5014 1186 2
+S 5013 2689 4
+S 5011 645 1
+B 5007 14564 1
+B 4997 325 2
+B 4993 814 2
+B 4992 463 1
+B 4990 720 1
+B 4985 66 1
+B 4983 291 2
+open X1038 14640
+trades 551 volume 206216 notional 1030173465 last 5006 vwap 4995.6040
+trade X1040 b1026 645 5011
+trade X1040 Y545 139 5013
+trade X1040 Y789 58 5013
+trade X1040 a864 867 5013
+trade X1040 Y254 651 5013
+triggered s925
+trade s925 Y254 40 5013
+open Y1041 475
+open a1042 764
+trades 557 volume 208616 notional 1042203375 last 5013 vwap 4995.7979
+open b993 685
+pending s1045
+open b1046 1794
+open a1047 310
+open X1048 836
+open b1049 47
+trade Y1034 a1050 768 5007
+open a1051 2684
+order Y996 open filled 0 remaining 768
+open a1053 84
+open X1054 3560
+pending s1055
+open b1056 44
+trade Y1034 X1057 316 5007
+expired X1058 180
+open Y1059 168
+reject s841 duplicate
+cancelled X1048 836
+reject b1062 would trade
+trade X1063 b993 685 5009
+trade X1063 Y254 934 5013
+trade X1063 Y254 1625 5013
+trade X1063 X52 880 5014
+trade X1063 a554 306 5014
+trade X1063 a554 306 5014
+trade X1063 a554 306 5014
+trade X1063 a554 306 5014
+trade X1063 a554 306 5014
+trade X1063 a554 306 5014
+trade X1063 a554 306 5014
+trade X1063 a554 306 5014
+trade X1063 a554 306 5014
+trade X1063 a554 306 5014
+trade X1063 a554 8 5014
+trade X1063 X676 738 5015
+trade X1063 a920 265 5015
+trade X1063 a936 80 5015
+trade X1063 b338 2905 5016
+open Y1064 15
+trade b1065 b338 48 5016
+open Y1066 443
+open a1067 115
+order a1012 open filled 0 remaining 19
+open X1069 436
+open X1070 320
+open a1071 615
+open b1072 269
+open Y1073 462
+order X1058 cancelled filled 0 remaining 0
+open Y1075 155
+reject b1065 not active
+expired b1077 86
+open Y1078 3652
+reduced a945 3991
+open b1080 3400
+S 5018 510 1
+S 5017 1764 5
+S 5016 583 2
+B 5007 13564 2
+B 5001 38 1
+B 4998 47 1
+pending s1082
+open Y1083 128
+open Y1084 2630
+open b1085 513
+reject X1019 not active
+open a1087 103
+open X1088 52
+S 5016 583 2
+B 5007 13564 2
+killed Y1090
+reject Y1014 not active
+open Y1092 3704
+trade Y1034 a1093 2525 5007
+cancelled Y1078 3652
+reduced Y1084 1427
+trade Y1034 b1096 687 5007
+trade Y1034 b1097 1868 5007
+open b1098 106
+S 5022 1453 2
+S 5021 804 1
+S 5020 3699 4
+S 5019 3871 3
+S 5018 510 1
+S 5017 1764 5
+S 5016 583 2
+B 5007 8484 2
+B 5001 38 1
+B 4998 47 1
+B 4997 325 2
+B 4994 462 1
+B 4993 814 2
+B 4992 463 1
+pending s1100
+order X1063 filled filled 11180 remaining 0
+pending s1102
+open b1103 965
+open a1104 2040
+open b1105 2924
+S 5016 583 2
+B 5007 8484 2
+open X1107 955
+open a1108 1064
+open Y1109 249
+open X1110 606
+cancelled X1069 436
+open X1112 957
+S 5017 1764 5
+S 5016 583 2
+B 5012 955 1
+B 5007 8484 2
+open Y1114 4190
+order s841 filled filled 158 remaining 0
+reject X1048 not active
+pending s1117
+open a1118 316
+open a1119 980
+reduced b1080 3083
+cancelled Y1034 8400
+trade X1107 Y1122 115 5012
+open a1123 980
+open X1124 836
+open a1125 842
+open X1126 428
+trade X1107 X1127 840 5012
+trade a1053 X1127 84 5007
+trade a1125 X1127 842 5006
+trade a1067 X1127 38 5001
+trade a1067 X1127 38 5001
+trade a1067 X1127 38 5001
+trade a1067 X1127 1 5001
+trade b1049 X1127 47 4998
+trade b891 X1127 308 4997
+trade Y1035 X1127 17 4997
+trade b891 X1127 827 4997
+trade b891 X1128 436 4997
+trade b891 X1128 1 4997
+trade Y1073 X1128 462 4994
+trade a775 X1128 30 4993
+trade a811 X1128 784 4993
+trade a775 X1128 431 4993
+trade a775 X1128 431 4993
+trade a775 X1128 431 4993
+trade a775 X1128 57 4993
+trade a971 X1128 463 4992
+trade a1108 X1128 278 4992
+triggered s1100
+trade a1108 s1100 786 4992
+trade a971 s1100 189 4992
+S 5023 1368 1
+S 5022 1453 2
+S 5021 804 1
+S 5020 3699 4
+S 5019 3871 3
+S 5018 510 1
+S 5017 1764 5
+S 5016 583 2
+B 4992 274 1
+B 4990 1027 2
+B 4988 3704 1
+B 4987 333 2
+B 4986 103 1
+B 4985 66 1
+B 4983 1718 3
+B 4982 269 1
+killed b1130
+open Y1131 2840
+open Y1132 4424
+open X1133 493
+open b1134 397
+pending s1135
+pending s1136
+triggered s1136
+trade a971 s1136 274 4992
+trade a971 s1136 463 4992
+trade a971 s1136 129 4992
+trades 610 volume 234848 notional 1173538498 last 4992 vwap 4997.0130
+open Y1138 657
+open X1139 163
+trade X1110 Y1132 442 5008
+trade X1110 Y1132 164 5008
+trade X1139 a1141 163 5007
+trade a971 a1141 334 4992
+trade a971 a1141 252 4992
+open b1142 397
+open a1143 66
+pending s1144
+open Y1145 932
+open a1146 865
+reject a1141 not active
+expired b1148 3344
+cancelled a1071 615
+open Y1150 13200
+open a1151 3420
+open X1152 744
+killed b1153
+open a1154 202
+reduced Y1114 3627
+killed X1156
+killed X1157
+trade a1143 a1158 66 5007
+trade X1152 a1158 55 5001
+open Y1159 116
+open b1160 468
+open b1161 99
+open b1160 468
+order Y1131 open filled 0 remaining 2840
+trade b1164 Y1132 278 5008
+trade b1164 Y1145 582 5008
+trade X1152 b1165 224 5001
+trade X1152 b1166 465 5001
+trade Y1150 b1166 1320 4999
+trade Y1150 b1166 1320 4999
+trade Y1150 b1166 1320 4999
+trade Y1150 b1166 1320 4999
+trade Y1150 b1166 1320 4999
+trade Y1150 b1166 1320 4999
+trade Y1150 b1166 115 4999
+trades 628 volume 245908 notional 1228839850 last 4999 vwap 4997.1528
+open a1168 331
+open Y1169 273
+reject X1063 not active
+open Y1171 17120
+open X1172 2235
+trades 628 volume 245908 notional 1228839850 last 4999 vwap 4997.1528
+open b1174 901
+trade Y1150 b1175 85 4999
+open b1176 2145
+trade Y1150 b1177 697 4999
+open Y1178 243
+open b1179 3840
+open b1180 412
+reduced b1179 3485
+order X1133 open filled 0 remaining 493
+trade Y1150 X1183 423 4999
+trade Y1150 X1183 1320 4999
+trade Y1150 X1183 1320 4999
+trade Y1150 X1183 633 4999
+trade X1126 b1176 214 5001
+trade X1126 b1176 214 5001
+open b1185 434
+trade a1186 b1176 214 5001
+trade a1186 b1176 214 5001
+trade a1186 b1176 162 5001
+trade Y1150 b1187 687 4999
+trade b1180 b1187 412 4997
+open b1187 467
+open a1188 4290
+open a1189 693
+open a1190 12720
+open b1191 4970
+open X1192 4015
+open Y1193 1252
+killed b1194
+reduced b1179 3027
+pending s1196
+trade b1197 b1187 24 4993
+open b1198 1154
+reject X1183 not active
+cancelled Y1132 3540
+open X1201 244
+trade a971 X1202 211 4992
+trade a971 X1202 69 4992
+open X1203 494
+trade b1204 b1187 443 4993
+trade b1204 b1176 52 5001
+trade b1204 b1176 214 5001
+trade b1204 b1176 109 5001
+reduced Y1171 16673
+open Y1206 1252
+reject X1183 not active
+open X1208 250
+trade a1209 b1176 105 5001
+trade a1209 b1176 214 5001
+trade a1209 b1176 214 5001
+trade a1209 b1176 214 5001
+trade a1209 b1176 5 5001
+open a1209 39
+trade a1209 a1210 39 5001
+open a1210 1537
+trade a971 Y1211 394 4992
+trade a971 Y1211 463 4992
+trade a971 Y1211 233 4992
+reject b1175 not active
+order b1198 open filled 0 remaining 1154
+trade a1214 a1210 461 4998
+open a1215 4800
+open a1168 331
+open a1189 693
+trade a971 a1218 230 4992
+trade a971 a1218 247 4992
+pending s1219
+trade Y1220 a1210 514 4998
+trade a971 Y1221 216 4992
+trade a971 Y1221 406 4992
+trade a971 a1222 57 4992
+trade b1142 a1222 371 4991
+open Y1223 3645
+trade X1224 a1210 562 4998
+trade X1224 b1179 1920 5004
+trade X1224 b1179 510 5004
+open a1225 1260
+trade a1225 a1226 126 5000
+trade a1225 a1226 126 5000
+trade a1225 a1226 126 5000
+trade a1225 a1226 126 5000
+trade a1225 a1226 126 5000
+trade a1225 a1226 126 5000
+trade a1225 a1226 126 5000
+trade a1225 a1226 126 5000
+trade a1225 a1226 126 5000
+trade a1225 a1226 126 5000
+trade b1142 a1226 26 4991
+trade a1154 a1226 202 4991
+trade b1191 a1226 1468 4991
+order a1186 filled filled 590 remaining 0
+killed X1228
+open Y1229 1250
+trades 681 volume 263956 notional 1319040199 last 4991 vwap 4997.1973
+order a1188 open filled 0 remaining 4290
+open X1232 460
+trades 681 volume 263956 notional 1319040199 last 4991 vwap 4997.1973
+order b1166 filled filled 8500 remaining 0
+trade X1235 b1179 597 5004
+trade X1235 X1203 494 5007
+trade X1235 Y1145 350 5008
+trade X1235 b1198 199 5009
+triggered s1219
+trade s1219 b1198 49 5009
+open b1236 316
+open b1237 3960
+killed X1238
+order X1232 open filled 0 remaining 460
+open Y1240 32
+open Y1241 319
+order Y1240 open filled 0 remaining 32
+expired b1243 565
+expired b1244 766
+reject a1245 would trade
+open X1246 835
+open b1247 2550
+open b1248 2020
+open a1249 270
+open a1250 3245
+reject X1228 not active
+expired X1252 1440
+open X1253 967
+cancelled Y1240 32
+open Y1255 175
+open a1256 355
+open Y1257 7600
+open a1258 924
+open b1259 2604
+open X1260 918
+open X1261 3148
+reject Y618 duplicate
+open b1263 621
+trade Y1255 Y1264 112 4998
+open Y1206 1252
+trade a1266 b1247 1275 4999
+trade a1266 b1247 167 4999
+open a1267 725
+open X1268 788
+open b1269 1594
+killed b1270
+reduced X1253 692
+open a1272 135
+open Y1273 934
+open a1274 428
+order X1202 filled filled 280 remaining 0
+pending s1276
+killed a1277
+order Y1223 open filled 0 remaining 3645
+killed b1279
+open b1280 424
+open a1281 970
+open b1282 322
+open a1283 192
+open a1284 1848
+open X1285 535
+reject b1243 not active
+order a1266 filled filled 1442 remaining 0
+open X1288 236
+trade Y1289 b1247 77 4999
+open X1290 495
+open b1291 3740
+order Y1240 cancelled filled 0 remaining 0
+open Y1293 345
+open Y1294 148
+open X1295 834
+trade Y1255 b1296 63 4998
+trade a1256 b1296 355 4998
+trade b1191 b1296 87 4991
+killed a1297
+S 4999 1031 1
+B 4991 101 1
+open b1299 145
+killed b1300
+open a1301 6856
+open a1302 269
+open X1303 860
+expired b1304 389
+pending s1305
+trade a1306 b1247 564 4999
+open Y1307 162
+order b1299 open filled 0 remaining 145
+open a1309 744
+open Y1310 975
+trade b1191 X1311 93 4991
+trade b1191 b1312 8 4991
+trade b1191 b1312 1656 4991
+trade b1191 b1312 1204 4991
+open a1313 8300
+cancelled a1249 270
+open a1315 16
+trade b1191 b1316 266 4991
+open a1317 838
+open Y1318 2904
+trades 699 volume 271572 notional 1357098108 last 4991 vwap 4997.1945
+open b1320 3072
+open Y1321 532
+pending s1322
+order b1248 open filled 0 remaining 2020
+reduced X1268 466
+order X1288 open filled 0 remaining 236
+trade Y1326 b1247 85 4999
+open X1327 748
+reject b1316 not active
+cancelled a1309 744
+killed X1330
+pending s1331
+open X1332 722
+cancelled Y1229 1250
+reject s1117 duplicate
+cancelled Y1294 148
+open X1336 73
+order Y1318 open filled 0 remaining 2904
+open Y1338 694
+open X1339 4370
+pending s1340
+triggered s1340
+trade b1320 s1340 552 4992
+reduced X1327 273
+expired X1342 578
+killed X1343
+trade a1344 b1247 363 4999
+trades 702 volume 272572 notional 1362093244 last 4999 vwap 4997.1870
+open b1346 833
+open Y1347 67
+open X1348 437
+order a1284 open filled 0 remaining 1848
+open X1350 1352
+pending s1351
+cancelled Y1321 532
+open Y1353 888
+reject Y1354 would trade
+open b1355 798
+open b1356 41
+reduced Y1257 6437
+open a1358 5
+open b1359 315
+open a1360 996
+S 4999 19 1
+B 4992 2520 1
+trade b1362 b1247 19 4999
+trade b1362 b1248 50 5000
+trades 704 volume 272641 notional 1362438225 last 5000 vwap 4997.1876
+pending s1364
+order b1236 open filled 0 remaining 316
+open b1366 206
+open b1367 732
+trade b1320 a1368 46 4992
+triggered s1351
+trade b1320 s1351 698 4992
+trade X1369 b1248 152 5000
+trade X1369 b1248 202 5000
+trade X1369 b1248 202 5000
+trade X1369 b1248 30 5000
+open X1370 548
+trade X1371 b1248 172 5000
+trade X1371 b1248 202 5000
+trade X1371 b1248 202 5000
+trade X1371 b1248 202 5000
+trade X1371 b1248 86 5000
+reject X1372 would trade
+pending s1373
+expired b1374 3504
+S 5002 4276 2
+S 5000 116 1
+B 4992 1776 1
+B 4991 186 1
+trade Y1376 b1248 116 5000
+trade Y1376 b1248 202 5000
+trade Y1376 b1248 202 5000
+trade Y1376 b1236 3 5002
+open Y1377 950
+pending s1378
+open b1379 427
+pending s1380
+open a1381 35
+trade Y1382 b1236 313 5002
+trade Y1382 b1237 3960 5002
+trade Y1382 Y1377 950 5003
+trade Y1382 Y1293 345 5008
+trade Y1382 b1198 329 5009
+trade Y1382 a1283 192 5009
+trade Y1382 b1198 577 5009
+trade Y1382 X1232 460 5010
+trade Y1382 X1253 483 5010
+trade Y1382 X1253 209 5010
+trade Y1382 X1246 835 5013
+trade Y1382 b1356 41 5015
+trade Y1382 b338 575 5016
+trade Y1382 X617 8 5016
+trade Y1382 a1190 1272 5016
+trade Y1382 a1190 1272 5016
+trade Y1382 a1190 1272 5016
+trade Y1382 a1190 1272 5016
+trade Y1382 a1190 195 5016
+triggered s1102
+trade s1102 a1190 776 5016
+open X1383 1328
+open a1384 1640
+trade a1384 Y1385 725 5001
+cancelled b1269 1594
+open X1387 151
+open X1388 1870
+expired a1389 2464
+S 5020 4030 5
+S 5019 3871 3
+S 5018 722 3
+S 5017 1764 5
+S 5016 301 1
+B 5001 95 1
+B 4992 1776 1
+B 4991 186 1
+B 4990 720 1
+B 4989 1870 1
+reduced X1332 600
+open b1392 883
+open a1393 676
+open b1394 808
+order Y1376 filled filled 523 remaining 0
+open Y1396 311
+open Y1397 205
+open X1398 778
+open a1399 4055
+cancelled Y1273 934
+open X1401 105
+reject a1344 not active
+trade X1401 a1403 105 5004
+open a1403 5111
+open b1404 972
+open b1405 1890
+order Y1382 filled filled 14560 remaining 0
+open Y1407 932
+open Y1408 347
+trade a1384 X1409 95 5001
+trade a1399 X1409 405 5001
+trade a1384 X1409 820 5001
+trade a1399 X1409 405 5001
+trade a1399 X1409 405 5001
+trade a1399 X1409 405 5001
+trade a1399 X1409 405 5001
+trade a1399 X1409 12 5001
+killed b1410
+reject b1316 not active
+open b1412 77
+open a1413 17300
+killed X1414
+trade a1399 X1415 335 5001
+reject X1401 not active
+pending s1417
+cancelled a1267 725
+cancelled a1413 17300
+trade a1399 X1420 58 5001
+trade a1399 X1420 121 5001
+S 5016 301 1
+S 5004 1738 1
+B 5001 284 1
+B 4998 808 1
+open b1422 256
+order b1359 open filled 0 remaining 315
+pending s1424
+reject X1420 not active
+open Y1426 130
+open X1427 3356
+trade a1428 a1403 241 5004
+open b1429 1872
+trade a1399 a1430 284 5001
+trade a1399 a1430 405 5001
+trade a1399 a1430 295 5001
+killed X1431
+pending s1432
+open X1433 1452
+open X1434 954
+order X1290 open filled 0 remaining 495
+order Y1338 open filled 0 remaining 694
+trades 756 volume 296215 notional 1480462138 last 5001 vwap 4997.9310
+trades 756 volume 296215 notional 1480462138 last 5001 vwap 4997.9310
+trades 756 volume 296215 notional 1480462138 last 5001 vwap 4997.9310
+trade b1440 a1403 1152 5004
+reject Y1376 not active
+killed a1442
+pending s1443
+trade a1399 a1444 110 5001
+trade a1399 a1444 405 5001
+trade a1399 a1444 5 5001
+trade b1394 a1444 197 4998
+open b1445 454
+open Y1446 892
+open X1447 445
+open X1448 233
+pending s1449
+trades 761 volume 298084 notional 1489811872 last 4998 vwap 4997.9599
+pending s1451
+open X1452 2776
+reduced X1295 804
+open Y1454 406
+open Y1455 272
+open X1456 129
+cancelled X1433 1452
+trade X1447 a1458 445 5000
+trade b1394 a1458 59 4998
+trade a1459 a1403 345 5004
+trade a1459 a1403 186 5004
+open a1460 4440
+open X1461 375
+trade b1394 b1462 552 4998
+open b1462 6
+open X1463 1276
+order a1413 cancelled filled 0 remaining 0
+killed Y1465
+reduced b1429 1764
+trade b1320 b1405 1776 4992
+trade b1191 b1405 114 4991
+open b1468 2984
+killed a1469
+open Y1470 1334
+open b1471 333
+reject X1447 not active
+open a1473 708
+trades 768 volume 301561 notional 1507182540 last 4991 vwap 4997.9359
+open a1475 2055
+open Y1476 281
+trade b1477 X1463 425 4995
+trade b1477 X1463 425 4995
+trade b1477 X1463 13 4995
+open b1478 731
+open b1479 540
+trade b1191 b1480 72 4991
+trade b1191 b1480 2 4991
+trade a995 b1480 533 4990
+open a1481 1368
+S 5004 1552 1
+S 5003 708 1
+S 4998 6 1
+S 4995 412 1
+B 4990 459 2
+B 4989 1870 1
+B 4988 3704 1
+B 4987 333 2
+open Y1483 225
+S 4998 231 2
+S 4995 412 1
+B 4990 459 2
+B 4989 1870 1
+open Y1485 38
+trade Y1446 X1463 412 4995
+trade Y1446 X1463 1 4995
+trade Y1446 b1462 6 4998
+trade Y1446 Y1483 225 4998
+trade Y1446 a1473 248 5003
+trade a995 a1487 187 4990
+trade Y1455 a1487 272 4990
+open a1487 1141
+open a1488 84
+trade Y1489 a1487 1141 4990
+open Y1489 3769
+open Y1490 272
+open a1491 544
+order Y1454 open filled 0 remaining 406
+trade Y1493 a1491 544 5002
+trade Y1493 a1473 71 5003
+open a1494 34
+open b1495 140
+order X1388 open filled 0 remaining 1870
+cancelled X1350 1352
+reject a189 duplicate
+open X1499 144
+trade Y1490 a1500 272 4992
+trade Y1489 a1500 225 4991
+open b1501 6
+killed X1502
+open Y1503 566
+open Y1504 2164
+open b1505 212
+cancelled X1388 1870
+open Y1507 5568
+trade a1508 a1473 389 5003
+trade a1508 a1403 1552 5004
+trade a1508 a1403 471 5004
+killed Y1509
+trade b1501 a1510 6 4993
+trade Y1489 a1510 266 4991
+trade Y1489 a1510 491 4991
+trade Y1489 a1510 194 4991
+trade Y1489 b1511 297 4991
+trade Y1489 b1511 304 4991
+trade Y1476 a1403 281 5004
+killed Y1513
+open X1514 882
+trade X1515 X1514 676 4994
+cancelled a1494 34
+order Y1503 open filled 0 remaining 566
+trade Y1489 Y1518 187 4991
+trade Y1489 Y1518 45 4991
+reject X1463 not active
+open b1520 875
+open Y1521 650
+open b1471 333
+open X1523 17
+open X1524 6104
+open a1525 2672
+reject Y1513 not active
+trade Y1489 b1527 398 4991
+order a1399 filled filled 4055 remaining 0
+open a1529 14
+open Y1530 536
+open a1531 228
+trades 800 volume 312192 notional 1560293193 last 4991 vwap 4997.8641
+trade X1524 X1514 206 4994
+trade X1524 a1403 883 5004
+trade X1524 X1452 277 5007
+trade X1524 X1452 277 5007
+trade X1524 X1452 277 5007
+trade X1524 X1452 277 5007
+trade X1524 X1452 277 5007
+trade X1524 X1452 277 5007
+trade X1524 X1452 277 5007
+trade X1524 X1452 277 5007
+trade X1524 X1452 277 5007
+trade X1524 X1452 277 5007
+trade X1524 X1452 6 5007
+trade X1524 X1499 144 5008
+trade X1524 Y1485 38 5014
+trade X1524 X1456 129 5015
+trade X1524 a1190 301 5016
+trade X1524 a1190 1272 5016
+trade X1524 a1190 355 5016
+open Y1534 111
+open a1535 1552
+pending s1536
+cancelled Y1507 5568
+open a1538 4904
+open a1539 390
+trade Y1489 a1540 48 4991
+trade a1529 a1540 14 4991
+trade Y1489 a1540 491 4991
+trade Y1489 a1540 491 4991
+trade Y1489 a1540 332 4991
+trade Y1092 a1540 2236 4988
+trade Y1092 a1541 1468 4988
+trade Y1059 a1541 84 4987
+trade Y1109 a1541 249 4987
+trade Y1059 a1541 84 4987
+trade a1087 a1541 103 4986
+trade b737 a1541 66 4985
+trade a1250 a1541 614 4985
+triggered s1378
+trade a1250 s1378 45 4985
+trade a1250 b1542 962 4985
+trade a1250 X1543 787 4985
+open b1544 964
+killed b1545
+order b1462 filled filled 558 remaining 0
+open a1547 67
+open b1548 695
+trade a1549 b1548 661 4994
+order X1502 cancelled filled 0 remaining 0
+trade a1250 X1551 837 4985
+trade b1291 X1551 161 4985
+open X1552 217
+open Y1553 1005
+order X1463 filled filled 1276 remaining 0
+open Y1553 1005
+trade b1556 b1548 34 4994
+open b1556 15066
+reject X1524 not active
+trades 839 volume 328063 notional 1639584443 last 4994 vwap 4997.7731
+reject X1543 not active
+order Y1504 open filled 0 remaining 2164
+order a1529 filled filled 14 remaining 0
+open X1562 266
+cancelled Y1504 2164
+open a1564 2180
+cancelled Y1454 406
+open a1566 110
+open Y1567 2045
+pending s1568
+cancelled X1552 217
+open b1570 5832
+open a1535 1552
+open X1572 589
+open X1573 544
+open a1574 1375
+trade a1574 b1575 458 4999
+trade a1574 b1575 227 4999
+trade a1574 a1576 231 4999
+trade a1574 a1576 225 4999
+order Y1567 open filled 0 remaining 2045
+open Y1578 106
+trade a1574 a1488 84 4999
+pending s1580
+open X1581 790
+order a1564 open filled 0 remaining 2180
+open a1583 352
+open X1562 266
+cancelled a1531 228
+order a1539 open filled 0 remaining 390
+open a1587 114
+cancelled a1525 2672
+open a1589 723
+open b1590 840
+open Y1591 3690
+open Y1592 348
+trade X1593 X1581 790 5007
+open X1593 2250
+open X1594 677
+reject a189 not active
+killed Y1596
+order X1573 open filled 0 remaining 544
+trade X1593 Y1598 1142 5012
+open Y1599 569
+open X1600 960
+open b1590 840
+open X1602 451
+open Y1603 2255
+open Y1604 562
+open b1605 2788
+open X1606 2240
+cancelled b1556 15066
+open a1608 271
+cancelled a1608 271
+open b1610 319
+order X1594 open filled 0 remaining 677
+trades 846 volume 331220 notional 1655387452 last 5012 vwap 4997.8487
+trade X1593 X1613 1108 5012
+trade X1600 X1613 960 5004
+trade a1574 X1613 149 4999
+trade a1574 X1613 1 4999
+open X1613 1774
+order b1590 open filled 0 remaining 840
+open X1615 134
+cancelled a1475 2055
+open X1617 1448
+cancelled Y1567 2045
+open b1619 805
+open b1620 1852
+open b1621 115
+open Y1622 752
+open b1623 194
+killed b1624
+trade X1625 X1613 359 4999
+cancelled a1589 723
+order X1581 filled filled 790 remaining 0
+expired b1628 775
+open Y1629 797
+open Y1622 752
+open a1631 667
+trade X1632 X1613 171 4999
+cancelled X1562 266
+trade X1634 X1613 10 4999
+killed X1635
+trade b1620 X1606 1852 4998
+trade X1602 X1606 388 4997
+open a1637 611
+reject X1600 not active
+open b1639 413
+open X1640 3544
+open X1641 73
+open X1642 2020
+killed a1643
+trade X1602 X1644 63 4997
+trade X1617 X1644 1448 4997
+trade Y1622 X1644 752 4997
+trade b1619 X1644 80 4986
+trade b1619 X1644 80 4986
+trade b1619 X1644 80 4986
+trade b1619 X1644 80 4986
+trade b1619 X1644 80 4986
+trade b1619 X1644 80 4986
+trade b1619 X1644 80 4986
+trade b1619 X1644 80 4986
+trade b1619 X1644 80 4986
+trade b1619 X1644 80 4986
+trade b1619 X1644 5 4986
+trade b1291 X1644 508 4985
+order X1634 filled filled 10 remaining 0
+reject b1619 not active
+open Y1647 2635
+reject b688 duplicate
+trade b1291 a1649 834 4985
+reduced X1642 1210
+open Y1651 1672
+open a1652 173
+order Y1622 filled filled 752 remaining 0
+trade Y1654 X1613 1234 4999
+trade Y1654 a1587 114 5014
+trade Y1654 a1190 917 5016
+trade Y1654 Y1599 507 5016
+open b1655 520
+reject a1574 not active
+cancelled a1535 1552
+trade b1291 Y1658 1 4985
+trade a1659 Y1599 62 5016
+trade a1659 a1190 644 5016
+open b1660 16
+open a1661 911
+trade b1291 X1662 755 4985
+reject X1602 not active
+open X1664 724
+open Y1665 835
+order X1606 filled filled 2240 remaining 0
+open X1667 3788
+trade Y1665 Y1668 83 4997
+trade Y1665 Y1668 83 4997
+trade Y1665 Y1668 83 4997
+trade Y1665 Y1668 83 4997
+trade Y1665 Y1668 83 4997
+trade Y1665 Y1668 83 4997
+trade Y1665 Y1668 64 4997
+cancelled b1610 319
+trade Y1665 X1670 19 4997
+trade Y1665 X1670 52 4997
+trade Y1665 Y1671 31 4997
+trade Y1665 Y1671 83 4997
+trade Y1665 Y1671 83 4997
+trade Y1665 Y1671 5 4997
+open Y1671 3294
+open b1672 18380
+open a1673 58
+open a1674 973
+open b1675 58
+trade b1291 a1676 554 4985
+open a1677 376
+cancelled a1637 611
+trade a1679 Y1671 657 4987
+cancelled b1660 16
+trade b1681 Y1671 1875 4987
+open X1664 724
+trade b1291 b1683 120 4985
+S 5007 29 1
+S 4999 911 1
+S 4993 58 1
+S 4987 762 1
+B 4985 1223 2
+B 4984 1408 2
+B 4983 1718 3
+B 4982 698 3
+open Y1685 103
+expired b1686 117
+killed b1687
+reject X1670 not active
+expired a1689 2756
+trade b1291 a1690 537 4985
+open X1691 678
+trades 897 volume 349440 notional 1746430357 last 4985 vwap 4997.7975
+trade b1291 b1693 270 4985
+trade b737 b1693 416 4985
+trade b737 b1693 126 4985
+open b1675 58
+open X1695 240
+open b1696 1862
+open a1697 652
+reject a1698 would trade
+order X1662 filled filled 755 remaining 0
+trade b1700 X1691 678 4986
+trade b1700 b1696 620 4986
+trade b1700 b1696 314 4986
+open Y1701 1500
+open b1702 454
+pending s1703
+triggered s1703
+trade b737 s1703 290 4985
+trade b737 s1703 106 4985
+trades 905 volume 352260 notional 1760489669 last 4985 vwap 4997.6996
+killed X1705
+open X1706 307
+open X1707 922
+reject X1662 not active
+trade Y1709 b1696 36 4986
+open X1710 652
+open Y1711 182
+pending s1712
+open Y1713 331
+open b1714 1296
+order b1639 open filled 0 remaining 413
+reject X1670 not active
+order Y1651 open filled 0 remaining 1672
+S 4999 911 1
+S 4996 29 1
+S 4995 454 1
+S 4993 58 1
+S 4987 762 1
+S 4986 270 1
+B 4985 310 1
+B 4984 1408 2
+B 4983 1718 3
+B 4982 698 3
+B 4981 1338 1
+B 4979 4199 3
+trade a1719 b1696 270 4986
+trade a1719 b1696 620 4986
+trade a1719 b1696 2 4986
+trade a1719 Y1671 762 4987
+trade a1719 a1673 58 4993
+trade a1719 b1702 254 4995
+open a1720 2140
+trade Y1721 b1702 200 4995
+trade Y1721 b1675 29 4996
+trade Y1721 b1675 29 4996
+trade Y1721 a1661 708 4999
+open b1722 958
+reject b1681 not active
+open Y1724 3688
+open a1725 918
+order b1660 cancelled filled 0 remaining 0
+open X1727 120
+reject Y1709 not active
+trade b1729 Y1724 151 4996
+trade a1730 Y1724 217 4996
+trade a1730 Y1724 220 4996
+open X1731 209
+reject b1675 not active
+trade a1733 Y1724 148 4996
+trade a1733 Y1724 358 4996
+open a1734 1648
+killed a1735
+open Y1736 385
+trades 921 volume 356322 notional 1780768779 last 4996 vwap 4997.6392
+open a1738 3680
+order a1649 filled filled 834 remaining 0
+open b1740 32
+open Y1741 1748
+cancelled a1725 918
+open a1743 111
+open Y1744 8
+killed b1745
+reject b1696 not active
+open Y1747 99
+open X1748 3225
+killed b1749
+trade a1750 a1738 490 4991
+cancelled Y1744 8
+open a1752 813
+trade a1753 a1738 142 4991
+open X1754 551
+open a1755 66
+reject a1698 not active
+order a1730 filled filled 437 remaining 0
+reject a1758 would trade
+open Y1759 794
+open X1760 537
+open a1761 679
+trade b1762 a1738 237 4991
+trade Y1763 a1738 387 4991
+reject b1700 not active
+S 5018 3332 5
+S 5017 1764 5
+S 5016 903 3
+S 5007 1416 2
+S 5004 1075 1
+S 4999 203 1
+S 4996 48 2
+S 4991 584 1
+B 4985 310 1
+B 4984 1408 2
+B 4983 1718 3
+B 4982 1511 4
+B 4981 1338 1
+B 4979 4199 3
+B 4978 1404 4
+B 4977 1885 3
+open a1766 363
+order X1707 open filled 0 remaining 922
+open a1768 801
+reject Y1744 not active
+open Y1770 990
+trades 925 volume 357578 notional 1787037475 last 4991 vwap 4997.6158
+expired b1772 423
+trade Y1773 a1768 372 4987
+killed a1774
+reject b1696 not active
+pending s1776
+open b1777 120
+killed b1778
+open X1779 2544
+reject X743 duplicate
+open b1781 834
+killed X1782
+reject b1783 would trade
+open b1784 715
+order Y1724 open filled 1094 remaining 2594
+trades 926 volume 357950 notional 1788892639 last 4987 vwap 4997.6048
+trade X1787 a1768 429 4987
+trade X1787 a1738 241 4991
+S 5017 1764 5
+S 5016 903 3
+S 5015 83 1
+S 5007 1416 2
+S 5004 1075 1
+S 4999 203 1
+S 4996 48 2
+S 4991 343 1
+B 4985 310 1
+B 4984 1408 2
+B 4983 1718 3
+B 4982 1511 4
+B 4981 1338 1
+B 4979 4199 3
+B 4978 1404 4
+B 4977 1885 3
+trade X1789 a1738 343 4991
+trade X1789 a1738 1840 4991
+open X1789 901
+order b1745 cancelled filled 0 remaining 0
+open Y1791 800
+cancelled Y1791 800
+trade X1789 b1793 901 4995
+open b1793 88
+order a1734 open filled 0 remaining 1648
+killed b1795
+expired a1796 36
+open X1797 12
+trade b737 Y1798 310 4985
+trade b737 Y1798 416 4985
+trade b737 Y1798 248 4985
+killed Y1799
+trade X1800 b1793 88 4993
+trade X1800 Y1724 10 4996
+trade X1800 Y1736 38 4996
+trade X1800 Y1724 107 4996
+open Y1801 1424
+reject b1681 not active
+pending s1803
+open Y1804 1052
+trade b1805 Y1724 147 4996
+open X1806 3440
+trade a1807 Y1724 114 4996
+trade a1807 Y1736 38 4996
+trade a1807 Y1724 155 4996
+trade b1808 Y1724 213 4996
+trade b1808 Y1736 38 4996
+trade b1808 Y1724 368 4996
+trade b1808 Y1736 25 4996
+order X1754 open filled 0 remaining 551
+killed Y1810
+trade Y1804 a1811 350 4995
+trade Y1804 a1811 350 4995
+trade Y1804 a1811 350 4995
+trade Y1804 a1811 2 4995
+trade X1806 a1811 2408 4994
+trades 951 volume 367479 notional 1836465795 last 4994 vwap 4997.4714
+reduced a1720 1545
+trade X1806 Y1814 1032 4994
+open Y1814 402
+trade a1815 Y1814 143 4991
+trade a1815 Y1814 143 4991
+trade a1815 Y1814 116 4991
+trade a1815 Y1736 13 4996
+trade a1815 Y1724 368 4996
+trade a1815 Y1736 38 4996
+trade a1815 Y1724 368 4996
+trade a1815 Y1736 38 4996
+trade a1815 Y1724 368 4996
+trade a1815 Y1736 38 4996
+trade a1815 Y1724 368 4996
+trade a1815 Y1736 38 4996
+trade a1815 Y1724 8 4996
+trade a1815 Y1736 38 4996
+trade a1815 Y1736 3 4996
+open a1816 1830
+trade Y1817 Y1736 35 4996
+trade Y1817 Y1736 5 4996
+trade Y1817 a1661 203 4999
+trade Y1817 X1748 1075 5004
+trade Y1817 X1748 1075 5004
+trade Y1817 X1748 1007 5004
+open b1818 749
+reject a1738 not active
+trade b1820 X1748 68 5004
+trade b1820 b1714 506 5007
+trade b737 b1821 168 4985
+trade b737 b1821 8 4985
+trade b1478 b1821 231 4984
+open Y1822 423
+trade X1823 b1714 790 5007
+trade X1823 X1727 120 5007
+trade X1823 b1781 83 5015
+trade X1823 b1781 83 5015
+trade X1823 b1781 83 5015
+trade X1823 b1781 83 5015
+trade X1823 b1781 83 5015
+trade X1823 b1781 83 5015
+trade X1823 b1781 83 5015
+trade X1823 b1781 83 5015
+trade X1823 b1781 83 5015
+trade X1823 b1781 83 5015
+trade X1823 b1781 4 5015
+trade X1823 a1190 628 5016
+trade X1823 X1731 209 5016
+trade X1823 a1755 66 5016
+trade X1823 a1190 1121 5016
+open a1824 2500
+pending s1825
+open Y1826 182
+reject X1806 not active
+open b1828 38
+reject b1805 not active
+killed a1830
+open a1831 506
+pending s1832
+triggered s1832
+trade s1832 Y1826 97 5004
+open X1833 1788
+open Y1834 1952
+reduced a1816 1219
+expired b1836 481
+trades 996 volume 378845 notional 1893340636 last 5004 vwap 4997.6656
+reject a1815 not active
+pending s1839
+S 5017 1764 5
+S 5016 151 1
+S 5004 85 1
+B 4991 1952 1
+B 4984 1427 3
+B 4983 1718 3
+open Y1841 244
+trade Y1834 Y1826 85 4991
+open Y1843 234
+order X743 filled filled 192 remaining 0
+order b1795 cancelled filled 0 remaining 0
+trade X1846 Y1841 122 4996
+trade X1846 Y1841 122 4996
+trade X1846 a1190 151 5016
+trade X1846 a1190 53 5016
+pending s1847
+open b1848 753
+reject Y1817 not active
+open b1850 952
+open Y1851 725
+open a1852 738
+killed b1853
+trade b1848 X1854 753 5011
+open X1854 2651
+order a1824 open filled 0 remaining 2500
+order a1730 filled filled 437 remaining 0
+S 5012 725 1
+S 5001 2651 1
+B 4991 2819 2
+B 4984 1427 3
+reject s1832 not active
+reject a1815 not active
+open X1860 605
+open Y1861 1824
+open a1862 1384
+open a1863 232
+open b1864 2400
+order s1825 pending filled 0 remaining 870
+trade b1866 X1854 502 5001
+open X1867 652
+trade b1868 X1854 373 5001
+open a1869 114
+open X1870 196
+trade X1871 X1854 26 5001
+cancelled a1816 1219
+trade X1873 X1854 1750 5001
+trade X1873 Y1861 182 5002
+trade X1873 Y1861 182 5002
+trade X1873 Y1861 182 5002
+trade X1873 Y1861 182 5002
+trade X1873 Y1861 182 5002
+trade X1873 Y1861 182 5002
+trade X1873 Y1861 182 5002
+trade X1873 Y1861 182 5002
+trade X1873 Y1861 182 5002
+trade X1873 Y1861 182 5002
+trade X1873 Y1861 4 5002
+open X1873 254
+trade X1873 b1874 254 5003
+open b1874 590
+pending s1875
+open a1876 573
+open X1877 552
+trade a1876 b1874 573 4998
+open Y1879 233
+open Y1880 1960
+reject Y1861 not active
+open a1882 1805
+open b1883 264
+trade Y1834 b1884 686 4991
+triggered s1847
+trade Y1834 s1847 926 4991
+order b1883 open filled 0 remaining 264
+open a1886 337
+reject Y1791 not active
+trade b1888 b1874 17 4998
+trade b1888 b1883 88 5000
+trade b1888 b1883 88 5000
+trade b1888 b1883 88 5000
+trade b1888 a1862 138 5011
+trade b1888 a1862 138 5011
+trade b1888 a1862 138 5011
+trade b1888 a1862 138 5011
+trade b1888 a1862 126 5011
+open Y1889 493
+reject Y1814 not active
+open X1891 296
+order Y1817 filled filled 3400 remaining 0
+expired Y1893 709
+trade Y1834 Y1894 255 4991
+trade b1850 Y1894 431 4991
+open b1895 340
+reject X1823 not active
+trades 1032 volume 388690 notional 1942568099 last 4991 vwap 4997.7311
+open X1898 280
+open b1899 152
+reject X1846 not active
+pending s1901
+triggered s1901
+trade b1850 s1901 439 4991
+open a1902 986
+pending s1903
+trade b1850 b1904 82 4991
+trade Y1880 b1904 754 4986
+order s1847 filled filled 926 remaining 0
+order Y1834 filled filled 1952 remaining 0
+pending s1907
+open a1908 506
+open X1909 721
+open X1910 3272
+open Y1911 899
+order X1867 open filled 0 remaining 652
+order Y1841 filled filled 244 remaining 0
+open b1914 590
+open a1915 455
+order Y1814 filled filled 1434 remaining 0
+killed a1917
+reject b1850 not active
+open X1919 930
+open Y1920 732
+open Y1921 313
+open Y1922 2860
+trade b1923 X1919 304 4994
+trade a1908 X1924 33 4990
+cancelled a1908 473
+open a1926 801
+trade b1927 X1919 626 4994
+trade b1927 b1914 240 4997
+reject Y1817 not active
+trade a1926 b1929 56 4988
+order b1820 filled filled 574 remaining 0
+order a1862 open filled 678 remaining 706
+reduced b1864 1857
+open X1933 593
+trades 1040 volume 391224 notional 1955215552 last 4988 vwap 4997.6882
+open a1935 707
+trade a1926 a1936 241 4988
+order X1846 filled filled 448 remaining 0
+trade Y1938 b1914 250 4997
+reject b1883 not active
+open Y1940 4210
+open b1941 1525
+open X1942 2400
+open Y1943 566
+open X1944 89
+open a1902 986
+cancelled b1899 152
+open X1947 533
+order a1852 open filled 0 remaining 738
+reject Y1861 not active
+reject b1884 not active
+trade b1941 a1951 508 4994
+trade b1941 a1951 183 4994
+pending s1952
+triggered s1952
+trade b1941 s1952 277 4994
+cancelled X1944 89
+order X1898 open filled 0 remaining 280
+open b1955 369
+pending s1956
+open b1957 725
+open X1958 811
+S 5016 1219 1
+S 5012 725 1
+S 5011 12 1
+S 5006 340 1
+S 5003 3453 2
+S 4997 100 1
+B 4994 48 1
+B 4990 1403 1
+B 4988 504 1
+B 4987 81 1
+B 4986 1206 1
+B 4984 1427 3
+open b1960 905
+order b1899 cancelled filled 0 remaining 0
+trade X1962 b1914 100 4997
+trade X1962 Y1922 1280 5003
+trade Y1963 Y1922 840 5003
+open Y1964 646
+reject s1907 is a stop
+reject X1944 not active
+open b1967 3560
+open Y1968 282
+trades 1048 volume 394903 notional 1973607162 last 5003 vwap 4997.7011
+reject X1919 not active
+open X1971 661
+reduced s1956 275
+open a1973 601
+trade b1941 a1974 48 4994
+trade b1941 a1974 454 4994
+open a1975 939
+reject b1976 would trade
+open b1977 759
+open b1978 836
+open b1979 3044
+open a1980 2648
+reject b1884 not active
+order b1957 open filled 0 remaining 725
+S 5012 725 1
+S 5011 12 1
+S 5006 340 1
+S 5005 836 1
+S 5003 1333 2
+S 5001 646 1
+B 4996 2648 1
+B 4994 54 1
+B 4990 2064 2
+B 4988 504 1
+B 4987 81 1
+B 4986 1206 1
+open X1984 278
+order a1975 open filled 0 remaining 939
+reject a1752 duplicate
+cancelled X1947 533
+cancelled b1957 725
+open X1989 901
+trade a1980 X1990 369 4996
+open b1991 512
+open a1992 1920
+pending s1993
+trades 1051 volume 395774 notional 1977957674 last 4996 vwap 4997.6948
+trades 1051 volume 395774 notional 1977957674 last 4996 vwap 4997.6948
+trade a1980 Y1996 2279 4996
+trade b1941 Y1996 54 4994
+trade b1941 Y1996 1 4994
+open Y1996 17286
+reduced X1958 194
+reject Y1963 not active
+open a1999 109
+open a2000 945
+reject a2001 would trade
+open Y2002 4405
+pending s2003
+open X2004 145
+S 5006 340 1
+S 5005 836 1
+S 5003 1773 3
+S 5001 646 1
+S 4992 6540 1
+B 4990 2064 2
+B 4988 504 1
+B 4987 81 1
+B 4986 1206 1
+B 4985 192 1
+trade b2006 Y1996 865 4992
+open Y2007 777
+killed b2008
+trade Y1940 b2009 1268 4990
+S 4992 5675 1
+B 4990 796 2
+pending s2011
+reject s1703 duplicate
+killed X2013
+trades 1056 volume 400241 notional 2000263628 last 4990 vwap 4997.6480
+open Y2015 3352
+trade X2016 Y1996 711 4992
+triggered s2011
+trade s2011 Y1996 374 4992
+order a1752 open filled 0 remaining 813
+trades 1058 volume 401326 notional 2005679948 last 4992 vwap 4997.6327
+open Y2019 9220
+reject X1944 not active
+reject b2006 not active
+open Y2022 1365
+open b2023 741
+open a2024 377
+reject a2025 would trade
+reject a1980 not active
+trade b2027 Y1996 1688 4992
+open b2028 6800
+killed X2029
+trade Y1940 Y1996 135 4990
+trade X1971 Y1996 661 4990
+trade Y1940 Y1996 1403 4990
+trade Y1940 Y1996 1403 4990
+trade Y1940 Y1996 1 4990
+trade a1926 Y1996 504 4988
+trade X1958 Y1996 81 4987
+trade X1958 Y1996 81 4987
+trade X1958 Y1996 32 4987
+trade Y1880 Y1996 1206 4986
+trade a1992 Y1996 192 4985
+trade a1992 Y1996 192 4985
+trade a1992 Y1996 192 4985
+trade a1992 Y1996 192 4985
+trade a1992 Y1996 192 4985
+trade a1992 Y1996 192 4985
+trade a1992 Y1996 192 4985
+trade a1992 Y1996 192 4985
+trade a1992 Y1996 192 4985
+trade a1992 Y1996 192 4985
+trade b1478 Y1996 500 4984
+trade X1594 Y1996 677 4984
+trade a1824 Y1996 250 4984
+trade a1824 Y1996 250 4984
+trade a1824 Y1996 250 4984
+trade a1824 Y1996 250 4984
+trade a1824 Y1996 250 4984
+trade a1824 Y1996 250 4984
+trade a1824 Y1996 250 4984
+trade a1824 Y1996 250 4984
+trade a1824 Y1996 250 4984
+trade a1824 Y1996 250 4984
+trade b840 Y1996 179 4983
+trade b931 Y1996 112 4983
+trade Y1084 Y1996 1427 4983
+trade b1072 Y1996 269 4982
+trade b1412 Y1996 77 4982
+trade a1583 Y1996 352 4982
+trade a1752 Y1996 128 4982
+triggered s1839
+trade a1752 s1839 556 4982
+trade a2031 Y1964 305 5001
+open X2032 770
+open X2033 929
+reduced Y2002 4035
+expired a2035 672
+reject s1703 not active
+open Y2037 61
+pending s2038
+trade a1752 b1978 129 4982
+trade X1192 b1978 707 4981
+triggered s1117
+trade X1192 s1117 631 4981
+trade b2023 s1117 15 4981
+trade b2040 Y1964 249 5001
+reject X1958 not active
+open b2042 333
+reject X1958 not active
+cancelled a1935 707
+open X2045 180
+trade Y2046 Y1964 92 5001
+trade Y2046 Y1922 740 5003
+trade Y2046 X1933 45 5003
+reject a2001 not active
+trades 1108 volume 420131 notional 2099463218 last 5003 vwap 4997.1633
+open a2049 14160
+order s2003 pending filled 0 remaining 640
+open Y2051 3772
+killed b2052
+reject s1703 not active
+order Y2051 open filled 0 remaining 3772
+killed X2055
+pending s2056
+reject Y2046 not active
+reduced a2049 12994
+pending s2059
+open a2060 3780
+trade Y2061 a2049 276 4997
+reject a2031 not active
+order a1974 filled filled 502 remaining 0
+pending s2064
+trade X2045 Y2065 53 4990
+triggered s2056
+trade X2045 s2056 127 4990
+trade b2023 s2056 425 4981
+triggered s2064
+trade b2023 s2064 301 4981
+trade X1192 s2064 529 4981
+killed b2066
+order Y1996 filled filled 19620 remaining 0
+cancelled X1984 278
+reject Y2046 not active
+open a2070 2190
+trade X1192 b2071 489 4981
+reject b2071 not active
+reject s2064 not active
+cancelled b2028 6800
+open Y2075 3636
+open Y2076 78
+trade X2077 a2049 997 4997
+reject Y2046 not active
+open b2079 3124
+order a1974 filled filled 502 remaining 0
+reject s1703 not active
+open Y2082 609
+trade a2070 a2049 143 4997
+trade a2070 a2049 1416 4997
+trade a2070 a2049 631 4997
+S 5012 725 1
+S 5011 12 1
+S 5007 315 1
+S 5006 4120 2
+S 5003 988 2
+S 4997 785 1
+B 4981 320 1
+B 4980 506 1
+B 4979 7835 4
+B 4978 1404 4
+B 4977 1885 3
+B 4976 3699 4
+trade X1192 X2085 320 4981
+trade X1192 X2085 1338 4981
+trade X1192 X2085 1 4981
+trade a1831 X2085 506 4980
+trade a956 X2085 376 4979
+trade a1381 X2085 35 4979
+trade X1667 X2085 888 4979
+triggered s1305
+trade X1667 s1305 736 4979
+triggered s1443
+trade X1667 s1443 309 4979
+order s2056 filled filled 552 remaining 0
+open Y2087 300
+open b2088 871
+trade b2089 a2049 744 4997
+trade Y2090 a2049 41 4997
+trade Y2090 a2049 692 4997
+reduced Y2051 1493
+killed b2092
+reduced Y2019 8578
+trade b2088 Y2094 871 4992
+open Y2094 107
+trade b2095 Y2094 107 4987
+open b2095 451
+order Y2002 open filled 0 remaining 4035
+S 5012 725 1
+S 5011 12 1
+S 5007 315 1
+S 5006 4120 2
+S 5003 988 2
+S 4997 724 1
+B 4992 451 1
+B 4979 5867 3
+B 4978 1404 4
+B 4977 1885 3
+B 4976 3699 4
+B 4975 3489 4
+open b2098 530
+trades 1133 volume 432482 notional 2161069238 last 4987 vwap 4996.8998
+open X2100 248
+open X2101 913
+cancelled Y2022 1365
+trade b2103 a2049 497 4997
+open Y2104 1044
+cancelled a2049 7557
+reject Y2090 not active
+trades 1134 volume 432979 notional 2163552747 last 4997 vwap 4996.9000
+cancelled Y2019 8578
+open a2109 818
+reject a2049 not active
+reject X2045 not active
+open a2112 9320
+trade a2112 X2113 932 5001
+trade a2112 X2113 932 5001
+trade a2112 X2113 932 5001
+trade a2112 X2113 244 5001
+open X2114 898
+trade a2112 a2115 456 5001
+trade a2116 X1933 548 5003
+trade a2116 Y2002 440 5003
+trade a2116 Y2002 440 5003
+trade a2116 Y2002 280 5003
+reject a2049 not active
+trade a2112 b2118 232 5001
+trade a2112 b2118 31 5001
+order s2038 pending filled 0 remaining 89
+trades 1145 volume 438446 notional 2190896630 last 5001 vwap 4996.9589
+expired X2121 145
+open X2122 271
+order a2070 filled filled 2190 remaining 0
+trade a2124 Y2002 160 5003
+trade a2124 Y2002 78 5003
+open X2125 3930
+open Y2126 92
+open b2127 1236
+reduced X2032 544
+killed b2129
+trade a2112 X2130 668 5001
+trades 1148 volume 439352 notional 2195428012 last 5001 vwap 4996.9683
+open b2132 483
+reject a2116 not active
+open X2134 176
+order X2113 filled filled 3040 remaining 0
+open a2136 462
+trade a2112 a2137 45 5001
+reject X2113 not active
+reject b2092 not active
+killed a2140
+open a2141 1160
+trade a2112 a2142 188 5001
+trade a2112 a2142 501 5001
+trade a2112 Y2143 431 5001
+trade a2112 Y2143 367 5001
+order s2064 filled filled 830 remaining 0
+reject X2145 would trade
+reject Y376 duplicate
+reject X2147 would trade
+reduced X2114 40
+S 5013 609 1
+S 5012 725 1
+S 5011 12 1
+S 5007 1228 2
+S 5006 4120 2
+S 5003 362 1
+B 5001 565 1
+B 4993 231 1
+B 4992 451 1
+B 4979 5867 3
+B 4978 1404 4
+B 4977 2061 4
+reject a2116 not active
+trade a2112 X2151 234 5001
+reject Y2094 not active
+open Y2153 328
+cancelled Y2082 609
+open Y2155 722
+S 5016 1519 2
+S 5014 39 1
+S 5012 725 1
+S 5011 12 1
+S 5007 1228 2
+S 5006 4120 2
+S 5003 362 1
+B 5001 331 1
+B 4993 231 1
+B 4992 451 1
+B 4979 5867 3
+B 4978 1404 4
+B 4977 2061 4
+B 4976 3699 4
+open b2157 993
+trade a2158 Y2002 362 5003
+trade a2158 Y2002 440 5003
+trade a2158 Y2002 70 5003
+trade Y2159 Y2002 370 5003
+trade Y2159 Y2002 440 5003
+trade Y2159 Y2002 440 5003
+trade Y2159 Y2002 440 5003
+trade Y2159 Y2002 75 5003
+trade Y2159 b1895 340 5006
+trade Y2159 a2060 1447 5006
+trade a2112 X2160 331 5001
+trade a2112 X2160 932 5001
+trade a2112 X2160 932 5001
+trade a2112 X2160 932 5001
+trade a2136 X2160 231 4993
+trade a2136 X2160 231 4993
+trade b2095 X2160 99 4992
+trade b2095 Y2161 352 4992
+open Y2161 1028
+reject Y2162 would trade
+open a2163 1972
+killed a2164
+open b2165 1516
+cancelled Y2161 1028
+open a2167 1474
+trade X2168 a2060 84 5006
+trade b2169 a2060 749 5006
+open Y2170 13540
+expired X2171 428
+open b2172 1060
+trade a2173 a2060 688 5006
+reject Y2094 not active
+pending s2175
+S 5006 812 1
+B 4992 147 1
+open X2177 459
+trades 1175 volume 451103 notional 2254208822 last 5006 vwap 4997.1045
+trade Y2179 X2177 195 5002
+open a2180 142
+open Y2181 4225
+open Y2155 722
+reject a2070 not active
+reject b2184 would trade
+reject Y2094 not active
+open b2186 1528
+reduced Y2051 550
+reject Y2161 not active
+open b2189 85
+open a2190 624
+trade a2167 b2191 147 4992
+trade a2167 b2191 147 4992
+trade a2167 b2191 117 4992
+order X2125 open filled 0 remaining 3930
+trade X2193 X2177 173 5002
+killed a2194
+open X2195 240
+open X2196 80
+order Y2170 open filled 0 remaining 13540
+open b2198 795
+order a2158 filled filled 872 remaining 0
+order Y2159 filled filled 3552 remaining 0
+trade a2167 X2201 30 4992
+trade a2167 X2201 147 4992
+trade a2167 X2201 147 4992
+trade a2167 X2201 60 4992
+open b2202 360
+S 5011 12 1
+S 5007 1228 2
+S 5006 812 1
+S 5002 91 1
+B 4992 87 1
+B 4984 36 1
+B 4981 1060 1
+B 4979 5867 3
+open b2204 748
+open X2205 3004
+reject a2142 not active
+S 5002 91 1
+B 4992 87 1
+trade a2167 X2177 91 5002
+trade a2167 a2060 588 5006
+trade b2209 a2060 38 5006
+killed Y2210
+open b2211 387
+trade b2212 a2060 21 5006
+cancelled Y2155 722
+trade b2211 X2214 387 5002
+trade b2202 X2214 36 4984
+trade b2202 X2214 36 4984
+trade b2202 X2214 36 4984
+trade b2202 X2214 36 4984
+trade b2202 X2214 36 4984
+trade b2202 X2214 36 4984
+trade b2202 X2214 36 4984
+trade b2202 X2214 36 4984
+trade b2202 X2214 36 4984
+trade b2202 X2214 36 4984
+open X2214 689
+cancelled Y2153 328
+reject X2151 not active
+open X2217 1724
+killed X2218
+open a2219 2464
+reject a2220 would trade
+open b2221 2956
+pending s2222
+trades 1199 volume 453751 notional 2267442276 last 4984 vwap 4997.1070
+open a2224 581
+reject a2158 not active
+order Y2153 cancelled filled 0 remaining 0
+open X2227 378
+open a2228 1048
+trade Y2229 X2214 689 4983
+trade Y2229 a2219 821 4996
+trade Y2229 a2219 821 4996
+trade Y2229 a2219 821 4996
+trade Y2229 a2219 1 4996
+trade Y2229 a2060 165 5006
+trade Y2229 a2000 315 5007
+trade Y2229 X2101 787 5007
+open X2230 352
+trades 1207 volume 458171 notional 2289529411 last 5007 vwap 4997.1068
+open b2172 1060
+trade Y2233 X2101 126 5007
+trade Y2233 a2000 315 5007
+trade Y2233 a2000 315 5007
+trade Y2233 a1862 12 5011
+trade Y2233 a1862 138 5011
+trade Y2233 a1862 138 5011
+trade Y2233 a1862 122 5011
+killed a2234
+reject Y2210 not active
+pending s2236
+trade b2237 a1862 16 5011
+trade b2237 a1862 138 5011
+trade b2237 a1862 138 5011
+trade b2237 a1862 4 5011
+trade b2237 Y1851 386 5012
+reject s2038 duplicate
+open b2239 571
+cancelled Y2170 13540
+trade X2230 b2241 117 4998
+trade X2230 b2241 117 4998
+trade X2230 b2241 117 4998
+trade X2230 b2241 1 4998
+open b2241 229
+S 5014 388 2
+S 5012 339 1
+S 4992 229 1
+B 4984 571 1
+B 4979 5867 3
+B 4978 1404 4
+open a2243 2915
+open X2244 387
+open X2245 3396
+open X2246 11020
+killed b2247
+open X2227 378
+open X2249 830
+pending s2250
+open b2251 334
+open Y2252 671
+killed a2253
+S 5012 339 1
+S 5008 671 1
+S 4992 229 1
+B 4988 334 1
+B 4984 571 1
+B 4979 5867 3
+reject Y2233 not active
+open b2256 672
+trade a2257 b2241 229 4992
+open a2257 3283
+order b2132 open filled 0 remaining 483
+reject Y2210 not active
+open a2260 6
+open X2261 6640
+trade a2257 a2262 351 5004
+trade a2257 a2262 351 5004
+trade a2257 a2262 351 5004
+trade a2257 a2262 351 5004
+trade a2257 a2262 351 5004
+trade a2257 a2262 199 5004
+trade a2257 b2263 152 5004
+trade a2257 b2263 351 5004
+trade a2257 b2263 351 5004
+trade a2257 b2263 351 5004
+trade a2257 b2263 124 5004
+open b2263 3151
+order Y2170 cancelled filled 0 remaining 0
+cancelled b2263 3151
+reject a2219 not active
+trade b2251 b2267 334 4988
+trade b2239 b2267 298 4984
+open Y2268 739
+killed Y2269
+open Y2270 1348
+trade b2271 Y2252 635 5008
+killed Y2272
+open X2273 18
+open b2274 350
+trade X2273 X2275 18 5006
+open X2275 840
+trade b2239 b2276 273 4984
+open b2276 2271
+open Y2277 898
+S 5014 388 2
+S 5012 339 1
+S 5008 36 1
+S 4990 898 1
+S 4985 840 1
+S 4980 2271 1
+B 4979 6316 4
+B 4978 1404 4
+B 4977 2061 4
+B 4976 3699 4
+B 4975 3489 4
+B 4974 10817 9
+reject b2209 not active
+reject b2202 not active
+open X2281 1992
+reduced b2276 2005
+open a2283 3390
+cancelled b2256 672
+open a2285 30
+open b2286 114
+open b2287 954
+open b2288 93
+killed Y2289
+order X2246 open filled 0 remaining 11020
+open Y2291 942
+trade Y2292 b2276 807 4980
+reject Y81 duplicate
+open Y2294 588
+cancelled X2195 240
+reject a2167 not active
+open Y2297 405
+killed X2298
+reject b2247 not active
+open b2300 36
+trade Y2301 b2276 926 4980
+S 5008 36 1
+S 4990 898 1
+S 4985 840 1
+S 4980 272 1
+B 4979 6316 4
+B 4978 1404 4
+B 4977 2061 4
+B 4976 3699 4
+trade a2303 b2276 272 4980
+trade a2303 X2275 352 4985
+open Y2304 945
+killed a2305
+pending s2306
+order Y2301 filled filled 926 remaining 0
+open X2308 842
+trade a2309 X2275 96 4985
+expired b2310 438
+open b2311 564
+open a2312 783
+S 5008 36 1
+S 5004 783 1
+S 4990 898 1
+S 4985 392 1
+B 4979 6316 4
+B 4978 1404 4
+B 4977 2061 4
+B 4976 3699 4
+open X2314 586
+open b2315 655
+trade X2316 X2275 392 4985
+trade X2316 X2314 586 4989
+trade X2316 Y2277 898 4990
+open X2316 2828
+trade X2316 b2317 1568 4996
+trade X2316 b2317 22 4996
+reject b2191 not active
+open a2319 968
+open b2320 2800
+trade b2321 a2319 276 4999
+open a2322 429
+trade X2316 Y2323 577 4996
+open a2324 2120
+S 5012 339 1
+S 5008 36 1
+S 5006 2120 1
+S 5004 783 1
+S 4999 692 1
+B 4996 661 1
+B 4994 429 1
+B 4981 327 1
+B 4979 6316 4
+B 4978 1404 4
+open X2326 3780
+open b2327 3535
+open Y2328 683
+trades 1252 volume 472213 notional 2359682671 last 4996 vwap 4997.0727
+reduced a2324 1664
+trade Y2331 a2319 692 4999
+trade Y2331 a2312 783 5004
+trade Y2331 a2324 277 5006
+killed b2332
+open Y2333 112
+killed a2334
+open a2335 7696
+reject s2306 is a stop
+open Y2337 392
+open Y2338 32
+open a2339 597
+open Y2340 807
+order Y2337 open filled 0 remaining 392
+open b2342 181
+reject b2311 duplicate
+open X2344 1160
+trade b2342 X2308 18 5000
+trade b2342 X2308 18 5000
+trade b2342 X2308 18 5000
+trade b2342 X2308 18 5000
+trade b2342 X2308 18 5000
+trade b2342 X2308 18 5000
+trade b2342 X2308 18 5000
+trade b2342 X2308 18 5000
+trade b2342 X2308 18 5000
+trade b2342 X2308 18 5000
+trade b2342 X2308 1 5000
+trade a2335 X2308 661 4999
+open Y2346 931
+pending s2347
+reduced Y2328 256
+killed Y2349
+killed Y2350
+open X2351 1674
+trade a2335 a2352 108 4999
+trade X2351 a2352 171 4999
+trades 1269 volume 475086 notional 2374050833 last 4999 vwap 4997.0970
+S 5016 7029 3
+S 5015 4047 3
+S 5014 388 2
+S 5012 339 1
+S 5008 36 1
+S 5006 1387 1
+S 5003 37 1
+B 4999 2272 2
+B 4996 661 1
+B 4994 429 1
+B 4987 256 1
+B 4981 327 1
+B 4979 6316 4
+B 4978 1404 4
+trade X2351 b2355 325 4999
+open b2356 688
+trade X2351 Y2357 11 4999
+trade X2351 X2358 606 4999
+open Y2359 140
+trade X2351 b2360 551 4999
+killed b2361
+open a2362 609
+open a2363 490
+open a2364 1144
+trade X2351 b2365 10 4999
+trade a2335 b2365 769 4999
+trade a2335 b2365 201 4999
+trade a2335 b2366 438 4999
+open Y2367 907
+order X2351 filled filled 1674 remaining 0
+open b2369 691
+trade a2370 Y2333 37 5003
+trade a2370 Y2333 37 5003
+trade a2370 Y2333 37 5003
+trade a2370 Y2333 1 5003
+trade a2370 a2324 259 5006
+reject Y2349 not active
+killed Y2372
+open Y2373 347
+trade a2335 Y2374 130 4999
+trade a2335 Y2374 28 4999
+open X2375 565
+trade b2376 a2324 1128 5006
+trade b2376 Y2252 36 5008
+trade b2376 Y1851 339 5012
+trade b2376 Y2076 39 5014
+trade b2376 a2228 349 5014
+trade b2376 Y2076 39 5014
+trade b2376 a2228 349 5014
+trade b2376 a2228 349 5014
+trade b2376 a2228 1 5014
+trade b2376 b2186 503 5015
+triggered s2306
+trade s2306 b2186 519 5015
+pending s2377
+open X2378 467
+pending s2379
+open X2380 469
+open a2381 3072
+open a2382 1712
+open a2383 2016
+open a2384 3248
+order b2317 filled filled 1590 remaining 0
+reject a2257 not active
+cancelled a2381 3072
+open Y2388 320
+reject b2361 not active
+killed b2390
+order a2335 open filled 2335 remaining 5361
+order X2261 open filled 0 remaining 6640
+open Y2393 1968
+killed X2394
+expired X2395 2908
+trade a2335 b2396 239 4999
+reject X2397 would trade
+open b2398 454
+trade a2335 a2399 502 4999
+trade X2378 a2399 94 4999
+order a2339 open filled 0 remaining 597
+trade X2378 a2401 373 4999
+trade a2335 a2401 152 4999
+cancelled X2316 661
+reject Y2374 not active
+open a2404 3840
+pending s2405
+trades 1300 volume 483537 notional 2416345512 last 4999 vwap 4997.2298
+open a2407 72
+reduced a2335 3214
+trade a2335 b2409 496 4999
+open X2410 500
+open a2411 927
+reject b2376 not active
+open b2413 3820
+open a2414 547
+open a2415 2630
+order s2377 pending filled 0 remaining 319
+cancelled b2398 454
+pending s2418
+reject X2351 not active
+open a2420 15220
+order b2409 filled filled 496 remaining 0
+trade b2413 a2422 64 5001
+reduced a2420 14825
+S 5004 1712 1
+B 5001 318 1
+reject b2398 not active
+open b2426 743
+trade b2413 a2382 1712 5004
+trade b2413 a2384 2044 5007
+killed X2428
+killed b2429
+open b2430 935
+cancelled a2407 72
+trades 1304 volume 487853 notional 2437946236 last 5007 vwap 4997.2968
+S 5007 1204 1
+B 4999 121 1
+pending s2434
+S 5021 1825 4
+S 5020 4380 6
+S 5019 6914 6
+S 5018 3332 5
+S 5017 2012 6
+S 5016 7529 4
+S 5015 4009 4
+S 5007 1204 1
+B 4999 121 1
+B 4997 522 2
+B 4996 691 1
+B 4994 429 1
+B 4992 565 1
+B 4987 256 1
+B 4986 907 1
+B 4981 327 1
+trade b2436 a2384 128 5007
+pending s2437
+triggered s2437
+trade s2437 a2384 428 5007
+order Y2340 open filled 0 remaining 807
+open X2439 2080
+open Y2440 58
+cancelled a2364 1144
+killed Y2442
+open b2443 726
+trades 1306 volume 488409 notional 2440730128 last 5007 vwap 4997.3078
+open Y2445 576
+trades 1306 volume 488409 notional 2440730128 last 5007 vwap 4997.3078
+trade a2335 a2447 121 4999
+trade a2335 a2447 131 4999
+open X2448 3455
+trade a2415 X2448 1727 5002
+trade a2415 X2448 903 5002
+open X2450 498
+open X2451 4330
+open b2452 213
+reject b2409 not active
+reject Y2442 not active
+open X2455 3812
+trade a2420 X2448 824 5002
+trade a2420 X2448 1 5002
+trade a2420 a2384 648 5007
+trade a2420 b2452 213 5010
+trade a2420 b2186 506 5015
+trade a2420 b2198 795 5015
+trade a2420 X2217 1724 5015
+trade a2420 Y2393 984 5015
+trade a2420 Y2393 984 5015
+trade a2420 a1190 1219 5016
+trade a2420 Y2087 300 5016
+trade a2420 X2246 5510 5016
+trade a2420 X2410 500 5016
+trade a2420 X2246 617 5016
+open a2457 392
+killed X2458
+reduced X2455 1988
+open X2460 585
+open Y2461 684
+trade X2462 Y2461 342 5012
+trade X2462 Y2461 160 5012
+open b2463 43
+trade a2335 Y2464 296 4999
+open a2465 865
+killed a2466
+open Y2467 3484
+trade a2335 a2468 342 4999
+trade a2335 a2468 238 4999
+open Y2469 15
+open b2470 82
+trade a2335 X2471 531 4999
+trade a2335 X2471 41 4999
+killed a2472
+open Y2473 390
+open b2474 805
+open Y2475 2320
+order b2426 open filled 0 remaining 743
+open a2477 134
+killed a2478
+cancelled Y2461 182
+trade Y2480 a2465 86 5010
+trade Y2480 a2465 86 5010
+trade Y2480 a2465 86 5010
+trade Y2480 a2465 86 5010
+trade Y2480 a2465 86 5010
+trade Y2480 a2465 86 5010
+trade Y2480 a2465 86 5010
+trade Y2480 a2465 86 5010
+trade Y2480 a2465 86 5010
+trade Y2480 a2465 86 5010
+trade Y2480 a2465 5 5010
+open Y2480 2315
+trade Y2480 Y2481 687 5013
+reject b2320 duplicate
+pending s2483
+open Y2484 54
+open b2485 4390
+open X2486 858
+trade Y2480 b2487 1628 5013
+open b2487 1312
+pending s2488
+triggered s2488
+trade s2488 b2487 406 5003
+open X2489 904
+trade a2335 b2490 415 4999
+open a2491 603
+open Y2492 785
+reject b2413 not active
+killed b2494
+trade a2335 a2495 313 4999
+trade a2335 a2495 290 4999
+trade a2363 a2495 164 4997
+trade Y2496 b2487 89 5003
+open a2497 881
+open a2498 369
+trade Y2499 b2487 817 5003
+open Y2499 245
+open b2500 131
+trade X2501 X2489 904 5009
+trade X2501 X2246 2204 5016
+killed a2502
+open Y2503 1196
+open b2504 292
+open a2505 1808
+reject Y2464 not active
+reject Y2481 not active
+reject a2478 not active
+open b2509 801
+trade Y2499 b2510 245 5004
+trade Y2503 b2510 696 5001
+open a2511 503
+open X2512 35
+cancelled a2404 3840
+expired b2514 59
+pending s2515
+open Y2516 4570
+open a2517 754
+killed b2518
+open Y2519 56
+open b2520 841
+open X2521 944
+trade a2511 X2522 167 5002
+trade a2511 X2522 132 5002
+expired a2523 861
+open Y2524 3445
+reject Y2461 not active
+open X2526 579
+trade Y2527 X2246 824 5016
+triggered s2515
+trade s2515 X2246 664 5016
+reject Y2496 not active
+open b2529 2136
+trade a2511 X2530 35 5002
+trade a2511 X2530 167 5002
+trade a2511 X2530 2 5002
+trade Y2503 X2530 411 5001
+order X2486 open filled 0 remaining 858
+pending s2532
+open a2533 100
+open X2534 316
+open a2535 959
+open Y2536 662
+trade Y2536 a2537 66 5012
+trade Y2536 a2537 66 5012
+trade Y2536 a2537 66 5012
+trade Y2536 a2537 66 5012
+trade Y2536 a2537 66 5012
+trade Y2536 a2537 66 5012
+trade Y2536 a2537 66 5012
+trade Y2536 a2537 66 5012
+trade Y2536 a2537 66 5012
+trade Y2536 a2537 66 5012
+trade Y2536 a2537 2 5012
+open a2537 286
+open b2538 3572
+trade Y2503 X2539 89 5001
+trade a2363 X2539 326 4997
+trade Y2388 X2539 32 4997
+trade Y2388 X2539 32 4997
+trade Y2388 X2539 32 4997
+trade Y2388 X2539 32 4997
+trade Y2388 X2539 32 4997
+trade Y2388 X2539 32 4997
+trade Y2388 X2539 32 4997
+trade Y2388 X2539 32 4997
+trade Y2388 X2539 6 4997
+open Y2540 5352
+S 5010 2070 2
+B 4997 26 1
+trade a2542 a2537 286 5010
+trade a2542 Y2540 1286 5010
+reject a2511 not active
+pending s2544
+open a2545 1024
+open Y2546 830
+open a2547 295
+reject a2465 not active
+killed b2549
+open a2550 794
+order Y2519 open filled 0 remaining 56
+reject Y2536 not active
+open b2553 665
+open b2554 166
+open X2451 4330
+trade Y2556 Y2540 498 5010
+trade Y2556 X2451 1443 5010
+trade Y2556 Y2540 1784 5010
+trade Y2556 X2451 430 5010
+open b2557 1670
+open X2558 1064
+trade Y2388 b2559 26 4997
+trade Y2388 b2559 32 4997
+trade b2369 b2559 609 4996
+killed X2560
+reject b2518 not active
+open Y2516 4570
+open X2563 433
+expired X2564 832
+open b2565 960
+open X2566 954
+open Y2567 4590
+open a2568 352
+open a2569 884
+trade b2369 b2570 82 4996
+trade b2470 b2570 82 4996
+trade a2322 b2570 429 4994
+trade b2474 b2570 805 4994
+trade a2550 b2570 794 4994
+trade Y2484 b2570 54 4993
+trade X2375 b2570 565 4992
+trade b2504 b2570 292 4992
+trade a2545 b2570 1024 4992
+trade Y2328 b2570 256 4987
+trade Y2367 b2570 207 4986
+triggered s2347
+trade Y2367 s2347 20 4986
+triggered s2434
+trade Y2367 s2434 617 4986
+triggered s2544
+trade Y2367 s2544 63 4986
+trade b2485 s2544 128 4986
+open a2571 3532
+killed X2572
+open Y2573 3280
+trade b2485 Y2574 804 4986
+open b2575 249
+order b2575 open filled 0 remaining 249
+killed b2577
+order Y2567 open filled 0 remaining 4590
+trades 1410 volume 534146 notional 2669753336 last 4986 vwap 4998.1715
+trade X2580 Y2573 727 4996
+pending s2581
+open b2582 7920
+reduced X2486 422
+open Y2584 120
+open Y2585 1196
+open a2586 320
+reject X2580 not active
+open a2588 456
+reject X424 duplicate
+killed a2590
+open a2591 790
+trade Y2592 Y2585 26 4993
+open Y2593 4165
+open a2594 158
+open b2595 102
+open a2596 886
+order X2534 open filled 0 remaining 316
+open Y2598 16020
+trade b2575 Y2599 249 4991
+trade a2596 Y2599 103 4990
+trade b2600 Y2585 1170 4993
+trade b2600 Y2573 2446 4996
+trade a2601 Y2573 107 4996
+trade a2601 a2568 352 5001
+open a2601 881
+open b2602 62
+open Y2603 3344
+open a2604 288
+pending s2605
+trade a2601 X2606 45 5002
+open Y2607 7152
+trade X2608 X2451 756 5010
+triggered s2605
+trade s2605 X2451 105 5010
+open a2609 464
+cancelled X2563 433
+open X2611 2912
+trade X2612 X2451 152 5010
+trade X2612 Y2540 247 5010
+open b2613 1690
+open a2614 17760
+open b2615 2960
+reject X2580 not active
+open Y2617 857
+trade a2601 Y2618 123 5002
+open Y2619 1732
+open X2620 714
+reject a2542 not active
+order b2595 open filled 0 remaining 102
+reject a2542 not active
+open Y2624 695
+open a2625 841
+open Y2626 378
+expired a2627 159
+trade a2601 b2628 278 5002
+trade a2601 b2628 330 5002
+reject X2530 not active
+open Y2630 640
+open Y2631 232
+killed Y2632
+killed X2633
+trade a2601 a2634 105 5002
+trade a2609 a2634 464 5001
+trade Y2630 a2634 64 4999
+trade Y2630 a2634 64 4999
+trade Y2630 a2634 64 4999
+trade Y2630 a2634 64 4999
+trade Y2630 a2634 36 4999
+open Y2635 4880
+S 5012 2640 1
+S 5011 1064 1
+S 5010 2980 2
+B 4999 28 1
+B 4998 488 1
+B 4990 783 1
+reduced Y2598 15798
+open a2638 201
+open Y2639 12
+open X2640 1448
+open Y2641 82
+open a2642 421
+trade Y2630 a2643 28 4999
+trade Y2630 a2643 64 4999
+trade Y2630 a2643 64 4999
+trade Y2630 a2643 64 4999
+trade Y2630 a2643 64 4999
+trade Y2630 a2643 64 4999
+trade Y2635 a2643 82 4998
+open a2644 51
+open a2645 1210
+open X2646 683
+pending s2647
+open b2613 1690
+reject X2606 not active
+open a2650 163
+open a2651 322
+open b2652 1528
+reject a2643 not active
+trade Y2654 Y2540 83 5010
+open X2655 780
+trade b2656 Y2540 925 5010
+trade a2645 Y2657 778 5004
+open X2658 3568
+order a2642 open filled 0 remaining 421
+killed Y2660
+open a2661 1896
+trade a2645 b2662 352 5004
+reject a2324 duplicate
+reject X2612 not active
+killed Y2665
+reduced b2613 1529
+open Y2667 6472
+trade X2668 Y2540 529 5010
+trade X2668 X2451 338 5010
+open X2669 300
+trade a2645 X2670 80 5004
+trade b2652 X2670 152 5004
+trade b2652 X2670 152 5004
+trade b2652 X2670 136 5004
+S 5019 8596 8
+S 5018 3434 6
+S 5017 2012 6
+S 5016 1201 1
+S 5014 485 2
+S 5012 2640 1
+S 5011 1064 1
+S 5010 1105 1
+B 5004 16 1
+B 4998 406 1
+B 4996 563 1
+B 4995 51 1
+B 4990 1466 2
+B 4986 3458 1
+B 4985 8054 2
+B 4982 521 2
+pending s2672
+order X2633 cancelled filled 0 remaining 0
+open Y2674 683
+open a2675 827
+cancelled a2642 421
+open a2677 1916
+open Y2678 555
+order b2652 open filled 440 remaining 1088
+order Y2635 open filled 82 remaining 4798
+trades 1450 volume 546178 notional 2729928297 last 5004 vwap 4998.2392
+trade b2652 Y2682 16 5004
+trade b2652 Y2682 152 5004
+trade b2652 Y2682 152 5004
+trade b2652 Y2682 152 5004
+trade b2652 Y2682 152 5004
+trade b2652 Y2682 152 5004
+trade b2652 Y2682 152 5004
+trade b2652 Y2682 12 5004
+open X2683 825
+open b2684 555
+open X2685 1040
+trade b2686 X2451 668 5010
+reject s2038 duplicate
+open Y2688 301
+open Y2584 120
+killed b2690
+reject X2691 would trade
+open Y2692 1124
+open X2693 36
+reject X2691 not active
+open b2695 258
+order X2670 filled filled 520 remaining 0
+open b2697 14
+reject Y2682 not active
+open a2699 1636
+order b2686 filled filled 668 remaining 0
+order b2652 open filled 1380 remaining 148
+open b2702 147
+open a2703 346
+S 5010 437 1
+S 5009 147 1
+S 5007 346 1
+B 5004 140 1
+B 5003 1636 1
+B 4999 14 1
+pending s2705
+cancelled b2652 148
+trades 1459 volume 547786 notional 2737978737 last 5010 vwap 4998.2634
+open b2708 279
+expired X2709 436
+reject b2686 not active
+reject Y2599 not active
+trades 1459 volume 547786 notional 2737978737 last 5010 vwap 4998.2634
+open b2713 347
+trade b2713 b2714 347 5005
+trade a2699 b2714 198 5003
+S 5014 485 2
+S 5012 2640 1
+S 5011 1064 1
+S 5010 437 1
+S 5009 147 1
+S 5007 346 1
+B 5003 1438 1
+B 4999 14 1
+B 4998 406 1
+B 4996 563 1
+B 4995 51 1
+B 4990 1466 2
+open b2716 643
+open X2717 982
+trade a2699 a2677 1438 5003
+trade b2697 a2677 14 4999
+trade Y2635 a2677 406 4998
+trade Y2635 a2677 58 4998
+cancelled b2702 147
+open X2720 1452
+trades 1465 volume 550247 notional 2750289438 last 4998 vwap 4998.2816
+S 5012 2640 1
+S 5011 1064 1
+S 5010 437 1
+S 5007 346 1
+B 4998 430 1
+B 4996 563 1
+B 4995 51 1
+B 4992 98 1
+pending s2723
+open Y2724 26
+reject Y2660 not active
+open b2726 881
+open X2727 591
+open b2728 247
+reject b2652 not active
+open b2730 888
+open X2731 3152
+open a2732 3590
+cancelled b2730 888
+open b2684 555
+killed X2735
+killed b2736
+trade b2737 a2703 346 5007
+trade b2737 X2451 437 5010
+trade b2737 X2451 1 5010
+trade b2737 X2558 74 5011
+trade X2731 b2738 814 5005
+open a2739 1834
+trade X2740 X2558 990 5011
+trade X2740 b2582 2640 5012
+trade X2740 b2582 2640 5012
+trade X2740 b2582 2640 5012
+trade X2740 a2650 163 5014
+trade X2740 a2651 322 5014
+trade X2740 X2246 25 5016
+open Y2692 1124
+pending s2742
+trade X2731 a2743 462 5005
+S 5017 2012 6
+S 5016 1176 1
+B 5005 1876 1
+B 5004 374 1
+trade X2745 X2246 784 5016
+S 5022 2242 5
+S 5021 5672 6
+S 5020 4380 6
+S 5019 8596 8
+S 5018 3434 6
+S 5017 2012 6
+S 5016 392 1
+B 5005 1876 1
+B 5004 374 1
+B 5000 1795 1
+B 4998 430 1
+B 4996 563 1
+B 4995 51 1
+B 4992 345 2
+open Y2747 421
+cancelled X2717 982
+open Y2749 2576
+open X2750 1310
+open X2751 679
+reject b2752 would trade
+reject a2645 not active
+reject X2717 not active
+trade Y2749 a2755 230 5014
+open X2756 909
+reject a2743 not active
+killed a2758
+open b2759 7752
+cancelled X2685 1040
+trade Y2749 Y2761 866 5014
+open X2762 493
+order X2670 filled filled 520 remaining 0
+open X2764 519
+reject a2642 not active
+pending s2766
+open b2767 706
+open b2768 3280
+pending s2769
+trade Y2749 Y2770 943 5014
+cancelled b2728 247
+open a2772 1720
+open X2773 2265
+open b2774 245
+trade b2774 X2246 245 5016
+reject a2642 not active
+open Y2777 562
+open b2778 3775
+open a2779 647
+reduced Y2692 455
+open a2781 87
+trade Y2749 a2782 537 5014
+trade X2731 a2782 320 5005
+order s2766 pending filled 0 remaining 840
+reject b2737 not active
+cancelled X2751 679
+cancelled a2781 87
+cancelled Y2724 26
+trades 1485 volume 565726 notional 2827865682 last 5005 vwap 4998.6490
+trades 1485 volume 565726 notional 2827865682 last 5005 vwap 4998.6490
+trade X2731 Y2790 753 5005
+trades 1486 volume 566479 notional 2831634447 last 5005 vwap 4998.6574
+order Y2667 open filled 0 remaining 6472
+pending s2793
+trade X2731 Y2794 301 5005
+S 5020 4380 6
+S 5019 8596 8
+S 5018 3434 6
+S 5017 2012 6
+S 5016 147 1
+B 5005 502 1
+B 5004 867 2
+B 5000 1795 1
+B 4998 430 1
+B 4996 563 1
+open X2796 653
+open X2797 738
+reduced Y2667 6196
+open Y2799 820
+open X2800 2470
+order X2717 cancelled filled 0 remaining 0
+reject b2738 not active
+open X2803 75
+cancelled a2661 1896
+expired a2805 912
+open b2806 2680
+pending s2807
+open Y2808 37
+cancelled X2731 502
+trade Y2692 X2810 258 5004
+open Y2811 218
+trade a2812 X2803 75 5015
+trade a2812 X2246 147 5016
+trade a2812 b102 480 5017
+trade a2812 Y312 136 5017
+trade a2812 Y416 17 5017
+trade a2812 Y687 26 5017
+S 5023 4239 6
+S 5022 2242 5
+S 5021 6930 7
+S 5020 4380 6
+S 5019 9249 9
+S 5018 3434 6
+S 5017 1353 3
+B 5004 609 2
+B 5000 1795 1
+B 4998 430 1
+B 4996 563 1
+B 4995 51 1
+B 4990 1887 3
+B 4989 3280 1
+reject a2743 not active
+open Y2815 1542
+open b2816 1724
+trade a2817 Y687 926 5017
+trade a2817 b1046 7 5017
+reject a2755 not active
+reject b2737 not active
+open b2820 1348
+open b2821 768
+open a2822 693
+order X2740 filled filled 9420 remaining 0
+trade Y2692 X2756 116 5004
+trade X2762 X2756 493 5004
+trade Y2692 X2756 81 5004
+trade a2732 X2756 219 5000
+triggered s2766
+trade a2732 s2766 840 5000
+trade a2732 a2825 736 5000
+trade a2732 a2825 1244 5000
+reject Y2794 not active
+order a2817 filled filled 933 remaining 0
+expired Y2828 229
+pending s2829
+triggered s2829
+trade s2829 b1046 172 5017
+trade s2829 X2100 248 5017
+trade s2829 b1046 154 5017
+open X2830 321
+trade a2831 X2830 321 5001
+trade a2831 b1046 25 5017
+trade a2831 b1046 179 5017
+trade a2831 b1046 179 5017
+trade a2831 b1046 58 5017
+pending s2832
+open b2833 209
+open a2834 3584
+open X2835 123
+open a2836 789
+trade b2833 a2837 209 5004
+open a2837 637
+triggered s2832
+trade a2732 s2832 315 5000
+pending s2838
+triggered s2838
+trade a2732 s2838 236 5000
+trade Y2635 s2838 430 4998
+trade a2822 s2838 110 4998
+open a2839 269
+open a2840 1420
+open Y2841 984
+reject b2833 not active
+trade Y2843 a2837 637 5004
+open Y2843 138
+open a2844 610
+trade Y2843 X2845 138 5015
+open X2845 534
+trade a2822 b2846 583 4998
+trade a2834 b2846 3584 4998
+trade Y2635 b2846 488 4998
+trade Y2635 b2846 170 4998
+order X2773 open filled 0 remaining 2265
+open a2848 628
+trade b2849 X2845 534 5013
+open b2849 364
+open b2850 500
+order b2774 filled filled 245 remaining 0
+open a2852 1936
+cancelled X2835 123
+trade b2849 Y2854 299 5014
+trade b2849 Y2854 65 5014
+open Y2854 18
+trades 1525 volume 581715 notional 2907874623 last 5014 vwap 4998.7960
+open Y2856 1084
+open a2857 487
+S 4999 18 1
+B 4998 318 1
+killed a2859
+cancelled b2850 500
+open Y2861 840
+reject b2846 not active
+open X2863 890
+order X2773 open filled 0 remaining 2265
+open b2865 958
+killed b2866
+S 5020 4380 6
+S 5019 9249 9
+S 5018 3434 6
+S 5017 121 1
+S 4999 18 1
+B 4998 318 1
+B 4996 563 1
+B 4995 223 2
+B 4994 26 1
+B 4993 1752 2
+reject s2829 not active
+trade a2869 Y2854 18 4999
+open a2869 790
+open b2870 3455
+pending s2871
+open Y2872 283
+open Y2873 1524
+killed a2874
+open X2875 253
+open a2876 12280
+S 5023 4239 6
+S 5022 2242 5
+S 5021 7888 8
+S 5020 4380 6
+S 5019 9249 9
+S 5018 3434 6
+S 5017 121 1
+B 5010 1228 1
+B 5007 790 1
+B 5004 1524 1
+B 4998 318 1
+B 4996 563 1
+B 4995 223 2
+B 4994 26 1
+reduced X2773 1870
+pending s2879
+trade a2876 Y2880 864 5010
+triggered s2879
+trade s2879 b1046 121 5017
+trade s2879 b1046 179 5017
+trade s2879 b1046 12 5017
+reject b2849 not active
+reject b2849 not active
+open Y2883 135
+reject X2884 would trade
+open b2820 1348
+open X2886 608
+open Y2887 110
+open Y2888 4050
+reject b2846 not active
+trade Y2888 Y2890 2025 5016
+trade Y2888 Y2890 211 5016
+open b2891 987
+reduced a2836 498
+cancelled X2875 253
+open Y2894 366
+reject Y2854 not active
+trade Y2888 Y2896 1814 5016
+trade Y2883 Y2896 135 5012
+trade a2876 Y2896 151 5010
+trade a2876 a2897 213 5010
+trade a2876 a2897 1228 5010
+trade a2876 a2897 235 5010
+trade a2876 b2898 835 5010
+trade a2876 b2899 158 5010
+trade a2876 b2899 90 5010
+open b2900 237
+open a2901 620
+open a2902 432
+open Y2903 319
+order a2902 open filled 0 remaining 432
+open b2905 1772
+open X2906 2216
+trade Y2907 b1046 167 5017
+trade Y2907 b1046 74 5017
+open Y2908 613
+trade b2900 b2909 237 5012
+trade a2876 b2909 1138 5010
+trade a2876 b2909 1228 5010
+trade a2876 b2909 537 5010
+reduced b2806 2141
+cancelled a2844 610
+open Y2912 3216
+open b2913 731
+order X2906 open filled 0 remaining 2216
+trades 1547 volume 593385 notional 2966370040 last 5010 vwap 4999.0648
+open a2916 660
+open Y2917 2576
+trade a2876 X2918 691 5010
+trade a2876 X2918 737 5010
+trade a2876 Y2919 491 5010
+trade a2876 Y2919 125 5010
+open X2920 96
+trade Y2921 b1046 105 5017
+trade Y2921 b1046 179 5017
+trade Y2921 b1046 179 5017
+trade Y2921 b1046 4 5017
+trade Y2921 a653 31 5018
+killed Y2922
+open a2923 12680
+trades 1556 volume 595927 notional 2979108977 last 5018 vwap 4999.1173
+reject X2925 would trade
+trade a2876 X2926 70 5010
+trade a2927 a653 91 5018
+open b2928 2965
+trade a2876 b2929 259 5010
+trades 1559 volume 596347 notional 2981213905 last 5010 vwap 4999.1262
+open Y2931 590
+reject X2925 not active
+open b2933 427
+open b2934 82
+open a2935 876
+open Y2936 2970
+open X2937 888
+reject Y2896 not active
+reduced b2928 2449
+pending s2940
+open a2941 845
+trade a2876 X2942 732 5010
+pending s2943
+open Y2944 3348
+open b2945 372
+open a2946 220
+open b2947 3172
+open b2948 171
+trade a2876 X2949 42 5010
+trade a2876 X2949 277 5010
+reject X2925 unknown
+trades 1562 volume 597398 notional 2986479415 last 5010 vwap 4999.1453
+killed a2952
+open Y2953 118
+trade a2876 Y2954 951 5010
+trade a2876 Y2954 199 5010
+pending s2955
+triggered s2955
+trade s2955 a2935 448 5012
+trade a2941 a2935 428 5012
+trade a2941 a653 388 5018
+trade a2941 b1299 29 5018
+open b2957 1792
+open Y2958 724
+order b2945 open filled 0 remaining 372
+open Y2960 1088
+open Y2961 1260
+open b2962 378
+open X2963 119
+cancelled b2913 731
+open X2965 951
+open Y2966 215
+trade a2876 X2967 922 5010
+trade a2876 a2968 107 5010
+trade a2869 a2968 219 5007
+order Y2954 filled filled 1150 remaining 0
+open Y2970 685
+trade a2971 Y2961 126 5012
+trade a2971 Y2961 126 5012
+trade a2971 Y2961 126 5012
+trade a2971 Y2961 126 5012
+trade a2971 Y2961 126 5012
+trade a2971 Y2961 126 5012
+trade a2971 Y2961 126 5012
+trade a2971 Y2961 126 5012
+trade a2971 Y2961 126 5012
+trade a2971 Y2961 126 5012
+trade a2971 X2965 580 5016
+open b2972 3144
+pending s2973
+open Y2974 428
+reject a2975 would trade
+trades 1582 volume 602929 notional 3014200156 last 5016 vwap 4999.2622
+open Y2977 714
+open a2978 465
+cancelled X2937 888
+open b2980 610
+open X2981 367
+open Y2982 815
+trade a2869 Y2983 571 5007
+trade b2948 Y2983 87 5005
+cancelled b2934 82
+reduced s2973 106
+open X2986 735
+open Y2987 1090
+trade b2948 a2988 84 5005
+trade Y2873 a2988 1524 5004
+trade Y2635 a2988 318 4998
+trade Y2635 a2988 488 4998
+trade Y2635 a2988 66 4998
+S 5021 7888 8
+S 5020 4380 6
+S 5019 9869 10
+S 5018 2895 5
+S 5016 371 1
+B 4998 422 1
+B 4996 1028 2
+B 4995 223 2
+B 4994 26 1
+B 4993 2097 3
+open a2990 7896
+trade Y2635 a2991 349 4998
+cancelled Y2977 714
+open a2993 186
+open X2994 777
+trade a2993 Y2995 186 5001
+trade Y2635 Y2995 35 4998
+open a2996 987
+open b2997 246
+trades 1592 volume 606637 notional 3032748778 last 4998 vwap 4999.2809
+open Y2999 2200
+S 5060 13527 9
+S 5059 2483 6
+S 5058 4132 7
+S 5057 3174 6
+S 5056 6157 8
+S 5055 6770 10
+S 5054 7256 6
+S 5053 2092 9
+S 5052 9981 7
+S 5051 9550 8
+S 5050 6095 6
+S 5049 5037 9
+S 5048 1947 4
+S 5047 8780 16
+S 5046 6246 6
+S 5045 3645 3
+S 5044 17729 6
+S 5043 5563 7
+S 5042 9529 12
+S 5041 6297 7
+S 5040 6572 9
+S 5039 615 4
+S 5038 1526 5
+S 5037 6130 10
+S 5036 5748 6
+S 5035 23970 9
+S 5034 734 2
+S 5033 8876 9
+S 5032 7722 6
+S 5031 13249 13
+S 5030 15567 12
+S 5029 10447 15
+S 5028 3539 9
+S 5027 2325 7
+S 5026 5037 7
+S 5025 9751 11
+S 5024 12625 9
+S 5023 4239 6
+S 5022 2242 5
+S 5021 7888 8
+S 5020 4380 6
+S 5019 10089 11
+S 5018 2895 5
+S 5016 371 1
+B 4998 38 1
+B 4996 1028 2
+B 4995 223 2
+B 4994 26 1
+B 4993 2097 3
+B 4992 987 1
+B 4990 1887 3
+B 4989 3398 2
+B 4988 428 1
+B 4987 2576 1
+B 4986 3458 1
+B 4985 8054 2
+B 4984 618 2
+B 4983 660 1
+B 4982 521 2
+B 4981 2784 3
+B 4980 3653 3
+B 4979 15913 10
+B 4978 2536 5
+B 4977 2061 4
+B 4976 4168 5
+B 4975 4691 7
+B 4974 11571 10
+B 4973 4988 6
+B 4972 4022 7
+B 4971 1949 4
+B 4970 4281 8
+B 4969 4082 8
+B 4968 10745 13
+B 4967 7449 5
+B 4966 13700 10
+B 4965 9696 6
+B 4964 6887 7
+B 4963 6416 10
+B 4962 8232 14
+B 4961 4227 7
+B 4960 9115 7
+B 4959 17062 9
+B 4958 7693 11
+B 4957 11044 8
+B 4956 6188 3
+B 4955 3514 3
+B 4954 9156 10
+B 4953 2257 4
+B 4952 2273 5
+B 4951 20829 13
+B 4950 9990 7
+B 4949 10903 11
+B 4948 3496 6
+B 4947 5865 9
+B 4946 1502 3
+B 4945 10810 8
+B 4944 22811 9
+B 4943 5716 7
+B 4942 7850 9
+B 4941 8259 11
+B 4940 24440 9
+trades 1592 volume 606637 notional 3032748778 last 4998 vwap 4999.2809

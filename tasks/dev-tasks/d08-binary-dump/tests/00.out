@@ -1,0 +1,30 @@
+message 1:
+{
+  7: [
+    true
+    "name"
+    "Ada \"\\\""
+    -0.05
+    <01ff>
+    5
+  ]
+  18446744073709551621: {}
+  "id": -300
+  "name": "Ada \"\\\""
+}
+ok values=15 depth=2 sum=18446744073709551333
+message 2:
+18446744073709551615
+ok values=1 depth=0 sum=18446744073709551615
+message 3:
+error at byte 4: duplicate key
+message 4:
+error at byte 4: truncated
+message 5:
+error at byte 1: overlong varint
+message 6:
+error at byte 2: bad reference
+message 7:
+error at byte 1: bad digits
+message 8:
+error at byte 1: trailing bytes

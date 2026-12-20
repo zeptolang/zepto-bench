@@ -1,0 +1,25 @@
+table t 8
+g:text v:int w:int
+a|1|1
+a|1|2
+a|2|2
+b||3
+b||3
+|5|
+|5|5
+a|-1|
+select count(distinct g), count(g), count(distinct v), sum(distinct v), sum(v), min(distinct v), max(distinct g) from t
+select g, count(distinct v) as c, sum(distinct w) from t group by g order by c desc, g
+select count(distinct v+w), sum(distinct v*0), count(distinct 1), count(distinct null), sum(distinct null) from t
+select g from t group by g having count(distinct v)<count(v)
+select sum(case when g='a' then v else 0 end) as a, count(case when g='b' then 1 end) as b, count(distinct case when v>0 then 'p' when v<0 then 'n' end) as s from t
+select case when count(*)>3 then 'big' when sum(distinct v)=5 then 'five' else min(g) end as k, g from t group by g order by k
+select g, case when g is null then max(w) else sum(distinct v)-count(distinct w) end from t group by g order by case when g='b' then 0 else count(*) end
+select case when g='zz' then 1 end from t
+select sum(distinct case when v=1 then w when v=2 then w end) from t where g='a'
+select distinct count(distinct w) as n from t group by g order by n
+select count(distinct v) from t where 1=0
+select sum(DISTINCT(v)) from t
+select count(distinct-v) from t
+select case when count(distinct v)=3 then 'three' end from t having max(v)=5
+select 1 from t order by count(distinct v)

@@ -1,0 +1,74 @@
+rename doc/f0.txt doc/f0.txt.new
+hunk 1 failed
+modify src/f1.txt
+hunk 1 failed
+hunk 2 ok offset -3 fuzz 1
+rename A/f2.txt A/f2.txt.new
+hunk 1 failed
+modify A/f3.txt
+hunk 1 failed
+file A/f2.txt.new 15
+begin
+else y=2
+y=2 begin
+alpha @@ else
+loop beta else
+delta
+begin
+--
+x=1 delta
+
+++ loop
+++ else else
+{ if
+y=2
+y=2
+file A/f3.txt 17
+delta
+{
+++ beta
+{ alpha
+++ loop
+end -- delta
+else
+@@ --
+if @@
+-- gamma
+alpha beta
+} loop
+y=2 } {
+delta ++ beta
+return --
+beta
+beta y=2 beta
+file doc/f0.txt.new 14
+end
+++
+begin begin if
+begin y=2
+return
+beta -- else
+beta x=1
+-- ++ ++
+loop
+
+if return
+x=1 y=2
+if
+y=2 ++
+file src/f1.txt 15
+{
+begin -- y=2
+delta delta }
+return {
+end alpha
+-- }
+alpha end x=1
+loop y=2
+return
+x=1 beta end
+++ @@ if
+loop
+++ else
+++ ++
+{ x=1

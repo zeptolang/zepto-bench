@@ -1,0 +1,8 @@
+ push -9223372036854775808
+ dup
+ push -1
+ mod
+ print
+ push -1
+ div
+---

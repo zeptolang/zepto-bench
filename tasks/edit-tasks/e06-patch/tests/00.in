@@ -1,0 +1,21 @@
+file a.txt 2 open
+one
+two
+file b.txt 1
+x
+patch
+--- a.txt
++++ a.txt
+@@ -1,2 +1,3 @@
+ one
+-two
+\ No newline at end of file
++two
++three
+\ No newline at end of file
+--- b.txt
++++ b.txt
+@@ -1 +1 @@
+-x
+\ No newline at end of file
++y

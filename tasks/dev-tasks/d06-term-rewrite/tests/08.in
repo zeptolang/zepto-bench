@@ -1,0 +1,14 @@
+rule (if true ?a ?b) => ?a
+rule (if false ?a ?b) => ?b
+rule (append (list ?*a) (list ?*b)) => (list ?*a ?*b)
+rule (rev (list)) => (list)
+rule (rev (list ?x ?*r)) => (append (rev (list ?*r)) (list ?x))
+rule (insert ?x (list)) => (list ?x)
+rule (insert ?x (list ?y ?*r)) => (if (< ?x ?y) (list ?x ?y ?*r) (cons ?y (insert ?x (list ?*r))))
+rule (cons ?x (list ?*r)) => (list ?x ?*r)
+rule (sort (list)) => (list)
+rule (sort (list ?x ?*r)) => (insert ?x (sort (list ?*r)))
+trace (rev (list a b c))
+trace (sort (list 3 1 2))
+eval (sort (list 5 -3 9 0 22 -17 4 4 1))
+eval (rev (list 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66 67 68 69 70 71 72 73 74 75 76 77 78 79))

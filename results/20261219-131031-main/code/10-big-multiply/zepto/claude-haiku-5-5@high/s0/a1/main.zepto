@@ -1,0 +1,13 @@
+# Multiply two arbitrarily large signed integers, one per line.
+fn main() {
+    let nums: [str] = []
+    for line in read_lines() {
+        let t = line.strip()
+        if len(t) > 0 {
+            nums.append(t)
+        }
+    }
+    let a = big(nums[0])
+    let b = big(nums[1])
+    print(a * b)
+}

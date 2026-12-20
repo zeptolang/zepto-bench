@@ -1,0 +1,485 @@
+(empty)
+(empty)
+(empty)
+error: bad formula
+(empty)
+(empty)
+error: bad formula
+(empty)
+error: bad formula
+(empty)
+(empty)
+(empty)
+(empty)
+(empty)
+(empty)
+error: bad formula
+(empty)
+(empty)
+(empty)
+(empty)
+(empty)
+(empty)
+(empty)
+(empty)
+(empty)
+(empty)
+(empty)
+(empty)
+error: bad formula
+(empty)
+(empty)
+(empty)
+(empty)
+(empty)
+(empty)
+(empty)
+11
+0
+error: bad formula
+(empty)
+error: bad formula
+(empty)
+error: bad formula
+=$Q23&$G13
+=IF($A54,10,$S29)
+(empty)
+(empty)
+(empty)
+#REF!
+(empty)
+(empty)
+(empty)
+=(J$45=7)
+=COUNT($M$13:S$14,I25:$J29)
+0
+(empty)
+error: bad formula
+error: bad formula
+(empty)
+=T19+L50
+error: bad formula
+0
+(empty)
+error: bad formula
+=-$P3
+(empty)
+(empty)
+(empty)
+(empty)
+=B$28
+(empty)
+4
+(empty)
+error: bad formula
+(empty)
+3
+(empty)
+error: bad formula
+=-56
+(empty)
+=IF(7,O14,19)
+(empty)
+(empty)
+(empty)
+-20
+(empty)
+(empty)
+(empty)
+(empty)
+(empty)
+(empty)
+(empty)
+12a
+(empty)
+error: bad formula
+(empty)
+(empty)
+error: bad formula
+(empty)
+(empty)
+(empty)
+(empty)
+="a b"
+=(2<94)
+(empty)
+(empty)
+(empty)
+(empty)
+=M26*1
+(empty)
+1
+(empty)
+1.5
+(empty)
+(empty)
+87
+error: bad formula
+error: bad formula
+(empty)
+(empty)
+(empty)
+#CYCLE!
+12a
+error: bad formula
+error: bad formula
+(empty)
+(empty)
+(empty)
+=7&"B,)"
+total sum
+total sum
+(empty)
+=L$1-$C1
+70
+=M$24&B25
+(empty)
+(empty)
+=F8&G6
+59
+(empty)
+error: bad formula
+error: bad formula
+error: bad formula
+(empty)
+=SUM(Q$1:S5,$I$7:F3)
+=Q16*$L9
+error: bad formula
+(empty)
+13
+=IF(H$3,61,"a")
+12
+(empty)
+0
+error: bad formula
+(empty)
+(empty)
+error: bad formula
+=48
+=D8
+=1
+(empty)
+(empty)
+#REF!
+error: bad formula
+64
+(empty)
+(empty)
+(empty)
+(empty)
+error: bad formula
+(empty)
+=$L8+10
+error: bad formula
+(empty)
+(empty)
+=K4
+=-$S14
+=K$16-"a b"
+(empty)
+(empty)
+(empty)
+(empty)
+=MAX(E4)
+(empty)
+error: bad formula
+30
+error: bad formula
+error: bad formula
+=M5&S17
+(empty)
+=3-67
+(empty)
+=(10>3)
+1022
+(empty)
+=Q41
+error: bad formula
+error: bad formula
+error: bad formula
+0
+error: bad formula
+error: bad formula
+=IF("B,)",7,3)
+=52&$P40
+#CYCLE!
+=G2+$L11
+90
+=SUM(0,$D6:O$16)
+(empty)
+=10
+=#REF!-A65
+(empty)
+=-L63
+98
+12a
+(empty)
+(empty)
+=0
+0
+-18
+=IF("",J1,$T1)
+-
+-13
+(empty)
+=IF(R$14,0,"")
+=(#REF!)
+=MAX(I47:S31)
+#VALUE!
+error: bad formula
+4
+=(T$17)
+#REF!
+=(7=7)
+(empty)
+(empty)
+(empty)
+(empty)
+=(S5>="a")
+=IF(T$34,F6,2)
+96
+error: bad formula
+0
+error: bad formula
+=L39&"B,)"
+error: bad formula
+0
+80
+(empty)
+error: bad formula
+(empty)
+1.5
+=K4-L64
+77
+error: bad formula
+(empty)
+96
+82
+12a
+error: bad formula
+#VALUE!
+(empty)
+(empty)
+=MIN(S$33:X66)
+71
+error: bad formula
+#REF!
+=(3>$I$49)
+(empty)
+a
+(empty)
+(empty)
+(empty)
+=27
+(empty)
+=N22&2
+20
+error: bad formula
+-2
+84
+(empty)
+=$H17
+=SUM(7,7)
+=2
+=3-G48
+=P35
+(empty)
+=#REF!+A9
+3
+="a b"
+=MIN($J9:$C3,D$19:F$15)
+72
+=2
+#VALUE!
+(empty)
+(empty)
+0
+error: bad formula
+=F55/10
+=(7=7)
+=#REF!+#REF!
+(empty)
+=0+E$1
+85
+(empty)
+=A63
+13
+error: bad formula
+#CYCLE!
+(empty)
+31
+35
+=""
+=COUNT(L$14:D17,O17)
+error: bad formula
+=IF(S6,"a",1)
+=A1-"a"
+(empty)
+=IF(A17,2,M9)
+=("a">="B,)")
+=I$34
+#CYCLE!
+error: bad formula
+#CYCLE!
+2
+(empty)
+error: bad formula
+#VALUE!
+error: bad formula
+="B,)"+#REF!
+#REF!
+error: bad formula
+#REF!
+total sum
+(empty)
+7
+#VALUE!
+0
+=COUNT(Q$2:G70,R$19:F30)
+=MAX(D40:J4,1)
+=10-""
+=K$17-P58
+(empty)
+="B,)"*#REF!
+=N7/G7
+=2
+error: bad formula
+=-F$11
+(empty)
+32
+-14
+error: bad formula
+=C$4
+57
+(empty)
+=T11-"a"
+=MIN($J9:$C3,D$19:F$15)
+total sum
+error: bad formula
+error: bad formula
+=IF(L7,K12,D$23)
+#CYCLE!
+error: bad formula
+=O46
+=$M12+10
+=1
+=$T38
+(empty)
+=M6
+81
+error: bad formula
+="a b"-10
+(empty)
+error: bad formula
+total sum
+=7-K$10
+=7
+47
+(empty)
+#CYCLE!
+(empty)
+=B20-$J24
+1.5
+85
+error: bad formula
+error: bad formula
+29
+(empty)
+=("B,)"<=10)
+-5
+error: bad formula
+0
+=G2
+=88&3
+=P2
+=IF(1,Q$6,$G5)
+=#REF!
+11
+error: bad formula
+=3
+=S$15-C$57
+=D31
+10
+error: bad formula
+75
+(empty)
+1||0|-8|4|1.5|total sum|7|46|5|8|0|2|0|2|4|3|#REF!|3|15
+3||1|1.5||-5|#CYCLE!|-17|a|B,)|-1|0||#VALUE!|#VALUE!|) b|10|a b0|#REF!|
+#REF!|-2|63|a|#CYCLE!|-8|0|45|#VALUE!|#VALUE!|#VALUE!|#VALUE!|#REF!|#CYCLE!|-20|-5||3|#VALUE!|46
+#REF!|94|#CYCLE!|1||07|59|-45|#CYCLE!|24|#VALUE!|98|29||#REF!|#VALUE!|34|#REF!|a b0|0
+10|80||100|a b0|-15||7|18|0|61|60|0|0|#VALUE!|#VALUE!|0|a|12a|
+#REF!|70|0|a|84|3|#VALUE!||a|1|#REF!|||56|85|#CYCLE!|34|#VALUE!|#REF!|
+#VALUE!|67|0|0|-23||3|#VALUE!|3|#CYCLE!|19|33|-11|||a b0|0|0|7|-14
+#VALUE!||1|#VALUE!||0|17|59|#CYCLE!|7310|#REF!|#VALUE!|a|2|#VALUE!|-67|22|0||0
+0|0|20|2|#CYCLE!|74||17|0|#VALUE!|25|0|#REF!|#VALUE!|95|||82|#VALUE!|7
+0|#CYCLE!|a|61|#VALUE!|#DIV/0!|||48|1|1|-2|#CYCLE!|-12|0|-16|#REF!|-5|-74|#CYCLE!
+|-61|#VALUE!|#REF!|#VALUE!|48|0|22|61||-19|63|||0|#REF!|-1|3|-8|#VALUE!
+|49|#VALUE!||||73|#VALUE!|3||3|3|32|-19|1|#CYCLE!|-15|7|#REF!|#VALUE!
+#REF!|1|#CYCLE!|#CYCLE!|82|0|#REF!|a|||#VALUE!||2|#CYCLE!|10|36|#VALUE!|0|0|#VALUE!
+1|#REF!||7|0|7|#VALUE!|7|1|#VALUE!|74|1.5|183|88|#CYCLE!|total sum||||710
+62|#REF!|27|#REF!|1|0|71|#CYCLE!|74|20||18|#CYCLE!|2|98||-12||#CYCLE!|B,)
+|a|10|#VALUE!|26|-14||||30|-7|#CYCLE!|94|38|0|||#CYCLE!||14
+22|#VALUE!||-1|#VALUE!|#VALUE!|#REF!|0|-45|7|93|-17|1.5|0|0|a|0|0|#REF!|a
+|1|#CYCLE!|1|#REF!|#REF!|-24|#CYCLE!||13|#VALUE!|#REF!|51|#CYCLE!|-45||0|0||12
+7|0|#CYCLE!|B,)|27|#VALUE!|0|#CYCLE!|0|2|#VALUE!|0|62|0|#REF!|1.5|a|-17||#VALUE!
+#CYCLE!|-14|7|#CYCLE!|#CYCLE!|56||34|15||3|4|6|0|#REF!|73|total sum|81|1.5|#CYCLE!
+#REF!||1||||29|#VALUE!|22|7|#VALUE!|1||#CYCLE!|total sum|#CYCLE!||#REF!|#VALUE!|
+-|#VALUE!||#CYCLE!|#CYCLE!|1|7|||#CYCLE!|10|24|#CYCLE!|#CYCLE!||58|63|7|B,)|
+0|total sum|#REF!|72|5|55|7||#CYCLE!|-1|83|1|89|1.5|||10|70|#CYCLE!|0
+|32||a b|||69|#REF!|97|-2|#REF!|#VALUE!||3|58|75|#VALUE!||#VALUE!|3
+7||10|11|13|0|#CYCLE!|38|-4||||1|42|3|0|#REF!|-1|0|#VALUE!
+#CYCLE!|#CYCLE!|#CYCLE!|#VALUE!|#REF!|74||1|#VALUE!|9|#VALUE!||#REF!|#CYCLE!|#CYCLE!|39|1|97|#VALUE!|2
+#REF!|#VALUE!|0|44|10|0||#VALUE!|-|total sum|||16|#VALUE!|#CYCLE!|7|#CYCLE!|30|a b|87
+46||94|#VALUE!|86|2|71|-3|37|3||0|84||-5|0|#CYCLE!|0||850
+||96|total sum||||||||74||||95||3||
+) b||7|a b1|#VALUE!|aa b|#REF!||45||8|#VALUE!|94|a|84|a b|0|10|#VALUE!|0
+a||#REF!|||7|5|-2|3|#REF!|#VALUE!|a|0|88|1|-70|0|a|9|37
+77|||#CYCLE!||0|#VALUE!|#VALUE!|#CYCLE!|5|3||7|0|-7|||a!b7|15|0
+7|#VALUE!|21|27|-14|1.5|-20|78|77|#DIV/0!|71|#VALUE!|1|-7||2|2|0|85|84
+#VALUE!|60|#REF!|28|#CYCLE!||-7|13|a|2|0|#VALUE!||69|1|2|53|-73|89|a
+#VALUE!|81|total sum|14|95|-5|0|68|-12|27|5|90|27|-14|89|#VALUE!|-885|96|-15|38
+210|#VALUE!|0B,)||-4|#VALUE!|22|-6|#VALUE!|8|16||34|#REF!|#VALUE!|#VALUE!||0|7|6
+||-10|-8|1.5|||#VALUE!|42|25|0||-18||||883|25|1|0
+3|total sum||65|0|#CYCLE!|#CYCLE!|66||2||#VALUE!|-13|-48|#VALUE!|15|#VALUE!|8|3|
+#VALUE!|-|83|#CYCLE!|12a|0|16||2|||#CYCLE!|5|a|#VALUE!|883|#REF!||0|#CYCLE!
+|1|#CYCLE!|-3|#VALUE!|13||1|07|0|-15|#CYCLE!||-10|#VALUE!|-67|#VALUE!|7|#VALUE!|#CYCLE!
+0|#CYCLE!|1|49|#CYCLE!|a|100|a|#REF!|-13||370|0||7|0|35||38|-7
+#VALUE!|70|30|52|#CYCLE!|#CYCLE!|#VALUE!||#REF!|#CYCLE!|85|38|-1|#VALUE!|36|10|6|0|12|#VALUE!
+#REF!|-45|18|66|99|90|-7|1|0|||33|#VALUE!|25|0||#REF!|#CYCLE!|97|20
+|-1|0|10|10|#VALUE!|#CYCLE!|||2|50|93||77|25|50|0||10|#REF!
+-12|69|-|0|44||7|1|#VALUE!|-2|#CYCLE!|-58|91|1|99||3|#VALUE!|1|#VALUE!
+12a|#REF!|#CYCLE!|#CYCLE!|0|||57|0|#VALUE!|28|#VALUE!|#REF!|1|#VALUE!|10|#VALUE!|1|-6|#CYCLE!
+63|#REF!|#VALUE!||97|#REF!|12a|#VALUE!|#CYCLE!|a|75|#VALUE!|#CYCLE!|#VALUE!||#VALUE!|-1|#REF!||#REF!
+#VALUE!||#CYCLE!|#REF!|#VALUE!|#CYCLE!|86||10|#CYCLE!|#CYCLE!|total sum|-12|#REF!|||35|31|#CYCLE!|2
+|||||||||||||||||||
+14|#CYCLE!|0|0|10|-6|0|#VALUE!|#VALUE!|46|a b|91|20||98|85||-61|10|0
+15|#CYCLE!||0|12a|B,)|#CYCLE!|#CYCLE!|38|86||#REF!||3|#VALUE!|||94|8|#REF!
+12a|69|33|64|#CYCLE!|0|1|6|7|#CYCLE!|5|7|-|a18|310|a|1||0|-18
+#VALUE!|-1|#CYCLE!|#CYCLE!|1|17|7|#VALUE!|0|0|7|21|88|27|27|10||-70|#REF!|#VALUE!
+|#VALUE!|||0||1|-6|-|50|52|#VALUE!||||0|||-1|
+54||37|0||2|#VALUE!|||874||#CYCLE!|||0|#CYCLE!|||#CYCLE!|21
+10|59||0|#VALUE!|1|-6|0|5|0|1|0|#REF!|0|77||25|#CYCLE!|#REF!|#VALUE!
+66|73|#CYCLE!|#CYCLE!|#VALUE!|#VALUE!|90|-5|#CYCLE!|1.5|a|#CYCLE!|||31|#CYCLE!|13|99|1|-2
+#REF!|a|#VALUE!|#CYCLE!|3||52|59|-17|0|37||#VALUE!|-8|47|16|#VALUE!|#VALUE!|0|65
+0|#CYCLE!|2|-6|0|||0|0|10|1||a b|94|#REF!|44|0|#REF!|-3|#CYCLE!
+#VALUE!|67|20|5||76|3|a|25|#VALUE!|#VALUE!|7||49|47|7a|77|72|#REF!|0
+73|0|4|0|#VALUE!|20|91|0|55|15|7|1|0|85|#VALUE!||#VALUE!|0|#CYCLE!|-6
+10|#REF!|#CYCLE!|1.5||#VALUE!||3|1.5|||0|1|2|52|#CYCLE!|0|2|#REF!|20
+#REF!||58|7||24|0|7|41|||2|#VALUE!|7|60|-1|||#REF!|-5
+-20|52|#REF!|0|43|#CYCLE!||12a|#VALUE!|0|#VALUE!|#CYCLE!|74|#VALUE!||-18|3|-45|0|#REF!
+79|#REF!|59|a|#VALUE!|0|32|35|-8|55|#REF!|#REF!|32|#VALUE!|#CYCLE!|#CYCLE!|#REF!|97|710|
+25|2|114|52|#VALUE!|#VALUE!|49|91|183|18|12a|10|0|20|93|63|#CYCLE!|4|#REF!|#REF!
+#VALUE!|47|02||51|0|2|#VALUE!|0|1|2|||#REF!||75|72|#VALUE!|#REF!|16
+10|#CYCLE!|2|#REF!|3||#CYCLE!|#VALUE!|-20||-7|#CYCLE!||64|0|#VALUE!|99|3||-6
+0|69|#REF!|#VALUE!|||#CYCLE!|-19|#CYCLE!|16|-8|7|a b|#VALUE!|0|#VALUE!|12a|27|#CYCLE!|#CYCLE!
+14|#VALUE!|#REF!||7|#CYCLE!|#CYCLE!|5510|#CYCLE!|91|1|0|96|79||84|54|22|80|64
+39|104|98|96||#VALUE!||||15|#VALUE!|75|0|-7|total sum||38|a|39|25
+1.5|98|-13|26|0|a|#VALUE!|#CYCLE!|22|#VALUE!|-8|#CYCLE!|1|#REF!|#CYCLE!|53||#VALUE!|#CYCLE!|32
+10|44|#VALUE!||7|#VALUE!|#VALUE!|#VALUE!||a|310|#VALUE!|#VALUE!|#VALUE!||1|85||-8|0B,)
+|a b|#VALUE!|#VALUE!|97|#VALUE!|7||8|#VALUE!||#CYCLE!|-11||0|44|#VALUE!|71|0|
+#REF!|22|73|#CYCLE!|2||#CYCLE!|-3|1|#REF!|-9|-16|31|28|0||1||#REF!|77
+-19|#REF!||-8|-4||61|2|37|2|#VALUE!|#CYCLE!|#REF!|3|#VALUE!|#REF!|#VALUE!|1||-32
+0|82|63||55|80|56|89|78|1.5|#REF!||#CYCLE!|57||#CYCLE!|1|#REF!|10|
+#VALUE!|#VALUE!|44|#REF!|-3||total sum|#VALUE!||0|30|8|1|55|#REF!|-55||7|#VALUE!|12a
+0|#CYCLE!|a|38|#CYCLE!|7|73||a|#VALUE!|0|#VALUE!|7|#VALUE!|#CYCLE!|1|13|1||#VALUE!
+51|1|21|0|84||-60|71||52|1|85|0||0|||-5|27|#REF!

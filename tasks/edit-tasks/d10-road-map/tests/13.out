@@ -1,0 +1,309 @@
+error: road load41 load687 exists
+error: same town
+error: road 756 751 exists
+error: road load523 x260 exists
+error: road load467 x135 exists
+error: road 511 limit872 exists
+error: road limit566 x567 exists
+error: road 753 limit678 exists
+error: road 633 load151 exists
+error: road limit744 565 exists
+error: road 753 limit678 exists
+error: road x173 T278 exists
+error: road 860 T893 exists
+error: road load756 limit616 exists
+error: road 722 T447 exists
+error: road x878 limit129 exists
+error: road T86 T693 exists
+error: road limit845 x880 exists
+error: road T572 370 exists
+error: road limit872 588 exists
+error: road load185 351 exists
+error: road load553 limit654 exists
+error: road 682 load303 exists
+error: road 267 x828 exists
+error: road x3 845 exists
+error: road 700 x3 exists
+error: road load41 load687 exists
+error: road 774 x398 exists
+error: road load185 load594 exists
+error: road 228 753 exists
+error: same town
+error: road 838 x306 exists
+error: road T576 228 exists
+error: road limit889 limit443 exists
+error: same town
+error: road 753 limit678 exists
+error: road 774 limit614 exists
+error: road T345 x857 exists
+error: road load768 limit594 exists
+error: road x345 x551 exists
+error: road load811 T242 exists
+error: road 860 T893 exists
+error: road T743 T693 exists
+error: road x857 T108 exists
+error: road 634 x731 exists
+error: road limit463 370 exists
+error: road limit872 588 exists
+error: road 97 load15 exists
+error: road T108 x857 exists
+error: road x3 T637 exists
+error: road limit678 753 exists
+error: road x573 T868 exists
+error: road limit753 T243 exists
+error: road load846 x631 exists
+error: road 217 load151 exists
+error: road limit129 x878 exists
+error: road x573 T868 exists
+error: road x141 limit106 exists
+error: road load768 T895 exists
+error: road T352 limit624 exists
+error: road T646 limit796 exists
+error: road x106 T255 exists
+error: road 152 T311 exists
+error: road x878 limit129 exists
+error: road limit845 x880 exists
+error: road 56 T237 exists
+error: road 370 T572 exists
+error: road load82 load806 exists
+error: road x135 load467 exists
+error: road 860 T893 exists
+error: road x644 T382 exists
+error: road T205 394 exists
+error: road x299 420 exists
+error: road limit678 753 exists
+error: road T52 limit160 exists
+error: road limit106 x141 exists
+error: road T576 limit678 exists
+error: road x697 load633 exists
+error: road limit708 T895 exists
+error: road load41 load151 exists
+error: road 753 228 exists
+error: road T342 limit129 exists
+error: road limit872 588 exists
+error: road T52 x731 exists
+error: road limit162 limit503 exists
+error: road 802 T775 exists
+error: road x35 605 exists
+error: road load219 T342 exists
+error: road 228 T42 exists
+error: road 217 301 exists
+error: road x523 756 exists
+error: road limit577 476 exists
+error: road limit797 x567 exists
+error: road 756 limit614 exists
+error: road load185 load786 exists
+error: road limit162 limit194 exists
+error: road 228 limit678 exists
+error: road load523 x260 exists
+error: road T743 262 exists
+error: road 774 limit614 exists
+error: road x402 limit769 exists
+error: road x697 x539 exists
+error: road x214 T243 exists
+error: road limit129 x878 exists
+error: road load512 x590 exists
+error: road 476 limit577 exists
+error: same town
+error: road limit483 load553 exists
+error: road x3 T637 exists
+error: road load242 limit284 exists
+error: road 57 x135 exists
+error: road x573 limit566 exists
+error: road T567 limit719 exists
+error: same town
+error: road load894 145 exists
+error: road T255 limit300 exists
+error: road 365 T350 exists
+error: road T693 T86 exists
+error: road T895 load768 exists
+error: road load80 load691 exists
+error: road 157 x631 exists
+error: road x239 x590 exists
+error: road limit753 x249 exists
+error: road limit624 load523 exists
+error: road limit616 load756 exists
+error: road T529 217 exists
+error: road x371 T352 exists
+error: road x573 T868 exists
+error: road T693 315 exists
+error: road 365 T350 exists
+error: road 753 T111 exists
+error: road 710 load80 exists
+error: road x731 limit160 exists
+error: road load270 420 exists
+error: road limit406 T775 exists
+error: road T352 load756 exists
+error: road T42 228 exists
+355=3 217=4 273=4 x714=4 load151=5 T56=6 limit562=6 x260=6 T440=7 load270=7 load806=7 load885=7 301=8 T631=8 limit130=8 limit194=8 limit614=8 load41=8 x299=8 x345=8 x880=8
+40: limit31 > limit229 > T542 > 722 > T447 > x306 > T243 > 503 > 57 > T328 > x303 > x141 > 97
+error: road load633 x539 exists
+185-x299 228-T42 267-x828 365-T350 436-load775 519-751 528-x299 795-x189 T243-T363 T42-T850 T485-x35 T572-load775 T76-load686 T796-limit138 limit160-load5 limit406-limit589 limit496-limit845 limit748-x3 limit805-x731 load123-x539 load89-x539
+network 297 652
+error: road 152 load805 exists
+error: road x731 634 is open
+T76=1 x141=2 limit106=3 load15=4 load687=4 x303=4 x828=4 T459=5 limit616=5 load22=5 load686=5 load885=5 T328=6 T631=6 limit562=6 limit797=6 load691=6 x135=6 x706=6 267=7 57=7 616=7 T529=7 T744=7 load151=7 load531=7 load704=7 load80=7 x763=7
+error: road T576 228 is closed
+network 298 608
+error: road limit678 T576 exists
+22: T111 > x173 > T117 > T703 > x731 > T108 > T345 > x857
+regions 17: 277/101 4/99 3/519 2/T796 1/157 1/262 1/528 1/666 1/756 1/783 1/838 1/T338 1/T363 1/limit748 1/load318 1/load467 1/x3
+436=2 T572=2 370=3 x644=3 T632=5 T86=5 x89=5 455=7 T382=7 T398=7 limit463=7 x733=7
+12: T693 > 279 > x733 > 370 > T86
+14: load41 > load687 > load531 > T749 > T111
+no route
+14: load805 > 145 > load242 > limit284 > x135 > load531
+21: limit708 > x644 > T632 > x878 > limit129 > load219 > T342 > T255 > limit370
+no route
+error: unknown town limit31q
+error: road 751 limit486 exists
+20: load5 > limit160 > x828 > x135 > limit284 > 310 > T311 > x631 > 365 > T350
+network 298 611
+error: road limit744 565 is open
+none
+633=1 355=4 T440=4 limit562=4 217=5 273=5 T312=5 load151=5 load633=5 load885=5 x714=5
+37: limit284 > 310 > 394 > load303 > T640 > T205 > T852 > x700 > 315 > limit463 > 370 > T632 > x878 > limit129
+16: 279 > T693 > T743 > x523 > load528 > 774 > x398 > load633 > x239
+16: T108 > T345 > load582 > limit346 > load359 > 700 > 774
+network 281 740
+24: 795 > load372 > limit654 > limit662 > 511 > x610 > T703 > load232
+error: road T311 152 exists
+23: 315 > T693 > x46 > limit555 > limit654 > limit662 > load811 > T89 > T120 > x828 > 267
+error: road load786 load185 exists
+19: x590 > load594 > 351 > limit4 > load541 > 152 > T311 > T302
+19: limit796 > T15 > 795 > limit443 > limit889 > 99
+11: x700 > T852 > limit845 > load871 > x880
+no route
+error: road limit889 limit443 exists
+20: 97 > T76 > x141 > limit106 > load885 > limit562 > x880 > limit845 > load871 > T89 > 631 > load108
+6: x828 > limit106 > x303 > 301
+28: load89 > x539 > load633 > x398 > 710 > limit624 > x706 > x260 > load806 > limit194 > limit162 > T744
+279=1 T743=1 x46=1 T696=2 315=3 x523=4 x733=5 T278=6 limit463=6 T111=7 T542=7 x700=7
+error: road load151 217 exists
+regions 6: 293/101 2/T796 1/756 1/T338 1/T363 1/limit748
+error: road limit103 802 exists
+29: load108 > 631 > T89 > load871 > limit845 > T852 > T205 > T640 > T35 > limit812 > 845
+185-x299 228-T42 267-x828 365-T350 436-load775 455-T632 519-751 528-x299 631-load108 795-x189 T243-T363 T279-x523 T42-T850 T485-x35 T572-load775 T76-load686 T796-limit138 limit160-load5 limit172-load528 limit406-limit589 limit496-limit845 limit748-x3 limit805-x731 load123-x539 load89-x539
+2: load704 > x135 > T744
+24: 682 > load303 > 394 > 310 > T311 > 152 > load541 > T243 > T363
+error: road limit555 load811 exists
+error: road load687 load41 exists
+error: road 289 T637 exists
+185-x299 228-T42 267-x828 365-T350 436-load775 455-T632 519-751 528-x299 631-load108 795-x189 T243-T363 T279-x523 T42-T850 T485-x35 T572-load775 T76-load686 T796-limit138 limit160-load5 limit172-load528 limit406-limit589 limit496-limit845 limit748-x3 limit805-x731 load123-x539 load467-load531 load89-x539
+16: limit744 > limit229 > T542 > 315 > limit463
+limit662=3 T237=4 load811=4 511=5 load717=5
+15: x260 > load80 > 710 > 802 > T775 > limit721 > 605
+4: load756 > limit624 > load523
+no route
+21: limit74 > limit753 > 676 > 722 > T542 > 315 > T693 > T743
+19: load244 > x465 > limit194 > limit162 > T744 > x135 > load704 > T290 > 616 > T868
+25: load557 > T328 > 57 > x135 > limit284 > 310 > 394 > load303 > T640 > T205 > 749
+19: 682 > load303 > 394 > 310 > limit284 > x135 > load704 > T749 > T111
+error: road x697 x539 is open
+none
+12: x398 > 710 > load80 > load691 > limit616 > load15 > x567 > T868
+error: road 370 T572 is open
+error: road T243 limit753 is closed
+T42=1 limit678=2 753=4 T850=5 x173=7 T111=8 T278=9 T576=9 x730=10 582=12 T117=12
+29: T382 > x644 > T632 > 370 > limit463 > 315 > T542 > limit229 > limit744
+network 279 742
+18: x299 > 355 > 217 > load151 > limit562 > load885 > limit106 > load687 > load531
+no route
+error: no road limit370 limit577
+error: road T120 T89 exists
+36: T76 > 97 > x141 > T631 > 217 > x345 > limit300 > 351 > load594 > x590 > x672 > x673
+error: road limit796 T646 exists
+network 298 617
+no route
+66: load359 > 700 > 774 > 710 > limit624 > load756 > limit616 > load15 > 97 > x141 > limit106 > load687 > limit290 > T117 > T703 > x610 > 511 > limit662 > load811 > limit483 > limit555 > limit654 > load372 > 795
+network 278 744
+x697=1 load123=2 load512=2 load676=3 x590=3
+12: limit74 > limit4 > load541 > 152 > T311 > 310
+error: unknown town T590q
+error: road load676 limit31 is open
+1: T297 > 565
+no route
+no route
+error: road 310 T311 is open
+33: T111 > x173 > T117 > limit290 > load687 > limit106 > load885 > limit562 > load151 > 217 > 355 > 273 > load270 > x155 > limit889
+load786=2
+limit654=1 56=2 T242=2 limit555=2 limit662=3 795=4 load468=4 load811=4 511=5 limit823=5 x189=5 T237=6 limit443=6 limit483=6 load232=6 load553=6 682=7 749=7 T15=7 T205=7 T89=7 limit845=7 load717=7 x343=7 x568=7 631=8 T852=8 limit496=8 limit515=8 load871=8 x106=8 x880=8 751=9 T120=9 T640=9 T646=9 limit123=9 limit370=9 121=10 519=10 860=10 limit562=10 load102=10 load303=10 load768=10 x138=10 x508=10 x610=10 394=11 702=11 T255=11 T703=11 T893=11 load108=11 load151=11 load885=11 x700=11 588=12 850=12 T895=12 limit796=12 limit889=12 load8=12 x260=12 x528=12 145=13 217=13 633=13 756=13 T529=13 T631=13 limit106=13 load578=13 load806=13 101=14 351=14 460=14 892=14 T117=14 T35=14 T382=14 limit130=14 limit194=14 limit290=14 limit486=14 limit594=14 load41=14 load687=14 load799=14 x141=14 x155=14 x303=14 x828=14 310=15 315=15 476=15 57=15 649=15 T342=15 T416=15 T459=15 T76=15 limit162=15 limit4=15 limit614=15 limit872=15 load242=15 load523=15 load80=15 load82=15 load894=15 x345=15 x706=15 152=16 355=16 710=16 97=16 T328=16 T352=16 T440=16 T868=16 limit284=16 limit30=16 limit300=16 limit503=16 limit624=16 limit708=16 load219=16 load270=16 load528=16 x135=16 x551=16 x763=16 267=17 273=17 289=17 301=17 99=17 T311=17 T744=17 limit129=17 limit415=17 limit577=17 limit719=17 limit797=17 load22=17 load244=17 load531=17 load541=17 load704=17 load763=17 load99=17 x239=17 x35=17 x398=17 x644=17 x714=17 x878=17
+error: road 289 T637 is open
+error: road load303 394 is open
+error: unknown town 620
+17: load846 > x631 > T311 > 310 > 394 > T205 > limit823
+T297=4 T35=4 limit861=4 476=5 565=5 limit31=6 289=7 limit577=7 load676=7 x672=7 limit812=8 x590=8 x673=8 783=9 845=9 T640=9 limit229=9 load359=9 700=10 T578=10 T637=10 limit744=10 load303=10 load512=10 x3=10 x539=10 x697=10 394=11 T205=11 limit346=11 774=12 T852=12 load123=12 x420=12 682=13 T542=13 limit823=13 load594=13 x398=13 710=14 892=14 load468=14 load633=14 310=15 749=15 T342=15 limit662=15 limit845=15 load528=15 load80=15 load89=15 x239=15 x700=15 T242=16 T352=16 limit284=16 limit496=16 limit614=16 load219=16 load582=16 load811=16 x880=16 315=17 511=17 722=17 T311=17 T590=17 limit129=17 limit172=17 limit654=17 load185=17 load242=17 load871=17 x508=17 x878=17 351=18 56=18 756=18 838=18 T111=18 T345=18 T56=18 T89=18 limit130=18 limit555=18 limit562=18 load232=18 load372=18 x260=18 x631=18
+x631=5 365=6 T311=6 T302=7 T350=7 152=8 limit769=9 load846=9 load799=10 145=11 load805=11 702=13 load894=13
+28: T86 > 370 > limit463 > 315 > T693 > T743 > T278 > x173 > T117 > T703
+29: 476 > T35 > T640 > T205 > limit823 > load468 > limit662 > 511 > x568 > limit515 > load768 > T895 > T382 > limit708 > x644 > T572
+x398=1 700=2 710=2
+no route
+T89=1 limit845=2 T120=3 limit496=3 x880=3 load811=4 x138=4 T852=5 limit562=5 x508=5
+751=2 121=3 519=3 56=5 756=6
+error: no road x880 157
+error: road 774 load528 exists
+28: x730 > x173 > T117 > T703 > load232 > 511 > limit662 > T242 > load372 > 795 > limit443
+regions 23: 269/101 4/228 3/519 2/99 2/T796 2/limit616 1/157 1/262 1/420 1/528 1/666 1/756 1/783 1/838 1/851 1/T338 1/T363 1/T52 1/limit748 1/load318 1/load467 1/x402 1/x807
+11: T243 > load541 > 152 > T311 > x631 > 365 > T350
+21: limit708 > x644 > T572 > x733 > limit463 > 315 > x700 > T852 > T205
+15: load756 > limit616 > load15 > x567 > T868 > load894 > T302
+regions 47: 213/101 13/460 12/795 8/634 4/228 3/519 2/99 2/T646 2/T796 2/limit370 2/limit616 1/157 1/242 1/262 1/267 1/420 1/436 1/455 1/528 1/651 1/666 1/756 1/783 1/838 1/845 1/851 1/T312 1/T338 1/T363 1/T459 1/T52 1/limit748 1/limit805 1/limit861 1/load238 1/load244 1/load318 1/load467 1/load686 1/load8 1/x189 1/x249 1/x3 1/x402 1/x508 1/x807 1/x828
+limit889=4 load578=4
+21: 267 > x828 > limit106 > load885 > limit562 > load151 > x260 > x706 > limit624 > 710 > x398 > 774
+error: road 157 T796 exists
+error: no road load553 limit796
+error: road 217 T529 is open
+11: load372 > 56 > limit662 > load811 > T89 > T120
+42: load238 > T398 > T86 > 370 > limit463 > 315 > T693 > T743 > x730 > T111 > x173 > T117 > limit290 > limit721 > T775 > load375
+limit845=3 limit496=4 x880=4 T852=5 limit823=5 load871=5 T205=6 T89=6 limit562=6 load468=6 749=7 limit662=7 load151=7 load885=7 651=8 T120=8 T242=8 T640=8 load811=8 x260=8 x700=8
+error: no road load238 T631
+error: road T576 753 is open
+T42=1 limit678=2 T850=5
+24: load270 > 273 > 355 > x714 > 666 > load318 > 649 > limit594 > load768 > T895 > T382
+289=3 380=4 limit812=4 T640=5 T637=6 load303=6 x3=6
+13: T895 > load768 > limit515 > load232 > x343 > 702 > 145
+T868=1 145=2 limit719=2 101=3 616=3 T302=3 load799=3 x567=3 365=4 702=4 limit797=4 load242=4 x573=4 152=5 T311=5 T350=5 limit284=5 x631=5 310=6 T796=6 351=7 T290=7 T567=7 limit566=7 load541=7 load805=7 x303=7 157=8 limit106=8 limit4=8 load15=8 x343=8 x345=8 T328=9 T76=9 limit370=9 limit415=9 limit616=9 limit769=9 load22=9 load232=9 load594=9 load687=9 load704=9 load846=9 x106=9 x135=9 x141=9 x214=9 x551=9 x828=9 394=10 511=10 57=10 97=10 T459=10 T744=10 limit138=10 limit300=10 load691=10 load885=10 x706=10 301=11 T243=11 T255=11 T749=11 limit515=11 limit562=11 load303=11 load531=11 load80=11 x763=11 217=12 267=12 503=12 710=12 T640=12 limit624=12 limit662=12 limit74=12 limit749=12 load151=12 load185=12 load756=12 x306=12 x568=12 T111=13 T120=13 T242=13 T352=13 T416=13 T529=13 T631=13 limit162=13 load102=13 load41=13 load467=13 load468=13 load523=13 load686=13 load768=13 load811=13 x260=13 x398=13 x880=13 633=14 774=14 802=14 T205=14 T278=14 T345=14 T703=14 limit103=14 limit130=14 limit160=14 limit194=14 limit290=14 limit503=14 limit654=14 limit753=14 limit823=14 limit845=14 load557=14 load786=14 load806=14 x173=14 x402=14 x590=14 355=15 56=15 588=15 651=15 682=15 838=15 892=15 T342=15 T440=15 T852=15 T89=15 T895=15 limit496=15 limit555=15 limit594=15 limit721=15 load372=15 x610=15 x672=15 x731=15 x807=15 273=16 649=16 700=16 722=16 749=16 T363=16 T447=16 T52=16 T576=16 limit31=16 limit805=16 load219=16 load512=16 load553=16 load582=16 load871=16 x249=16 x371=16 x528=16 x697=16 x714=16 460=17 565=17 605=17 631=17 753=17 T108=17 T117=17 T312=17 T35=17 T382=17 T590=17 limit129=17 limit483=17 limit486=17 load359=17 load5=17 load528=17 load676=17 load8=17 load82=17 x138=17 x508=17 x539=17 x673=17 x700=17 x730=17 x878=17 121=18 582=18 634=18 676=18 T297=18 T542=18 T56=18 T775=18 limit406=18 limit614=18 limit678=18 limit872=18 load270=18 load763=18 x46=18 x465=18 x857=18
+error: road T108 T345 exists
+network 252 696
+no route
+network 274 732
+error: unknown town 620
+error: road limit415 T529 is open
+no route
+error: road limit654 load553 exists
+error: no road x173 x173
+no route
+no route
+23: T350 > 365 > x631 > T311 > 310 > 394 > load303 > T640 > T35 > 289 > 476
+network 298 626
+no route
+no route
+31: x249 > limit74 > limit4 > load541 > 152 > T311 > 310 > limit284 > x135 > 57 > T328 > x303 > x141
+error: road load894 T302 is open
+27: 279 > T693 > x46 > limit555 > limit654 > limit662 > load468 > load303 > 394 > 310 > T311 > 152 > load805 > limit566
+no route
+21: x306 > T243 > 503 > 57 > load151 > limit562 > x880 > limit845 > x508
+27: 315 > x700 > T852 > limit845 > x880 > limit562 > load151 > 217 > x345 > 702 > 145 > load799
+14: T243 > limit749 > load704 > x135 > T744 > limit162 > load582
+13: T590 > x398 > 774 > 710 > load80 > load691 > limit616 > load15 > load22
+error: no road limit290 load22
+no route
+14: 682 > T640 > load303 > 394 > T352 > limit624 > x706
+error: road T578 x420 exists
+none
+24: limit229 > T542 > 315 > T693 > T743 > T278 > T111 > x173 > T117
+limit624=1 load523=2 limit103=3 x706=3 limit616=4 load756=4 x371=4 x763=4 394=5 load15=5 load691=5 710=6 limit406=6 load22=6 load303=6 load80=6 x260=6 121=7 T640=7 T775=7 limit589=7 load151=7 load270=7 load806=7 x398=7 774=8 802=8 T338=8 limit130=8 limit194=8 limit562=8 217=9 310=9 97=9 T205=9 T529=9 limit162=9 load885=9 x141=9 x155=9 273=10 700=10 892=10 T312=10 T459=10 T76=10 T852=10 limit106=10 limit284=10 limit503=10 limit721=10 load717=10 x567=10 x880=10 355=11 57=11 633=11 682=11 T237=11 T311=11 T342=11 T590=11 T631=11 limit290=11 limit823=11 limit845=11 limit889=11 load242=11 load359=11 load375=11 load468=11 load528=11 load553=11 load557=11 load687=11 load82=11 x303=11 x828=11
+error: road limit483 load553 is open
+22: x610 > T703 > T117 > limit290 > load687 > limit106 > x828 > 267
+regions 3: 294/101 4/185 1/load686
+regions 9: 285/101 4/185 3/228 2/T796 1/756 1/T850 1/limit748 1/load467 1/load686
+regions 30: 253/101 10/634 3/228 3/519 2/185 2/99 2/T796 2/limit616 1/157 1/262 1/420 1/528 1/649 1/666 1/756 1/783 1/838 1/851 1/T338 1/T363 1/T52 1/T850 1/limit748 1/load318 1/load467 1/load686 1/x249 1/x402 1/x807 1/x89
+regions 51: 210/101 12/460 12/795 8/634 3/228 3/519 2/185 2/99 2/T646 2/T796 2/limit370 2/limit616 1/157 1/242 1/262 1/267 1/420 1/436 1/455 1/528 1/649 1/651 1/666 1/756 1/783 1/838 1/845 1/851 1/T312 1/T338 1/T363 1/T459 1/T52 1/T850 1/limit748 1/limit805 1/limit861 1/load238 1/load244 1/load318 1/load467 1/load686 1/load8 1/x189 1/x249 1/x3 1/x402 1/x508 1/x807 1/x828 1/x89
+185-x299 228-T42 228-limit678 267-x828 365-T350 420-x299 436-load775 455-T632 519-751 528-x299 631-load108 649-load318 666-load318 666-x714 795-x189 T243-T363 T279-x523 T42-T850 T485-x35 T572-load775 T576-limit678 T796-limit138 limit160-load5 limit172-load528 limit194-load82 limit406-limit589 limit496-limit845 limit748-x3 limit805-x731 load123-x539 load467-load531 load89-x539
+101-limit797 185-x299 217-301 228-T42 228-limit678 242-x35 267-x828 365-T350 420-x299 436-load775 455-T632 519-751 528-x299 582-T278 588-limit872 631-load108 634-T52 634-x731 649-load318 651-x523 666-load318 666-x714 751-load717 753-x173 783-T297 795-T15 795-x189 838-x306 892-load303 99-limit889 99-load99 T108-x731 T117-x35 T120-T89 T243-T363 T255-T342 T255-x106 T279-x523 T338-x371 T398-T86 T416-limit300 T459-load15 T485-x35 T572-load775 T578-load676 T578-x420 T632-x878 T796-limit138 limit106-x828 limit160-load5 limit160-x731 limit172-load528 limit194-load82 limit284-load242 limit370-x106 limit406-limit589 limit496-limit845 limit616-load691 limit805-x731 load123-x539 load238-x155 load41-load687 load786-x402 load89-x539 x345-x551
+101-limit797 185-x299 217-301 228-T42 228-limit678 242-x35 267-x828 289-T35 289-T637 310-394 310-limit284 365-T302 365-T350 365-x631 370-T86 380-T35 380-limit861 394-load303 436-load775 455-T632 460-load763 460-load768 511-x568 519-751 582-T278 588-limit872 605-x35 631-load108 634-x731 651-x523 676-limit753 682-load468 700-774 700-load359 700-x3 751-load717 753-x173 795-T15 795-limit443 795-x189 845-limit861 892-load303 99-load99 T108-T345 T108-load95 T108-x731 T117-x35 T120-T89 T15-limit796 T205-T640 T242-limit555 T255-T342 T255-x106 T279-x523 T312-T440 T345-x857 T382-T895 T382-limit708 T398-T86 T416-limit300 T459-load15 T485-x35 T572-load775 T578-load676 T578-x420 T632-x878 T637-limit812 T640-load303 T646-limit796 T703-x610 T749-load704 T796-limit138 T89-load871 T895-limit486 limit106-x828 limit129-load219 limit160-load5 limit160-x731 limit162-load582 limit172-load528 limit194-load82 limit194-x465 limit284-load242 limit346-load359 limit370-x106 limit406-limit589 limit483-load811 limit486-limit872 limit496-limit845 limit515-load102 limit515-load232 limit515-load768 limit555-limit654 limit594-load768 limit616-load691 limit721-x35 limit749-load704 limit805-x731 limit823-load468 limit845-x508 limit872-load768 load123-x539 load238-x155 load244-load95 load41-load687 load531-x135 load8-x610 load89-x539 x173-x730 x345-x551 x528-x568
+101-limit797 145-load799 145-load805 152-T311 152-load805 185-x299 217-301 228-T42 228-limit678 273-355 273-load270 289-T35 289-T637 310-394 310-limit284 315-x700 351-load185 351-load594 355-633 365-T302 365-T350 365-x631 370-T632 370-T86 380-T35 394-load303 460-load763 460-load768 511-x568 519-751 582-T278 588-limit872 605-x35 631-T89 631-load108 634-x731 676-limit753 682-load468 700-774 700-load359 751-load717 753-x173 795-T15 795-limit443 850-x239 892-load303 97-T76 99-load99 T108-T345 T108-load95 T108-x731 T111-T576 T117-x35 T120-T89 T205-T640 T242-limit555 T255-T342 T279-x523 T297-x673 T345-x857 T352-load756 T382-T895 T382-limit708 T398-T86 T416-limit300 T485-x35 T542-limit229 T572-load775 T572-x644 T578-load676 T578-x420 T632-x644 T632-x878 T637-limit812 T640-load303 T646-limit796 T703-x610 T743-x523 T749-load704 T796-limit138 T852-limit845 T89-load811 T89-load871 T89-x138 T895-limit486 limit106-load885 limit129-load219 limit160-load5 limit160-x731 limit162-load582 limit172-load528 limit194-load82 limit194-x465 limit284-load242 limit346-load359 limit370-x106 limit406-limit589 limit483-load811 limit486-limit872 limit496-limit845 limit515-load102 limit515-load232 limit555-limit654 limit562-load885 limit562-x880 limit594-load768 limit616-load691 limit721-x35 limit749-load704 limit797-x567 limit823-load468 limit872-load768 load123-x539 load15-load22 load151-x260 load185-load786 load270-x155 load41-load687 load512-x539 load512-x590 load531-x135 load594-x590 load676-x672 load89-x539 x173-x730 x345-x551 x528-x568 x590-x672 x672-x673
+network 296 621
+network 290 704
+network 269 719
+network 248 686

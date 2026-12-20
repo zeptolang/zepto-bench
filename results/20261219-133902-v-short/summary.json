@@ -1,0 +1,99 @@
+{
+  "overall": [
+    {
+      "model": "claude-haiku-5-5@high",
+      "lang": "zepto",
+      "n": 30,
+      "pass@1": 0.9666666666666667,
+      "pass@1_ci95": [
+        0.8332924860304112,
+        0.9940915620051425
+      ],
+      "solved@3": 1.0,
+      "solved@3_ci95": [
+        0.8864829086095221,
+        1.0
+      ],
+      "avg_attempts_when_solved": 1.0333333333333334,
+      "first_attempt": {
+        "pass": 29,
+        "wrong_answer": 1
+      },
+      "avg_output_tokens": 25631.933333333334,
+      "excluded": 0
+    }
+  ],
+  "errors": {},
+  "tasks": {
+    "d01-receipt": {
+      "zepto": {
+        "first_try": 3,
+        "solved": 3,
+        "n": 3
+      }
+    },
+    "d02-text-box": {
+      "zepto": {
+        "first_try": 3,
+        "solved": 3,
+        "n": 3
+      }
+    },
+    "d03-standings": {
+      "zepto": {
+        "first_try": 3,
+        "solved": 3,
+        "n": 3
+      }
+    },
+    "d04-checked-registers": {
+      "zepto": {
+        "first_try": 3,
+        "solved": 3,
+        "n": 3
+      }
+    },
+    "d05-stack-machine": {
+      "zepto": {
+        "first_try": 3,
+        "solved": 3,
+        "n": 3
+      }
+    },
+    "d06-term-rewrite": {
+      "zepto": {
+        "first_try": 2,
+        "solved": 3,
+        "n": 3
+      }
+    },
+    "d07-falling-blocks": {
+      "zepto": {
+        "first_try": 3,
+        "solved": 3,
+        "n": 3
+      }
+    },
+    "d08-binary-dump": {
+      "zepto": {
+        "first_try": 3,
+        "solved": 3,
+        "n": 3
+      }
+    },
+    "d09-order-book": {
+      "zepto": {
+        "first_try": 3,
+        "solved": 3,
+        "n": 3
+      }
+    },
+    "d10-road-map": {
+      "zepto": {
+        "first_try": 3,
+        "solved": 3,
+        "n": 3
+      }
+    }
+  }
+}

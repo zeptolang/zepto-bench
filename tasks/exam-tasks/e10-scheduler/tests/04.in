@@ -1,0 +1,24 @@
+cores 3 quantum 10
+proc a 0 1
+lock x
+lock y
+run 3
+lock x
+say no
+proc b 1 1
+lock y
+say y
+unlock x
+proc c 1 1
+lock x
+say x
+wait c
+proc d 1 2
+lock y
+say y2
+unlock y
+unlock y
+proc e 1 0
+wait d
+wait a
+say end

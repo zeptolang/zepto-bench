@@ -1,0 +1,11 @@
+l: push 7
+ depth
+ push 999
+ lt
+ jnz l
+ read
+ pop
+ dup
+ dup
+---
+-5

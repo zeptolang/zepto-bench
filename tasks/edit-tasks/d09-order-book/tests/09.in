@@ -1,0 +1,19 @@
+sell a 12 100 show 4
+sell b 4 101 show 1
+sell c 10 103 show 3
+stopbuy s1 14 100
+stopbuy s2 5 103
+stopsell t1 4 99
+buy d 6 99 show 2
+buy e 6 98 show 5
+buy f 1 100
+book 9
+buy g 8 103 ioc
+sell h 5 99
+book 9
+order s1
+order t1
+stats
+stopsell t2 50 1000
+book 9
+stats

@@ -1,0 +1,32 @@
+rule 1
+rule 2
+rule 3
+rule 4
+#2 (plus (+ 1 2))
+#3 (minus (+ 1 2))
+builtin (minus 3)
+3: (minus 3)
+#4 (plus x y)
+#3 (minus x y)
+2: (minus x y)
+rule 5
+rule 6
+1: general
+dropped 5
+1: special
+0: (f b)
+rule 7
+#7 (g end)
+1: (g end)
+#7 (g b (f c) end b (f c))
+#7 (g b (g c end c) end b (f c))
+#7 (g b (g c end c) end b (g c end c))
+3: (g b (g c end c) end b (g c end c))
+#6 special
+1: special
+1: (+ 1 2) => wrong
+2: (+ ?a b) => (plus ?a)
+3: plus => minus
+4: + => plus
+6: (f a) => special
+7: (f ?*x) => (g ?*x end ?*x)

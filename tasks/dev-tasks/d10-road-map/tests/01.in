@@ -1,0 +1,19 @@
+regions
+critical
+network
+route a b
+near a 5
+town a
+town a
+route a b
+route b a
+route c b 3
+route a a
+route a a 0
+near a 1000000000000000000
+regions
+critical
+network
+road b b 5
+route b a
+regions

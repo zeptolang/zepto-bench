@@ -1,0 +1,74 @@
+road 20 Ab5 3 toll
+road Ab5 Ab0 2
+road Ab5 Ab0 3
+road T3 Ab0 1 toll
+road x7 17 3
+road Ab23 x7 1
+road 20 Ab23 1
+road Ab23 20 2 toll
+road x7 Ab5 1
+road 20 Ab5 3
+road 17 14 3 toll
+road 17 Ab0 1
+road T3 20 1 toll
+road 20 x7 2
+road x7 20 1
+route Ab23 Ab0
+route 14 14
+near Ab5 6
+route 14 20 0
+close 20 Ab23
+route Ab0 20 1
+route Ab0 14 3
+route Ab23 20
+route 17 T3
+near Ab23 3
+near x7 8
+route x7 x7 3
+route 20 Ab5 0
+route Ab23 T3 0
+road 20 T3 1
+route Ab0 Ab0 10
+route Ab23 17
+close 20 Ab5
+route 17 Ab0
+close x7 Ab23
+road Ab5 20 3
+close T3 20
+close Ab5 x7
+close Ab5 20
+route Ab0 Ab5
+close Ab23 x7
+close 17 x7
+route Ab5 20
+open T3 20
+route 17 Ab0
+near 14 3
+open 20 Ab5
+road 20 Ab5 1
+close Ab5 20
+network
+open T3 Ab0
+route Ab5 T3 10
+network
+open x7 17
+open 17 x7
+remove Ab5 20
+regions
+near 20 8
+critical
+near 14 6
+close Ab23 20
+route 20 Ab5
+remove 20 Ab5
+route Ab23 17
+near T3 9
+road Ab0 17 2
+remove 17 14
+near Ab0 8
+road x7 Ab23 3
+route Ab5 T3
+route x7 17
+regions
+critical
+network

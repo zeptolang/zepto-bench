@@ -1,0 +1,25 @@
+clear 1 combo 1 points 100
+|....OO|
++------+
+|T.....|
+|TT....|
+|T...OO|
+|#.####|
+|#.####|
++------+
+score 134 rows 1 level 1 pieces 3
+heights 5 4 2 2 3 3
+holes 3
+game over at command 9
+|.J....|
+|.J....|
+|JJ....|
+|T.....|
+|TT....|
+|T...OO|
+|#.####|
+|#.####|
++------+
+score 134 rows 1 level 1 pieces 4
+heights 6 8 2 2 3 3
+holes 4

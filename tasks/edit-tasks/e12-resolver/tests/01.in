@@ -1,0 +1,71 @@
+publish p 0.0.3
+publish p 0.0.4
+publish p 0.0.4-rc.1
+publish p 0.2.3
+publish p 0.2.9
+publish p 0.3.0-alpha.1
+publish p 0.3.0
+publish p 1.0.0-alpha.2
+publish p 1.0.0-alpha.10
+publish p 1.0.0-beta.0
+publish p 1.0.0-rc.1
+publish p 1.0.0
+publish p 1.2.0
+publish p 1.2.10
+publish p 1.2.9
+publish p 1.10.0
+publish p 2.0.0-rc.1
+publish p 2.0.0
+publish p 10.0.0
+require p *
+upgrade
+require p ^0.0.3
+upgrade
+require p ^0.2.3
+upgrade
+require p ~0.2.3
+upgrade
+require p ~0.0.3
+upgrade
+require p ^1.0.0
+upgrade
+require p ~1.2.0
+upgrade
+require p ^1.0.0-alpha.3
+upgrade
+require p ~1.0.0-beta.0
+upgrade
+require p >=1.0.0-alpha.2,<1.0.0
+upgrade
+require p <1.0.0
+upgrade
+require p <2.0.0
+upgrade
+require p <2.0.0-rc.5
+upgrade
+require p >1.0.0-rc.1
+upgrade
+require p !=2.0.0-alpha.0
+upgrade
+require p =1.0.0-rc.1
+upgrade
+require p =1.0.1
+upgrade
+require p <0.0.4
+upgrade
+require p <=0.0.4-rc.1
+upgrade
+require p >=1.2.0,<1.10.0
+upgrade
+require p >10.0.0||=0.2.3
+upgrade
+require p <0.0.1||~2.0.0-rc.0,<2.0.0
+upgrade
+require p !=10.0.0,!=2.0.0
+upgrade
+require p ^0.2.9-rc.1
+upgrade
+require p ^0.0.4-alpha.1,!=0.0.4
+upgrade
+require p >=1.0.0-rc.0||<0.0.4
+upgrade

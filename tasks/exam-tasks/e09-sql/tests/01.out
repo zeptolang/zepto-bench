@@ -1,0 +1,25 @@
+query 1
+x|y
+(0 rows)
+query 2
+?|?|?|?
+0|0|NULL|NULL
+(1 rows)
+query 3
+x|?
+(0 rows)
+query 4
+s
+NULL
+(1 rows)
+query 5
+error: column x is not grouped
+query 6
+?
+(0 rows)
+query 7
+?
+(0 rows)
+query 8
+x|y|x|y
+(0 rows)

@@ -1,0 +1,12 @@
+stats
+book 3
+cancel x
+reduce x 5
+reprice x 5
+order x
+sell x 5 market
+order x
+sell x 5 5
+buy y 1 5 fok
+buy z 1 5 ioc
+stats

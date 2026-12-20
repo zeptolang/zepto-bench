@@ -1,0 +1,106 @@
+{
+  "overall": [
+    {
+      "model": "claude-haiku-5-5@high",
+      "lang": "go",
+      "n": 20,
+      "pass@1": 0.95,
+      "pass@1_ci95": [
+        0.7638641064874331,
+        0.9911187805671268
+      ],
+      "solved@3": 1.0,
+      "solved@3_ci95": [
+        0.8388698745050667,
+        1.0
+      ],
+      "avg_attempts_when_solved": 1.05,
+      "first_attempt": {
+        "pass": 19,
+        "runtime_error": 1
+      },
+      "avg_output_tokens": 14724.5,
+      "excluded": 0
+    }
+  ],
+  "errors": {
+    "go": {
+      "compile": {},
+      "runtime": {
+        "panic": 1
+      }
+    }
+  },
+  "tasks": {
+    "d01-receipt": {
+      "go": {
+        "first_try": 2,
+        "solved": 2,
+        "n": 2
+      }
+    },
+    "d02-text-box": {
+      "go": {
+        "first_try": 2,
+        "solved": 2,
+        "n": 2
+      }
+    },
+    "d03-standings": {
+      "go": {
+        "first_try": 2,
+        "solved": 2,
+        "n": 2
+      }
+    },
+    "d04-checked-registers": {
+      "go": {
+        "first_try": 2,
+        "solved": 2,
+        "n": 2
+      }
+    },
+    "d05-stack-machine": {
+      "go": {
+        "first_try": 1,
+        "solved": 2,
+        "n": 2
+      }
+    },
+    "d06-term-rewrite": {
+      "go": {
+        "first_try": 2,
+        "solved": 2,
+        "n": 2
+      }
+    },
+    "d07-falling-blocks": {
+      "go": {
+        "first_try": 2,
+        "solved": 2,
+        "n": 2
+      }
+    },
+    "d08-binary-dump": {
+      "go": {
+        "first_try": 2,
+        "solved": 2,
+        "n": 2
+      }
+    },
+    "d09-order-book": {
+      "go": {
+        "first_try": 2,
+        "solved": 2,
+        "n": 2
+      }
+    },
+    "d10-road-map": {
+      "go": {
+        "first_try": 2,
+        "solved": 2,
+        "n": 2
+      }
+    }
+  }
+}

@@ -1,0 +1,13 @@
+cursor 19 1 visible wrap
+bells 0
+history 0
+screen
+|ab      a           |
+|one  Y             Z|
+|                    |
+styles
+0 0-1: bold
+0 8-8: bold
+1 0-2: bold
+1 5-5: bold
+1 19-19: bold

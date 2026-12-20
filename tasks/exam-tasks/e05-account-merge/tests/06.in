@@ -1,0 +1,8 @@
+7
+Q: a@x
+R: b@x
+Q: a@x
+R: b@x
+S: c@x
+T:
+Q: b+@x, a@x

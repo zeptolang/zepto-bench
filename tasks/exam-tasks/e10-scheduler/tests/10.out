@@ -1,0 +1,38 @@
+42 p0: step
+48 Net12 ended
+54 p10: step
+88 p10: hi
+104 p0 ended
+104 job7 ended
+122 Net1: 100%
+122 Net1 ended
+132 p10 ended
+134 io_8 ended
+174 io_4 ended
+182 job5: step
+204 job2: step
+226 job2 ended
+228 job5 ended
+230 Net9 ended
+230 job6 ended
+240 Net3: 100%
+272 Net3 ended
+292 Net11: hi
+316 Net11 ended
+402 io_13 ended
+p0 104 42 12 26 6
+Net1 122 8 64 10 3
+job2 226 126 68 16 15
+Net3 272 44 118 94 6
+io_4 174 26 58 58 5
+job5 228 80 82 46 11
+job6 230 0 190 0 1
+job7 104 0 0 66 2
+io_8 134 6 126 0 2
+Net9 230 46 166 18 8
+p10 132 104 2 26 13
+Net11 316 66 194 30 8
+Net12 48 10 2 0 2
+io_13 402 104 12 268 12
+core 0 304
+core 1 358

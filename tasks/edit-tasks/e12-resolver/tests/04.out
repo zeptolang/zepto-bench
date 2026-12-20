@@ -1,0 +1,189 @@
+ok 6
++ a9 1.2.2
++ lib2 1.2.1
++ lib3 1.2.0
++ q1 1.0.0
++ q6 1.0.0
++ q8 0.2.1
+a9 1.2.2 by q6
+lib2 1.2.1 by project,q1
+lib3 1.2.0 by q1
+q1 1.0.0 by project (1.1.2 available)
+q6 1.0.0 by q1 (1.2.0 available)
+q8 0.2.1 by q6
+error: lib3 is not required
+ok 6
+ok 6
+a9 1.2.2 by q6
+lib2 1.2.1 by project,q1
+lib3 1.2.0 by q1
+q1 1.0.0 by project (1.1.2 available)
+q6 1.0.0 by q1 (1.2.0 available)
+q8 0.2.1 by q6
+ok 6
+a9 1.2.2 by q6
+lib2 1.2.1 by project,q1
+lib3 1.2.0 by q1
+q1 1.0.0 by project (1.1.2 available)
+q6 1.0.0 by q1 (1.2.0 available)
+q8 0.2.1 by q6
+ok 7
++ z_4 1.1.0
+error: a0 is not required
+ok 7
+ok 8
++ a0 1.2.0
+ok 7
+~ a0 1.2.0 -> 1.2.1
+~ lib2 1.2.1 -> 1.1.1-alpha.2
+- lib3 1.2.0
+~ q1 1.0.0 -> 0.1.0
+~ q6 1.0.0 -> 1.1.1-rc.0
+ok 5
+- a0 1.2.1
++ lib3 1.2.0
+- q6 1.1.1-rc.0
+- q8 0.2.1
+a9 1.2.2 by lib2
+lib2 1.1.1-alpha.2 by project (1.2.1 available)
+lib3 1.2.0 by project
+q1 0.1.0 by project (1.1.2 available)
+z_4 1.1.0 by project,lib2 (1.1.1 available)
+ok 7
+~ lib2 1.1.1-alpha.2 -> 1.2.1
+~ q1 0.1.0 -> 1.0.0
++ q6 1.0.0
++ q8 0.0.2
+error: q5 1.0.1 is yanked
+ok 7
+ok 7
+~ z_4 1.1.0 -> 1.1.1
+a9 1.2.2 by q6,q8
+lib2 1.2.1 by project,q1
+lib3 1.2.0 by project,q1
+q1 1.0.0 by project (1.1.2 available)
+q6 1.0.0 by q1 (1.2.0 available)
+q8 0.0.2 by q6
+z_4 1.1.1 by project
+ok 7
++ a0 1.2.0
+- z_4 1.1.1
+a0 1.2.0 by project (1.2.1 available)
+a9 1.2.2 by q6,q8
+lib2 1.2.1 by project,q1
+lib3 1.2.0 by project,q1
+q1 1.0.0 by project (1.1.2 available)
+q6 1.0.0 by q1 (1.2.0 available)
+q8 0.0.2 by q6
+error: q1 is not required
+ok 3
+- a9 1.2.2
+- q1 1.0.0
+- q6 1.0.0
+- q8 0.0.2
+a0 1.2.0 by project (1.2.1 available)
+lib2 1.2.1 by project
+lib3 1.2.0 by project
+error: q1 is not required
+ok 3
+ok 3
+error: q6 1.1.1-rc.0 is yanked
+ok 1
+- a0 1.2.0
+- lib3 1.2.0
+lib2 1.2.1 by project
+error: q6 0.1.0 is yanked
+ok 2
++ z_4 1.1.1
+ok 2
+ok 2
+lib2 1.2.1 by project
+z_4 1.1.1 by project
+error: q8 0.2.1 is yanked
+ok 1
+- z_4 1.1.1
+ok 1
+ok 1
+ok 2
++ z_4 1.1.2
+error: lib2 is not required
+ok 1
+- lib2 1.2.1
+ok 5
++ a9 1.2.2
++ lib3 1.1.1
++ q6 1.1.1
++ z_7 1.2.0
+ok 6
++ q8 1.0.2
+~ z_4 1.1.2 -> 1.2.1
+ok 6
+a9 1.2.2 by q6,z_7
+lib3 1.1.1 by project (1.2.0 available)
+q6 1.1.1 by lib3 (1.2.0 available)
+q8 1.0.2 by z_4
+z_4 1.2.1 by project,lib3
+z_7 1.2.0 by q6,z_4
+ok 7
++ a0 1.2.0
+error: q1 is not required
+ok 8
+~ a9 1.2.2 -> 1.0.0
++ q1 1.2.2
+ok 7
+~ lib3 1.1.1 -> 0.1.2
+- q6 1.1.1
+ok 9
+~ a9 1.0.0 -> 1.2.2
++ lib2 1.2.1
+~ lib3 0.1.2 -> 1.0.0
+~ q1 1.2.2 -> 1.1.2
++ q6 1.1.1
+ok 9
+a0 1.2.0 by project (1.2.1 available)
+a9 1.2.2 by q6,z_7
+lib2 1.2.1 by lib3
+lib3 1.0.0 by project (1.1.2 available)
+q1 1.1.2 by project (1.2.2 available)
+q6 1.1.1 by q1 (1.2.0 available)
+q8 1.0.2 by z_4
+z_4 1.2.1 by project,lib3
+z_7 1.2.0 by q6,z_4
+ok 7
+- lib2 1.2.1
+- lib3 1.0.0
+ok 7
+~ a9 1.2.2 -> 1.0.0
++ lib3 0.1.2
+~ q1 1.1.2 -> 1.2.2
+- q6 1.1.1
+error: lib3 is not required
+ok 7
+a0 1.2.0 by project (1.2.1 available)
+a9 1.0.0 by q1,z_7 (1.2.2 available)
+lib3 0.1.2 by q1 (1.1.2 available)
+q1 1.2.2 by project
+q8 1.0.2 by z_4
+z_4 1.2.1 by project
+z_7 1.2.0 by q1,z_4
+ok 5
+- lib3 0.1.2
+- q1 1.2.2
+ok 5
+~ a9 1.0.0 -> 1.2.2
+a0 1.2.0 by project (1.2.1 available)
+a9 1.2.2 by z_7
+q8 1.0.2 by z_4
+z_4 1.2.1 by project
+z_7 1.2.0 by z_4
+error: q8 0.2.1 is yanked
+conflict lib3
+a0 1.2.0 by project (1.2.1 available)
+a9 1.2.2 by z_7
+q8 1.0.2 by z_4
+z_4 1.2.1 by project
+z_7 1.2.0 by z_4
+error: lib3 1.2.0 is yanked
+conflict lib3
+error: q5 0.0.0-alpha.1 is yanked
+conflict lib3

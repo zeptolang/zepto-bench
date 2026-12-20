@@ -1,0 +1,21 @@
+9 b killed
+9 z killed
+9 d ended
+9 a: a
+9 a ended
+9 c ended
+24 j killed
+24 i ended
+24 deadlock
+a 9 2 0 7 2
+b 9 2 0 7 1
+c 9 0 2 7 2
+d 9 0 0 6 2
+z 9 0 0 0 0
+e - 0 1 22 1
+f - 0 0 22 1
+g - 0 0 22 1
+i 24 0 0 20 2
+j 24 0 0 0 0
+core 0 2
+core 1 2

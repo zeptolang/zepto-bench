@@ -1,0 +1,16 @@
+sell a1 10 105
+sell a2 5 103
+sell a3 5 103
+buy b1 7 104
+stopbuy s1 8 105
+book 5
+buy b2 9 105 post
+buy b3 30 105 fok
+buy b4 5 106 ioc
+order a1
+order s1
+sell a1 1 1
+buy b5 4 99
+reprice b5 110
+stats
+book 1

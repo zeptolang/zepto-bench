@@ -1,0 +1,801 @@
+copy F16 F3
+insert 19
+get B20
+set C28 TRUE
+get G1
+clear H24
+set E8 53
+copy E24 B21
+formula A5
+set A2 ="B,)"
+clear H25
+set C5 = IF(e3,if(-B3,0+False,E2-10),$G1)
+set B20 =COUNT(G17:e$13)
+get D10
+formula A28
+get E6
+copy G30 D5
+set D2 =F1
+get B19
+set F22 TRUE1
+clear F6
+copy H3 H1
+clear H30
+get A11
+set D2 -TRUE
+copy D17 D13
+get E7
+delete 24
+insert 4
+formula G11
+delete 21
+copy H22 E13
+set F11 = TRUE
+set C30 =(FALSE<=(FALSE<2))-D$22
+set B28 true
+copy D16 E24
+get F1
+copy A5 A3
+get H22
+set G23 =SUM(a4:A$7,A20:$E$21)
+copy F16 D3
+get G25
+set D22 TRUE
+set E7 =not(2+true-(C$2<$c5))
+set E18 TRUE1
+copy A26 C29
+formula E24
+set A2 a
+copy E2 D11
+set F2 =A1
+set E23 =(7*IF(B13,FALSE,A16)<>$G5)
+get B3
+set D12 =(B1*$C8+g5+A6>$B$8)
+set H3 59
+copy C3 B29
+set G14 = COUNT(Sum("",$A2:B6) ,D$7:$F12)
+insert 25
+get F7
+get D17
+set C14 -3
+set D5 TRUE
+clear C22
+get G6
+set D20 68
+set E1 =if(3,False,((2>7)))
+set H8 TRUE
+set A28 23
+copy F14 H14
+set D21 FALSE
+copy D19 C11
+set D12 =(B$8>=E$10)
+clear H11
+get C10
+set G10 2
+copy A30 G10
+set F13 =SUM (a12:F12)
+set H5 =-TRUE
+copy C8 B23
+set H4 2
+formula A11
+set E12 TRUE
+set A11 54
+set C4 TRUE FALSE
+set B10 =1
+set C5 =Sum(C4:$F4,C4:$F1)
+copy H17 D1
+copy A18 A9
+copy B29 A9
+get B1
+insert 14
+get F7
+set D4 TRUE
+set D11 =H9
+set F14 =(true <3+(e11))
+get B17
+set H24 92
+set D27 =$G11
+copy A13 C26
+set H26 =if(IF(Sum($b$22:$D19,B12:b19),MIN(true,F$6),NOT(C24)),E2,"a")
+formula C28
+clear E30
+copy B9 C22
+set G23 -16
+formula A24
+delete 23
+set E13 30
+copy A27 H10
+set F9 =h$5
+get G6
+set E11 =TRUE
+set D3 =C1-(if(TRUE,A$2,true)<= 18)
+formula G8
+set G13 =H4
+set H19 =2
+set E15 FALSE
+get A19
+copy A7 H16
+set F12 =10 &B7-FALSE+MIN(B4:$B6)
+set G17 =FALSE/3
+clear G1
+formula D15
+get C26
+set A4 2
+get H4
+get E5
+formula D17
+copy B6 C23
+copy F17 E10
+set H18 -20
+set F10 TRUE FALSE
+set G22 =1-H6 -g13>=2 /(E11 <False))
+get C27
+set H20 47
+get D11
+set A13 =true
+set D25 =-FALSE-D6
+set D4 =(NOT($G1)*2 =(FALSE<=False))
+set F18 =(NOT(Sum(B2 :A3,A15:E10)))
+set D14 =TRUE
+get A2
+set A14 =G4
+set B1 20
+set H8 TRUE
+set F22 = FALSE+(b13)
+copy D17 A26
+formula D7
+set E25 =B10
+set F27 =MIN(F$20:B$22,D14:F14)
+set C20 =COUNT(B9:C$1)
+get F1
+get E30
+copy B14 A19
+set E29 TRUE FALSE
+get A12
+set F16 84
+get F11
+set C3 3
+set H9 =G1*true-f4*0+F$5&f$5
+set F9 =(-False>=0)
+set E25 =Sum(b3:D$20,B$18:D11)
+formula B10
+set G11 TRUE FALSE
+set F11 =False
+set C9 =G7
+set D11 =true
+copy A30 F26
+set C4 89
+set D26 =FALSE
+set G28 =C16
+set F1 =1*NOT(if(92,FALSE,7))
+set D28 =3
+formula G3
+set B6 =MAX(B3 :g$1)
+copy B17 B28
+set G22 = (NOT(C14))+-"a"
+set F9 =((B3=10)=TRUE/TRUE) &7
+set F5 =-NOT(3&1)
+set F8 TRUE1
+copy B11 G26
+set F1 12a
+set F12 total sum
+get A19
+copy D12 H28
+copy G19 G20
+get B18
+copy H21 C9
+get E9
+copy H11 B22
+set H23 =COUNT(Sum(C$4:B19))
+copy E30 F15
+formula B18
+formula F20
+set G7 =10
+set C24 =SUM($C18:$C$18)
+set G11 TRUE1
+insert 12
+get A17
+clear F5
+set F6 FALSE
+set D20 -4
+copy G13 H28
+get G13
+get E11
+set G7 =$G2
+set D10 =(NOT(#REF!))
+set B3 TRUE
+copy B28 H7
+set F22 fAlSe
+set H23 =NOT((($B$4)<>$B$5))
+set F11 fAlSe
+get D4
+set E20 =FALSE
+get E1
+copy H25 G25
+set D27 =MAX(1&-TRUE)
+set E19 =-COUNT(D12:$D8,F15:B12)
+set F10 total sum
+clear G7
+get G23
+get G15
+copy E14 F4
+set C4 75
+set C16 TRUE
+set A26 1
+copy F17 F4
+set A8 ="a b"
+get G19
+formula B21
+copy C13 B27
+get F18
+set G22 TRUE1
+copy A30 H17
+get F7
+get C24
+get G10
+get D14
+formula H24
+clear G27
+set G13 1.5
+copy G6 C12
+set H1 -8
+set F6 =((FALSE<=b2)="B,)")+ (f5+3 >=Sum(E2:A$18))
+set A13 86
+get A7
+copy F16 C9
+clear G23
+set C2 FALSE
+set G13 =SUM(1) +SUM(f$26:F4)
+set A11 =-D1+False-((0<=G1)<=$D3)
+copy D27 A8
+set A29 28
+set B7 -5
+formula B4
+set D8 fAlSe
+set A16 =3
+clear G10
+set H10 =not(D4-"a b"*not(B2))
+set B18 fAlSe
+clear A26
+copy B30 A23
+copy G16 H18
+set D26 =SUM(H10:C3,C20:b13)
+copy H25 G23
+set C2 76
+set E1 =(0<>Sum(4))
+set A8 98
+copy F1 E17
+copy B24 F25
+set A25 =NOT(((D12)>D8))
+get F27
+get D14
+copy G6 C28
+set F16 a
+formula D4
+insert 5
+set B18 =if(A2,true,$H6-E13-F12 + true)
+copy B25 E13
+copy C29 H4
+copy E26 E26
+copy B7 D24
+get C14
+copy D17 F4
+set H29 = E17
+set G4 6
+copy G17 G12
+get G25
+clear E8
+set A26 =(MIN(H$12 :F$29,e12:B22)-IF(False,E12,$A12)<not(("a b"<>$G$1)))
+clear G15
+get F19
+set B6 =SUM(D4:G5,$E3:C$3)
+get B10
+set A24 =D$4
+get D17
+set C5 =IF(C1,C3,TRUE)+False+-A3
+set H26 = (NOT($F16-F$24)>1)
+get A19
+copy F19 B24
+set E9 43
+set F24 TRUE FALSE
+set A26 = TRUE
+get A9
+copy G22 C11
+set B19 22
+get F26
+get A17
+show A1:H30
+formula C27
+set B10 91
+copy D26 H16
+formula E7
+get E13
+set G10 = NOT(D5)
+clear E7
+set C18 =not(("B,)"))
+copy C22 E4
+formula A8
+get H20
+set D12 =B4+ FALSE
+copy F26 C2
+set H18 =($h8/0+ G5/g10)
+copy H19 E30
+set H27 1
+set A21 TRUE
+copy C9 B19
+delete 16
+set E3 true
+get F15
+set C28 =FALSE+--$H16
+set C19 =true
+set B21 83
+copy G11 G30
+get E10
+set A9 fAlSe
+set D14 -TRUE
+get G29
+set A26 =MAX(G14:H2,B24:F1)
+get B20
+set G30 -18
+set C22 =NOT(NOT(B4))
+set B21 TRUE
+formula F10
+get D26
+copy H8 H16
+get H11
+set A28 =(-true-"B,)<)
+set E5 =(h4<=(MIN(3)=3))
+get H8
+set C18 =SUM(H12(E1)*(FALSE-E10)
+copy D25 H23
+set F29 -0
+set H5 -TRUE
+copy E8 D24
+get H7
+get E4
+set B19 53
+copy B19 E24
+get G20
+copy E27 B19
+set D19 FALSE
+set C23 true
+set C13 =(Sum(G$5,A7:$H10)>=FALSE-2)/IF((False>=TRUE),e1-3,10)
+set F19 ="a b"
+get H26
+set C20 31
+get B1
+copy A20 C22
+set E2 =((if(c1,F1,B1)<>NOT(1))<>NOT((29)))
+set A8 9
+copy C19 A30
+get F27
+get C20
+get G23
+insert 20
+copy A2 E10
+set C24 TRUE FALSE
+set A13 =2
+copy E25 G27
+set E23 TRUE FALSE
+copy G3 G24
+set C8 fAlSe
+get A10
+set G19 61
+set F27 =False
+set D25 -10
+set G28 fAlSe
+copy G15 A23
+formula C16
+copy E10 G15
+set D12 43
+set H13 =(Sum($D8:e5)+ B6-A10>IF(f1,if(D3,F12,10),(true>=D6)))
+set A10 true
+copy G28 D5
+set A12 =MIN($a4:B7,D4:$E9)
+copy F6 G18
+set C8 TRUE
+set E20 =a16
+set A26 =7+10 & IF(10,7,TRUE)/$d$19
+copy C22 D4
+set H16 007
+delete 12
+set C20 =78
+copy B25 E16
+set A30 true
+set H23 FALSE
+copy E18 H27
+get F24
+set F24 TRUE1
+set G16 =False
+set G2 = not(C1)
+set F15 true
+copy G9 G16
+copy E19 B22
+set H8 =not(MAX(7))+B6
+set E13 -0
+set E8 -0
+get E28
+copy E23 F4
+set B1 =9+2
+get D19
+clear H22
+set H2 =COUNT(NOT( D$1))+(MAX(E$1:B1,A1:F1))
+set H6 TRUE
+copy F14 E30
+set B16 =(C$11+NOT( $D$8)>MIN(e$21:D3)+E11)
+copy G4 H26
+set B5 =(e1+D$2=A$2+D$2)+COUNT((0=H2))
+get G12
+clear D24
+copy F26 H22
+set H30 TRUE1
+copy E26 E5
+copy A13 C5
+get F23
+get E3
+set C27 66
+copy H5 B11
+delete 26
+clear H11
+set B5 =((C1=0)-(true<>true)<=78+1- NOT(3))
+insert 16
+formula H8
+clear B16
+get D14
+set G4 =COUNT(H1:C$2)
+set C22 -19
+clear H18
+set E1 =IF(TRUE/ 4,"a b"+3,IF((1=2),IF(3,3,9),(FALSE<>8)))
+get E14
+copy B15 A26
+set C18 FALSE
+set F22 57
+formula A19
+set B16 =if(IF(0,B9,10),IF(FALSE,10,7),-E1)+true
+copy F7 E21
+set F5 -0
+set C2 52
+copy D28 A11
+copy G7 H7
+formula F30
+set D21 =TRUE
+get H6
+set G15 =0
+get F28
+set H29 =MIN(H19:$D15)+IF(MAX(G$4:D10),Sum(A6:f$24,H14:B14),-7)
+get G19
+copy C2 G12
+get G4
+set B17 =$E15
+set C18 =-A13
+set E6 =1
+set G12 =(MAX((FALSE<D$2))<-$F6)
+set A14 =!B,)"
+set E18 =(NOT(E6)--False =$H1)
+set D3 -TRUE
+set F13 TRUE
+delete 4
+set C3 30
+copy H5 C10
+set C15 31
+set B18 =(G11<=SUM(C7:$G10,C17:G17))
+insert 25
+get B19
+set C14 TRUE FALSE
+get A13
+copy C22 A26
+set G2 =not (7)
+get C9
+copy H15 E28
+copy C12 H5
+set F2 total sum
+set A3 =((true+F1=-C$1)<>TRUE)
+copy E6 E4
+get B15
+set F13 =E12
+get G7
+copy H19 F8
+set A25 TRUE
+formula E1
+set H29 =F$27
+set D10 5
+formula H29
+set C30 =SUM(G14:$A1)&FALSE
+copy H25 F8
+copy D10 E22
+set C8 =$D6
+clear C8
+set A9 ="a"- -1-""
+get F22
+copy E5 H10
+set H27 16
+get A3
+set B4 =FALSE
+set E28 #REF!
+set H10 FALSE
+set B29 =F25
+get F24
+copy E9 A5
+get F7
+set D18 13
+get G1
+insert 14
+set F10 TRUE
+formula A4
+formula F14
+get D10
+formula E2
+set C1 =(4 +2)+False
+get A19
+set C27 FALSE
+get D8
+set E23 83
+get A7
+clear F1
+set D16 =TRUE
+clear C29
+get G14
+set F29 =(C$9>$F20+ D25)
+set H25 -0
+copy G5 D28
+clear H29
+set F22 TRUE
+copy F2 D27
+clear C18
+copy A12 A22
+get B12
+get C19
+get E27
+set D23 21
+formula E19
+get G21
+set G25 =(TRUE<=3)&true
+set B8 =$D6&7 -E4+TRUE
+get E1
+copy B15 D17
+clear G8
+clear H20
+get F4
+set C3 true
+copy G10 H27
+set E4 =H3
+set F1 3
+set C4 FALSE
+formula B23
+copy E9 D17
+set D26 TRUE
+copy H15 G28
+copy A20 H10
+delete 30
+set G4 =(F2<="")/if(G2,2,TRUE)/98
+set F13 =$C6-H$5
+copy B1 D29
+get G8
+get A12
+set E21 TRUE
+copy E6 A17
+set H4 =((7<=B$1/true))
+set E26 =(MIN(MIN($A21:D$12,G1:$G$14),true&3)<=(-C11<-3))
+copy H14 H15
+clear B24
+formula B7
+copy E24 D20
+set H11 41
+set E18 66
+show A1:H30
+copy E21 G6
+clear C1
+copy F19 G30
+copy A27 D19
+get G22
+get A25
+set H1 84
+get A19
+set B19 TRUE
+set B21 =(H$13=B4)*C$18+$g15
+set D16 80
+copy H21 G6
+delete 29
+set D12 42
+set A16 -17
+set F13 =-G$7
+set D25 true
+copy F13 F28
+get C16
+copy H17 F24
+get H5
+formula F17
+set C8 =G4
+set G21 -TRUE
+formula G21
+get E27
+get G2
+set B30 -5
+set E6 =SUM(F2:C$5,h1:$E3)
+get F28
+formula E8
+set A19 =False &(true+ FALSE<IF(7,"B,)",TRUE))
+set H17 =H$12+ ($E$5+1<(1>g8))
+set E8 TRUE FALSE
+set A28 =(False<NOT(TRUE))
+set C15 =(TRUE-$D$9<=C$6)*4
+set D20 =IF(C18,H12,H8+ h6+10)
+set C24 =7
+copy F9 D22
+get B20
+set H23 true
+copy F2 D25
+set H6 = G2
+set G15 85
+set G5 =(2<>NOT(h$3-D1))
+get F3
+formula G14
+get D11
+formula G11
+get E24
+set E11 =((False=3))
+set F14 =COUNT(E25:G1,Sum(E12 :$C4,E9))/FALSE+b6 -TRUE
+set F9 =(-"B,)"<-0)-10-B7+G8
+set G19 fAlSe
+copy A25 A25
+copy E29 B24
+set A28 ="a"
+get E18
+insert 9
+get F1
+set A18 TRUE FALSE
+set C5 TRUE
+copy F20 G16
+set C22 -TRUE
+formula D10
+formula D2
+get F20
+copy G9 F1
+get F20
+get F21
+set F9 54
+clear H14
+insert 10
+set F11 =("a"*true*D7<>MIN($D6+"",IF(F6,$B5,False)))
+get B14
+set E29 74
+formula G23
+set A21 =FALSE
+copy E1 G17
+set E13 1.5
+get F19
+get G6
+set G26 =(c$16-"a"+ 2 <=NOT(C15))
+formula A13
+copy B21 A20
+get B21
+get F13
+copy G22 D30
+set F28 =(SUM(D22:$G12)>g3)
+set G29 =G8
+set C8 TRUE FALSE
+clear A29
+copy D23 C4
+show A1:H30
+set C23 =NOT(H7)& true&#REF!*Sum(b14:$D20)
+get B4
+get G12
+get C16
+set F9 =NOT(2)-(3>3)+(G6)
+clear D26
+clear D23
+set C6 3
+set C11 fAlSe
+set C7 26
+copy B23 D1
+formula H3
+set D3 =not("")
+formula C16
+set C10 =E2
+set B14 =0
+set H11 =not((f2&10 >E1& D$6))
+get A20
+get E18
+set F3 true
+set F14 =$E$8 -SUM($c$3,F$7:$E7)
+get C24
+set E1 =FALSE
+set D6 47
+set H19 =COUNT(G18:$F$2,A$6:$H16)
+copy A28 D5
+set B5 =MIN(B2:$D3,E4:A3)
+formula C12
+get E11
+set A12 FALSE
+set D3 =D1
+clear H7
+get G6
+formula E8
+set F9 =D8
+get C8
+set B16 -19
+clear B10
+copy C15 G22
+formula B9
+copy E1 C20
+get C8
+set E8 =(NOT(TRUE)< $A3)+False
+set A24 =g$22
+get F2
+set A30 =(NOT(1)>=MAX(F26,D7:$F18))
+formula D13
+set E2 =$E1
+get A23
+set A28 =MIN(E11:C26)
+set A13 60
+clear E15
+formula D28
+set A5 -TRUE
+set F8 =T$UE
+set A22 53
+copy B27 G28
+formula D27
+set A8 =not(((H2<H5)>=(F22>0)))
+set G1 007
+set A19 =C13
+set G19 =NOT(IF(MIN(F$9:$G$15,False), ("B,)"<>B6),10))
+set A22 =(true)&MIN(D5:A6,C13:$H9)
+copy D12 C3
+set H23 fAlSe
+set F11 =true
+copy G15 F25
+formula H28
+formula F11
+clear A1
+set D15 TRUE
+formula B14
+set G30 =(3>(10<=E21)-true)
+copy G1 G23
+copy D28 H22
+get C7
+get G15
+set D15 = (1<>TRUE+ h14)&IF(COUNT($E$4:F1),False+ A4,-H11)
+get G13
+copy C22 E3
+set C22 true
+set C15 true
+set G26 =2
+set H15 =IF(-A9+False,(b4<>(2<=true)),D8)
+set A16 =NOT( not($E2+1))
+formula A18
+copy H6 A23
+formula D9
+formula F17
+clear A4
+set A24 =10
+set H7 =" ,)"
+set H14 =7
+get H8
+set B6 =((FALSE)<=(f$5=D$2))-NOT(not(2))
+set C19 0
+set E4 58
+copy E2 D23
+set H2 =NOT(7)+true
+get H22
+set C8 =(IF($E5-10,COUNT (TRUE),0)>NOT( $A$1))
+set E7 =$A$1
+show A1:H30
+set B16 29
+get C28
+set G13 =$g11
+set B18 = COUNT(G5:$B$6,D9$E6)
+delete 4
+copy C6 F3
+copy F20 E9
+set F3 fAlSe
+get H29
+set D15 =-not(1)--10
+set E19 12a
+set A15 FALSE
+set C14 TRUE1
+delete 9
+set F12 =(2+1 <=$G2)*"a b"
+set F22 =(NOT( ""*G6))
+set F9 =$F7
+set C12 TRUE
+show A1:H30

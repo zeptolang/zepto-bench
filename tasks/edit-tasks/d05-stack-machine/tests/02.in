@@ -1,0 +1,8 @@
+a:
+
+b: ; nothing
+ jmp end
+ halt
+end:
+---
+1 2 3

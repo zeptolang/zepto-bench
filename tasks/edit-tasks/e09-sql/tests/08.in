@@ -1,0 +1,29 @@
+table a 2
+id:int n:text
+1|x
+2|y
+table b 2
+id:int a:int
+1|2
+2|
+select case when 1=1 then 1 else zz end from a
+select case when yy=1 then zz end from a
+select case when 1=0 then id end from a join b on a.id=b.id
+select case when n='x' then id else b.q end from a join b on a.id=b.a
+select case when id=1 then n end from a group by id
+select case when id=1 then max(n) else n end from a group by id
+select case when count(*)>5 then n end from a
+select count(distinct q) from a
+select count(distinct id), n from a
+select sum(distinct id) from a join b on a.id=b.id
+select sum(distinct a.id) from a join b on a.id=b.id
+select n from a order by case when count(*)=1 then 1 end
+select n from a group by n order by case when id=1 then 1 end
+select n from a group by n having case when max(id)=1 then 1 else id end=1
+select id as n, case when n='x' then 1 end as m from a order by case when n='x' then 2 else 1 end
+select id as n from a order by n desc
+select case when a.n='x' then 'q' end as id from a order by id
+select id from a where case when c.id=1 then 1 end=1
+select id from a join b x on case when x.a=2 then a.id end=1 order by zz
+select a.id from a join b x on case when x.a=2 then a.id end=1
+select case when n='x' then id end, zz from q

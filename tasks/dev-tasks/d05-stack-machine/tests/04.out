@@ -1,0 +1,18 @@
+error line 1: bad operand 9223372036854775808
+error line 3: bad operand --5
+error line 4: bad label
+error line 5: bad operand x:
+error line 6: bad operand 1x
+error line 7: wrong operand count
+error line 8: wrong operand count
+error line 9: unknown instruction b:
+error line 11: bad operand -1
+error line 14: bad operand +5
+error line 15: duplicate label x
+error line 16: undefined label undefined_1
+error line 18: unknown instruction PRINT
+error line 20: wrong operand count
+error line 21: bad label
+error line 22: bad operand 0x10
+error line 24: undefined label ok
+failed: 17

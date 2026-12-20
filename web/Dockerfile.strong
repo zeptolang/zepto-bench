@@ -1,0 +1,3 @@
+# langbench-web-zepto plus the frameworks of the strong comparison.
+FROM langbench-web-zepto
+RUN python3 -m pip install --no-cache-dir --root-user-action=ignore sqlmodel django

@@ -1,0 +1,13 @@
+cursor 9 3 visible
+bells 1
+history 1
+|Error: disk |
+screen
+|full!       |
+|retryok?    |
+|  X     !ast|
+|\line       |
+styles
+1 0-11: bg=4
+2 2-2: underline
+2 8-8: bg=4

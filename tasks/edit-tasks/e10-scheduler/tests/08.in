@@ -1,0 +1,40 @@
+cores 3 quantum 100
+proc low 0 5
+run 5
+say no
+proc k 0 5
+run 5
+kill low
+kill high
+kill rdy
+kill slp
+kill lck
+kill jn
+kill future
+kill low
+kill k
+say no
+proc high 0 5
+lock m
+run 5
+say no
+proc rdy 0 1
+run 1
+proc slp 0 9
+sleep 50
+say no
+proc lck 0 9
+sleep 1
+lock m
+say no
+proc jn 0 9
+wait last
+say no
+proc future 1000 1
+say no
+proc last 7 1
+wait future
+say end
+lock m
+run 2
+kill jn

@@ -1,0 +1,4 @@
+# langbench-web plus the Zepto compiler: built by ../image.sh
+FROM langbench-web
+COPY zepto /usr/local/bin/zepto
+RUN CGO_ENABLED=0 go build -trimpath std && printf 'route GET "/" () -> str { return "ok" }\nfn main() { serve(port=1, data="/tmp/x") }\n' > /tmp/w.zepto && zepto build /tmp/w.zepto -o /tmp/w && rm /tmp/w* && chmod -R a+rwX /var/cache/langbench

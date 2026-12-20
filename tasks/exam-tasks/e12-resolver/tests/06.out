@@ -1,0 +1,82 @@
+ok 1
++ lib2 1.2.1-beta.0
+lib2 1.2.1-beta.0 by project
+ok 2
++ lib0 1.2.2
+ok 0
+- lib0 1.2.2
+- lib2 1.2.1-beta.0
+error: lib2 1.2.1-beta.0 is yanked
+error: lib0 is not required
+ok 0
+nothing installed
+error: lib2 is not required
+ok 0
+conflict lib2
+nothing installed
+conflict lib2
+conflict lib2
+nothing installed
+ok 6
++ lib0 1.0.1
++ lib2 1.2.2
++ q1 1.1.2
++ q3 1.1.2
++ q4 1.2.2
++ q5 1.0.2
+lib0 1.0.1 by project,q5
+lib2 1.2.2 by project
+q1 1.1.2 by q4 (1.2.2 available)
+q3 1.1.2 by lib0,lib2,q1 (1.2.0 available)
+q4 1.2.2 by lib0,lib2,q5
+q5 1.0.2 by q3,q4 (1.2.0 available)
+ok 6
+lib0 1.0.1 by project,q5
+lib2 1.2.2 by project
+q1 1.1.2 by q4 (1.2.2 available)
+q3 1.1.2 by lib0,lib2,q1 (1.2.0 available)
+q4 1.2.2 by lib0,lib2,q5
+q5 1.0.2 by q3,q4 (1.2.0 available)
+error: lib2 1.2.1-beta.0 is yanked
+ok 4
+- lib2 1.2.2
+- q1 1.1.2
+~ q4 1.2.2 -> 0.1.1
+ok 0
+- lib0 1.0.1
+- q3 1.1.2
+- q4 0.1.1
+- q5 1.0.2
+nothing installed
+ok 0
+conflict lib2
+nothing installed
+error: lib2 1.2.1-beta.0 is yanked
+conflict lib2
+nothing installed
+error: lib0 is not required
+ok 0
+ok 0
+nothing installed
+error: lib2 0.0.2 is yanked
+ok 0
+error: lib2 0.0.2 is yanked
+ok 1
++ lib2 1.2.1
+error: q1 is not required
+error: q1 1.2.0 is yanked
+ok 1
+ok 3
++ q1 1.1.2
++ q3 0.0.2-rc.10
+ok 3
+lib2 1.2.1 by project
+q1 1.1.2 by project (1.2.2 available)
+q3 0.0.2-rc.10 by q1 (1.2.0 available)
+ok 3
+conflict lib2
+ok 3
+conflict lib2
+lib2 1.2.1 by project
+q1 1.1.2 by project (1.2.2 available)
+q3 0.0.2-rc.10 by q1 (1.2.0 available)

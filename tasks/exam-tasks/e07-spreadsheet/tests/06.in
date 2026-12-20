@@ -1,0 +1,61 @@
+set B2 =($B2*B$4>-2)
+get A4
+get B3
+formula A1
+insert 2
+set C3 =($B2<> B4+C1)
+clear C3
+set C1 =SUM(C2:C2,C3:B2)
+insert 2
+formula C4
+set B1 =$A$3
+set C1 =10
+get B4
+set B1 12
+clear B4
+copy A1 B4
+set C1 69
+get C1
+copy C1 C4
+delete 4
+set B1 73
+set C3 32
+set A1 41
+set C4 = A1+-$c3
+set B4 = (if("",3,#REF!)<>B3)
+insert 1
+set A1 =IF(B1,10,-"")
+formula B4
+formula A1
+delete 1
+set A2 =b$1
+set B4 9
+set B1 =B3
+get C4
+copy C4 C1
+show A1:C4
+formula A1
+copy B2 A2
+copy C3 A2
+set A1 24
+formula C3
+copy C4 A1
+formula C2
+formula A1
+set B3 =IF((3),(0>=7),$A1)
+set C4 = (3-"B,)">MAX(A$4:C$3,C2:C$3))
+copy B2 C4
+get C1
+set C3 18
+copy A1 A2
+delete 1
+formula A3
+formula A4
+set C4 94
+get A3
+set A2 =b4
+copy A4 A1
+get B3
+get A4
+formula A4
+show A1:C4

@@ -1,0 +1,33 @@
+delete a
+hunk 1 ok
+delete b
+hunk 1 ok
+not deleted
+delete c
+hunk 1 failed
+not deleted
+create a
+hunk 1 failed
+not created
+create a
+hunk 1 ok
+create a
+error: file exists
+rename a c
+error: file exists
+rename a d
+hunk 1 ok
+hunk 2 failed
+rename a c
+error: no such file
+modify d
+hunk 1 ok
+delete d
+hunk 1 ok
+not deleted
+file b 1
+w
+file c 1
+z
+file d 1
+s

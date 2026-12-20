@@ -1,0 +1,1500 @@
+eval (g 2 ((2)))
+match (f ?x ?*r) (f a ((-3 a) -3) (-3 g))
+eval (g b g)
+match (g ?x ?*r) (f f)
+eval (f a ())
+match (f ?x ?*r) (f )
+match () f
+eval (f ((a g)) ())
+match (g ?x ?*r) (f () () -3)
+eval ()
+match f (((b b f 1) 1) b)
+match (g ?x ?*r) (f )
+match ?y -3
+eval (f (2 a (2 a g)) (() (f (1 1) (b a))))
+match ?x (2 ((b a 1)) ((f -3) (a g g) -3))
+match (1 (?x a) b) (b -3)
+match (2 ?z (a b)) (-3 ((1 1) (2 2 b b)) ((b) (2 b -3) (1 b f f) ()))
+rule (f (g a) ?y ?*r) => ?x
+match (f ?x ?*r) (f () (() (-3 2 g 2) 1))
+match (()) ()
+trace (f () a)
+trace (f g (g 2))
+eval (g (-3 -3) (a))
+eval ((1 (1) (a (g 2) g (b b g -3)) ())
+trace (f 2 a)
+eval (f f (b b ((g 2 2))))
+trace (f (b (2 g) b) (f (f a) ((-3 b a) ()) ((f) (g -3 2))))
+eval (f 2 2)
+match ?z ((1 (1 b) (-3 a 1) 1) (2 (f g) f) (a) (f (2 f) (b)))
+eval (f -3 ((f (g 1) (1)) 1 -3))
+match ((2 a ?x) b ?x) (f (f (-3 a b) ()) g g)
+eval (f (() 2) (a))
+rule (f a ?*r) => (a ?x (?x ?x))
+trace (g 2 (((b 1 1) (a -3 g)) g b (2)))
+match (g ?x ?*r) (f b)
+eval (f g -3)
+match -3 (((-3 2) (f b)) f)
+eval (f g a)
+match ?y (f 1 ())
+match 1 a
+eval (f (1 () (2 b) (b a)) -3)
+match ((f f f g) 2 (-3 ?y)) (1 2 ((b a b -3)))
+eval (g () (f))
+match (1 (g)) 1
+eval (f (1) (f (a (b b 2) (a a f 2))))
+match ((g f) (?z f f) (?x ?x a) (?x 2)) (a ((f 1 -3 -3) a))
+match ((2 1 f 1) ?x (a -3 -3) (?x f -3)) ()
+match (1 1) ((-3))
+match ((1 b) (b) ()) (((f -3 a)) (f (f g) (g g) ()))
+match (g ?x ?*r) (f a ())
+rules
+rule (f (b) ?x) => ?x
+match (f ?x ?*r) (f g)
+match (f ?x ?*r) (f f)
+trace (g (g 2 (f a g)) 1)
+rule (f f a) => ()
+match (f ?x ?*r) (f 2)
+drop 75
+match b 2
+match (f ?x ?*r) (f 2 ((g) 1 (1)))
+rule (f (?y 1) a) => 1
+rule (g ?y ?y ?*r) => (() () (f ?y b) (?x))
+match ((?x 2) (?x)) f
+match (1 a a) g
+rule (g g a) => ()
+eval (f (a (-3 2 2 f)) (((f b a) (1 2 f a)) -3 g))
+match 1 2
+match () 2
+match () a
+match (g ?x ?*r) (f )
+match (f ?x ?*r) (f () ((2 1) g (1 g)) (2))
+trace (g ((1 f) (2 b g)) (((b -3) (b a -3 1)) f))
+match (() 2) -3
+match (a ?z (a)) (2 1 1)
+eval f
+match (f ?x ?*r) (f )
+match g f
+drop 64
+eval (f ((a -3) (b 2) b -3) f)
+eval (f b (a))
+match ((a ?z a) (b 1 -3) (?x ?z g b) (?x ?z 1)) (() f g)
+match a (() b (2 (f f -3) -3) a)
+match g (((f 2) (a 1) (a -3)) (-3 (2) (a)) ())
+eval (g ((b b b) b g) (-3))
+match (g ?x ?*r) (f (f) ((a b -3) (f 2 1) 1) (a (a b f)))
+match ((?y b)) -3
+match (f ?x ?*r) (f ((-3 b a) (1)) -3)
+match ((g 2) a) (((g f g 1)) b)
+match (f ?x ?*r) (f f (f -3 (a g f)) 2)
+rule (f g a) => ?x
+eval (g b a)
+trace (g (-3 (2 g b) (-3 1 2 a) (b 2 -3)) 1)
+drop 46
+rule (f a ?x) => -3
+eval ((g (2 b (2 2)) ((2 1 a)) (a b 1 -3))
+trace (f f b)
+match (g ?x ?*r) (f 2 (2 (f a a) ()) b)
+match b (((-3 2 -3) f (g 1 g 1) (2 b a)) (g (b b -3) ()) (() g a))
+match (f ?x ?*r) (f )
+match (f ?x ?*r) (f (() (1 a)) (1 1 a))
+eval (f (g g) a)
+eval (g 1 (2 (-3 (f) ()) (g (b a) (g f))))
+match (g ?x ?*r) (f f 1 f)
+trace (f ((2 a g) b b b) (((b 1 1) (b f))))
+trace (g g 1)
+trace (g -3 (((b b b) (g b a))))
+match (g ?x ?*r) (f 2 f 2)
+trace (f 2 (a ((g f) ())))
+eval (g g (((g) 1 (-3 f g) (b f 1)) 2 b))
+eval g
+eval (g ((2 2 f) (1 b f) (g g)) ((f (g b g) (f 2) b) () b))
+trace (f b ((f () 1) b g ()))
+rule (g b ?x) => ?y
+rule (g (g g b a) ?x) => ?y
+eval f
+match (g ?x ?*r) (f )
+eval (f ((-3 2 b) () (-3) (f a g -3)) (g))
+match ((f a) f) (1 b -3)
+rule (g a ?x) => b
+match (2 (2 g a)) -3
+rule (f (2 b ?x) ?y ?*r) => f
+match (f ?x ?*r) (f -3 ((a g) (-3 f -3 -3) (2 g g)))
+trace (g b (((a a) 1)))
+match ((2 ?y ?z) b ?x) (f)
+match g (-3 b)
+rule (g (-3 2) ?*r) => ((?y g) (1 f) f)
+rule (f 1 ?y ?*r) => ((?x g g) (1 ?x 1 ?y) (-3 ?y ?y))
+match ((g -3 2)) -3
+match ?z (((2 -3 g g) (-3 b 1 -3)) b ((g 2)))
+rule (g (2) a) => ?x
+eval (f (2 -3) b)
+rule (g (a 2) ?y ?*r) => g
+match () b
+rules
+rule (g -3 ?*r) => ?x
+eval (g ((a -3 a b) 1) a)
+eval (g () 1)
+match ?y a
+match 2 (g (2) g)
+rule (f ?y ?x) => (() (?x))
+rule (g f ?y ?*r) => ((2 ?x) a)
+match (f ?x ?*r) (f b)
+eval (f (2) (((f a)) ((b))))
+match (g ?x ?*r) (f )
+match ?z g
+match ((-3 g b b) (-3 g b f) (g f f)) 2
+trace (f -3 b)
+match (f ?x ?*r) (f )
+match ?z ()
+match a a
+trace (g (g 2 (g)) b)
+eval (g -3 (g))
+trace (f g f)
+match ?z ((2 2 f))
+eval (g ((-3 a -3)) f)
+rule (g (f) ?y ?*r) => ?y
+drop 62
+match ((?x ?z) (2 -3 g -3)) b
+match (g ?x ?*r) (f ((f) b f))
+eval (g b (() ((b) (g b -3) (2) 1)))
+match (f ?x ?*r) (f ((2) (2 b 2) 1))
+match a ((-3) 1)
+match (-3 1 (?x f)) ()
+match 2 (((a f) 2) ((-3 g -3 1)) ((1 b b)))
+drop 26
+trace (g g ())
+eval (f f (g g ((b) 1)))
+rules
+eval (a)
+rule (g (2 1) ?x) => b
+eval (g 2 g)
+match (1 f) a
+match (g ?x ?*r) (f g 2 -3)
+match ((?y) -3 1) b
+eval (g 1 g)
+match (f ?x ?*r) (f )
+eval (g a 1)
+eval (g () ((a (g f) (a a -3) (-3 b f))))
+match (g ?x ?*r) (f )
+match (() (a b b ?z) (f 2)) (() (g a))
+match (g ?x ?*r) (f -3)
+match ((b b g)) g
+trace (g b (2 2 ((1 -3) (1 f) (b f 1 a))))
+match (?z 1) (f)
+rule (f b ?y ?*r) => ()
+match (?x) (() 1 -3 (b))
+match ?z g
+rule (g (1 ?y) ?*r) => ()
+trace (g b f)
+match -3 1
+match (f ?x ?*r) (f g ((1 1 a) f))
+trace (g () a)
+match ((?y b) (b ?z ?x b) (f)) ((g g (b)) ((1 a -3) f ()))
+rule (f a ?*r) => ((g ?y) (2 ?x a))
+eval (g -3 2)
+match ?z b
+eval (f b ((g (b a 2) (a -3 b)) 1 -3))
+trace (f ((2 f) a f) 1)
+trace (f -3 (2 ((-3 2) -3 (1 b)) (1 (f g a))))
+rule (g (a f 2) ?*r) => a
+match (g ?x ?*r) (f (a) g)
+match (f ?x ?*r) (f (() (f a g)) (() (a f) b) (a (-3 f a 2) a))
+trace (f a (((g a b) g)))
+match (f ?x ?*r) (f f (g (a b 1) (b f) 1))
+eval (f -3 f)
+eval (g (() (f g a)) ((b (a f)) 2))
+drop 59
+match ?z ((a f (f 2 a)) 1)
+match (f ?x ?*r) (f () (f 2))
+match (g ?x ?*r) (f ((2 a b) (1 g) 2 (b)) 2)
+match 2 (() f ((f)))
+trace (g b ())
+eval (f ((2 f 1) 1) (f ((1))))
+rule (f (?y -3 -3) a) => ?y
+match () f
+trace (g (g (g f f -3) (1)) b)
+match ((?z -3 ?y) g ()) (((f g f) f) (f (1 -3 a) a a) ((g 2 b) () (f g)))
+rules
+match 2 a
+match (g ?x ?*r) (f -3 -3 ((a -3 -3 a) 1))
+eval (g a -3)
+drop 26
+trace (f 2 (1 b))
+trace (g a ())
+match (f ?x ?*r) (f b ((a 2) (g a b)) ((a 2) 1))
+trace (f a g)
+trace (f (2) (((a f 1) g (2 2 a) -3)))
+match f (() -3 g)
+trace (f f f)
+eval (g (f 1 f ()) 2)
+match ((b 1 a)) 1
+trace (f f ())
+eval (g f (() -3 (g (-3 f -3) (-3)) 2))
+eval (g 1 (2 ((a 1 g) 1 1) ((1 b -3) -3) ()))
+eval (f 2 g)
+match (b) ((b () (a f a)) (2) ((f f 1) -3 1 -3))
+match (f ?x ?*r) (f (a () 1) (() 1))
+trace (g (-3 (g -3)) ())
+match (g ?x ?*r) (f b)
+match ((?z g b a)) 1
+match (f ?x ?*r) (f )
+rule (g (1 -3 b) ?*r) => ?y
+eval (g 1 (b))
+match (f ?x ?*r) (f b ((2 g g) (2 1 1 a)) a)
+rule (f (?x g) ?x) => ?y
+eval (f 2 ())
+eval (g b 2)
+trace (f f 1)
+eval (g b b)
+match a f
+drop 12
+match (g ?x ?*r) (f )
+rule (f f ?y ?*r) => ((f) (a -3))
+match b (() a)
+match (g ?x ?*r) (f (1))
+match 1 (2 (() (-3 f) (2 -3 -3)) ((a f)))
+match b g
+eval (g f (2 -3 1 a))
+match () (f (1 (b 1 g a)) (() (g 2 g) b (g g)))
+match (g ?x ?*r) (f )
+match (f ?x ?*r) (f b (f (f 2 a b)))
+match (f ?x ?*r) (f b ((-3 a) -3 g 2))
+eval (g g ((1 (2 -3) g) g))
+eval (f f -3)
+trace (f b (((2 g f) g) (-3 2 (b g g)) -3))
+match (g ?x ?*r) (f ((f 1 1)) f)
+eval (f f ())
+match ?z (((a b) (1 a) f) (() ()) b a)
+match (g ?x ?*r) (f a ((b) (b f) b) (() (-3 -3) (-3 a)))
+trace (f a 2)
+trace (f -3 ((2 f -3) g))
+match (g ?x ?*r) (f )
+eval (f -3 (-3 ((a f 1) (f 2) (1 g 1 2))))
+match (g ?x ?*r) (f )
+match (f ?x ?*r) (f )
+rule (g (?y) a) => -3
+match () ((() (1 b g)) () ((1 g) (g f) f))
+rule (f f ?*r) => ((a ?x g ?y) (f))
+eval (g 2 a)
+match g ()
+rule (g (-3 1 2) a) => g
+match ((?y ?x g)) ((g (f -3 2)) ((g a f 1) (a f)))
+match ?z b
+match () (b -3)
+eval (g (1 (f -3 a)) a)
+eval (g g (b (() (b) a) a))
+match g (2 1 2)
+trace (f f -3)
+rule (g (?y ?x ?y b) ?*r) => 2
+match (f ?x ?*r) (f 1 (1 (-3 1 1 a)) 1)
+eval (g ((g a) 2 (a -3)) (((g 1)) g g (() f g g)))
+rule (g (g g a) ?*r) => 2
+eval (g (f (b)) (a ((f -3 2 a) g b (2 2 a)) g))
+trace (g 1 -3)
+match g -3
+match () (a)
+rule (g () ?x) => (() (?x))
+match (() b) f
+match (g ()) ((b -3) (b) ())
+trace (f g (((1 1) (1 a g f) g) f))
+eval (g 1 (() ((2)) (f -3 (f 1))))
+match (()) a
+match ((?x ?z) ?x) -3
+match (g (?x ?y ?z) (g 1 1 a)) g
+eval (f b ((g f (2 1)) b))
+match ?z (2 f (1 (b f 2) (-3 b b) ()) (f (g) 2))
+match ((b ?z ?x 2) ()) ()
+trace (g (1 g) b)
+match (f (b -3 2) (-3 -3) (?x ?x ?y)) (a -3 (() (g) (g)) ((f a 1 f) b))
+eval (f 1 2)
+eval (g b (2 g b))
+match (g ?x ?*r) (f a ((1) 2))
+eval (f g ((1 -3 (a b) g) f))
+eval ((g)) (f (1 b f)))
+drop 5
+eval (g ((a -3 b -3) ()) (g))
+rule (f -3 a) => ((-3 ?x f b) 2)
+match (f ?x ?*r) (f )
+eval (g (2 g (-3 1 g g)) 2)
+match (g ?x ?*r) (f 1 a (g))
+match 1 1
+eval (g () f)
+match () f
+match g ()
+match ?z (((b b g) f ()) 1)
+rule (f (g f) ?y ?*r) => (1 (g 2 2))
+trace (f -3 a)
+rule (f (?y) a) => ((f ?x g) ?x)
+match (f ?x ?*r) (f )
+eval (g g ((-3 a a) 2 ((1 f) (f 1 -3) f -3) b))
+match (g ?x ?*r) (f ((1 g)) a a)
+eval (g ((2 b b) () (1 g)) b)
+rule (g b ?x) => ((f 1 -3) (a ?x f))
+match 2 (((b f) b -3) -3 (1 -3))
+match () (a -3)
+match () (((g 1) (a a a) -3 g))
+eval (g 1 -3)
+rule (g ?y ?y ?*r) => -3
+drop 41
+rule (g (a g 1) ?*r) => ?x
+match (1 (?y ?x a 1) f) (((1 f 2 -3)))
+match (f ?x ?*r) (f 1)
+rules
+match (f ?x ?*r) (f )
+eval ((b 2 f)
+eval (g (1 (a g -3 2)) ())
+trace (f ((g a -3 b) (b f 2) (b -3 1) (b a a b)) (-3 () b -3))
+trace (f ((1) a) 2)
+match (g ?x ?*r) (f (1 (f -3) f) 2)
+eval (g (g (-3 a)) 2)
+drop 6
+eval (g ((a f) g (2 -3 a 2) ()) ((b -3) (1 (-3 f f) g (a f g)) b))
+match (f ?x ?*r) (f f)
+rule (g () ?*r) => -3
+eval (f ((2 b 1) 1) -3)
+eval (f 1 (()))
+rule (g (?y g ?x) ?y ?*r) => (?x ?x (b 2 2) g)
+match ?x (2 2 ())
+eval (f ((f 1 1 g) (a a b) (1 g)) g)
+rule (f (1 b) ?x) => (())
+rule (f (g 2 ?x b) ?*r) => ?y
+match (f ?x ?*r) (f 2 1 (a () ()))
+trace (g (-3 () b) (((g 1 -3) a) ((g -3) 2) (a (1 f) b) (a b)))
+eval (g (-3 b) -3)
+trace (f ((2)) g)
+match ?y f
+eval (f 2 (()))
+match (()) g
+rule (f b ?x) => f
+match ((1 f) ?z) (f ((2 2 b) (a b) g) a)
+drop 59
+match (a (?z ?y) ?z 2) -3
+eval (f ((-3 b a a)) ((f -3 a) a 2))
+match (g ?x ?*r) (f ((-3 -3 -3) 1) ((g f -3 -3) b) ())
+eval (f (f ()) f)
+match 2 ((-3 g b f) -3 1)
+match ((-3) (a ?y a)) (g b ((g -3 2) (a g)))
+rule (f (2) ?x) => (1 2)
+match (g ?x ?*r) (f -3)
+match b (2 ((2 g a 1) b -3))
+eval (f 2 ((b) ((b g 1 1) b) b))
+eval (g b b)
+match 1 (g (b b) ((-3 1) (a f) ()))
+rules
+eval (f a (f (() -3 2 (-3)) b))
+match ((a b -3) ?z) ((1 (2 a 1) 2))
+rule (f (-3 2) ?*r) => a
+match ((-3 b)) 2
+trace (f -3 (((b f) (b f b) (-3 1 b)) ((a a 1) (2) (-3 2))))
+eval (f -3 (a))
+match (f ?x ?*r) (f g (() f (1 2 f) -3) (f (1 a) (-3 a)))
+match (f ?x ?*r) (f b)
+rule (g (2 1 f) ?x) => (1)
+eval (f (a 1) -3)
+eval (g a (((b 2 1) (-3) (g g) b) a))
+drop 31
+trace (g g b)
+rule (f (?x ?x g 1) a) => (b (2 -3) (f))
+rule (f b ?*r) => ?x
+match () b
+eval (f ((1 -3 a 1) a b) ((a (f) 1 ()) f ((1 2 2)) f))
+rules
+match () ()
+eval (g -3 ())
+trace (g ((g) f) f)
+match (g ?x ?*r) (f ((2) b g))
+match ?x ((f (1 2 b a) (g a)) a b)
+rule (g f ?y ?*r) => ?x
+trace (f (f f) ((f (2 a 2 b) (a))))
+match 2 (b)
+eval (f ((1 a 1) f 1 a) (((g 1 -3 2) (1 f))))
+match (?z (a 2) (?y 1 ?x)) -3
+rules
+rules
+match (g ?x ?*r) (f ((a a) -3) (f (g a)))
+match (f ?x ?*r) (f )
+eval (f (b (f g b g) (a -3 2)) (()))
+rules
+match (g ?x ?*r) (f f (f))
+match f ((2 g) b f)
+match f -3
+trace (g () (a))
+rule (g 2 ?y ?*r) => ()
+trace (g -3 ())
+drop 67
+rule (g 1 ?*r) => ((2 1))
+match 2 -3
+match ((?x 1 ?x) ?y 1) ()
+match ((?z 2) (a -3 b b) (?z a f ?x)) ((2 (2 g) f (1 2)))
+match () a
+rules
+rule (g 1 a) => (2 ?x (?x ?x 2 g) ?x)
+match (g ?x ?*r) (f ((g) (-3 g) () (b 1 -3)) ())
+match (b 1 b) 2
+trace (g (-3 (-3 f 2) f b) (g f (2 (g b -3 2) g)))
+match (2 (-3 1)) g
+trace (f ((2 b)) 1)
+match ((?y f) (-3 b)) (((-3 b) -3 (2 g) (g g -3 1)) f 1)
+trace (g -3 1)
+eval ((( b (-3 b)) ((1) g) (2))
+match ?z 1
+match b (f (() (f -3) (1 2 a)))
+match (f ?x ?*r) (f (b) ((-3 a a) (-3 1 2 -3)))
+match (f ?x ?*r) (f )
+eval (g -3 (g 2 2 (g 2 (2))))
+match b ((2 (f g -3)))
+trace (g 1 2)
+eval (f ((2) (1 2 2) g) a)
+match (g ?x ?*r) (f b 2)
+eval (1)
+drop 45
+eval (f (a (b)) 2)
+rule (f (f b ?y) ?x) => ((-3) (1 1 2))
+match () 2
+match ?x 1
+eval (g b (-3))
+match g f
+eval (f (f -3 f) (g -3 (-3) b))
+match 2 ()
+eval (g ((a -3 a)) ((g (a) -3) 2 (2 2) -3))
+match -3 (((f) (a g f) a b) ((b 2) (-3 -3 1 b) () b) (-3 (f) (-3 1 b)))
+eval (f a -3)
+match ((?z ?x ?x) (1 g 1) (b 2 ?y) (a ?z)) (2)
+match ((f 1 1) (?y a) (a) g) a
+match ?y 1
+match ((?y ?z g -3)) b
+eval (f f ((2) ((b) a)))
+trace (g 1 ((g (b 1 g) () 2) ((1 1))))
+eval (f ((b a) f) -3)
+drop 18
+rule (g 2 ?y ?*r) => (() (?x) f)
+match g ()
+match () 1
+rule (f (-3 ?y) a) => b
+match (g ?x ?*r) (f 1 ((g) (2 -3 g f)))
+match () ((2 f (b 2 a)) (1 () 1))
+match (b) ((() (b -3 -3) (-3)))
+match a (-3 ((2) ()) ((g 1 a f)))
+trace (g 2 b)
+match (f (a f b) ()) (((2 2)) b f f)
+rule (f f ?*r) => a
+match a ((() (g 1 g 2)) 1 (() f) ())
+eval (f 1 (1 g 1))
+match (?z) f
+eval (f (b (2 2 f -3)) (1))
+rule (f (-3) ?x) => ?x
+trace (g (-3 () (2 g a b) (2 f -3)) a)
+match (g (?y)) 2
+match (g ?x ?*r) (f )
+trace (g g 1)
+match (g ?x ?*r) (f (() 1 b) 1)
+match (f ?x ?*r) (f ((a)) ((2) (1 a) f))
+match ((?z g f b) ()) 1
+eval (f 1 -3)
+eval (g g g)
+rules
+match (g ?x ?*r) (f )
+match 2 (((g a) (b a 2) (a 1)))
+rule (g f ?y ?*r) => ((2 1 ?x -3) ())
+match (?x (?x ?z) (a 1 1)) (b)
+match (f ?x ?*r) (f (g (b -3 b)) (b a a))
+trace (f 1 a)
+eval (g a 1)
+eval (f 1 ())
+eval (f -3 f)
+eval (g f (() 2))
+eval (g ((1 2 f) (1 1 1) a 2) -3)
+rules
+match () (f f)
+eval (f (() 1) ((1 b b) (-3 a) ((f a) 2)))
+drop 30
+match 1 (f a)
+rule (g ?y ?y ?*r) => ((?y g) ?x ())
+eval (g 1 -3)
+eval (g -3 f)
+match ((1 -3 1) (?x) (1 g) (1)) (f (2 -3 a))
+trace (f (a -3 (f a a)) (((1 a f) (f f 1)) ((g f) ()) 1 (() (f))))
+match (f ?x ?*r) (f ((f 1 a b)))
+match 1 (a f f)
+eval (f () (b))
+eval (g ((2 g -3 b) (b a -3) 2) ((a (g g) () f)))
+eval (g b -3)
+rule (g ?y ?x) => 2
+match b 1
+match (f ?x ?*r) (f 1 2)
+drop 49
+eval (g (() (-3 -3) (1 a a) ()) ())
+rules
+eval (g ((b a)) ())
+trace (g () ())
+rule (f (a ?x 2) a) => ?y
+eval (g (g a) a)
+rule (g 1 ?y ?*r) => ((?x ?y b) 2)
+match (a () ?x) (a (1 (-3 1)) () 2)
+eval (f (() a) -3)
+trace (f 2 2)
+match (f ?x ?*r) (f )
+rule (g a ?y ?*r) => ?x
+eval (f (a 1 ()) (((-3) (-3 b 1) (-3 2)) () (1 (1) (1 f f -3) b) ((2 g 1 2) a -3)))
+match ?y (((f b)) ((2) () (b b 2 a) (2 f)))
+match ((a f 2 2) (1 ?x g 2)) (2 a g ((g 1 f a) (f a) a (2 1 b)))
+trace (g a (() 1 a))
+rule (g (f b) ?*r) => (-3 a (?y 2 1))
+match (g ?x ?*r) (f ((a) (f b)))
+drop 5
+drop 34
+eval (f -3 (()))
+match ?x ()
+drop 75
+match (g ?x ?*r) (f )
+eval (f g ())
+eval (f g (b ((f f -3 2) -3) (b)))
+rules
+drop 74
+eval (f -3 1)
+match -3 2
+match (g ?x ?*r) (f )
+eval (f ((1 g) b) (((1 -3 b 1) 1 (a 2))))
+match ((2 a) (f b ?y)) (-3 a (f))
+trace (g a (((b 2 f g) (f -3 1))))
+eval (g 1 (1))
+match ((1 ?y f)) f
+match (f ?x ?*r) (f (() 2 1) ((f f)) 1)
+match ((a b) (?x)) g
+match ((?z 1) 1 f ?z) b
+match () (2)
+match (f ?x ?*r) (f ((a b 2) 2) b g)
+drop 30
+rule (f (2 -3) ?y ?*r) => (g)
+rule (g (a g 1) ?*r) => (?x a 2)
+rules
+eval (f ((a 1 -3) (b 2 g)) (((2 1) a 2) g (2 g)))
+match (() a) (((g f) 2) g ())
+match (f 1) ((1 f (-3 g 1) (g 1)) (()) a -3)
+eval ((f (b b 2)) (() g a (1)))
+drop 47
+match f (((f) (2 f 1)) b ())
+eval (g ((1 g) b) ((f 1) a))
+rules
+match -3 ()
+eval g
+trace (f ((a) -3) 2)
+trace (g (g (a b 1)) (-3 (() 2 (g f)) (())))
+match (-3 2 () (?x 1)) (1 ((-3 g f b) () (b g 1 b)))
+match (f ?x ?*r) (f (2))
+match (1 (?x -3) () b) a
+eval (g b -3)
+rule (g ?y ?x) => b
+match () (2 1)
+eval (f b 2)
+match ((?z 2 ?x)) (((1 1) g a 2) (g))
+eval (f a (((g) (g) (b b f g) ()) g))
+rule (f (1) ?y ?*r) => -3
+eval (f ((1 -3) (a -3 1)) (-3 ((1) (2 a) (g))))
+rule (f (g) a) => (() (?y -3))
+match ((?x -3 ?y a) ()) a
+match (() -3) (() ((f) (b 2 2)))
+match () b
+match g ((() (g -3 g)) g a)
+match (f ?x ?*r) (f ((1 -3) (f g -3 1) (f a f 2) g) -3)
+eval (g -3 (-3))
+trace (f (f (1 2 g f)) (-3))
+match (?z (?x 2) ?x) g
+match ?x f
+trace (g ((b 1) g ()) 2)
+match ((?y) -3) g
+eval (g ((1 b g)) ((a (g b g -3) (1)) b g))
+match (g ?x ?*r) (f ((b) (2) (-3 f g 2)) 2 g)
+rules
+eval (g ((a 1 f)) (b -3 b ((b) (b a f a))))
+match (g ?x ?*r) (f f)
+eval g
+match (f ?x ?*r) (f )
+eval (f 2 (1 b ()))
+rule (f (?y 2 f) ?x) => ?y
+match 2 2
+eval (g a -3)
+match (g ?x ?*r) (f ((a a -3 2) (f -3 -3)) 2 (1))
+rule (g f ?*r) => 1
+trace (g g ((g (2 2) -3)))
+rule (g (a g) ?y ?*r) => ((1 f 2 2) ?x)
+match (g ?x ?*r) (f ((2 g b) 1 1 ()) f)
+rule (g (1 b -3) ?y ?*r) => f
+eval (g ((2 b -3) b) b)
+trace (f 1 2)
+match a ((g () (2 1 1)) b ((1 f 1 1) (-3 f) f))
+eval (g () g)
+match (g ?x ?*r) (f 2 (f f) 2)
+drop 45
+eval (f -3 1)
+eval (g g 1)
+eval (g f (((g f -3 f) (b b 1)) ((2 2 2 1) f) -3 b))
+match a (((2 2 f) (a a 1 b) f) ((a a -3) (b 1 1)))
+eval (1 2
+eval b
+match (?z ?x a) ((f) f ((g a g) (b f f 2) b))
+match () (((g g 1) g (a f)) a ((-3 1 2) b g) (-3 (f b b g) g 2))
+eval a
+match (g (2 2 f)) ((-3 2) () ((-3 1 1) (1 f 2 2)))
+eval (f (b g 2) f)
+match (f ?x ?*r) (f ((2 1 -3) (a b)) 2 a)
+drop 70
+eval (1))
+drop 25
+rules
+match (b () (2 g ?x)) -3
+drop 14
+rule (g f ?*r) => ()
+trace (g (() a a) a)
+trace (f ((f a g 1) -3) (((-3) (f -3 g 2) (g g)) ((g 2))))
+match (f ?x ?*r) (f g ((1 2 -3) ()))
+match (g ?x ?*r) (f (2 (2 a -3 1)) ((b) (-3 g g 1)) ())
+match ((a g) (f) () (a ?y ?y 2)) ()
+match -3 a
+match ((g a)) ((a (1 -3 g)) (2 (a f g) (g) 1))
+eval (g 1 b)
+trace (f 1 ((2 (2 1 b g) b) (b (1 f b 2))))
+match (g ?x ?*r) (f ((-3 f) (a -3 2) 1 (b f 2)))
+match (2 a (-3 1 f)) ()
+eval (f () (f -3 ((f) (a 2 -3)) f))
+rule (g (b ?y a 2) ?*r) => ((-3 ?x) (?x ?y) f (a 1))
+match (?x) f
+match ?x g
+eval (g 1 f)
+eval (f -3 1)
+match (f ?x ?*r) (f )
+trace (f (1) (f -3 ()))
+match ?y b
+match (f ?x ?*r) (f (1 (2)) 1 (b ()))
+trace (g (() (g f 2 2)) (((-3 b a) (a -3)) 2))
+eval (g (-3 (-3 b)) (-3 (b (g 2 a) (-3 f))))
+match ((-3 1 b) (1)) ((1 g () g))
+match (g ?x ?*r) (f (g () (g) (b -3)) (b (a 2 -3)))
+match (g ?x ?*r) (f f ((-3 f g) a))
+match f (() ((-3 g f) -3 (a a f) 2))
+drop 18
+match (f ?x ?*r) (f (b -3) a a)
+eval (g a (-3 ()))
+drop 16
+match 2 ()
+drop 19
+match (g ?x ?*r) (f g 1 -3)
+match (f ?x ?*r) (f (-3 (b f) -3 (1)))
+rule (f ?x ?*r) => ()
+drop 5
+drop 1
+trace (f () a)
+match ((?y ?x ?x)) (a b -3)
+eval (f (b (1 -3) (2 -3 g) 1) (a (() (f b f b) (1) 2)))
+match f (g 1)
+match f b
+match (a) g
+match (g ?x ?*r) (f )
+match 2 (1 a 1)
+drop 68
+trace (f -3 (g ((-3 f) (f a) (g g -3 g))))
+eval (g () 1)
+eval (f a (((1 a f 2) (-3 a)) 2 a f))
+match (f ?x ?*r) (f (b 2))
+eval (f g (g g ((b a) b ())))
+eval (g () ())
+match (g ?x ?*r) (f b)
+match (()) g
+match (()) (a -3 () (2))
+trace (g (-3) -3)
+match ?z (((b a) (2)))
+match ?y (g (-3 -3) g 1)
+rule (g ?y ?y ?*r) => (-3 () (-3) (2 ?y f))
+match ((-3 b)) (f -3)
+drop 24
+eval (f ((b -3 a) (a a g) 1) a)
+eval (g ((b f) b (-3 b g -3) (g a)) 1)
+match a ()
+match 1 f
+drop 13
+rule (f (f f) ?*r) => (b ?x (-3 f g))
+eval (f 2 (a f 2))
+eval (f b (((b -3) b ()) ((1 g) (1) b)))
+eval (f g 2)
+match (f ?x ?*r) (f (f (b b)))
+trace (g a f)
+match ((-3) 1 ()) ((a (f -3 -3) (1 2 -3 g)) -3 (1 1))
+match ((b ?x) (b b a) (a b)) (() g)
+eval (g f 1)
+match ?y a
+match (?x) b
+match (g ?x ?*r) (f )
+rules
+drop 24
+match 1 (f a -3 (b ()))
+match (?y ?x (g f) (?z)) g
+match f (g ((2 b a 1)))
+rule (f (f) ?y ?*r) => ((b) -3)
+eval (g (-3 (f)) (b (g ())))
+match (g ?x ?*r) (f f 1 (g () a g))
+rule (f () ?*r) => ((1 ?x) f 1)
+match (f ?x ?*r) (f ((-3 f g b) f g 1))
+drop 73
+drop 65
+trace (g ((1 g g) g) b)
+match (a (?z) (2 f -3 -3)) ((() 2) 2 ((1) (a -3 g 1) g) ())
+match (f ?x ?*r) (f ((f -3)) -3)
+match (g ?x ?*r) (f )
+eval (f ((f g 2) (1 a)) (b () ((b 2) 1) (() (f))))
+match (g ?x ?*r) (f )
+match (f ?x ?*r) (f ((f -3 2) 2 -3) g)
+drop 61
+trace (f a ())
+eval (f ((g) (2 -3 2)) ((()) ((2) (2 1 g) f)))
+trace (g (b a (f 2)) (-3))
+match ((1 g)) b
+match 1 (f)
+rule (g (?y ?x g) ?y ?*r) => b
+trace (f a -3)
+eval (g ((b -3 1) (1 b) (2 a)) -3)
+trace (g ((2 f) (1 2)) b)
+drop 15
+match (b (?x 1) (a a)) -3
+match (2 -3) (((-3 -3 g) (-3 a g a)) ((2 -3 b) (g g b) b) (-3 2) ((a f) b))
+rule (g b ?x) => g
+match -3 a
+match () -3
+eval (f (1 (2 a) a) 1)
+rule (f (?y ?y 1 1) ?y ?*r) => 1
+match (g ?x ?*r) (f 1)
+match ?x (b (a f a) (b))
+drop 61
+eval (f -3 (() -3))
+rules
+match ((1 -3 ?z) -3 (2 ?z)) b
+eval (g -3 (2))
+match () g
+eval (f ((1 2 2) 1 ()) f)
+trace (g () -3)
+trace (f ((a 1 a 1) f) g)
+rule (g (?x f) a) => (f)
+eval (g 2 (1 (2 (g g f f) b (b -3))))
+match (f ?x ?*r) (f )
+trace (f ((a f -3) g (-3) f) (a g ((1 g b))))
+trace (f ((b b -3 2) (a -3 a)) ())
+eval (g (a) g)
+match (f ?x ?*r) (f )
+rule (f (1 ?y g) ?y ?*r) => ?x
+eval (g b f)
+match () (-3 () ((f) 1 (g 2) (-3 1 1 2)) (2))
+match ((?x) ?y -3 (?x 2)) (f 1 ())
+match ((?z b b) ?y 1) ((() (1 a)) a ((b 2) () (2 -3) (a a)))
+rule (f () a) => (2 2 ?x 1)
+eval (((b -3 g a (-3 b g)) ((2 -3) a) -3 2)
+match () 2
+eval (g 2 f)
+match (g ?x ?*r) (f a)
+rule (f (f 2) a) => (?x () ?y)
+match (?y f -3) a
+eval (f ((g 2 f 1) b) (f -3 -3 g))
+eval (f f -3)
+match a ()
+eval (f b 2)
+match (f ?x ?*r) (f 2 2)
+match (f ?x ?*r) (f (b (a -3 g)))
+eval (f 2 (((f 1 b g))))
+match ?z 2
+eval (f (1 -3) f)
+eval ((( (b) f (g 2)) 2 -3 a)
+match 2 ()
+match (f ?x ?*r) (f )
+match (f ?x ?*r) (f )
+rule (f 2 ?*r) => f
+match -3 g
+drop 74
+match (g ?x ?*r) (f )
+match (f ?x ?*r) (f b)
+match (f ?x ?*r) (f 1 ((a a 1)) g)
+match (f ?x ?*r) (f )
+match (f ?x ?*r) (f (g (1 a) b) (2 () (2 -3) (f g b a)) a)
+match (g g (g f g)) (((b g) (g 1 a 2)) ((2 g -3) f b))
+eval (f (a) 1)
+eval (g (g f -3) 2)
+match (g ?x ?*r) (f 1)
+match (g ?x ?*r) (f (g (g 1 b) 2) ((a f) 2 (1 b) (f 2 2)))
+eval (f () ())
+eval (f a -3)
+eval (f ((-3 a) 1 (a 2 f)) (((2) (a a)) a -3 g))
+eval (g (1 (b b) 1) g)
+rule (g 1 ?x) => ?x
+match (() 2 -3) ()
+match f 2
+rule (g (?x 1 f) ?*r) => 2
+eval (g (b a) g)
+match (g ?x ?*r) (f g ((-3) 1) ())
+match -3 ((g (b 2 a 1) ()) (() (a a a a)) 1)
+eval (f (2 -3) (((2 -3) (1 -3 a g)) f))
+eval (f ((2 1 1 1) f) ((() (f b 2 2) 1) () ((1 b) a) ()))
+match g (1 f (a f))
+eval (g b (-3 (a 1 -3) ()))
+match (g ?x ?*r) (f (f -3) ((2) () f) ((g f 2) (g 1 -3 b) 2))
+eval (f (f b a) (g))
+match (f ?x ?*r) (f (a 2))
+eval b
+eval g
+eval (2 ((g) g () (2)) a)
+match (g ?x ?*r) (f ((-3 b f)) 1 (b b))
+match (b (2 g 2 b)) (f ((g -3 b) a))
+eval (f g (((2 1 b) (f)) ((1 g))))
+drop 35
+match (f ?x ?*r) (f )
+eval (
+match ((g ?x) g (2 ?y ?x)) (((b b g 1) ()) (a) 2)
+eval (g 2 (a))
+match (g ?x ?*r) (f 2 a (() (2) (f g) ()))
+drop 59
+trace (f a (a ((a) (f 1 -3 -3) (a -3 f 1))))
+match ?x ((()) a a)
+trace (g (2) -3)
+match (g ?x ?*r) (f ((1 f -3) (-3 f) (-3)))
+eval (g 2 (() (() 2)))
+eval (f () g)
+eval (f a 2)
+rules
+eval (g ((1 -3 f f)) 1)
+trace (f (() b) ((2 b -3) a ((1 1) (b a b) (g g))))
+match (f ?x ?*r) (f g g ((1 b -3 2) (-3) (b g 1 -3)))
+rule (f ?y ?*r) => ?x
+match ?y (((f f b)) b (() () (-3 a b 1) (2 b f b)))
+rule (g (1) ?x) => -3
+match ?z 2
+trace (g (f (f 1) f 2) a)
+match (() (g -3 1) 1) 1
+trace (f (a ()) 2)
+match ((b a)) a
+trace (f -3 g)
+trace (g ((2 f) 1) (a))
+rule (f 1 ?y ?*r) => b
+trace (g ((2 f) f (b) (-3 a f)) b)
+match b (2)
+trace (g ((a) (b b g)) ((b) (-3 (f g 2 a)) (() ())))
+match ?y (b ((1) a -3))
+match ((g g) f (b 2 -3) (g g 1)) f
+match 2 (g 1 (1 b (g f f) (a 1 b)))
+eval (f (() 2) a)
+match ((?y g ?y g) (?x f a 2)) ((1 (-3 2 a) 2 2) ((f -3) () 2) ((g g g) (a a a) (a b f g)))
+match (f ?x ?*r) (f g -3 ((2 g) (2 a 2) 2))
+eval (g (f (2 1) 1) 2)
+match ((?x f) (?z) 1) g
+match 2 b
+eval (f () (((-3 f) () 2 (b f)) ((g g a) -3 (f g)) ((f) (g) b)))
+eval (f ((-3 g) 2 b) b)
+rule (g (-3) ?*r) => ?x
+eval f
+match b (2 ((2) (b g b)))
+eval (g -3 (-3 ()))
+eval (f b -3)
+match ((2 a g 1) (?y 1)) 2
+eval (g ((-3 f g) f (f f b) (-3 1 b -3)) (g))
+eval (g (()) f)
+eval (g g 2)
+match f 1
+match ((f b 1)) 1
+trace (g (f) (((a -3 1) b) (2 b) (a f a) (a)))
+eval (((g 2)) (1 b 1) (b g 1 2) -3) (2 1 (2)) 1 (g (1 b)))
+eval (g () f)
+eval (f b 2)
+rule (f ?x a) => (a (?x 1) 1)
+eval (g 2 f)
+trace (f (f b f) b)
+eval (g f ())
+eval a
+match (g ?x ?*r) (f a a f)
+match ((b f) (a ?y a)) ()
+eval (g b 2)
+match (f ?x ?*r) (f a)
+rule (f () ?y ?*r) => ((2 f) (-3 g ?x -3) -3)
+match g (((f 1 -3) (b b a) (2 -3 f) (a)) (2 (-3 -3 f)))
+match ((?y f 1 b) (f ?x g -3)) (f)
+match a ()
+match ((g 1 1 ?z) 2) (((f b 2) -3) a ((g 1 f) (1) (2 b a a) a))
+trace (f 1 f)
+match () ()
+match (f ?x ?*r) (f (g))
+match -3 -3
+eval (g 2 (((-3 a g) b)))
+eval (g (2 (b g)) ())
+eval (g (-3 (f a)) b)
+match a f
+drop 23
+trace (g () 1)
+trace (f ((-3) (b b f) (a -3)) (b (b a)))
+match (g ?x ?*r) (f ((b 2 g) (b -3) (a) (-3 a)) a)
+eval (g ((g 2) b) 1)
+match (?y ?y) b
+rule (g (a) ?y ?*r) => f
+match (b) (((1 a g f) (1)) b)
+match (g ?x ?*r) (f a -3)
+rule (g 1 ?y ?*r) => ?x
+eval (f ((1 2)) f)
+match (?y g (?x -3)) g
+rule (g ?x ?*r) => ()
+rule (g () ?x) => ?x
+match ((?y a) g) (2)
+eval (g () a)
+eval (f b 1)
+match (?z) (a -3 ((1) (b a b) (-3 1)))
+rule (f a a) => ((-3) (2 f) ?x (?x 1 2))
+match (?x (?z ?z ?y 2) (g)) 1
+rule (f (f g ?x) ?x) => ((f))
+trace (f f ())
+rule (g ?x a) => ((g f -3) (?x 2))
+eval (g () g)
+trace (f 1 (a a 1))
+match ((?z 2 a) f) ()
+trace (g g ())
+match (g ?x ?*r) (f ((b 2 -3) f ()) (-3) (g (1 2)))
+rule (g ?x ?y ?*r) => ((?y g g) (?x ?y g) a g)
+drop 32
+match (2 b) 1
+eval (f f 2)
+match ((g a b) (2 b a) -3 a) (a)
+match (f ?x ?*r) (f )
+match (g ?x ?*r) (f (a) 1)
+match (g ?x ?*r) (f a ((a) (b 2 b b) (g) -3) ())
+rules
+eval (f 2 (-3))
+match ?y f
+eval (f (-3 (g 1 b) 2) (() ((2 1) () (a b)) ((-3 a) (b f)) b))
+eval (g b (1 -3 (() (g))))
+match (f ?x ?*r) (f 1)
+match (f ?x ?*r) (f f f)
+match (a) (2 ((2 a 1 2) (g g a)) ())
+eval f
+rule (f (?y -3) ?x) => (1 ?y a)
+match (f ?x ?*r) (f f)
+eval (f -3 (1))
+match (f ?x ?*r) (f )
+match -3 -3
+eval (g ((b g g a) () (2 f)) ((b (g 1)) g ((f g) b)))
+match (g ?x ?*r) (f )
+match () 2
+match ?z b
+rule (f (b 1) ?y ?*r) => ((?x ?x g) b)
+match (f ?x ?*r) (f (f f -3) () ((b b)))
+match ((g ?x) g ()) f
+match f a
+match ?z b
+match (f ?x ?*r) (f b)
+eval (g ((2 -3) 1 2) 1)
+match ((2 a f 2)) -3
+match (g ?x ?*r) (f (2 a) 2)
+eval (g ((g) (-3 1 -3)) b)
+match (f ?x ?*r) (f g)
+trace (f 2 (b b (-3)))
+eval (g ((2 -3) g) -3)
+eval (f (2 (a b 1) 2) b)
+match ((?y f ?x) (?y 1) 1) (() (-3 (b) (b -3)) -3 a)
+match ((g -3 f) a (1 f ?y) (1 1)) (-3 ((g f) (b a f)))
+match ((b b) g) (-3 () g ((-3 1) f 1 (a 1)))
+rule (f ?y ?*r) => (b (?y a) (?x ?y g))
+match (f ?x ?*r) (f 2 () ())
+match (g ?x ?*r) (f 2 b b)
+match f ((-3) -3)
+trace (f g -3)
+match (g ?x ?*r) (f )
+rule (f b ?*r) => ()
+eval (g (b (b g) 2 f) f)
+rules
+match (-3 ?y) (-3 g)
+eval (g -3 -3)
+match -3 (f ((b a)))
+eval (g 2 ((b (f 1 -3) (-3 -3 g)) 1))
+match (f ?x ?*r) (f 1)
+match f b
+match (g ?x ?*r) (f (() (b b) (-3 f f)))
+match (g ?x ?*r) (f g)
+match (?z (2 g) ?x) a
+eval (g g -3)
+eval (g (() -3 (-3 f)) ((() (1) b) (a 2 g)))
+trace (g 1 (((b g f 1) (1 1 -3 -3) (g b -3)) g))
+eval (g (2 (b b) (1 -3) b) a)
+trace (f b ())
+match (?y) f
+eval (f -3 -3)
+rule (f ?y ?x) => 1
+match (g ?x ?*r) (f ((2) (2) (g b) 1) (2 (2 -3)) g)
+match (f ?x ?*r) (f )
+match f ((g 2 a) ((a) ()) a (a 1 2))
+match (f ?x ?*r) (f a g)
+match (g ?x ?*r) (f )
+eval (g ((-3) 1 f) 1)
+eval (g (2 (2 1 b) (b)) ())
+eval (g ((b g b 1) f (a g) g) b)
+eval (g -3 f)
+match ?y (() ((2 f f 2) (2 1)))
+match (f ?x ?*r) (f ((b -3 a)) 2 ((2 1)))
+eval (g ((-3 -3 2) g ()) 1)
+match g f
+match ((a a b) (b 1)) (((1 b 2 2) f) (f (1)) ((2) (-3 1 g f) f))
+match a f
+eval (-3 a)
+match (f ?x ?*r) (f (b b) (2 (b a)))
+match (f ?x ?*r) (f )
+eval (f f a)
+eval (f (f (g) (-3 1)) (a))
+match a b
+match (f ?x ?*r) (f ((2 f 1 a) 2) b)
+match (()) ((a b (b g a) g) ((g 2) (1)) -3)
+eval (g () (((a f) 1 (1 b) (2 g a))))
+trace (f b ())
+match (f ?x ?*r) (f (1) b 1)
+drop 29
+match (1 ?x) ((1 g () -3) ((g) () (f b f)))
+match (g ?x ?*r) (f )
+match (g ?x ?*r) (f (f -3 a) b ((a a) (-3 2) (-3 f g) 2))
+match (1 1) (1 b)
+drop 21
+drop 63
+eval (g ((2 2) 1 1) 1)
+eval (g (() b (a)) (1 (a (2 b -3))))
+trace (f 1 (b -3 ((a g) (f 1 b) (b 2 a))))
+eval (g b f)
+match f f
+eval (g 1 ((-3 (2 2 g)) ((b g) (-3 g f) f) 1))
+eval (g ((-3 -3)) (f f (g)))
+match (f ?x ?*r) (f )
+eval (f ((a) (2 b) 1) 1)
+eval (f g b)
+match (g ?x ?*r) (f -3 ((-3 -3 1 f) b) ((2 -3 g g) (b) (g g 2)))
+trace (g ((a g) g) g)
+trace (f a -3)
+match a -3
+drop 74
+trace (f -3 -3)
+match (f ?x ?*r) (f )
+match (b ?x (?z 2 ?z)) (f 1)
+match (f ?x ?*r) (f ((1 b) f) (-3 (2 1 -3 f) f b) (b (1 b 2 -3) (g 2 2)))
+match (g ?x ?*r) (f -3 2)
+eval (g -3 (1 ()))
+match ?y (g 2 ())
+drop 37
+match (f ?x ?*r) (f )
+match (f ?x ?*r) (f ((1 f 1) () (f g)) ((-3 b) 1 (f)))
+match (g ?x ?*r) (f 2 ((-3 1) 1 (b)))
+eval (f (g 2) ((a a (f -3 -3) b) (f g)))
+trace (g ((b -3) f) (f (() (-3 b) (2 f)) b))
+rule (f ?x ?y ?*r) => ?x
+trace (g (f -3 g) (-3 ((b) ())))
+match (g ?x ?*r) (f ((1) -3 (b)) ((f 1) -3 b) ())
+eval (g 2 b)
+eval (f ((b f 2) (b -3 -3) g) (a a))
+rule (f -3 a) => (?y)
+rule (f ?x ?*r) => ((?x a) f (?x) (b ?x 1))
+match (f ?x ?*r) (f (() (-3) b) ((b f) () b))
+trace (g (g (2 -3 b -3) b) (g))
+trace (f ((-3 a b f) (1 1 g) 2) 1)
+match (g ?x ?*r) (f (1 (2 f b) (2 g 1)))
+trace (f (a (2 2 f)) (1 (2 b) -3 a))
+match ((a ?z)) (g b f (1 (f 2 g 2) (-3 2 -3)))
+rule (g (a a ?x 1) ?*r) => (2 ?x (f 1 1) (b -3))
+match ?y (((g -3) (a f -3 f)) -3)
+match (f ?x ?*r) (f ())
+rules
+match (2 (?y ?x f g)) ((() (b f b)))
+match (g ?x ?*r) (f ())
+match (f ?x ?*r) (f ((f -3) f a (-3 b)) ((g 2 a) (b 1 g) g) (()))
+eval (g ((g -3 a -3) (-3 2 1 b)) (f))
+match ?y -3
+eval (g (g) -3)
+eval 2
+trace (g (2 -3) 1)
+match 2 ()
+drop 51
+eval (g ((a 1 2 -3) f 2 ()) ((a -3) ((f b) 2)))
+rule (f (1 a b) ?*r) => b
+trace (g ((2 g f 1) g -3) g)
+match ?z 2
+eval (f ((g f b a) 1) (2 -3 ((1 2 a b) b)))
+eval (a f
+eval (f (a (f 2 2) 2) (((1 a a)) -3))
+trace (g ((f g g) ()) (a () g))
+eval (f f (2 2 ()))
+rule (f (1 ?x 1) ?y ?*r) => g
+eval (g ((-3) (a -3 1 f)) f)
+rule (g (2 ?y g f) ?y ?*r) => ()
+rule (f (2 ?x) ?y ?*r) => (b)
+match ((?x g ?x ?z)) (f)
+eval (g f (g))
+match (g ?x ?*r) (f )
+match ?x (-3 a)
+eval (g ((-3 a -3 f) (b a g a) g b) (g))
+match (() (b) ?z) (() (g) ())
+eval (g ((a) a b) g)
+eval (f))
+match g ((()))
+match b (())
+rule (f 1 ?x) => 1
+match ?y (a f ((1 -3 g) f 2))
+rule (f 2 ?y ?*r) => (b f)
+match ?x ()
+match ((?y) (2 ?z f 2) g (?x a f)) (b (() -3 (1 a b) a) 1)
+eval (f 2 (1))
+match (b ?y (?z ?x)) (((-3 f) g (b g)))
+eval (g (()) f)
+match f g
+rules
+rule (f 1 ?x) => -3
+match (g ?x ?*r) (f ((2 2) 1))
+match (f ?x ?*r) (f 1)
+rule (f () ?x) => 2
+match () -3
+trace (f ((-3 a g b) (1)) g)
+eval (f 1 (((-3 f)) (b (f 1 f g) g)))
+drop 37
+rule (f g a) => f
+eval (f () g)
+match (f ?x ?*r) (f )
+trace (g g f)
+eval (f 1 (() -3 (-3 2 f)))
+eval (f (() -3) (() 2))
+match (f ?x ?*r) (f a g (b g))
+match -3 ((() g (f 1 g)) () (() (-3 g a)) (b () (g -3)))
+eval (f () b)
+match ?x a
+match ?z 1
+match (a f (b 1) (2 f a)) -3
+drop 4
+rule (f ?y ?x) => (() () (-3 f))
+match ((-3 1)) (g -3 ())
+rule (f f ?y ?*r) => a
+eval (f ((a) ()) (a -3 -3))
+match (a () f (2 f g 2)) -3
+match -3 (((1 1) (2 2 a) (g g) ()))
+match (g ?x ?*r) (f )
+match (f ?x ?*r) (f (g 1 (f 2)))
+match (f ?x ?*r) (f ((-3 g a 2) (a -3)) (1))
+match a g
+match 2 f
+match (g ?x ?*r) (f g (() a))
+match (g ?x ?*r) (f )
+eval (g a 1)
+trace (g ((b 1 2) (1 a g) (g b)) -3)
+match (?z (?y a g b)) (() g)
+eval (g (g) (a ((a f) a f (g -3 1 -3))))
+eval (f 2 1)
+eval (f (g) (() b (f 2 ())))
+match (1 f 1 2) (-3 (1 (g 2 g) f))
+rule (f 1 ?y ?*r) => b
+match (g) ()
+eval (f (b (2 f b)) f)
+eval (g ((g b) f b) (f a))
+rule (g g ?*r) => ()
+eval (f (a (2 b 2)) (2 a))
+drop 34
+eval (b (1 -3))
+match (g ?x ?*r) (f g () -3)
+eval (f () (() ((1 a b -3) (-3 -3) (-3)) ((b) (g)) 2))
+match (f ?x ?*r) (f )
+trace (g 1 a)
+match (g ?x ?*r) (f 2)
+match b 2
+eval (f () g)
+eval (f 1 ((g () a (b -3)) (-3 1) 1))
+eval (g () (2 -3 (a) a))
+eval (g -3 (((1) () (-3 g 2))))
+match ((?x a) (a -3 1) (1 f f ?y) -3) a
+rules
+drop 30
+match 2 (a 2)
+match ((2 2 -3)) g
+trace (g ((-3 g -3) f (g b -3)) ())
+rule (g (1 f ?y 1) ?*r) => (?x -3 (?y))
+match (g ?x ?*r) (f )
+match ((?x -3 b) b) (((a) 1) b ((a) (1)))
+match ?x 2
+match (g ?x ?*r) (f ((b -3 a) (2 b)) (1))
+match (g ?x ?*r) (f )
+eval (g ((g b a) () a (g 2)) g)
+match f (((b f 2) 1) (b f (2 a 2) (f b 1 f)))
+rule (f (2 a) a) => -3
+eval (g (g (2) (1 f)) b)
+match a b
+trace (f 1 (-3))
+eval (f b (((f -3) (f 1 -3) 1) ((b b g 2) b (1 1) ())))
+eval (f (b g g) (((f) 2 f) a ((1 2)) ((g -3) (1 1))))
+trace (f (-3 1 (b 2)) -3)
+match (f ?x ?*r) (f ((1 1 1) (g 1 g) (-3 2 b)) g ((1 f) ()))
+match ((2 a) g 2) g
+match f a
+rule (f -3 ?*r) => b
+eval (g ((a) (-3) b) (((a) (f 2) (g g)) ((f 2 a 2) g f (b a -3)) ()))
+eval (g a -3)
+match (g ?x ?*r) (f )
+match b ((1 b (a 1 1 f)) 1)
+rule (g b a) => (g)
+rules
+match (f ?x ?*r) (f 1)
+match ((?x f b) (-3 a)) 1
+eval (g ((a f 1) (-3 a b -3)) (((2) -3)))
+trace (f ((a a b) (b b f)) f)
+rule (f a ?*r) => (1 (?x ?y) (g f ?y 1) ?x)
+drop 17
+eval (f (() (2 1 -3)) 1)
+eval (g g f)
+trace (g () (f g -3 ((a a -3) a g a)))
+trace (f f ())
+match b 1
+eval (g () ((b) f))
+match (g ?x ?*r) (f f 1 (a (f)))
+match (?y (2 ?y 2 -3) (g g)) (((b a -3) 1))
+trace (f -3 ((2 (g g a b)) 2 (g f (1 a g))))
+match (?z (?z) (?y -3 -3)) ((1))
+eval (g () ((a 2 (g g a)) () f f))
+rule (g (2 1) a) => ?y
+rule (g f ?*r) => ((?y b -3 2) (b ?y ?x) (g))
+eval (g (-3 -3) 1)
+rule (f (?y 2) ?x) => 1
+eval (g ((-3 b 2) a) -3)
+match (g ?x ?*r) (f g ((2 f b) 1))
+match (f ?x ?*r) (f a ((b a -3)) (b))
+match (f ?x ?*r) (f b -3 b)
+rules
+match (f ?x ?*r) (f g (2 b (a b 2)) ((g) a a))
+match ?x 1
+match a (2)
+eval (f (-3 () (b a 2 b) f) f)
+eval (g (-3 (-3 f g)) (((a 2 a) () (2 2 a f))))
+match (g ?x ?*r) (f ((2 2) 2 (b 1)) b)
+eval (f (f 2 (b g g)) f)
+eval (1)
+eval (((-3 -3) ()) 1 (() 1 (a f 2) ()) (f (1 a -3) 1 (a 1)))
+rule (f ?y ?x) => ((f g 1) (?x -3 ?y))
+eval (f f b)
+match b (-3 -3 () f)
+trace (f 2 ((f g b (a 2)) -3))
+eval (f a ())
+rule (f f ?*r) => (?y 2 ?x)
+match (g ?x ?*r) (f (-3 (1 -3) -3) (2 g))
+match g b
+eval (f () (((1 b a 2) (1 1 2 b) ()) 2 g))
+trace (f (b (g f 2 2)) -3)
+trace (f () (((b b) (g b f a)) ()))
+trace (g ((f f 2)) ((a b a) b 1))
+eval (g ((2) (a a g g)) ((b (g -3) (g) (b g 2)) ((2 -3 g) (g))))
+trace (f ((-3 g f) (a a) g a) f)
+trace (f () -3)
+match f ((1 (-3 a)) 2 ())
+trace (f g ((b (-3 -3 -3 b)) (1 (1 a 1) -3 g) a))
+match ((2 2) (2) () (?z)) f
+rule (f b a) => (() (b a ?x) a)
+rule (g (f b) ?y ?*r) => ?x
+rule (f -3 a) => (?x a)
+eval (( () ((-3 a 1 1) (b 2 g)))
+rule (g (-3 ?x) ?x) => b
+drop 39
+match 1 (2 ((g 2 -3)))
+eval (g (g (b 2 g)) (((f g) f (-3 2) (2 -3 1)) 2))
+rule (f b a) => ?x
+match () -3
+rule (f (a 2 ?y) ?y ?*r) => ()
+match (g ?x ?*r) (f )
+drop 8
+eval (g 2 (((-3 1 g) 1 (b a b) (b 1 -3)) (b) 1))
+match ((b ?y) (1) ?x) (() ())
+eval (g (() (b -3 f) () 1) (((1) g) 1 1))
+match (g ?x ?*r) (f -3)
+trace (g 1 ((2) g ((a 1 2) (g g b) ())))
+eval (g () (1 f ((b g b f) (g) (2 a)) (-3)))
+match ((f ?z ?y)) (((b) (g -3 g b) (a a)) (b) a)
+rule (g ?y ?y ?*r) => ((-3 -3 ?y))
+drop 23
+trace (f 1 b)
+match (g ?x ?*r) (f (-3 a) a 2)
+eval (f (() (-3)) 2)
+match (f ?x ?*r) (f ((-3 -3 -3 2) 1 b))
+match (1) 1
+match (f ?x ?*r) (f )
+match f ()
+rule (g (b ?x) ?*r) => (?x (?y a b))
+eval (g (-3 () (g)) ((-3 (2)) (2 b)))
+match ((f 1 g) (?y f g b) f) g
+match (f ?x ?*r) (f () 2 2)
+match g g
+match f (b 2 ((a f -3 g)))
+match (f (a ?y b)) 1
+eval (g a f)
+rule (f (g 2 ?y 1) ?x) => a
+eval (f a 2)
+trace (f ((f a b) f) 1)
+match (f ?x ?*r) (f (2 (a f)))
+trace (g f (-3 () -3 ()))
+rule (g 2 ?*r) => ?x
+match b f
+eval (g b ())
+match g 1
+eval (g ((b g 1) (f b)) b)
+match (f () (a ?z a 2)) f
+rules
+rule (f 2 ?x) => (?x)
+match (() (?z a ?z)) (((a 1)) (() (1 a 2 a)) ((f 2 1) ()) g)
+eval (f g g)
+rule (g (1 ?y) ?y ?*r) => ((?x) (?y ?x ?x) (b g ?y))
+eval ((f f 1)))
+eval (f g ())
+rule (f b ?*r) => (b a)
+eval (g 1 -3)
+match (g ?x ?*r) (f a)
+match (f ?x ?*r) (f g ((-3 b) 2))
+match () ((2) a)
+trace (g ((1 2) a) (((2 a) 2 a) b -3 ((1) f)))
+eval (f a 2)
+drop 54
+match g (a)
+trace (f ((f 2) b 2 1) -3)
+match ((?z b 2 1)) ()
+match (f ?x ?*r) (f (a (g b) (1 b b 1) -3))
+rule (f 1 ?y ?*r) => 2
+match (f ?x ?*r) (f )
+eval (g ((b g b -3) f b) (() (() g b -3)))
+match (f ?x ?*r) (f 2 ())
+match ((g b ?x) b (1)) -3
+eval (g () g)
+match (-3 -3) (g -3)
+eval (g f (((1 2) 1 (1 2)) (())))
+match (?y (?x g)) (((a 1) 2 2) f)
+eval (g -3 (b (() ()) (-3 g 1 (a -3)) ((a 2 g 2) (1 g) ())))
+match () (((2 -3) a (g f a)) b)
+match f -3
+eval (g (a 2 2 a) 2)
+drop 32
+eval (f (1 1 () (1 g)) (((-3)) a))
+trace (g (b a (f b a 2) 1) f)
+rules
+eval (g (a (b f)) 2)
+eval (f a (((a -3 g) (2 a)) f))
+rule (f a ?y ?*r) => f
+eval (g a (1))
+match ((b ?x ?z) (a) (g b) -3) 2
+eval (g () (1))
+match b (1)
+trace (f a 2)
+eval (a
+match ((2) (1 a g) (?y a ?z)) 1
+match ?y a
+trace (g 2 ())
+eval (g (() (-3 b) g a) 1)
+match (g ?x ?*r) (f (g (1 1 b) (b b b g)) (-3 (-3 1 f) (f -3 1 a) (b a g -3)))
+rules
+match (g ?x ?*r) (f ((2 f -3 b) f) 1 ())
+match a ()
+match a ((b a))
+trace (f (g -3 (a 2 g) b) (((2 g) 2 (a b 1)) f a ((2) b (a f a))))
+rule (f (?y) ?y ?*r) => (2 (a a f 1) (b))
+rule (g 2 ?*r) => (?y (?y ?x) 1)
+drop 14
+rule (f 2 ?x) => ?x
+match (f ?x ?*r) (f b g ())
+eval (f 1 (((f -3 g) 1 (b f f g))))
+rules
+eval (g f (2 (g (f a 2 -3) b) -3))
+rule (g (1 2) ?y ?*r) => a
+eval (f 1 g)
+drop 55
+trace (f (() (2) (f)) g)
+match () a
+eval (f 2 (((2 b) a (-3 b f b)) (() a f)))
+rules
+match ((b 1) 1) a
+match (b (f 1 b b) () (1 ?y ?x)) 1
+match -3 2
+match () a
+eval (g (g (g -3 a) 2) b)
+match (f ?x ?*r) (f (g g 2 (a)) b)
+eval (g 1 (()))
+match 2 ()
+match () a
+trace (g ((b f) (b 2)) ())
+rule (f ?y ?*r) => (f (a -3))
+eval (g () ())
+eval (g ((2 1 2) ()) ((() 1 (f a a)) (f -3 b)))
+eval (g 1 (((b b b 1) f) f))
+eval (
+match (2 ?z b ?x) 1
+match (-3 g) (2 ((g)) f)
+match -3 (((a 2 a) g 1) ((1 -3)) -3)
+match (f ?x ?*r) (f )
+eval (f 1 ((a b) 1 ((b 2) 1 (a a))))
+match (?y) (-3 b)
+trace (g a g)
+rule (f (1 b ?x) ?x) => ()
+eval 1
+rules
+drop 28
+eval 2
+rule (f (g) ?x) => (2 g (?y -3))
+eval (f f (() (() (2 a))))
+rule (f a a) => (a (?x 1 -3 ?y) ())
+rule (f () ?*r) => ?y
+trace (f f ((-3 g (1)) ((f) (2 2 a b) -3 (g -3 b)) (f (f -3 g))))
+eval (f ((g 2)) (1 f))
+rule (g (?x g) ?x) => (g ?x ?x)
+match ((?x g a ?z) ?x (?y)) (((f 1 -3) (-3 b -3 2)) ((2 g 2) b (b f a g)) -3)
+rule (f (f f g g) ?*r) => g
+eval (g () f)
+trace (f -3 ())
+match (f ?x ?*r) (f () ((2 1) 2 2))
+match (?x (a g ?y) (f 2 g f)) -3
+rule (f (g f -3) a) => (() (2) f)
+eval (g ((1 b b) (f f) (g) g) (()))
+match ?y ((1 -3 (a g 2)) 1 a)
+eval (g () 1)
+match (f 2 g f) (((g g) (-3 1)) (() (a 2 a)) (b a))
+eval ((b (g b g f g) 2 f)
+match (f ?x ?*r) (f (f ()) g)
+eval (g (b ()) (((2 g f)) g))
+eval (f (() b) (g -3 (f (b f a) b) (-3 g)))
+match b 1
+drop 42
+eval (f ((f a 1) a) b)
+rule (f -3 ?y ?*r) => b
+eval (g a -3)
+drop 32
+eval (f 1 (() f))
+match (f ?x ?*r) (f ((f f b) (-3 2 2 1)))
+match (a) (((2 g 1) -3) ((-3) g a) ((f b) b))
+eval (f (-3) (((1) g) b ((-3 -3 1) (-3 f a) a) (a (b f b -3))))
+eval (1 (( -3 (f) (a 2)))
+match (g ?x ?*r) (f )
+match (g ?x ?*r) (f (a b) f)
+rule (g ?x a) => ((?y g -3) (g 2))
+match f a
+rules
+trace (g (g) ((a (g 2))))
+match (g ?x ?*r) (f (1 (b g -3 2)) g b)
+match f ()
+eval (f ((g) () (-3 2 -3) 1) (((1 g a) (1 -3)) (g) -3 ((f 1) (f))))
+drop 29
+match () 2
+match ((a ?z ?x) (2) ?y f) ((f g b b) ((b) b) (1 (g 2) b))
+match a (((2 2 a)))
+eval (g f ())
+match ((b g a) (?z g)) (((1 g) (-3 a 1)) 1 g)
+drop 20
+match (-3 -3 a (-3)) (1 () b)
+match (f ?x ?*r) (f (f -3))
+rule (g (-3 g ?x g) ?x) => (1 ?x 2)
+match (g ?x ?*r) (f 2 (f (f) a))
+eval (g 1 g)
+match ((2 -3) -3 () b) 2
+match a ()
+eval (f (a b (g f)) 1)
+trace (f 2 f)
+eval (g 2 (2 2))
+eval (g (1 b 2 (g b -3)) -3)
+match (a ?x -3 (g 1 b)) ((-3 ()) 2 (a b))
+match b b
+rules
+eval (f ((-3 1)) (f (f f ()) (b (g f)) (f (g 2))))
+match (g ?x ?*r) (f ((a b)))
+match -3 -3
+drop 72
+trace (f b b)
+trace (g () 2)
+match g a

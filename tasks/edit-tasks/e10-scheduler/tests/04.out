@@ -1,0 +1,27 @@
+10 io_7 ended
+17 p6 ended
+25 job1 ended
+26 job0 ended
+43 io_3 ended
+50 p4: hi
+55 io_9: step
+55 io_9 ended
+56 job5: 100%
+57 job2 ended
+63 p4 ended
+79 p8: 100%
+90 p8 ended
+119 job5: hi
+119 job5 ended
+job0 26 6 0 0 1
+job1 25 23 0 0 4
+job2 57 5 38 0 2
+io_3 43 11 8 5 3
+p4 63 17 38 0 4
+job5 119 27 45 44 8
+p6 17 0 0 0 1
+io_7 10 7 0 0 1
+p8 90 52 0 22 9
+io_9 55 17 10 18 5
+core 0 86
+core 1 79

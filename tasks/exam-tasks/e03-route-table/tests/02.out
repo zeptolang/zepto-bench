@@ -1,0 +1,12 @@
+unreachable
+0.0.0.0/0 x
+0.0.0.0/0 x
+0.0.0.0/1 x
+128.0.0.0/1 x
+total 2
+0.0.0.0/1 x
+128.0.0.0/1 x
+no route
+unreachable
+128.0.0.0/1 x
+total 1

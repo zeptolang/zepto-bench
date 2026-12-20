@@ -1,0 +1,52 @@
+set A1 =SUM(B2:B4)
+set A2 =SUM(B4:B2)
+set A3 =SUM($B$2:C2)
+set A4 =B3+$B$3
+set A5 =SUM(B1:B999)
+set A6 =SUM(Z999:Y998)
+set A7 =A999
+set B3 8
+show A1:B8
+insert 3
+formula A1
+formula A2
+formula A3
+formula A4
+formula A5
+formula A6
+formula A7
+formula A8
+delete 2
+formula A1
+formula A2
+formula A3
+formula A4
+formula A5
+formula A6
+formula A7
+delete 3
+formula A1
+formula A2
+formula A3
+formula A4
+formula A5
+formula A6
+delete 2
+delete 2
+formula A1
+formula A2
+formula A3
+formula A4
+copy A1 B1
+formula B1
+copy A1 Z1
+formula Z1
+set M9 =SUM(L$8:$N10)+M9+$A$1
+copy M9 A1
+formula A1
+copy M9 Z999
+formula Z999
+copy M9 N5
+formula N5
+copy M9 M9
+formula M9

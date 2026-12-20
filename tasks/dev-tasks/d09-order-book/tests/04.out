@@ -1,0 +1,48 @@
+open s1 5
+open s2 5
+open s3 5
+open s4 5
+open b1 5
+open b2 5
+open b3 5
+pending t1
+pending t2
+pending u1
+pending t3
+pending u2
+cancelled t3 1
+pending t4
+reject t2 duplicate
+reduced t4 2
+reject t4 is a stop
+order t4 pending filled 0 remaining 2
+trade go s1 5 100
+triggered t2
+trade t2 s2 4 101
+triggered t1
+trade t1 s2 1 101
+trade t1 s3 4 102
+triggered t4
+trade t4 s3 1 102
+trade t4 s4 1 110
+S 110 4 1
+B 95 5 1
+B 90 5 1
+B 80 5 1
+order u1 pending filled 0 remaining 12
+order t4 filled filled 2 remaining 0
+order u2 pending filled 0 remaining 2
+pending v
+triggered v
+trade b1 v 3 95
+triggered u1
+trade b1 u1 2 95
+trade b2 u1 5 90
+trade b3 u1 5 80
+triggered u2
+expired u2 2
+pending v2
+order v filled filled 3 remaining 0
+trades 10 volume 31 notional 2950 last 80 vwap 95.1613
+reject t4 not active
+cancelled v2 3

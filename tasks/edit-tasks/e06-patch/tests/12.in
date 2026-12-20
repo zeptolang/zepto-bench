@@ -1,0 +1,269 @@
+file doc/f0.txt 7
+else ++ @@
+@@ delta
+@@ begin
+-- x=1 x=1
+{ beta loop
+beta
+-- beta
+file A/f1.txt 9 open
+-- -- --
+} delta end
+-- @@
+begin @@ loop
+
+begin if
+-- if
+-- end
+y=2 {
+file doc/f2.txt 8 open
+begin
+delta
+loop else
+@@ beta }
+begin @@ {
+loop ++
+return
+end end
+file doc/f3.txt 13 open
+x=1 x=1
+if
+gamma
+else @@ y=2
+x=1 ++ @@
+} }
+delta
+begin return else
+alpha gamma
+loop x=1 gamma
+x=1 alpha
+y=2 beta gamma
+else end }
+file doc/f4.txt 5 open
+alpha loop if
+delta x=1 }
+loop
+alpha begin loop
+
+file src/f5.txt 12
+{ delta beta
+loop end gamma
+gamma alpha
+{ @@ end
+else delta {
+++ { begin
+} } loop
+alpha delta
+}
+x=1 x=1
+}
+beta --
+file A/f6.txt 8
+beta delta
+{ alpha
+begin {
+return return y=2
+
+{ -- begin
+return
+else } alpha
+file A/f7.txt 11 open
+++ beta
+@@ { delta
+end loop y=2
+
+beta delta gamma
+beta ++
+x=1 if alpha
+
+x=1
+beta --
+y=2
+file doc/f8.txt 14 open
+x=1 loop alpha
+} alpha
+x=1 gamma beta
+} alpha ++
+++ delta return
+loop {
+++ beta {
+else x=1
+delta -- if
+} return beta
+else begin begin
+delta x=1 delta
+else
+++
+file doc/f9.txt 13
+++ } if
+beta
+gamma
+delta
+else loop end
+else beta end
+gamma
+else
+loop
+begin @@
+delta ++ y=2
+end loop
+-- } end
+patch
+diff --git a/doc/f0.txt b/doc/f0.txt
+index 123..456 100644
+--- a/doc/f0.txt
++++ b/doc/f0.txt
+@@ -1,4 +1,8 @@ def f():
+ else ++ @@
+ @@ delta
++return alpha
++if
++alpha ++ --
++else
+ @@ begin
+ -- x=1 x=1
+diff --git a/A/f1.txt b/A/f1.txt
+index 123..456 100644
+--- a/A/f1.txt
++++ b/A/f1.txt
+@@ -1,5 +1,4 @@
+--- -- --
+ } delta end
+--- @@
++end if
+ begin @@ loop
+ -- if
+@@ -9,2 +8,3 @@
+ -- end
+ y=2 {
++return
+\ No newline at end of file
+diff --git a/doc/f2.txt b/doc/f2.txt
+index 123..456 100644
+--- a/doc/f2.txt
++++ b/doc/f2.txt
+@@ -2,7 +2,13 @@
+ delta
+ y=2 -- beta
+-loop else
++else
+ @@ beta }
++else
++x=1
++x=1 gamma
+ begin @@ {
++else }
++gamma gamma ++
++else
+ loop ++
+-end end
++end end
+\ No newline at end of file
+--- a/doc/f3.txt
++++ b/doc/f3.txt
+@@ -5,8 +5,8 @@
+ begin return else
+ alpha gamma
+-loop x=1 gamma
+-x=1 alpha
+-x=1
+ beta } beta
++++ return
++-- { loop
++@@ gamma begin
+ y=2 beta gamma
+-else end }
+\ No newline at end of file
++delta
+--- a/doc/f4.txt
++++ b/doc/f4.txt
+@@ -1,2 +1,3 @@ 
++end
+ delta x=1 }
+ loop
+@@ -4,3 +5,4 @@
+ {
+ @@
+-
+\ No newline at end of file
++
++{ @@ --
+--- a/src/f5.txt
++++ b/src/f5.txt.new
+@@ -2,10 +2,12 @@
+ loop end gamma
+ ++ { begin
+-} } loop
++y=2 beta else
+ alpha delta
+ return gamma
++end } x=1
++loop -- --
+ gamma beta loop
+-}
++{ begin alpha
+ x=1 x=1
+ }
+-beta --
++beta --
+\ No newline at end of file
+diff --git a/A/f6.txt b/A/f6.txt
+index 123..456 100644
+--- a/A/f6.txt
++++ b/A/f6.txt
+@@ -1,8 +1,8 @@
+-beta delta
++if
+ begin {
+ return return y=2
+-
++y=2 begin y=2
+ { -- begin
+ return
+ else } alpha
+-begin
+\ No newline at end of file
++else y=2 else
+\ No newline at end of file
+diff --git a/A/f7.txt b/A/f7.txt.new
+index 123..456 100644
+--- a/A/f7.txt
++++ b/A/f7.txt.new
+@@ -3,4 +3,6 @@
+ beta ++
+ x=1 if alpha
+-
+-y=2
+\ No newline at end of file
++y=2
++loop --
++if
++} @@ else
+--- a/doc/f8.txt
++++ b/doc/f8.txt
+@@ -2,7 +2,6 @@
+ ++ delta return
+ loop {
+-++ beta {
++beta end
+ else x=1
+ delta -- if
+ } return beta
+-else begin begin
+\ No newline at end of file
+--- a/doc/f9.txt
++++ b/doc/f9.txt.new
+@@ -3,10 +3,7 @@
+ gamma
+ delta
+-return
+-else beta end
++else beta beta
+ gamma
+ else
+-loop
+-begin @@
+ delta ++ y=2
+-end loop
++end loop
+\ No newline at end of file

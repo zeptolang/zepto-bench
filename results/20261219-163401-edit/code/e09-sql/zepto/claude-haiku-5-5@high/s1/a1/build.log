@@ -1,0 +1,3 @@
+main.zepto:180:27: error: expected `{` to open a block, found the end of the line
+    fn parse_expr(p: P) -> int
+                              ^

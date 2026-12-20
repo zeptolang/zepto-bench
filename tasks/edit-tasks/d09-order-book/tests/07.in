@@ -1,0 +1,33 @@
+buy a 20 10 show 5
+buy b 5 10
+reduce a 12
+book 1
+order a
+reduce a 4
+book 1
+sell s1 2 10
+reduce a 1
+book 1
+reduce a 1
+sell s2 1 10
+reduce a 1
+order a
+buy c 9 10 show 2
+sell s3 1 10
+reduce c 6
+book 1
+sell s4 5 10
+sell s5 1 10
+order c
+reduce c 1
+cancel c
+buy d 9 11 show 4
+sell s6 3 11
+book 2
+cancel d
+order d
+buy e 9 11 show 4
+reduce e 9
+sell s7 2 1
+book 2
+stats

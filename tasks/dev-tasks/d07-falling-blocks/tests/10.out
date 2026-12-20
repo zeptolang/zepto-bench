@@ -1,0 +1,664 @@
+clear 2 combo 1 points 300
+clear 1 combo 1 points 100
+clear 1 combo 2 points 150
+clear 1 combo 1 points 100
+clear 1 combo 1 points 100
+clear 2 combo 2 points 350
+clear 1 combo 1 points 100
+clear 1 combo 1 points 100
+clear 1 combo 2 points 300
+clear 1 combo 1 points 200
+clear 2 combo 2 points 700
+clear 1 combo 3 points 400
+clear 1 combo 1 points 200
+|.L....I.|
+|.L.JJ.I.|
+|.LLJJJI.|
++--------+
+score 4210 rows 16 level 2 pieces 34
+heights 2 5 3 6 14 14 7 2
+holes 3
+clear 1 combo 1 points 200
+clear 3 combo 1 points 1000
+clear 1 combo 2 points 450
+clear 1 combo 1 points 300
+clear 1 combo 2 points 450
+clear 1 combo 1 points 300
+clear 1 combo 2 points 450
+|....OO..|
+|....OO..|
+|....OO..|
+|....OO..|
+|....OO..|
+|....OO..|
+|....OO..|
+|....OO..|
+|....OO..|
+|....OO..|
+|.....Z..|
+|....ZZI.|
+|.S..Z.I.|
+|.SS.OOIJ|
+|.SSIOOJJ|
+|.SSIOOJJ|
+|OOSI.TJJ|
+|.TTTJT.L|
+|######.#|
+|######.#|
+|#.######|
+|#.######|
+|#.######|
++--------+
+game over at command 75
+score 8001 rows 25 level 3 pieces 67
+heights 17 17 23 30 29 30 12 10
+holes 37
+score 8001 rows 25 level 3 pieces 67
+heights 17 17 23 30 29 30 12 10
+holes 37
+score 8001 rows 25 level 3 pieces 67
+heights 17 17 23 30 29 30 12 10
+holes 37
+|...T.J..|
+|...TTJ..|
+|...TJJ..|
+|....OO..|
+|....OO..|
+|....OO..|
+|....OO..|
+|..S.OO..|
+|..SSOO..|
+|...SOO..|
+|...TOO..|
+|..TTOO..|
+|..LTOO..|
+|LLL.OO..|
+|..S.OO..|
+|..SSOO..|
+|...SOO..|
+|...J.Z..|
+|...JZZI.|
+|.SJJZ.I.|
+|.SS.OOIJ|
+|.SSIOOJJ|
+|.SSIOOJJ|
+|OOSI.TJJ|
+|.TTTJT.L|
+|######.#|
+|######.#|
+|#.######|
+|#.######|
+|#.######|
++--------+
+|...T.J..|
+|...TTJ..|
+|...TJJ..|
+|....OO..|
+|....OO..|
+|....OO..|
+|....OO..|
+|..S.OO..|
+|..SSOO..|
+|...SOO..|
+|...TOO..|
+|..TTOO..|
+|..LTOO..|
+|LLL.OO..|
+|..S.OO..|
+|..SSOO..|
+|...SOO..|
+|...J.Z..|
+|...JZZI.|
+|.SJJZ.I.|
+|.SS.OOIJ|
+|.SSIOOJJ|
+|.SSIOOJJ|
+|OOSI.TJJ|
+|.TTTJT.L|
+|######.#|
+|######.#|
+|#.######|
+|#.######|
+|#.######|
++--------+
+score 8001 rows 25 level 3 pieces 67
+heights 17 17 23 30 29 30 12 10
+holes 37
+|...T.J..|
+|...TTJ..|
+|...TJJ..|
+|....OO..|
+|....OO..|
+|....OO..|
+|....OO..|
+|..S.OO..|
+|..SSOO..|
+|...SOO..|
+|...TOO..|
+|..TTOO..|
+|..LTOO..|
+|LLL.OO..|
+|..S.OO..|
+|..SSOO..|
+|...SOO..|
+|...J.Z..|
+|...JZZI.|
+|.SJJZ.I.|
+|.SS.OOIJ|
+|.SSIOOJJ|
+|.SSIOOJJ|
+|OOSI.TJJ|
+|.TTTJT.L|
+|######.#|
+|######.#|
+|#.######|
+|#.######|
+|#.######|
++--------+
+score 8001 rows 25 level 3 pieces 67
+heights 17 17 23 30 29 30 12 10
+holes 37
+|...T.J..|
+|...TTJ..|
+|...TJJ..|
+|....OO..|
+|....OO..|
+|....OO..|
+|....OO..|
+|..S.OO..|
+|..SSOO..|
+|...SOO..|
+|...TOO..|
+|..TTOO..|
+|..LTOO..|
+|LLL.OO..|
+|..S.OO..|
+|..SSOO..|
+|...SOO..|
+|...J.Z..|
+|...JZZI.|
+|.SJJZ.I.|
+|.SS.OOIJ|
+|.SSIOOJJ|
+|.SSIOOJJ|
+|OOSI.TJJ|
+|.TTTJT.L|
+|######.#|
+|######.#|
+|#.######|
+|#.######|
+|#.######|
++--------+
+|...T.J..|
+|...TTJ..|
+|...TJJ..|
+|....OO..|
+|....OO..|
+|....OO..|
+|....OO..|
+|..S.OO..|
+|..SSOO..|
+|...SOO..|
+|...TOO..|
+|..TTOO..|
+|..LTOO..|
+|LLL.OO..|
+|..S.OO..|
+|..SSOO..|
+|...SOO..|
+|...J.Z..|
+|...JZZI.|
+|.SJJZ.I.|
+|.SS.OOIJ|
+|.SSIOOJJ|
+|.SSIOOJJ|
+|OOSI.TJJ|
+|.TTTJT.L|
+|######.#|
+|######.#|
+|#.######|
+|#.######|
+|#.######|
++--------+
+|...T.J..|
+|...TTJ..|
+|...TJJ..|
+|....OO..|
+|....OO..|
+|....OO..|
+|....OO..|
+|..S.OO..|
+|..SSOO..|
+|...SOO..|
+|...TOO..|
+|..TTOO..|
+|..LTOO..|
+|LLL.OO..|
+|..S.OO..|
+|..SSOO..|
+|...SOO..|
+|...J.Z..|
+|...JZZI.|
+|.SJJZ.I.|
+|.SS.OOIJ|
+|.SSIOOJJ|
+|.SSIOOJJ|
+|OOSI.TJJ|
+|.TTTJT.L|
+|######.#|
+|######.#|
+|#.######|
+|#.######|
+|#.######|
++--------+
+|...T.J..|
+|...TTJ..|
+|...TJJ..|
+|....OO..|
+|....OO..|
+|....OO..|
+|....OO..|
+|..S.OO..|
+|..SSOO..|
+|...SOO..|
+|...TOO..|
+|..TTOO..|
+|..LTOO..|
+|LLL.OO..|
+|..S.OO..|
+|..SSOO..|
+|...SOO..|
+|...J.Z..|
+|...JZZI.|
+|.SJJZ.I.|
+|.SS.OOIJ|
+|.SSIOOJJ|
+|.SSIOOJJ|
+|OOSI.TJJ|
+|.TTTJT.L|
+|######.#|
+|######.#|
+|#.######|
+|#.######|
+|#.######|
++--------+
+score 8001 rows 25 level 3 pieces 67
+heights 17 17 23 30 29 30 12 10
+holes 37
+score 8001 rows 25 level 3 pieces 67
+heights 17 17 23 30 29 30 12 10
+holes 37
+score 8001 rows 25 level 3 pieces 67
+heights 17 17 23 30 29 30 12 10
+holes 37
+|...T.J..|
+|...TTJ..|
+|...TJJ..|
+|....OO..|
+|....OO..|
+|....OO..|
+|....OO..|
+|..S.OO..|
+|..SSOO..|
+|...SOO..|
+|...TOO..|
+|..TTOO..|
+|..LTOO..|
+|LLL.OO..|
+|..S.OO..|
+|..SSOO..|
+|...SOO..|
+|...J.Z..|
+|...JZZI.|
+|.SJJZ.I.|
+|.SS.OOIJ|
+|.SSIOOJJ|
+|.SSIOOJJ|
+|OOSI.TJJ|
+|.TTTJT.L|
+|######.#|
+|######.#|
+|#.######|
+|#.######|
+|#.######|
++--------+
+score 8001 rows 25 level 3 pieces 67
+heights 17 17 23 30 29 30 12 10
+holes 37
+score 8001 rows 25 level 3 pieces 67
+heights 17 17 23 30 29 30 12 10
+holes 37
+score 8001 rows 25 level 3 pieces 67
+heights 17 17 23 30 29 30 12 10
+holes 37
+score 8001 rows 25 level 3 pieces 67
+heights 17 17 23 30 29 30 12 10
+holes 37
+|...T.J..|
+|...TTJ..|
+|...TJJ..|
+|....OO..|
+|....OO..|
+|....OO..|
+|....OO..|
+|..S.OO..|
+|..SSOO..|
+|...SOO..|
+|...TOO..|
+|..TTOO..|
+|..LTOO..|
+|LLL.OO..|
+|..S.OO..|
+|..SSOO..|
+|...SOO..|
+|...J.Z..|
+|...JZZI.|
+|.SJJZ.I.|
+|.SS.OOIJ|
+|.SSIOOJJ|
+|.SSIOOJJ|
+|OOSI.TJJ|
+|.TTTJT.L|
+|######.#|
+|######.#|
+|#.######|
+|#.######|
+|#.######|
++--------+
+|...T.J..|
+|...TTJ..|
+|...TJJ..|
+|....OO..|
+|....OO..|
+|....OO..|
+|....OO..|
+|..S.OO..|
+|..SSOO..|
+|...SOO..|
+|...TOO..|
+|..TTOO..|
+|..LTOO..|
+|LLL.OO..|
+|..S.OO..|
+|..SSOO..|
+|...SOO..|
+|...J.Z..|
+|...JZZI.|
+|.SJJZ.I.|
+|.SS.OOIJ|
+|.SSIOOJJ|
+|.SSIOOJJ|
+|OOSI.TJJ|
+|.TTTJT.L|
+|######.#|
+|######.#|
+|#.######|
+|#.######|
+|#.######|
++--------+
+|...T.J..|
+|...TTJ..|
+|...TJJ..|
+|....OO..|
+|....OO..|
+|....OO..|
+|....OO..|
+|..S.OO..|
+|..SSOO..|
+|...SOO..|
+|...TOO..|
+|..TTOO..|
+|..LTOO..|
+|LLL.OO..|
+|..S.OO..|
+|..SSOO..|
+|...SOO..|
+|...J.Z..|
+|...JZZI.|
+|.SJJZ.I.|
+|.SS.OOIJ|
+|.SSIOOJJ|
+|.SSIOOJJ|
+|OOSI.TJJ|
+|.TTTJT.L|
+|######.#|
+|######.#|
+|#.######|
+|#.######|
+|#.######|
++--------+
+|...T.J..|
+|...TTJ..|
+|...TJJ..|
+|....OO..|
+|....OO..|
+|....OO..|
+|....OO..|
+|..S.OO..|
+|..SSOO..|
+|...SOO..|
+|...TOO..|
+|..TTOO..|
+|..LTOO..|
+|LLL.OO..|
+|..S.OO..|
+|..SSOO..|
+|...SOO..|
+|...J.Z..|
+|...JZZI.|
+|.SJJZ.I.|
+|.SS.OOIJ|
+|.SSIOOJJ|
+|.SSIOOJJ|
+|OOSI.TJJ|
+|.TTTJT.L|
+|######.#|
+|######.#|
+|#.######|
+|#.######|
+|#.######|
++--------+
+score 8001 rows 25 level 3 pieces 67
+heights 17 17 23 30 29 30 12 10
+holes 37
+score 8001 rows 25 level 3 pieces 67
+heights 17 17 23 30 29 30 12 10
+holes 37
+|...T.J..|
+|...TTJ..|
+|...TJJ..|
+|....OO..|
+|....OO..|
+|....OO..|
+|....OO..|
+|..S.OO..|
+|..SSOO..|
+|...SOO..|
+|...TOO..|
+|..TTOO..|
+|..LTOO..|
+|LLL.OO..|
+|..S.OO..|
+|..SSOO..|
+|...SOO..|
+|...J.Z..|
+|...JZZI.|
+|.SJJZ.I.|
+|.SS.OOIJ|
+|.SSIOOJJ|
+|.SSIOOJJ|
+|OOSI.TJJ|
+|.TTTJT.L|
+|######.#|
+|######.#|
+|#.######|
+|#.######|
+|#.######|
++--------+
+|...T.J..|
+|...TTJ..|
+|...TJJ..|
+|....OO..|
+|....OO..|
+|....OO..|
+|....OO..|
+|..S.OO..|
+|..SSOO..|
+|...SOO..|
+|...TOO..|
+|..TTOO..|
+|..LTOO..|
+|LLL.OO..|
+|..S.OO..|
+|..SSOO..|
+|...SOO..|
+|...J.Z..|
+|...JZZI.|
+|.SJJZ.I.|
+|.SS.OOIJ|
+|.SSIOOJJ|
+|.SSIOOJJ|
+|OOSI.TJJ|
+|.TTTJT.L|
+|######.#|
+|######.#|
+|#.######|
+|#.######|
+|#.######|
++--------+
+|...T.J..|
+|...TTJ..|
+|...TJJ..|
+|....OO..|
+|....OO..|
+|....OO..|
+|....OO..|
+|..S.OO..|
+|..SSOO..|
+|...SOO..|
+|...TOO..|
+|..TTOO..|
+|..LTOO..|
+|LLL.OO..|
+|..S.OO..|
+|..SSOO..|
+|...SOO..|
+|...J.Z..|
+|...JZZI.|
+|.SJJZ.I.|
+|.SS.OOIJ|
+|.SSIOOJJ|
+|.SSIOOJJ|
+|OOSI.TJJ|
+|.TTTJT.L|
+|######.#|
+|######.#|
+|#.######|
+|#.######|
+|#.######|
++--------+
+score 8001 rows 25 level 3 pieces 67
+heights 17 17 23 30 29 30 12 10
+holes 37
+|...T.J..|
+|...TTJ..|
+|...TJJ..|
+|....OO..|
+|....OO..|
+|....OO..|
+|....OO..|
+|..S.OO..|
+|..SSOO..|
+|...SOO..|
+|...TOO..|
+|..TTOO..|
+|..LTOO..|
+|LLL.OO..|
+|..S.OO..|
+|..SSOO..|
+|...SOO..|
+|...J.Z..|
+|...JZZI.|
+|.SJJZ.I.|
+|.SS.OOIJ|
+|.SSIOOJJ|
+|.SSIOOJJ|
+|OOSI.TJJ|
+|.TTTJT.L|
+|######.#|
+|######.#|
+|#.######|
+|#.######|
+|#.######|
++--------+
+score 8001 rows 25 level 3 pieces 67
+heights 17 17 23 30 29 30 12 10
+holes 37
+|...T.J..|
+|...TTJ..|
+|...TJJ..|
+|....OO..|
+|....OO..|
+|....OO..|
+|....OO..|
+|..S.OO..|
+|..SSOO..|
+|...SOO..|
+|...TOO..|
+|..TTOO..|
+|..LTOO..|
+|LLL.OO..|
+|..S.OO..|
+|..SSOO..|
+|...SOO..|
+|...J.Z..|
+|...JZZI.|
+|.SJJZ.I.|
+|.SS.OOIJ|
+|.SSIOOJJ|
+|.SSIOOJJ|
+|OOSI.TJJ|
+|.TTTJT.L|
+|######.#|
+|######.#|
+|#.######|
+|#.######|
+|#.######|
++--------+
+score 8001 rows 25 level 3 pieces 67
+heights 17 17 23 30 29 30 12 10
+holes 37
+|...T.J..|
+|...TTJ..|
+|...TJJ..|
+|....OO..|
+|....OO..|
+|....OO..|
+|....OO..|
+|..S.OO..|
+|..SSOO..|
+|...SOO..|
+|...TOO..|
+|..TTOO..|
+|..LTOO..|
+|LLL.OO..|
+|..S.OO..|
+|..SSOO..|
+|...SOO..|
+|...J.Z..|
+|...JZZI.|
+|.SJJZ.I.|
+|.SS.OOIJ|
+|.SSIOOJJ|
+|.SSIOOJJ|
+|OOSI.TJJ|
+|.TTTJT.L|
+|######.#|
+|######.#|
+|#.######|
+|#.######|
+|#.######|
++--------+
+score 8001 rows 25 level 3 pieces 67
+heights 17 17 23 30 29 30 12 10
+holes 37

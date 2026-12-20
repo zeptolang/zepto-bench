@@ -1,0 +1,7 @@
+start: push 1 2
+9lives: push 1
+ jmp nowhere
+ Push 3
+start: frob
+ load 256
+---

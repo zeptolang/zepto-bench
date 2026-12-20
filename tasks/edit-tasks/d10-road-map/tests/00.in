@@ -1,0 +1,15 @@
+road Oslo Bergen 460 limit=20
+road Oslo Hamar 120 toll limit=50
+road Hamar Bergen 400
+route Oslo Bergen
+route Oslo Bergen load=20
+route Oslo Bergen 1 load=21
+route Oslo Bergen 0 load=21
+critical
+critical load=30
+limit Bergen Hamar 25
+regions load=30
+limit Oslo Bergen none
+network load=30
+near Oslo 500 load=51
+limit Oslo Lom 5

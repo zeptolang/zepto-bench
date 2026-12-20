@@ -1,0 +1,22 @@
+clear 1 combo 1 points 1100
+clear 1 combo 2 points 1150
+clear 2 combo 1 points 1300
++----+
+clear 1 combo 2 points 1150
+clear 1 combo 3 points 1200
+clear 2 combo 1 points 1300
++----+
+clear 1 combo 2 points 1150
+clear 1 combo 3 points 1200
+clear 2 combo 1 points 2600
++----+
+clear 1 combo 2 points 2300
+clear 1 combo 3 points 2400
+clear 2 combo 1 points 2600
++----+
+game over at command 22
+|I...|
+|I...|
+|I...|
+|I...|
++----+

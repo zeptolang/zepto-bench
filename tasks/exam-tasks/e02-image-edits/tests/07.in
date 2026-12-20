@@ -1,0 +1,14 @@
+6 5
+aabbaa
+abbbba
+abaaba
+abbbba
+aabbaa
+fill 2 2 c
+print
+fill 0 0 b
+print
+fill 5 4 b
+print
+fill 0 0 d
+print

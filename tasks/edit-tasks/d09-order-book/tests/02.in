@@ -1,0 +1,19 @@
+sell a 5 10
+sell b 5 11
+sell c 5 12
+buy d 11 11 fok
+buy d 1 1
+buy e 10 11 fok
+buy f 5 11 post
+buy g 1 12 post
+buy g 1 11 post
+sell h 9 11 ioc
+sell i 3 5 post
+sell i 3 6 post
+sell A 2 5 ioc
+book 100
+buy z 100 market
+order h
+order z
+order d
+stats

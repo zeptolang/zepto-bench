@@ -1,0 +1,295 @@
+error: road 41 83 exists
+error: road limit104 T74 exists
+error: road 41 83 exists
+error: road T74 limit104 exists
+error: road limit115 load89 exists
+error: road 47 x64 exists
+error: road load60 T48 exists
+error: road T86 82 exists
+error: road load18 x64 exists
+error: road T116 x69 exists
+25=2 2=3 47=3 limit4=3 load18=4 x58=4 x97=4
+network 26 62
+error: road T48 limit4 exists
+no route
+error: road limit118 load119 exists
+error: road T116 41 exists
+network 37 66
+error: road x23 load89 is open
+error: unknown town load100
+network 34 70
+error: road load89 x0 exists
+13: T74 > limit104 > limit51 > T86 > T75
+6: load119 > limit118 > limit51 > x25
+error: road 2 load60 is open
+error: unknown town limit113
+no route
+6: x23 > 82 > 41 > T116 > limit29
+10: x97 > T71 > x40 > load60 > 47
+error: no road limit104 x18
+no route
+5: load18 > 64 > 2
+no route
+41-x85 83-x18 T116-limit29 T74-limit104 limit118-load119
+4: limit51 > limit19 > load80
+error: no road limit104 x18
+error: road x64 limit4 is open
+12: T86 > 82 > x23 > x69 > T116 > limit29
+error: road load18 x58 is open
+error: unknown town limit113
+error: road x0 load89 exists
+9: x40 > load60 > 47 > x25 > limit51
+18: x0 > x9 > 64 > T116 > x69 > x23 > load89
+0: x40
+error: road load60 83 exists
+load89=1 limit45=2 limit19=3 x23=3 x25=3 T86=4 limit104=4 limit115=4 limit51=4 x0=4 82=5 load18=5 load60=5 41=6 47=6 64=6 limit118=7 x40=7 x58=7 x69=7 x85=7 x9=7 x97=7 T74=8 T75=8 T116=9 T48=9 x18=9 x64=9 2=10 83=10 T71=10 limit29=10 limit4=12 limit42=12
+no route
+no route
+error: no road limit104 x18
+0: 64
+11: 64 > 2 > x64 > load18
+error: road 83 41 is closed
+64=3 x0=3 load18=4 T116=6 load89=6 x58=6 2=7 limit29=7 limit45=7 load80=7 x23=8 x25=8 x64=8 T86=9 limit115=9 limit42=9 x69=9
+error: road T86 load60 exists
+limit51=1 limit104=3 load80=3 x25=3 T86=4 limit118=4 load89=4 82=5 limit115=5 limit45=5 load119=5 load60=5 x23=5 41=6 47=6 T75=6 x0=6 2=7 T74=7 x40=7 x85=7 x97=7 load18=8 64=9 T48=9 limit42=9 x18=9 x64=9 x69=9 x9=9 83=10 T116=10 T71=10 x58=10 25=11 limit29=11 limit4=12
+7: 2 > 64 > x9
+error: no road 83 x9
+11: x85 > 41 > 47 > x64 > 25 > x58
+4: limit118 > limit51 > limit19
+4: x23 > x25 > limit115
+no route
+network 15 38
+error: road limit19 load80 exists
+1: 82 > 41
+0: x18
+error: unknown town load100
+network 36 64
+7: x58 > load18 > 64 > T116 > limit29
+error: road 83 41 is closed
+no route
+25=2 2=3 47=3 load18=4 x58=4 x97=4 64=5 limit42=5 load60=5 41=6 T86=6 limit115=6 x25=6 82=7 T71=7 limit45=7 x40=7 x85=7 T116=8 limit51=8 load89=8 x23=8 x9=8 T48=9 limit19=9 limit29=9 load80=9 x0=9 x18=9 83=10 T75=10 limit104=10 limit4=10
+no route
+11: x85 > 41 > 47 > x64 > load18
+limit45=1 load80=1
+no route
+error: unknown town limit113
+limit42=2 x64=3 64=4 load18=5 47=6 T116=7 x58=7 x9=7 x97=7 limit29=8 load60=8 25=9 41=9 x25=9 82=10 T71=10 x0=10 x40=10 x69=10 x85=10 T86=11 limit115=11 limit51=11 load89=11 x23=11 T48=12 limit19=12 load80=12 x18=12 limit118=14 T75=15 limit4=15
+load89=1 load80=2 load18=3 x23=3 x25=3 64=4 T86=4 x0=4 82=5 limit115=5 limit19=5 limit51=5 load60=5 x58=5 41=6 47=6 limit104=6 2=7 25=7 T116=7 x40=7 x64=7 x69=7 x85=7 x9=7 x97=7 T75=8 limit118=8 limit29=8 T48=9 limit4=9 limit42=9 load119=9 x18=9 83=10 T71=10
+no route
+2-limit42 25-x58 41-x85 64-x9 T116-limit29 T48-limit4 T48-load60 T71-x18 limit104-load80 load18-x58 x0-x9
+8: load89 > T86 > load60 > 2 > limit42
+4: limit115 > T86 > limit51
+no route
+error: unknown town limit113
+network 33 73
+0: limit19
+no route
+error: unknown town x18q
+error: unknown town limit113
+load18=1 T116=3 x58=3 x9=3 2=4 limit29=4 limit45=4 25=5 limit4=5 load89=5 x64=5 limit42=6 load60=6 load80=6 x0=6 x69=6 T75=7 T86=7 limit115=7 x23=7 x25=7 47=8 82=8 T48=8 x40=8 41=9 limit118=9 limit19=9 limit51=9 x97=9 limit104=10 load119=10 x18=10 x85=10 83=11 T71=11
+error: unknown town limit113
+error: unknown town load100
+error: no road limit118 83
+error: no road limit104 limit51
+5: load89 > limit45 > load18 > 64
+no route
+7: T71 > x40 > load60 > T86 > limit115
+load60=2 T71=3 T86=3 41=4 47=4 82=4 limit115=4 x18=5 x85=5 x97=5 T48=6 limit51=6 load89=6 x25=6 T75=7 limit19=7 limit45=7 load80=7 x23=7 x64=7 limit118=9 limit4=9 x0=9 2=10 load18=10 x69=10 64=11 limit104=11 limit42=12 x58=12 x9=12 T116=13 25=14 limit29=14
+no route
+error: road 47 x64 is open
+3: x25 > 47
+11: limit42 > T116 > x69 > x23
+error: road load18 x64 is open
+11: 25 > x58 > load18 > x64 > 47
+3: limit45 > load89 > x25
+load89=1 limit45=2 limit19=3 x23=3 x25=3 T86=4 limit51=4 x0=4 82=5 limit115=5 load18=5 load60=5
+2-x64 41-82 47-x25 64-T116 82-x23 T48-limit4 T75-limit118 limit19-load80 limit51-x25 load18-x64 load80-load89 load89-x23
+14: x40 > load60 > 47 > x25 > limit115 > T86 > T75
+regions 14: 21/2 3/T75 2/25 2/T48 1/83 1/T74 1/limit104 1/limit115 1/limit29 1/limit42 1/limit45 1/load119 1/x69 1/x85
+error: road x58 load18 is open
+64=1 x58=2 25=4 T116=4 x64=4 x9=4 limit29=5
+error: road x40 T71 exists
+none
+16: load60 > 47 > x64 > load18 > 64 > x9 > x0
+none
+10: x23 > 82 > T86 > load60 > x40 > x18 > 83
+none
+error: road limit104 load80 is closed
+load119=1 T75=2 limit51=3
+6: load89 > x23 > 82 > 41
+41-x85 83-x18 T116-limit29 limit118-load119
+error: road limit19 load80 exists
+17: limit118 > limit51 > x25 > 47 > x64 > load18 > x58
+41=1 x23=3 load89=5 x25=5 load80=6 limit51=7 x69=7 47=8 limit19=8
+no route
+12: load89 > x25 > 47 > load60 > x40 > T71
+error: unknown town load100
+error: road T48 limit4 is open
+error: unknown town load100
+6: T48 > load60 > T86 > limit115
+error: no road limit51 limit104
+4: x40 > load60 > 2
+error: road T74 limit104 exists
+error: road x64 25 exists
+10: T71 > x40 > load60 > T86 > load89 > load80
+no route
+1: 41 > 82
+error: road T48 limit4 exists
+8: x23 > 82 > T86 > T75
+9: limit4 > T48 > load60 > 47
+5: load60 > x40 > T71
+regions 9: 23/2 7/25 2/x0 1/83 1/T74 1/limit104 1/limit118 1/limit29 1/load119
+no route
+12: x58 > load18 > 64 > T116 > T75 > limit118
+10: limit42 > 2 > load60 > T86 > 82 > x23 > x0
+no route
+error: no road limit115 load89
+no route
+error: no road T116 limit42
+load89=1 limit45=2
+no route
+no route
+no route
+regions 30: 4/T86 3/41 2/2 2/47 2/64 1/25 1/83 1/T48 1/T71 1/T74 1/T75 1/limit104 1/limit115 1/limit118 1/limit29 1/limit4 1/limit42 1/limit45 1/limit51 1/load119 1/load18 1/load60 1/x0 1/x18 1/x40 1/x58 1/x69 1/x85 1/x9 1/x97
+no route
+error: road T86 load89 is open
+10: x69 > T75 > T86 > load60 > 47
+no route
+no route
+2-x64 25-x58 41-x85 47-x64 64-T116 64-load18 T116-x69 T71-x18 T75-T86 T86-limit51 limit19-load80 limit45-load18 load18-x58 load80-load89 x0-x9
+no route
+no route
+none
+no route
+regions 19: 12/2 5/T75 3/64 2/25 2/x0 1/83 1/T48 1/T74 1/limit104 1/limit115 1/limit118 1/limit29 1/limit4 1/limit42 1/limit45 1/limit51 1/load119 1/x69 1/x85
+none
+error: no road x97 limit104
+regions 19: 12/2 5/T75 3/64 2/25 2/x0 1/83 1/T48 1/T74 1/limit104 1/limit115 1/limit118 1/limit29 1/limit4 1/limit42 1/limit45 1/limit51 1/load119 1/x69 1/x85
+none
+error: road T74 limit104 exists
+error: road x0 x9 exists
+error: road T48 load60 exists
+error: road x23 x0 is closed
+error: road 82 x23 exists
+no route
+no route
+load80=3 load89=4 T86=7
+0: 83
+2-x64 25-x58 41-x85 47-x64 64-T116 64-load18 T116-x69 T71-x18 T75-T86 T86-limit51 limit19-load80 limit45-load18 load18-x58 load80-load89 x0-x9
+error: road T86 82 exists
+error: road x64 25 is open
+error: no road x64 limit4
+9: limit118 > T75 > T86 > load60 > 47
+error: unknown town load100
+x58=2
+load89=2 x25=2 82=3 limit45=3 load80=3 41=4 T86=4 limit115=4 47=5 load60=5 x85=5 83=6 limit19=6 load18=6 x97=6 64=7 limit51=7 x40=7 T75=8 x58=8 x64=8 T71=9 25=10 T116=10 limit118=10 2=11 x18=11 x69=11
+no route
+13: x64 > 47 > load60 > x40 > 41 > 82 > T86
+limit118=2 x69=3 T86=4 82=5 limit115=5 load60=5 41=6 T116=6 47=7 limit51=7 load89=7 x25=7 x40=7 x85=7
+15: T71 > x40 > load60 > 47 > x25 > x23 > 82
+error: road load60 47 exists
+error: unknown town limit113
+error: unknown town load100
+no route
+4: load89 > load80 > limit19
+none
+error: unknown town limit113
+error: unknown town load100
+2-x64 25-x58 41-83 41-x85 47-x64 T75-limit118 T86-limit51 limit19-load80 load18-x58 load80-load89
+7: load80 > load89 > T86 > load60 > 47
+error: road x23 load89 exists
+no route
+1: load80 > load89
+no route
+none
+41=1
+no route
+41-83 41-x85 T116-limit4 T75-limit118 T86-limit51 limit118-load119 limit19-load80 load80-load89
+2: load60 > 2
+4: load18 > 64 > T116
+error: no road load89 x0
+error: no road x97 x9
+25-x58 41-x40 47-load60 47-x25 47-x64 64-T116 64-load18 82-x23 T71-x40 T75-T86 T86-limit51 T86-load89 limit19-load80 limit45-load18 load60-x40 load80-load89 x18-x40 x23-x25
+no route
+limit45=1 load80=1 x23=2 T86=3
+no route
+network 30 58
+4: x25 > x23 > load89
+none
+load18=1
+4: x64 > load18
+8: T116 > 64 > load18 > x64
+10: x85 > 41 > x40 > load60 > 47 > x97
+error: no road x9 64
+no route
+network 29 56
+limit118=2 x69=3 T86=4 limit115=5 load60=5 T116=6 47=7 limit51=7 load89=7 x25=7 x40=7 limit45=8 load80=8 x97=8 64=9 x18=9 x23=9 T71=10 load18=10 x64=10 41=11 limit19=11 82=12 x58=12 x85=12 25=14
+error: unknown town limit113
+no route
+error: no road limit115 2
+error: road 41 82 exists
+network 31 61
+regions 13: 25/41 2/25 1/2 1/83 1/T48 1/T74 1/limit118 1/limit29 1/limit4 1/limit42 1/load119 1/x0 1/x9
+error: no road x64 limit4
+no route
+error: unknown town limit113
+regions 22: 10/47 3/T75 3/limit104 2/25 2/82 2/limit19 1/2 1/41 1/83 1/T48 1/T74 1/limit115 1/limit118 1/limit29 1/limit4 1/limit42 1/limit45 1/load119 1/x0 1/x69 1/x85 1/x9
+82=1 x85=1
+no route
+no route
+error: no road limit115 load89
+no route
+error: road T71 x97 exists
+no route
+9: T75 > T86 > load60 > x40 > x18
+11: 64 > load18 > limit45 > load89 > x23 > 82 > 41
+error: road 83 41 is closed
+none
+25-x58 41-82 41-x85 47-x64 64-T116 64-load18 82-x23 T116-x69 T75-T86 T86-load89 limit19-load80 limit45-load18 load18-x64 load80-load89 x23-x25
+T86=1 load60=2 x25=2
+no route
+error: road T116 x69 is open
+no route
+9: T116 > 64 > load18 > limit45 > load89 > load80
+no route
+error: road T75 limit118 is open
+no route
+error: unknown town limit113
+error: unknown town load100
+2-load60 25-x58 41-x85 82-83 T116-limit4 T75-limit118 limit118-load119 limit19-load80 load18-x58 load80-load89
+no route
+error: unknown town limit113
+no route
+error: no road load89 x23
+13: 83 > 82 > 41 > x40 > load60 > 47 > x97
+error: road x40 x18 is open
+error: no road 83 41
+47-load60 47-x25 47-x64 64-T116 64-load18 82-x23 T71-x40 T75-T86 T86-limit51 T86-load89 limit104-limit51 limit104-x97 limit19-load80 limit45-load18 load18-x64 load60-x40 load80-load89 x18-x40 x23-x25
+no route
+no route
+no route
+error: road load80 limit104 is closed
+network 28 56
+error: unknown town limit113
+12: x69 > T75 > T86 > load60 > x40 > x18
+7: limit118 > limit51 > T86 > limit115
+no route
+7: limit19 > load80 > load89 > T86
+load80=3 load89=4 x25=6 T86=7 limit115=8 x23=8
+no route
+load89=1 load80=2 load18=3 x25=3 64=4 T86=4 limit115=5 limit19=5 load60=5 x23=5 x58=5 47=6 2=7 25=7 T116=7 limit51=7 x40=7 x64=7 x97=7 82=8 T75=8 limit104=8 41=9 limit4=9 x18=9 T71=10 limit118=10 x69=10 x85=10 83=11 load119=11 T48=12
+error: unknown town x69q
+error: road x40 T71 exists
+error: road limit42 2 exists
+regions 6: 33/2 1/T74 1/limit29 1/limit42 1/x0 1/x9
+regions 10: 28/41 2/25 1/2 1/83 1/T74 1/limit29 1/limit42 1/load119 1/x0 1/x9
+regions 23: 9/47 3/T75 3/limit104 2/82 2/T48 2/limit19 1/2 1/25 1/41 1/83 1/T71 1/T74 1/limit115 1/limit118 1/limit29 1/limit42 1/limit45 1/load119 1/x0 1/x58 1/x69 1/x85 1/x9
+regions 28: 3/limit104 2/47 2/64 2/82 2/T48 2/T86 2/limit19 2/load18 2/x18 1/2 1/25 1/41 1/83 1/T71 1/T74 1/T75 1/limit115 1/limit118 1/limit29 1/limit42 1/limit45 1/load119 1/load60 1/x0 1/x58 1/x69 1/x85 1/x9
+2-load60 25-x58 41-x85 82-83 T116-limit4 T48-limit4 T86-limit115 limit118-load119 limit19-load80 load18-x58 load80-load89
+25-x58 41-82 41-x85 47-x64 64-T116 64-load18 82-x23 T116-limit4 T116-x69 T48-limit4 T75-T86 T86-limit115 limit118-limit51 limit19-load80 limit45-load18 load18-x64 load80-load89 x23-x25
+47-load60 47-x25 47-x64 64-T116 64-load18 82-x23 T48-limit4 T75-T86 T86-load89 limit104-limit51 limit104-x97 limit19-load80 load18-x64 load60-x40 x18-x40
+47-x25 64-T116 82-x23 T48-limit4 T86-load89 limit104-limit51 limit104-x97 limit19-load80 load18-x64 x18-x40
+network 32 64
+network 28 63
+network 15 39
+network 10 27

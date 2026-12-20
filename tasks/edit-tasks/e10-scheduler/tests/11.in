@@ -1,0 +1,49 @@
+cores 1 quantum 4
+proc job0 4 3
+say a:b
+yield
+prio 3
+run 1
+run 8
+prio 3
+proc job1 0 1
+run 10
+run 6
+yield
+lock m0
+prio 0
+run 1
+run 9
+run 8
+unlock m0
+proc io_2 6 2
+run 11
+run 1
+say a:b
+run 11
+run 2
+run 4
+proc io_3 20 1
+proc p4 15 4
+proc job5 20 2
+run 7
+prio 3
+prio 3
+run 11
+run 3
+proc job6 2 1
+yield
+lock m0
+run 1
+run 7
+yield
+yield
+unlock m0
+proc job7 7 0
+kill io_3
+run 9
+yield
+run 9
+prio 2
+run 3
+sleep 2

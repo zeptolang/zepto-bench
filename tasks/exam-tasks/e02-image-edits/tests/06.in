@@ -1,0 +1,17 @@
+3 3
+xxx
+x.x
+xxx
+copy
+scale 2
+stamp 1 1
+stamp 4 5
+stamp 6 0
+stamp 1000000 1000000
+print
+scale 84
+scale 83
+count x
+count .
+fill 0 0 .
+count x

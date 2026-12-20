@@ -1,0 +1,29 @@
+sell s1 5 100
+sell s2 5 101
+sell s3 5 102
+sell s4 5 110
+buy b1 5 95
+buy b2 5 90
+buy b3 5 80
+stopbuy t1 5 101
+stopbuy t2 4 100
+stopsell u1 12 101
+stopbuy t3 1 80
+stopsell u2 2 85
+cancel t3
+stopbuy t4 3 102
+stopbuy t2 1 1
+reduce t4 1
+reprice t4 5
+order t4
+buy go 5 market
+book 9
+order u1
+order t4
+order u2
+stopsell v 3 1000000000000
+stopbuy v2 3 1000000000000
+order v
+stats
+cancel t4
+cancel v2

@@ -1,0 +1,19 @@
+cores 1 quantum 10
+proc boss 0 5
+sleep 3
+kill worker
+say next
+kill late
+kill worker
+proc worker 0 1
+lock m
+run 8
+proc other 1 1
+lock m
+yield
+say mine
+wait late
+proc twin 1 1
+say twin
+proc late 9 9
+run 1

@@ -1,0 +1,133 @@
+table t1 20
+id:int a:int b:text val:int
+1|||11
+2|9|50%|
+3|8|redred|
+4|0|axb|12
+5||red|-3
+6||red|10
+7||10|-3
+8||a_b|7
+9|4||0
+10|1|axb|11
+11|||
+12|5|red|5
+13|11||
+14|||
+15|9|a b|-3
+16|2|a b|9
+17|-2|Red|
+18|||11
+19|11|red|
+20|10|50%|4
+table t2 15
+id:int a:int c:text
+1||
+2|6|
+3||
+4|3|9
+5|10|blue
+6||
+7|12|10
+8||
+9|7|
+10||Green
+11||10
+12||it's
+13|11|
+14||
+15||
+table items 12
+sku:text val:int k:int b:text
+redred|||
+Red|-2||
+Green|10|0|
+9|12||
+Red|-2|-1|Red
+a_b|4||a b
+Green|||blue
+Green|||
+||6|
+||6|10
+a b|5||
+red|12|3|red
+SELECT distinct 5, COUNT(*) AS n1, max(x.b) AS val, SUM(val) AS v3 FROM t1 x WHERE b LIKE 'a_b' or val <> (a - x.a) AND a<>(a-11) group BY x.b order BY n1, n1 LIMIT 4
+SELECT t1.a AS c0, b AS c1, b as c2 FROM t1 WHERE (id + 8)>(1-id) ORDER BY b DESC, t1.a ASC, c2 ASC LIMIT 5
+SELECT a - a AS n0, -3*id as c1, a AS c2, c from t2 x1 where x1.c IS NOT Null ORDER by a desc LIMIT 3 OFFSET 5
+SELECT 8 AS n0, t2 . c AS c1, -9 from t2 JOIN t2 AS y ON y . c = '10' LEFT Join t1 on t1.a=y.a ORDER by n0, n0 ASC LIMIT 3 OFFSET 3
+SELECT t1.b, MIN(t1.b), MIN(a) - count ( * ) from t1 GROUP BY t1.val, t1.b ORDER by val DESC limit 1
+select 2, MIN(items.b), COUNT(t1.val) from t2 LEFT join t1 On t1.a=t2.a join items ON items.k=t1.a where (c=sku and items.b LIKE 'r%d') AND 10<>t1 . val + t1.id group BY items.val, items.b order BY items.b DESC, MIN(t1.val) limit 3 OFFSET 1
+select 7, y.sku AS n1, MIN(y.k) FROM items LEFT JOIN items AS y ON y.k=items.val GROUP BY y.val, y.sku HAVING y.sku IS NULL order by max(items.b) desc, max(y.sku) LIMIT 2
+SELECT (id - id), '9' AS c1, 'Green', -7 FROM t1 group BY t1.id ORDER by c1, SUM(10), c1 desc limit 4 OFFSET 3
+SELECT 7, items.b AS n1, '9' AS n2 FROM items JOIN t1 AS y1 on y1.id=items.val WHERE -0*6 IS NOT NULL AND NULL IN (id, a) order by n2, a LIMIT 2 offset 0
+SELECT distinct SUM(items.val) AS val, count(val), '50%' AS c2, count(6) FROM items WHERE (not 8 = NULL AND NOT 'axb' not in(items.b)) GROUP BY items.k order BY c2 ASC, c2 desc, c2 DESC limit 8 offset 5
+SELECT -11 FROM t2 AS x join items y1 on c IS null LEFT JOIN t2 z ON 8 between z.id AND val where x.c LIKE 'a_b' group BY y1.k ORDER BY 5, COUNT(x.id), SUM(z.id) DESC limit 5 OFFSET 0
+select a AS val FROM t2 AS x1 WHERE x1.c>=c ORDER BY val, val, id DESC LIMIT 3 OFFSET 0
+select * FROM t2 WHERE t2.a - id BETWEEN t2.id and a and t2 . a in (12) ORDER BY id DESC LIMIT 7
+select (MIN(id) - val) AS n0 FROM t2 JOIN items on items.val=t2.id WHERE (val + id in (-7, 2) OR -7 not in (k, val, val)) GROUP BY items.val, items.k ORDER BY n0, n0 desc limit 6 OFFSET 1
+SELECT 7 from t1 WHERE ('blue' LIKE '%e%' or t1.b<>b or t1.b NOT LIKE '50%') ORDER BY b LIMIT 6 OFFSET 5
+select distinct k, (items.k - k) as n1 from items ORDER BY n1 DESC, n1 ASC LIMIT 0 OFFSET 2
+SELECT MIN(c) from t2 x WHERE (id * x.a) = (a + x.a) GROUP BY x.id, x.a ORDER by COUNT ( * ), 'a b', (MIN(x.id)-x.id) LIMIT 5
+SELECT -2, id, 7 AS c2 FROM t2 WHERE id>a and c not IN('a b',c) order By c2 DESC LIMIT 2
+SELECT Distinct c AS n0 FROM t2 x1 JOIN t1 on t1.id=x1.id LEFT join t1 AS z1 ON t1.a * z1.val NOT BETWEEN x1.a AND z1.id WHERE -7*z1.val=(8 * z1.val) ORDER BY n0 DESC, n0 LIMIT 7 OFFSET 0
+select id AS val, -9 AS c1 FROM t2 WHERE id BETWEEN t2.id AND id or c=c or (a <> 5 OR id IS null) ORDER by c1 DESC, c1 limit 8
+SELECT max(items.b) as val, 'red' as v1, MIN(val) + COUNT(val) FROM items where k IS NULL order BY val DESC, v1 desc, val ASC LIMIT 0
+SELECT * from t1 WHERE 5 BETWEEN id AND t1.val order by b, id DESC LIMIT 0 OFFSET 0
+SELECT 'axb' AS n0, COUNT(*) FROM t2 where (11 * id)=-9*id OR (id*t2.id) IS not null order by n0 desc limit 4
+SELECT c, c as c1, 0 FROM t2 join t1 ON t1.id=t2.a where t2.a<t2.a GROUP BY t2.c order BY c1, MIN(val) limit 2 OFFSET 0
+SELECT t1.b AS n0, 4 AS c1, y1.id, 10 as c3 FROM t1 JOIN t1 AS y1 ON y1.id=t1.a where y1.b IS null AND t1.id<=t1.val or NOT y1.b NOT LIKE '50%' order BY c3 desc, t1.b DESC LIMIT 6
+SELECT SUM(t1.a) AS c0, (MIN(11)-sum(id)), items.val AS c2 FROM t2 LEFT JOIN t1 ON b is not NULL LEFT join items on c IS NULL WHERE k = t1.a group BY items.sku, items.val ORDER by MIN('10') DESC LIMIT 7 OFFSET 3
+SELECT MIN(c) AS val, t2.c AS c1 from t2 GROUP BY t2.c, t2.id ORDER BY c1 DESC, COUNT(*) ASC LIMIT 6 OFFSET 1
+SELECT DISTINCT max(c), 'it''s', min(2) from t2 AS x JOIN t1 AS y ON (y.id + y.id)<>2 AND (2 * a) <> (x.a - x.a) WHERE x.c>'red' GROUP BY y.val, x.a Limit 7 OFFSET 4
+SELECT * from t2 x join t1 on t1.a=x.id WHERE (1 + 10 Not BETWEEN x.a AND t1.id and c = 'it''s' OR val<>t1.a) ORDER BY '50%' DESC, t1 . b desc LIMIT 3
+SELECT * From t1 where 9 = a And not id is null ORDER by val desc, t1.b, id limit 7 OFFSET 0
+SELECT '50%', '9', SUM(-2) as c2 From t1 AS x WHERE x.a<>val ORDER BY 'redred', 4, c2 desc LIMIT 4 OFFSET 5
+SELECT * FROM t2 x1 JOIN t2 ON t2.a=x1.a and c <> 'Green' left JOIN t2 AS z1 on z1.id=t2.id and 3=z1.a - Null ORDER BY x1.a DESC, -10 DESC, t2.id LIMIT 3
+SELECT y.val-3, x.val as c1 FROM t1 x left JOIN t1 AS y ON y.id=x.val Order BY x.b desc, c1 DESC, y.id LIMIT 6
+SELECT MAX(NULL) AS n0 FROM items LEFT join items y1 ON y1.k=items.k WHERE y1.val - y1.k = items.k having max('axb') IN(MIN(items.sku),'red',max('a b')) ORDER by -8 desc, n0, max(items.k) DESC limit 8
+select 'redred' as val, '10' AS v1, COUNT ( * ), -4 From t2 where a*id IS null or (id>=-12 OR id in (id, t2.id)) group BY t2.a, t2.a ORDER BY max(c) ASC limit 0 offset 2
+select DISTINCT 8 AS n0, t1.b FROM t2 AS x LEFT JOIN t1 on t1.a=x.id and (t1.a + t1.val)<>x.a ORDER BY n0 desc limit 6
+SELECT max(x1.val) AS c0 from items x1 JOIN t1 ON t1.val=x1.k AND t1.b is null JOIN t2 z1 on z1.id=x1.val GROUP BY t1.val HAVING max(z1.c)>='blue' ORDER BY c0 DESC, c0, 'blue' LIMIT 8 offset 3
+Select t2.id AS n0, 7 as c1 FROM t2 ORDER BY a LIMIT 3 offset 3
+select * FROM t1 AS x1 JOIN t1 AS y on y.id=x1.a LEFT JOIN t2 AS z1 ON x1.b like 'r%d' AND 4 not IN (x1.val, -3) WHERE y.b<c ORDER BY z1.id, x1.a desc limit 8
+select NULL AS c0 from items order BY c0 desc LIMIT 2
+SELECT SUM(x.k) AS val, 'Green' as n1 FROM items AS x WHERE x.b not LIKE 'a_b' ORDER by n1 DESC, MIN(x.sku) limit 1 Offset 5
+SELECT COUNT(items.k) FROM t2 JOIN items ON items.k=t2.a join items AS z On z.k=items.k AND items.sku IS NULL GROUP by z.val, items.val HAVING '10' like 'r%d' order BY max(t2.id) ASC, 'axb' desc, 'Green' ASC LIMIT 2 offset 3
+select id, 4, t1.id+a as val, val AS c3 FROM t1 WHERE a=-0 - 12 or NOT val>=6 ORDER by 'axb' DESC, c3 DESC, val desc Limit 8 OFFSET 3
+SELECT COUNT ( * ) AS c0, MIN(x.a) from t2 AS x WHERE (-9 - a)<=11 HAVING COUNT(x.a)>=MIN(id) ORDER BY c0, (2 - MAX(x.id)) LIMIT 5 OFFSET 5
+select DISTINCT id * id, t2.a as val FROM t2 WHERE id is null ORDER by val DESC, val LIMIT 2 offset 0
+SELECT 12, SUM(val) AS val, sku FROM items AS x WHERE x.b IN(sku) GROUP BY x.sku, x.sku having sku IS null or max(x.b) LIKE 'r%e%d' Order BY COUNT(*), val desc, val ASC Limit 0
+SELECT COUNT(*) AS n0, SUM(val), max(b) from items group by items.val order BY (count(*) + count(*)) desc limit 5 OFFSET 3
+SELECT COUNT(*) AS n0, 'red', 'axb' FROM t1 WHERE 'axb'<=b GROUP BY t1.a, t1.val Order BY n0 Limit 0 offset 0
+select t2.a as val FROM t1 Left Join t2 AS y On y.id=t1.val LEFT Join t2 ON t2.id=y.id and t1.val between t1.a AND 0 order by val, val LIMIT 5 offset 4
+SELECT * FROM items AS x1 ORDER by k desc, k, k desc LIMIT 6
+SELECT * From items x1 LEFT JOIN items ON items.k=x1.val WHERE x1.sku<>'50%' order BY items.val LIMIT 1 OFFSET 0
+select COUNT(id), max('red') AS n1 from t1 WHERE (5>=null and val IN (val, id, a, val)) OR b LIKE '_ed' or b<b GROUP BY t1.b, t1.id HAVING 1<COUNT ( * ) ORDER BY b ASC, n1 DESC, n1 desc limit 1
+SELECT (t2.a*a) AS val, c FROM t2 where c<='9' order by 9 ASC limit 2 Offset 2
+select max(b), max('10') as val FROM t1 AS x1 WHERE a = (a-a) group BY x1.b, x1.a ORDER BY val limit 3 OFFSET 2
+select 'blue' FROM items x LEFT join t1 AS y On y.id=x.val AND y.b like '%e%' join items ON (7 IS null and null<=3) order BY '50%' desc, null, x.val-a LIMIT 4
+select -9 AS c0 FROM t2 JOIN t2 AS y1 ON y1.a=t2.a join items ON items.val=y1.id WHERE t2.c>=t2.c or b Like '%' group BY t2.a ORDER by 'a b' ASC, count(*) DESC, COUNT(*) LIMIT 6
+SELECT * FROM t1 AS x JOIN t2 AS y1 ON y1.id=x.a Left Join t2 ON 11=val ORDER BY x.b ASC, (-10+y1.a) ASC LIMIT 1 OFFSET 4
+SELECT DISTINCT b AS n0, b AS c1, b, val AS n3 from t1 AS x WHERE NOT (4 BETWEEN id AND id and '10' NOT LIKE '_ed') order BY c1, n0, c1 desc limit 3 OFFSET 1
+SELECT t2.id AS n0, id*-3 AS val FROM t2 where '10' Like '50%' order BY t2.c DESC, t2.c LIMIT 8
+SELECT 10*items.val AS val, y1.b AS c1 FROM items JOIN items AS y1 on y1.val=items.k ORDER BY val LIMIT 1
+select distinct MAX(x1.a) AS n0, 'redred', max(a) AS n2, 5 As n3 from t2 AS x1 WHERE not NOT x1.id+-4 is NOT NULL group by x1.id, x1.id HAVING (MAX(x1.id) BETWEEN x1.id AND x1.id OR MIN(x1.c) LIKE '%''%') order BY n3, n2 desc, n3 LIMIT 3
+select max(sku), MIN(t1.a), max(items.b), SUM(items.val) as n3 FROM t1 LEFT JOIN items on items.val=t1.val and t1.b=t1.b Where (t1.val + id) in (id) GROUP BY items.val having SUM(id) BETWEEN COUNT(items.val) AND null AND COUNT ( * )<>MAX(0) ORDER by items.val DESC, n3 desc, n3 limit 3 OFFSET 4
+select k, k as n1, items.val from items ORDER BY items.b desc, (-7 - k) DESC LIMIT 0
+SELECT distinct id*id as n0, t1.b FROM t1 ORDER by n0 DESC, n0, n0 desc limit 4 offset 2
+SELECT max(c), items.sku, max(b), sku FROM items JOIN t2 y on y.id=items.k where k NOT IN (a) or not (a+a) in (id, y.a, y.a) GROUP BY items.sku ORDER BY '50%' ASC LIMIT 4 OFFSET 4
+select '9' AS c0 from t2 AS x LEFT join items on items.k=x.id and x.a is null LEFT JOIN t1 AS z1 on z1.id=items.k WHERE not items.val + items.val <> z1.id OR z1.a<=-1 Group BY items.k order BY c0 desc limit 2 OFFSET 2
+SELECT Count(t1.a) AS c0, 2 as c1, 'red' FROM t1 where b='10' GROUP by t1.a HAVING COUNT(id)<SUM(0) and 10 IS NOT null Order BY c0, (max(t1.id) + count(id)) desc, c1 limit 4 offset 4
+SELECT 9 AS c0 from t2 AS x WHERE c LIKE 'r%e%d' And (id BETWEEN NULL AND 9 AND c not LIKE '50%') GROUP BY x.a, x.a HAVING a + COUNT(id)<=COUNT(*) and 'redred' NOT like '_%_' ORDER by c0, c0 Limit 7
+SELECT * FROM t2 ORDER BY id LIMIT 4
+select MAX(-2), COUNT(*) AS c1, MIN('9') From items order BY 'Green' desc, 'axb', (COUNT ( * )-12) DESC LIMIT 7
+select * FROM t1 WHERE 4 IN (val, t1.val, t1.id) order By t1.b, val DESC limit 4 OFFSET 1
+select DISTINCT count(val) as c0, COUNT(*) as n1 from t1 GROUP by t1.id, t1.a HAVING COUNT(*)-MIN(null)<>(count ( * )-NULL) ORDER BY c0, n1 desc, n1 desc LIMIT 7
+SELECT -7 AS val FROM items x left JOIN t1 ON t1.id=x.k AND t1.a<>7 Where x.b IS NULL AND 1<>-1 and -2>t1.val and 12=NULL * 3 ORDER by val desc, val DESC limit 4
+SELECT 7 AS n0, MAX(a), MIN(t2.c) FROM t2 group BY t2.a order BY n0 DESC, max(id)*COUNT(*) ASC LIMIT 6 OFFSET 1
+SELECT -11 AS val, '50%' AS c1, 'a b' from t1 x1 WHERE id Between a AND -4 GROUP BY x1.val ORDER BY 2, val LIMIT 8
+select COUNT ( * ), COUNT ( * ) FROM t2 AS x1 JOIN items on items.val=x1.a GROUP BY x1.a ORDER by 'redred' limit 7
+SELECT max(t1.b) as n0, COUNT(*)+t1.id AS val from t1 where '9'<>'it''s' group BY t1.id HAVING sum(a)=3 or SUM(a)=min(a) order BY MIN(id) DESC, val ASC LIMIT 0 offset 3
+SELECT distinct items.b FROM t2 x join t1 AS y ON y.a=x.a JOIN items ON items.b LIKE '50%' OR c LIKE '%e%' limit 7 OFFSET 4
+SELECT COUNT(*) as n0 FROM t1 x WHERE NULL<a GROUP By x.val, x.b ORDER BY n0 ASC LIMIT 5
+SELECT val AS n0, k, k, b AS n3 FROM items x1 where Null<=k ORDER BY n0, b DESC limit 3

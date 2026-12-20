@@ -1,0 +1,60 @@
+T12=1 limit11=1 T9=2 load3=2 x1=2 T4=3 load17=3
+error: no road x1 T9
+7: x1 > T8 > load3 > limit11
+error: unknown town load3q
+3: x1 > T12
+network 7 10
+error: road T4 x1 is open
+no route
+0: T12
+2: x1 > T8
+none
+6: load17 > T4 > T8 > T12
+2: T8 > load3
+3: T8 > T4
+T9-load17
+no route
+error: road T9 load3 exists
+2: limit11 > T9 > load17
+error: road T8 load3 exists
+0: T9
+1: T8 > T12
+4: limit11 > T9 > load17 > T4
+network 7 11
+5: T4 > T8 > load3
+error: no road load3 T12
+4: limit11 > T9 > load17 > T4
+4: x1 > T4 > load17 > T9
+none
+3: T9 > load3 > T8
+3: load17 > T12 > T8
+error: road T12 T8 is open
+error: road x1 T8 exists
+4: T8 > load3 > T9 > limit11
+none
+regions 1: 8/T12
+4: load3 > T8 > x1
+3: T12 > load17 > T9
+error: unknown town T4q
+error: no road T4 x1
+3: T9 > load17 > T4
+3: T4 > load3
+2: load3 > T9 > load17
+2: T4 > load17
+3: T12 > T8 > load3
+T8-x1
+error: road load3 T8 is open
+error: road T4 T8 exists
+error: no road load3 T8
+regions 1: 8/T12
+regions 2: 7/T12 1/x1
+regions 2: 7/T12 1/x1
+regions 4: 5/T4 1/T12 1/T8 1/x1
+T8-x1
+none
+T12-T8 T4-T8 limit11-load3
+limit11-load3
+network 7 10
+network 6 8
+network 6 11
+network 4 7

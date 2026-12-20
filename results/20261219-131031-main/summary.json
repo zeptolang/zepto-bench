@@ -1,0 +1,149 @@
+{
+  "overall": [
+    {
+      "model": "claude-haiku-5-5@high",
+      "lang": "zepto",
+      "n": 48,
+      "pass@1": 0.9166666666666666,
+      "pass@1_ci95": [
+        0.8044643483893369,
+        0.9671167756500444
+      ],
+      "solved@3": 1.0,
+      "solved@3_ci95": [
+        0.9258973488472576,
+        0.9999999999999999
+      ],
+      "avg_attempts_when_solved": 1.1041666666666667,
+      "first_attempt": {
+        "pass": 44,
+        "compile_error": 1,
+        "truncated": 3
+      },
+      "avg_output_tokens": 14741.833333333334,
+      "excluded": 0
+    }
+  ],
+  "errors": {
+    "zepto": {
+      "compile": {
+        "syntax": 1
+      },
+      "runtime": {}
+    }
+  },
+  "tasks": {
+    "01-word-freq": {
+      "zepto": {
+        "first_try": 3,
+        "solved": 3,
+        "n": 3
+      }
+    },
+    "02-brackets": {
+      "zepto": {
+        "first_try": 3,
+        "solved": 3,
+        "n": 3
+      }
+    },
+    "03-expr-eval": {
+      "zepto": {
+        "first_try": 2,
+        "solved": 3,
+        "n": 3
+      }
+    },
+    "04-grid-paths": {
+      "zepto": {
+        "first_try": 3,
+        "solved": 3,
+        "n": 3
+      }
+    },
+    "05-lru-cache": {
+      "zepto": {
+        "first_try": 3,
+        "solved": 3,
+        "n": 3
+      }
+    },
+    "06-intervals": {
+      "zepto": {
+        "first_try": 3,
+        "solved": 3,
+        "n": 3
+      }
+    },
+    "07-bank-ledger": {
+      "zepto": {
+        "first_try": 3,
+        "solved": 3,
+        "n": 3
+      }
+    },
+    "08-csv-stats": {
+      "zepto": {
+        "first_try": 3,
+        "solved": 3,
+        "n": 3
+      }
+    },
+    "09-topo-order": {
+      "zepto": {
+        "first_try": 3,
+        "solved": 3,
+        "n": 3
+      }
+    },
+    "10-big-multiply": {
+      "zepto": {
+        "first_try": 3,
+        "solved": 3,
+        "n": 3
+      }
+    },
+    "11-mini-interp": {
+      "zepto": {
+        "first_try": 0,
+        "solved": 3,
+        "n": 3
+      }
+    },
+    "12-regex": {
+      "zepto": {
+        "first_try": 3,
+        "solved": 3,
+        "n": 3
+      }
+    },
+    "13-json-canon": {
+      "zepto": {
+        "first_try": 3,
+        "solved": 3,
+        "n": 3
+      }
+    },
+    "14-fs-tree": {
+      "zepto": {
+        "first_try": 3,
+        "solved": 3,
+        "n": 3
+      }
+    },
+    "15-rational-calc": {
+      "zepto": {
+        "first_try": 3,
+        "solved": 3,
+        "n": 3
+      }
+    },
+    "16-calendar": {
+      "zepto": {
+        "first_try": 3,
+        "solved": 3,
+        "n": 3
+      }
+    }
+  }
+}

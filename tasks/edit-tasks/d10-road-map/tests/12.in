@@ -1,0 +1,359 @@
+road load37 load92 705880117883771 limit=259514280
+road x22 x50 742675458363935
+road 4 x22 753520958296289
+road x50 111 387736767945602 toll
+road 108 limit60 841807086028816
+road limit84 T39 96035498239425
+road load77 limit84 533707854813211 limit=721497150
+road T45 T45 601940244128016 limit=353507597
+road x24 x78 183910722989851 toll limit=22148597
+road load92 load37 332854086358318
+road T12 x64 789459353795465 toll limit=405132554
+road limit60 x71 932938811899223
+road load27 4 65889774810845 toll
+road 79 x71 124036644524042
+road limit57 T3 548839270600724 limit=555636749
+road T3 T107 488229567808370 toll limit=78310317
+road 1 limit57 233440589639113
+road 4 91 459147156823326
+road 79 x71 369550958108682 limit=381160291
+road T0 limit84 678202310635551
+road 4 x22 658199643108745 toll
+road x50 T45 946398716401286 limit=343257527
+road load61 x15 288059128708598
+road T39 x24 985951568997633 limit=625637808
+road x22 limit31 732850840883604
+road load37 T107 352796146757776 limit=89134972
+road limit60 1 635534857664779 toll
+road T50 x98 531812553328699 limit=922962268
+road 74 load1 380647931626764 toll limit=372323581
+road T39 x64 272285570087633 limit=810513037
+road T107 79 760376644021010 limit=567247914
+road T39 x78 444987693895538
+road T0 load109 552796404723153 limit=84427821
+road x78 x15 818405144835595 limit=183973662
+road load92 111 254806102151399 limit=148238924
+road load37 load92 571277502384388
+road 111 x50 894692961288413 toll
+road load27 load61 228709128372976 limit=398688561
+road x15 load1 275131352853371
+road 4 91 429547371901644 limit=337246984
+road x64 T12 610460264123177
+road T107 108 80147672879964
+road limit57 79 45230656946811 toll limit=969370445
+road 74 x98 202673660854258
+road 91 x50 455388376465261 limit=753596188
+road 74 load109 896992882043912 toll limit=731025238
+road load109 load1 611186307431067 toll
+road T50 x64 285162153283238
+road x64 x24 633812784225286
+road 74 limit115 203465870245865 limit=75079525
+road x64 load77 17276850302407 toll limit=182110819
+road T0 x15 643568761596477
+road x24 1 180141823327837 limit=269600530
+road limit84 x24 308671138520463
+road 1 limit57 956170190627732 toll limit=797819416
+road load109 4 503117123986925 limit=850023865
+road x64 x98 119925821706755 toll
+road 79 108 12585262121854 limit=202609289
+road limit85 T3 343045819028559 toll limit=146034218
+road T0 x15 752350651000750
+route x71 load61 1 load=152196428
+limit 4 load27 493719018
+regions
+close x64 T50
+route x78 x98 0 load=724373667
+close T107 T3
+route limit57 limit84 1
+remove x24 x78
+limit 74 load1 131357934
+close x64 load77
+route load13 91 load=740723512
+road 111 x50 70912966708158
+close x64 x98
+close load77 x64
+road x22 4 62316509503262 limit=722181818
+limit load27 4 20739494
+route load61 x50 load=830234119
+road T3 limit57 525582142052169 limit=580320249
+road 4 91 853049311702035 toll limit=902693906
+close load92 load37
+open 1 load109
+near T12 805674362159487 load=81558251
+limit load1 load109 632436614
+close 79 T107
+close load1 x15
+route x98 T50 1
+close 79 T107
+limit limit57 1 266006892
+near load109 1215252140003886 load=922031872
+limit T50 x98 226890972
+limit x71 79 592334349
+road T45 x50 525294277277682
+near T97 2884117056912566 load=767392830
+limit x67 load92 771239012
+route limit60 x24 2
+close 111 load92
+route T97 x98 load=374734038
+limit limit60 108 237634480
+road 74 load109 351958283390932 limit=989921350
+limit 4 91 none
+road limit84 x71 885437758698233 limit=224779178
+route load27 limit115
+route 1 19
+limit 91 4 539487134
+route load1 x98 0 load=449646145
+route load61 T107 load=966371682
+regions
+regions load=297656888
+remove 4 load109
+limit x64 x98 67661595
+route x71 limit57 load=426722128
+close limit31 x22
+close x15 79
+limit x50 91 none
+route T39 4 0 load=92587492
+open x78 T39
+route x98 load37 load=339670563
+road limit60 1 335578201947818 limit=455552580
+regions load=326924232
+route limit115 load1 1 load=107110633
+route 91 load61 load=527442084
+critical load=947731458
+route limit84 load109 10 load=638817818
+route T12 x50 1
+route 4 x99 load=838874201
+limit load77 limit84 none
+route limit57 load109
+close 1 x24
+route x98 4
+route x24 load109 load=158556937
+open 79 limit57
+critical load=793905812
+critical load=801657759
+close limit57 111
+remove T12 x64
+critical
+route 1 111 10 load=830944760
+open load37 load92
+route 111 x98 3 load=402899522
+close x78 x15
+route load37 91 load=954006075
+limit T39 x24 509865973
+route x71 T97 2
+route x98 x78 load=450004588
+road x98 x64 357871758129968 limit=71157209
+limit limit84 x24 952733758
+close x24 x78
+open limit31 x22
+route x67 T45 1
+limit x22 4 358492546
+route T50 T0 load=918720081
+limit load61 x15 391363004
+limit x50 111 537730700
+limit 74 limit115 500329997
+route load92 T50 load=524301394
+open x24 limit84
+route T107 x67 load=423557324
+route 4 limit31 0 load=160238752
+route 111 T39 load=973576065
+road x64 x24 514649293931823 limit=527303168
+route x99 79 10 load=986085142
+limit load61 x15 none
+road T107 x64 377304915366509 limit=307129578
+limit load37 load92 69181969
+critical load=354156629
+limit load37 load92 none
+road x15 load1 295802441842799
+route T97 x71 3 load=578285228
+limit T50 x98 579242162
+remove load27 load61
+route x99 load13 load=62198907
+limit T0 load109 866349728
+limit load77 limit84 none
+regions load=833099097
+close T0 limit84
+limit x22 limit31 302062561
+critical load=684197905
+road load61 load27 635816470898159
+limit 4 x22 none
+route 79 load13 load=100088181
+near load27 3061735582886814 load=955644779
+route T45 T39 0 load=739627798
+route 1 x22 1 load=20377044
+route 1 load13 load=508668148
+network
+road T39 limit84 936966949818231 toll limit=691470362
+route 108 4 load=178142746
+route x67 load109
+open 108 limit60
+route x15 x22
+route x50 x71
+near T12 2220842289951490
+route limit85 load13
+remove limit84 T39
+route 79 4 load=688518172
+limit 74 load109 217421153
+limit 91 4 832733004
+route load61 x50 10 load=900602365
+close x71 limit60
+close 1 x24
+remove 108 limit60
+road x50 T45 215881920213237 toll limit=666234729
+critical
+close load37 T107
+near T39 214849717105538
+route limit84 T12 load=673521893
+route limit31 T50 10 load=783857984
+open 4 x22
+route T39 x50
+near load27 3599981647665823 load=908204146
+network load=132649744
+critical
+route load13 111 load=814856267
+route limit60 x24
+route x50 T3 10 load=42248618
+limit x50 91 none
+regions load=960584349
+route 74 load1 0 load=68473537
+near x50 1651270844456747 load=893930141
+limit x78 x24 none
+limit 4 91 973686687
+route 74 limit31 load=653890873
+close 79 limit57
+route x78 T12 load=292801050
+remove load61 x15
+route 108 x98 load=523177568
+regions load=602710688
+close limit84 load77
+limit load109 4 255610743
+route 1 x50 10 load=635187800
+open limit57 79
+route x24q x71 3 load=673596592
+regions load=365814132
+remove x50 91
+network load=632153213
+route T3 T107 load=936223432
+critical load=800610457
+open T107 load37
+critical load=422641405
+route T107 limit115
+route x50 T3 1
+open x71 limit60
+network
+regions
+near limit85 2397249676134824
+route limit84 load61 load=539823751
+limit 19 x24 335133384
+regions
+road x15 T0 401483508408060 limit=921523564
+route x15 x99 1 load=478455442
+close T107 108
+road limit57 79 634491394152754 toll limit=624616661
+road limit115 74 776042497114248
+close 4 load27
+route load61 T45 load=381205434
+close T107 79
+regions load=994605819
+limit T45 x50 175609670
+remove limit84 x24
+route x50 load109
+limit x15 x78 none
+remove load1 74
+route x67 x50 2
+route T97 load1 load=751030445
+limit 74 limit115 995625391
+limit 4 91 918066442
+route 79 load109 load=620179767
+close T45 T45
+route 91 1 3 load=454882349
+limit 4 91 373634130
+road x22 limit31 245051690400306
+remove x15 load61
+limit x22 4 722602612
+near limit57 404726544921542 load=383867052
+open x64 load77
+road load1 x15 327101764885152 limit=976896035
+limit x22 4 none
+route x71 load77 1 load=147511275
+open T107 108
+road T0 limit84 836842459201240
+route x64 load13 load=661609379
+open 111 x50
+limit T39 x64 979875760
+road T45 T45 415807469005368 toll
+road 1 x24 553820476086650 limit=913497052
+limit x24 T39 807560362
+route x22 74 1 load=675123029
+route T3 load13 1 load=776438506
+route T3 limit85
+route x15 x64 load=568236929
+route limit115 x99 load=273118735
+route 108 T107 0
+regions load=644182887
+route T107 x64 load=639816535
+route 79 limit84 1 load=912299858
+route limit57 load13 load=229236384
+remove T0 load109
+route 79 74 3 load=797139988
+regions load=360802818
+route 4 4 load=553783238
+road T45 T45 4306586624473 limit=151949387
+close x64 T50
+limit limit57 T3 908094503
+close T107 79
+route 108 T3 0 load=391050131
+limit limit60 x71 566256629
+route limit31 load13 load=750566509
+route load13 x64
+near load61 3498986226742684
+near limit115 3243880300192551 load=943228078
+remove x71 79
+limit load1 load109 none
+route load109 x15 1 load=491610354
+route x78 4 2 load=591646596
+route x50 limit60 load=894649628
+remove limit31 x22
+close 79 108
+route 19 x22 2 load=220639214
+road x98 74 324679823611849 limit=88414884
+road x22 4 678454220753252 limit=851450776
+road load77 x64 101207837399607 limit=612602028
+critical
+limit x50 111 137057223
+critical load=99322689
+route T39 108 load=98586219
+network load=662530528
+route limit115 load77 load=119079259
+route 19 load37
+remove load27 4
+critical
+close 111 x50
+route T45 limit115 1 load=143143721
+limit load1 x15 944574886
+close T3 T0
+limit 4 load109 965476856
+remove 1 x24
+open x22 x50
+open x50 111
+road 4 load27 246002440656675 toll
+route limit84 x98 load=35967243
+limit x24 x64 580899000
+route x22 T50 0 load=13814848
+route x22 x64 load=670201935
+open x24 x64
+limit x15 T0 none
+network load=493437944
+limit 1 x24 none
+regions
+regions load=500000001
+regions load=1000000000
+regions load=1000000001
+critical
+critical load=500000001
+critical load=1000000000
+critical load=1000000001
+network
+network load=500000001
+network load=1000000000
+network load=1000000001

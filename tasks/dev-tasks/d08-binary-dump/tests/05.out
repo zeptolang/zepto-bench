@@ -1,0 +1,91 @@
+message 1:
+{}
+ok values=1 depth=1 sum=0
+message 2:
+error at byte 1: truncated
+message 3:
+error at byte 2: truncated
+message 4:
+{
+  0: 0
+}
+ok values=3 depth=1 sum=0
+message 5:
+error at byte 3: duplicate key
+message 6:
+{
+  -1: 1
+  0: 1
+}
+ok values=5 depth=1 sum=1
+message 7:
+{
+  -129: false
+  -2: false
+  -1: false
+  0: false
+  224: false
+}
+ok values=11 depth=1 sum=92
+message 8:
+error at byte 3: duplicate key
+message 9:
+{
+  -1: false
+  0: false
+}
+ok values=5 depth=1 sum=-1
+message 10:
+{
+  11: false
+  "": -15
+}
+ok values=5 depth=1 sum=-4
+message 11:
+error at byte 4: truncated
+message 12:
+error at byte 4: bad key
+message 13:
+error at byte 6: trailing bytes
+message 14:
+{
+  1: false
+  "1": false
+}
+ok values=5 depth=1 sum=1
+message 15:
+error at byte 4: duplicate key
+message 16:
+error at byte 4: duplicate key
+message 17:
+{
+  "": false
+  "A": false
+  "aa": false
+  "b": false
+}
+ok values=9 depth=1 sum=0
+message 18:
+error at byte 1: bad key
+message 19:
+error at byte 1: bad key
+message 20:
+error at byte 1: bad key
+message 21:
+error at byte 1: bad key
+message 22:
+error at byte 1: bad key
+message 23:
+error at byte 3: truncated
+message 24:
+error at byte 2: overlong varint
+message 25:
+error at byte 3: truncated
+message 26:
+error at byte 2: bad text
+message 27:
+error at byte 5: duplicate key
+message 28:
+error at byte 5: duplicate key
+message 29:
+error at byte 6: bad text

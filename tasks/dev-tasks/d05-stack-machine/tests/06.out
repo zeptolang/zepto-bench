@@ -1,0 +1,5 @@
+0
+error line 7: integer overflow
+steps 7 max 3
+stack: -9223372036854775808 -1
+memory: empty

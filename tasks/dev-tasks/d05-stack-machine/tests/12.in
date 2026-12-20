@@ -1,0 +1,22 @@
+        ; print factorials until it overflows
+main:   push 1
+next:   dup
+        call fact
+        print
+        push 1
+        add
+        jmp next
+fact:   dup             ; n -> n!
+        push 2
+        lt
+        jnz one
+        dup
+        push 1
+        sub
+        call fact
+        mul
+        ret
+one:    pop
+        push 1
+        ret
+---

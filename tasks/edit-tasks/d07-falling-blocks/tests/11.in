@@ -1,0 +1,15 @@
+7 10
+drop B
+drop B <<<<<<rl!
+garbage 5 3
+drop B <<<<<l!
+show
+drop B >>>>>rrr!
+drop B vvvvvvvvvvvvvvvvv>>
+show
+stats
+drop B !
+show
+drop I r!
+show
+stats

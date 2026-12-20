@@ -1,0 +1,1402 @@
+400
+0 0 0
+1 0 0
+3 -2 -8
+5 -2 -8
+7 -2 -8
+10 -2 -8
+11 -5 -5
+12 -5 3
+13 -5 3
+16 -1 -1
+17 -10 -5
+18 -10 -9
+20 -5 -15
+22 -5 -15
+25 -5 -15
+28 0 -8
+29 10 -16
+30 10 -16
+32 10 -16
+33 10 -16
+35 10 -16
+37 10 -16
+39 10 -16
+41 10 -16
+44 11 -19
+45 14 -25
+46 21 -33
+49 21 -33
+50 21 -33
+53 21 -33
+56 25 -42
+59 25 -42
+62 24 -35
+65 27 -28
+67 27 -28
+70 27 -28
+71 27 -28
+73 27 -28
+74 34 -36
+75 34 -36
+77 34 -36
+80 34 -36
+83 29 -27
+85 37 -30
+88 37 -30
+89 34 -26
+91 34 -26
+94 27 -34
+95 27 -34
+98 18 -44
+101 12 -40
+102 16 -43
+104 16 -43
+106 16 -43
+108 16 -43
+109 13 -51
+110 13 -51
+113 11 -42
+116 10 -36
+117 5 -37
+120 5 -37
+122 4 -31
+123 4 -31
+124 4 -31
+125 4 -31
+127 13 -40
+128 13 -40
+130 8 -33
+132 8 -33
+135 8 -33
+138 5 -24
+141 5 -24
+144 5 -24
+145 5 -24
+146 5 -29
+147 15 -29
+148 15 -29
+150 15 -29
+153 15 -29
+156 5 -38
+157 5 -38
+160 13 -46
+163 13 -46
+164 13 -46
+166 13 -46
+168 10 -47
+171 10 -47
+172 10 -47
+173 10 -47
+176 10 -47
+179 20 -42
+180 19 -36
+182 19 -36
+184 19 -36
+186 27 -45
+188 27 -45
+190 17 -43
+193 17 -43
+194 17 -43
+197 10 -38
+198 7 -46
+199 7 -46
+201 7 -46
+202 7 -46
+205 7 -46
+208 7 -46
+209 9 -54
+212 9 -54
+215 6 -50
+216 13 -59
+217 13 -59
+218 13 -59
+220 13 -59
+223 19 -49
+224 29 -51
+227 23 -48
+230 18 -53
+233 17 -44
+236 17 -44
+238 17 -44
+240 17 -44
+241 17 -44
+242 17 -44
+245 16 -35
+248 16 -35
+251 16 -35
+252 16 -35
+253 25 -35
+256 16 -32
+258 16 -32
+259 20 -22
+261 20 -22
+264 29 -13
+265 29 -13
+267 29 -13
+270 29 -13
+272 29 -13
+274 33 -8
+275 33 -8
+278 33 -8
+281 28 0
+284 28 0
+285 28 0
+286 28 0
+289 28 0
+290 28 0
+292 28 0
+295 20 7
+297 20 7
+299 20 7
+300 20 7
+301 12 11
+303 21 8
+304 13 -2
+307 13 -2
+308 13 -2
+310 13 -2
+313 13 -2
+314 13 -2
+315 13 -2
+317 13 -2
+320 13 -2
+322 13 -2
+324 15 -2
+325 7 8
+326 7 8
+328 7 8
+331 7 8
+333 16 12
+336 17 12
+338 10 12
+339 10 12
+340 17 5
+342 17 5
+345 16 14
+347 16 14
+349 16 14
+350 16 14
+353 12 13
+354 12 13
+356 3 16
+359 -7 26
+361 -7 26
+362 -7 26
+364 -7 26
+367 -7 26
+370 -7 26
+373 -7 26
+375 -10 25
+378 -4 27
+381 5 28
+382 3 31
+385 -3 39
+388 -3 39
+390 -3 30
+391 -3 30
+394 -5 33
+395 -5 33
+397 -5 33
+398 -5 33
+401 -5 33
+402 -3 40
+405 -3 40
+407 -3 40
+410 -3 40
+413 5 31
+415 5 31
+417 5 31
+418 9 34
+421 9 34
+423 12 25
+426 6 30
+429 6 30
+431 16 32
+433 16 32
+436 24 24
+439 24 24
+442 33 24
+445 33 24
+448 33 24
+451 25 17
+454 25 17
+456 25 17
+457 25 17
+459 28 23
+461 36 17
+464 36 17
+467 34 9
+470 32 16
+473 41 14
+476 41 14
+479 41 14
+482 41 14
+485 32 16
+486 32 25
+489 30 32
+492 30 32
+495 35 40
+498 35 40
+499 33 37
+500 33 37
+503 39 31
+505 39 31
+507 37 40
+509 37 40
+512 30 34
+513 30 34
+516 31 34
+518 31 34
+520 31 34
+521 26 25
+523 22 20
+525 22 20
+528 22 20
+530 22 20
+531 28 21
+532 28 21
+535 28 21
+536 20 22
+537 19 29
+538 27 25
+541 28 21
+542 28 21
+545 26 15
+548 26 15
+551 26 15
+554 26 15
+555 26 15
+557 28 11
+559 27 17
+560 20 7
+563 20 7
+565 20 7
+567 10 0
+568 10 0
+569 10 0
+570 13 -8
+573 13 -8
+574 13 -8
+575 11 -16
+576 1 -21
+578 -8 -15
+579 0 -5
+580 0 -5
+583 0 -5
+584 -9 -14
+587 -9 -14
+589 -9 -14
+592 -9 -14
+594 -9 -14
+595 -9 -14
+597 -9 -14
+599 1 -6
+601 1 -6
+603 1 -6
+604 1 -6
+605 11 -7
+607 11 -7
+610 11 -7
+611 6 -14
+612 1 -4
+615 1 -4
+617 1 -4
+618 -3 4
+621 -5 8
+622 -5 8
+623 -5 8
+625 -5 8
+627 -1 12
+630 -1 12
+631 4 10
+633 14 16
+635 5 19
+637 5 19
+639 15 25
+640 15 25
+641 15 25
+643 15 25
+644 14 15
+646 8 11
+647 8 11
+648 17 12
+650 19 22
+653 19 22
+656 26 24
+659 26 24
+660 23 28
+661 16 30
+663 26 37
+664 26 37
+667 24 42
+669 25 41
+671 25 41
+674 25 41
+676 25 41
+679 15 38
+680 15 38
+681 15 38
+684 21 37
+687 21 37
+688 26 38
+689 26 38
+690 26 38
+692 17 40
+694 9 46
+696 9 46
+699 -1 46
+701 -1 46
+704 -1 46
+706 8 46
+709 8 46
+711 4 40
+714 4 40
+717 4 40
+720 4 40
+723 4 40
+724 10 40
+725 10 40
+727 5 37
+728 5 37
+731 13 31
+732 13 31
+734 13 31
+737 12 36
+738 12 36
+739 12 36
+741 12 36
+743 8 37
+744 8 37
+745 -1 34
+747 -3 28
+748 -3 28
+751 -3 28
+754 6 38
+757 6 38
+759 6 38
+760 7 28
+763 7 28
+766 7 28
+769 7 28
+770 2 20
+772 11 13
+775 21 10
+776 21 10
+777 21 10
+779 21 10
+782 21 10
+784 21 10
+785 21 10
+787 13 1
+788 19 8
+790 19 8
+791 24 17
+793 24 17
+796 24 17
+799 24 17
+801 15 20
+804 15 16
+806 15 16
+809 20 12
+1000
+after 1460.05
+at 135
+speed
+at 522
+after 621.47
+after 992.1
+after 1450.07
+after 649.52
+at 285
+at 176
+at 439
+speed
+at 774
+at 135
+travel 356 613
+travel 421 706
+travel 290 513
+after 570.26
+at 579
+near -29 -1
+speed
+speed
+at 222
+travel 391 659
+after 763.12
+after 341.05
+travel 168 656
+at 201
+at 744
+after 156.28
+after 333.19
+after 956.73
+at 265
+travel 347 619
+at 149
+near 39 45
+travel 164 592
+travel 102 429
+near -4 -22
+after 390.32
+at 493
+at 330
+speed
+after 1440.36
+travel 332 557
+after 1079.94
+travel 208 748
+after 692.2
+at 713
+travel 397 548
+near 27 -32
+at 643
+at 18
+near 3 4
+travel 67 709
+near -33 -9
+after 103.80
+speed
+speed
+speed
+at 664
+near -6 20
+travel 426 705
+speed
+near 20 8
+speed
+travel 11 736
+speed
+speed
+speed
+after 0
+near -24 -25
+travel 77 113
+near 10 3
+near -19 23
+travel 44 265
+at 688
+travel 191 275
+near 50 78
+near 9 24
+travel 246 420
+at 451
+after 5.31
+at 361
+after 681.47
+at 772
+after 1408.41
+travel 49 799
+at 759
+at 615
+travel 17 60
+travel 541 605
+at 426
+speed
+speed
+travel 75 661
+near -4 -38
+near 62 22
+near 4 22
+at 457
+travel 2 68
+after 1292.37
+after 39.45
+at 603
+travel 35 216
+after 282.88
+near 8 -14
+at 25
+at 40
+travel 45 521
+at 732
+travel 138 693
+speed
+at 651
+at 261
+near 41 -7
+near 1 -41
+at 663
+at 114
+after 81.11
+near -25 17
+travel 187 651
+travel 207 474
+at 500
+near -14 20
+speed
+after 704.87
+at 631
+at 283
+travel 195 323
+near 56 11
+near 26 5
+at 454
+after 660.23
+after 49.05
+near -5 -66
+after 919.68
+after 1167.27
+travel 313 788
+at 632
+travel 644 772
+at 157
+after 952.97
+after 1301.43
+after 635.76
+after 178.28
+after 77.54
+at 692
+at 82
+travel 637 664
+near 9 -16
+after 1421.01
+travel 15 351
+near 25 -5
+travel 627 763
+after 115.54
+travel 264 748
+at 321
+after 79.81
+travel 39 769
+at 792
+at 595
+near 51 25
+travel 450 699
+near 60 -18
+speed
+travel 172 364
+at 506
+at 639
+at 35
+near 54 16
+at 613
+at 45
+after 1294.16
+travel 150 599
+after 685.67
+travel 165 614
+at 227
+after 1035.51
+after 1095.96
+travel 55 783
+speed
+after 1135.9
+after 37.53
+at 424
+at 62
+at 217
+travel 252 258
+at 195
+near -19 40
+at 465
+at 732
+travel 575 727
+at 51
+speed
+travel 163 749
+travel 309 409
+after 393.7
+at 720
+after 1335.20
+near -13 -20
+travel 194 365
+travel 279 608
+after 1443.76
+near 8 -61
+after 1277.34
+after 296.78
+travel 252 538
+travel 2 24
+near -22 36
+near 34 -13
+near -38 -13
+near -14 31
+travel 286 415
+speed
+at 370
+at 209
+after 1197.93
+at 258
+at 249
+travel 542 809
+near 33 -14
+after 1371.71
+after 391.77
+after 1325.36
+near -23 13
+at 599
+after 784.17
+travel 281 370
+after 1461.99
+at 267
+after 1124.76
+near 43 -71
+at 790
+travel 5 326
+after 914.65
+after 718.73
+after 971.12
+near 21 2
+near 1 -8
+at 754
+after 1389.61
+after 1432.05
+near -2 -65
+travel 314 758
+speed
+after 322.45
+speed
+near 2 28
+travel 12 636
+speed
+at 629
+near 4 33
+after 1202.43
+near 16 6
+travel 368 453
+at 388
+near -24 -5
+speed
+at 197
+near -32 36
+at 79
+at 259
+at 530
+travel 454 788
+near 1 11
+after 792.51
+at 307
+near -21 15
+at 41
+at 376
+travel 347 785
+near -11 24
+at 106
+travel 124 720
+after 901.86
+after 666.26
+travel 179 650
+travel 385 397
+travel 426 680
+at 557
+at 407
+travel 31 52
+travel 452 782
+after 570.23
+at 13
+after 414.92
+speed
+travel 509 568
+at 354
+after 61.77
+after 1011.18
+speed
+after 1335.36
+speed
+at 749
+at 605
+after 91.91
+travel 354 580
+after 1305.51
+at 288
+at 563
+after 98.5
+travel 660 773
+travel 230 333
+travel 7 433
+speed
+at 120
+travel 632 790
+travel 750 789
+after 632.87
+after 992.3
+at 738
+after 87.06
+travel 256 521
+travel 362 483
+speed
+travel 445 744
+speed
+travel 347 775
+travel 292 422
+after 260.97
+travel 530 618
+at 199
+after 377.42
+at 342
+after 1380.77
+after 808.4
+speed
+travel 152 457
+travel 377 521
+travel 53 252
+at 217
+travel 144 275
+travel 423 680
+after 1131.85
+travel 210 524
+speed
+at 623
+travel 76 630
+after 701.92
+travel 12 599
+after 94.07
+travel 105 470
+travel 179 189
+at 176
+after 427.8
+after 637.71
+travel 286 802
+at 294
+speed
+speed
+at 656
+travel 449 527
+travel 5 80
+travel 145 301
+at 494
+travel 184 278
+after 1171.13
+travel 45 74
+after 1443.08
+after 91.12
+at 120
+travel 448 465
+travel 241 522
+travel 610 741
+travel 587 804
+after 782.60
+at 658
+speed
+after 46.5
+at 125
+after 1422.84
+at 614
+speed
+travel 244 589
+after 1247.98
+at 190
+after 775.38
+travel 391 639
+after 387.93
+at 139
+after 1061.96
+after 423.3
+after 1032.56
+speed
+at 530
+after 1335.95
+after 1428.49
+after 693.45
+travel 104 325
+after 901.35
+travel 91 722
+after 102.52
+travel 326 678
+at 108
+speed
+travel 50 526
+at 141
+after 1339.05
+at 563
+travel 48 92
+after 852.84
+at 156
+at 683
+speed
+after 1027.87
+after 1070.67
+travel 6 506
+after 835.04
+travel 210 320
+travel 53 247
+travel 727 796
+travel 572 774
+travel 153 378
+at 617
+travel 262 501
+travel 62 156
+after 1094.94
+speed
+travel 557 678
+after 1328.34
+travel 9 119
+at 381
+after 1231.66
+travel 71 511
+at 769
+speed
+travel 228 634
+travel 75 83
+after 366.13
+at 530
+travel 51 776
+at 680
+at 3
+at 285
+at 297
+at 218
+travel 444 784
+at 551
+after 403.07
+travel 715 762
+after 370.76
+at 601
+travel 286 420
+travel 149 396
+at 495
+after 951.91
+after 600.81
+travel 492 748
+after 475.81
+after 17.24
+after 160.66
+travel 597 774
+travel 275 300
+at 289
+after 872.84
+after 1213.89
+at 441
+at 110
+travel 79 492
+travel 496 766
+travel 555 576
+travel 441 601
+travel 664 742
+travel 23 452
+travel 239 451
+after 1096
+at 742
+after 118.51
+at 663
+after 123.76
+at 801
+at 16
+after 150.2
+at 536
+at 72
+travel 29 711
+travel 123 465
+speed
+travel 462 633
+travel 184 496
+at 60
+travel 212 337
+at 217
+at 775
+at 557
+after 410.44
+after 340.93
+after 1120.13
+travel 62 199
+travel 12 642
+travel 172 236
+after 1365.66
+travel 492 589
+travel 373 473
+after 697.96
+travel 224 751
+at 380
+speed
+at 350
+travel 275 568
+at 576
+travel 128 636
+after 668.02
+travel 11 250
+at 809
+at 528
+at 114
+at 196
+travel 653 702
+speed
+after 1433.65
+travel 144 373
+at 166
+after 949.81
+after 991.82
+at 94
+travel 168 739
+speed
+after 436.13
+after 506.73
+travel 102 389
+at 463
+travel 230 473
+at 734
+speed
+travel 521 587
+after 753.60
+at 513
+after 353.91
+after 1363.97
+travel 64 486
+travel 166 609
+after 363.26
+travel 15 250
+travel 71 220
+at 304
+after 416.19
+after 150.29
+after 936.2
+after 796.33
+travel 13 43
+after 264.49
+at 571
+travel 16 37
+at 105
+at 325
+at 328
+after 162.38
+after 39.75
+travel 236 338
+travel 739 778
+at 738
+at 48
+at 462
+after 415.82
+at 360
+after 607.18
+at 658
+at 25
+travel 46 712
+speed
+at 29
+at 585
+after 88.44
+at 291
+at 63
+after 762.87
+travel 127 543
+at 144
+travel 618 704
+travel 483 521
+after 23.15
+at 487
+travel 163 720
+after 414.63
+at 106
+at 136
+after 1136.71
+at 728
+at 439
+after 1229.04
+speed
+travel 96 290
+after 313.38
+at 701
+travel 337 487
+travel 102 599
+travel 163 804
+after 901.31
+after 355.38
+after 598.47
+after 1440.15
+at 280
+after 542.04
+speed
+speed
+after 265.39
+at 791
+at 70
+at 264
+at 684
+travel 233 238
+at 222
+after 268.14
+travel 16 533
+at 440
+speed
+after 717.62
+after 490.63
+at 638
+speed
+at 353
+travel 75 649
+after 927.35
+at 121
+speed
+after 779.74
+at 147
+after 932.42
+at 699
+at 153
+at 103
+travel 467 496
+travel 326 492
+at 310
+travel 80 191
+travel 125 637
+after 18.01
+travel 132 436
+travel 253 613
+travel 347 642
+after 390.15
+at 106
+travel 605 623
+after 1443.1
+travel 11 535
+at 633
+at 493
+after 707.25
+after 1142.23
+travel 209 212
+at 567
+after 226.81
+after 1203.56
+after 295.26
+after 699.99
+speed
+at 121
+at 12
+at 163
+after 221.82
+travel 80 267
+travel 418 502
+speed
+after 119.02
+travel 322 790
+travel 312 597
+at 423
+after 257.2
+after 996.88
+at 125
+after 563.37
+after 599.81
+after 680.05
+after 1129.74
+after 69.75
+travel 108 281
+at 246
+at 467
+travel 168 523
+at 605
+travel 516 652
+speed
+at 264
+after 1113.57
+at 313
+travel 25 91
+travel 307 520
+travel 144 345
+at 345
+after 304.67
+travel 759 793
+travel 611 785
+after 188.3
+after 1429.68
+at 673
+speed
+after 1429.53
+after 1178.07
+after 1262.33
+at 238
+at 471
+at 699
+at 295
+at 290
+after 307.1
+after 279.12
+travel 278 755
+after 270.53
+travel 295 662
+travel 148 263
+after 617.21
+after 833.23
+speed
+travel 380 772
+travel 89 281
+after 1259.12
+after 598.97
+after 722.80
+travel 241 400
+at 166
+travel 420 744
+after 1291.9
+at 324
+travel 161 678
+at 698
+after 853.54
+travel 544 755
+after 1030.24
+at 512
+after 997.13
+speed
+travel 249 415
+after 1301.45
+after 860.39
+after 1316.93
+at 650
+after 1159.77
+after 934.80
+after 170.26
+after 1430.40
+after 1048.77
+travel 378 644
+at 303
+at 537
+at 594
+after 1443.69
+at 240
+at 10
+after 1354.43
+at 40
+at 7
+after 1337.07
+travel 14 709
+travel 156 570
+after 894.53
+after 49.66
+travel 180 264
+after 1222.61
+travel 251 703
+after 490.75
+at 34
+at 601
+travel 146 799
+after 305.4
+travel 601 648
+after 1465.77
+at 26
+travel 426 705
+after 1003.95
+after 1364.88
+travel 418 566
+at 116
+travel 128 433
+after 468.6
+at 190
+after 1204.85
+after 1320.69
+after 1272.97
+at 423
+travel 206 586
+at 369
+at 522
+at 188
+travel 594 770
+after 1388.65
+travel 109 170
+at 255
+at 557
+at 155
+travel 498 803
+after 37.7
+after 812.71
+at 23
+at 721
+after 477.83
+at 310
+after 692.28
+after 318.43
+at 347
+travel 46 387
+travel 215 662
+travel 7 585
+after 148.59
+speed
+at 569
+travel 32 402
+at 714
+travel 499 715
+at 587
+after 875.08
+speed
+at 362
+after 603.33
+travel 164 550
+travel 17 579
+after 1250.3
+at 112
+at 627
+after 454.10
+after 1372.16
+at 338
+after 291.52
+at 545
+travel 10 62
+speed
+speed
+at 308
+after 373.63
+at 237
+speed
+at 58
+at 690
+at 342
+at 661
+travel 137 168
+after 814.28
+travel 142 344
+travel 401 689
+travel 290 405
+after 841.81
+at 113
+travel 93 744
+travel 98 470
+at 364
+at 459
+travel 315 569
+travel 257 676
+after 359.07
+after 727.84
+speed
+after 575.05
+travel 611 694
+speed
+at 706
+after 947.44
+after 1422.08
+at 584
+after 405.95
+after 459.57
+travel 744 757
+travel 429 749
+after 689.03
+after 1348.54
+after 639.4
+at 415
+travel 258 301
+at 357
+after 785.62
+at 798
+travel 258 426
+after 166.84
+travel 7 350
+after 451.62
+at 516
+travel 387 551
+at 641
+at 548
+travel 47 471
+at 123
+after 651.45
+after 897.77
+travel 605 633
+after 42.11
+after 998.01
+after 817.20
+travel 186 192
+travel 574 728
+travel 110 122
+at 563
+travel 225 242
+after 1351.14
+at 693
+after 683.25
+at 668
+at 239
+travel 198 746
+travel 613 745
+travel 362 683
+at 308
+after 998.59
+travel 57 741
+after 852.79
+travel 41 57
+travel 53 709
+at 671
+after 1358.53
+after 978.09
+travel 82 736
+speed
+at 173
+after 1365.64
+after 1127.5
+speed
+speed
+travel 30 202
+at 45
+travel 418 692
+travel 515 648
+speed
+travel 283 377
+after 947.31
+travel 308 404
+travel 205 263
+after 1188.01
+speed
+after 1054.67
+at 128
+travel 286 358
+travel 16 267
+at 709
+travel 487 659
+at 525
+after 564.71
+travel 149 466
+at 20
+at 304
+travel 648 806
+at 258
+after 1292.72
+speed
+after 923.38
+after 475.69
+travel 2 207
+travel 65 755
+travel 14 353
+at 212
+after 546.46
+after 384.97
+travel 747 809
+after 1002.46
+at 437
+after 817.57
+at 694
+after 1400.88
+travel 513 729
+at 539
+after 86.39
+after 1058.61
+after 338.72
+travel 320 766
+travel 88 101
+travel 15 724
+travel 119 730
+after 726.70
+at 208
+after 1120.25
+at 273
+after 1375.05
+at 559
+after 719.27
+at 495
+at 610
+at 36
+at 687
+at 46
+after 160.15
+after 1139.47
+after 1031.40
+after 873.56
+after 1413.79
+after 439.14
+at 589
+after 1222.34
+travel 402 426
+travel 607 799
+after 483.8
+after 971
+travel 13 131
+speed
+at 236
+after 0
+travel 41 292
+after 582.86
+at 516
+travel 117 255
+travel 14 526
+at 567
+travel 50 93
+at 399
+at 188
+travel 155 641
+travel 116 788
+travel 344 658
+after 1310.39
+travel 498 546
+after 782.11
+after 630

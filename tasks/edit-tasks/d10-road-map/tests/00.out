@@ -1,0 +1,10 @@
+460: Oslo > Bergen
+460: Oslo > Bergen
+520: Oslo > Hamar > Bergen
+no route
+none
+Bergen-Hamar Hamar-Oslo
+regions 2: 2/Hamar 1/Bergen
+network 2 580
+Bergen=460
+error: no road Oslo Lom

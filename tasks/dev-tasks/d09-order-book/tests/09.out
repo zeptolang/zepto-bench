@@ -1,0 +1,131 @@
+open a0 10
+pending s1
+pending s2
+cancelled s2 6
+open X4 10
+open Y5 6
+killed X6
+open a7 7
+pending s8
+open a9 32
+open b10 6
+pending s11
+open X12 7
+pending s13
+reduced b10 4
+pending s15
+open a16 2
+cancelled b10 4
+trade Y5 a18 6 23
+triggered s1
+trade s1 X4 3 26
+triggered s8
+trade s8 X4 7 26
+expired s8 3
+triggered s13
+expired s13 2
+open Y19 9
+expired b20 3
+S -
+B 23 7 1
+B 21 10 1
+B 20 39 2
+B 19 9 1
+trade a7 Y22 5 23
+reject s2 not active
+cancelled s15 3
+trade a7 Y25 2 23
+trade a0 Y25 2 21
+order a9 open filled 0 remaining 32
+S -
+B 21 8 1
+B 20 39 2
+trade a0 a28 8 21
+open a28 2
+pending s29
+trades 7 volume 33 notional 769 last 21 vwap 23.3030
+S 21 2 1
+B 20 39 2
+B 19 9 1
+B 16 2 1
+trade b32 a28 2 21
+open b32 3
+open a33 2
+trades 8 volume 35 notional 811 last 21 vwap 23.1714
+reject Y35 would trade
+pending s36
+pending s37
+open b38 6
+open X39 10
+pending s40
+killed a41
+trade b32 b42 3 22
+trade a9 b42 4 20
+open Y43 5
+reject s15 not active
+expired X45 6
+order X45 cancelled filled 0 remaining 0
+trade Y43 a47 2 22
+open b48 5
+killed a49
+open b50 3
+trade a51 a33 2 23
+expired a51 2
+cancelled a16 2
+open b53 3
+open b38 6
+open X55 1
+open b56 5
+pending s57
+reject s1 not active
+open b59 6
+pending s60
+expired b61 10
+open a62 1
+pending s63
+triggered s63
+expired s63 1
+open Y64 9
+open a65 4
+open a66 7
+pending s67
+open a68 7
+order a9 open filled 4 remaining 28
+trade b38 Y70 2 25
+triggered s29
+trade s29 a65 4 26
+trade s29 a66 1 28
+triggered s36
+trade s36 a66 1 28
+triggered s40
+trade s40 a66 5 28
+triggered s67
+expired s67 3
+open X71 3
+open b72 8
+trade b38 X73 4 25
+pending s74
+triggered s74
+expired s74 6
+pending s75
+expired b76 3
+open b77 1
+killed b78
+S 25 1 1
+B 23 9 1
+B 22 4 2
+B 21 5 1
+B 20 45 3
+S 25 1 1
+B 23 9 1
+B 22 4 2
+B 21 5 1
+B 20 45 3
+B 19 9 1
+B 17 10 2
+B 16 6 1
+B 15 8 1
+B 14 4 2
+B 13 3 1
+B 12 5 1
+trades 18 volume 63 notional 1497 last 25 vwap 23.7619

@@ -1,0 +1,7 @@
+const one 1
+l: const two 2
+ push one
+ const three 3
+ pop
+ jmp l
+---

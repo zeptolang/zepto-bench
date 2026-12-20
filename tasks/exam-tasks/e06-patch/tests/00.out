@@ -1,0 +1,21 @@
+modify poem.txt
+hunk 1 ok offset 1
+hunk 2 ok offset 1 fuzz 1
+delete old.cfg
+hunk 1 ok
+create new.txt
+hunk 1 ok
+modify nothing.txt
+error: no such file
+file new.txt 2
+hello
+
+file poem.txt 8
+zero
+one
+TWO
+three
+four
+five
+five and a half
+six

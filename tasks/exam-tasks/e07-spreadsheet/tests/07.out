@@ -1,0 +1,245 @@
+65
+(empty)
+(empty)
+91
+(empty)
+(empty)
+#REF!
+-6
+65
+(empty)
+(empty)
+(empty)
+(empty)
+|||
+|||
+#CYCLE!|||
+|91|#CYCLE!|
+|65||
+91|#REF!|#CYCLE!|
+(empty)
+=IF(IF(2,#REF!,C4),2,D2*$A$1)
+(empty)
+(empty)
+|||
+|||#CYCLE!
+#CYCLE!||total sum|
+|91|#CYCLE!|
+|65||
+42|#REF!|#CYCLE!|15
+91
+42
+(empty)
+65
+(empty)
+(empty)
+=SUM(B$6:A5)
+error: bad formula
+=A2+-"B,)"
+error: bad formula
+error: bad formula
+(empty)
+(empty)
+||58|#REF!
+|60||#REF!
+#VALUE!|65||#VALUE!
+-9|||
+|||
+|#VALUE!||65
+=SUM(A5:D$5,$B3:B3)-7
+(empty)
+||58|0
+|60||#REF!
+#VALUE!|65||-8
+-9|#CYCLE!||
+|||
+|#VALUE!||65
+(empty)
+error: bad formula
+error: bad formula
+#CYCLE!
+=65
+(empty)
+(empty)
+#REF!
+(empty)
+=(B5<=A4/1)
+#REF!
+=65
+-9
+(empty)
+error: bad formula
+=10+B1-(#REF!>="")
+-9
+error: bad formula
+#REF!|#CYCLE!|total sum|1
+|#REF!||#CYCLE!
+-9|65||-8
+0|#CYCLE!|#REF!|
+0||#REF!|
+#CYCLE!||7|#REF!
+0
+=65
+|||
+#REF!|#CYCLE!|total sum|1
+|#REF!||#CYCLE!
+-9|65||-8
+0|#CYCLE!|#REF!|
+0||#REF!|
+|||
+#REF!|#CYCLE!|total sum|1
+|#REF!||#CYCLE!
+-9|65||-8
+0|#CYCLE!|#REF!|
+0||#REF!|
+1
+-9
+error: bad formula
+|||
+#REF!|#CYCLE!|total sum|1
+|#REF!||#CYCLE!
+-9|65||-8
+0|#CYCLE!|#REF!|
+0||#REF!|
+#REF!
+error: bad formula
+|||
+|||
+#CYCLE!|#CYCLE!|a|1
+|#REF!|13|#CYCLE!
+-9|65|#CYCLE!|
+0|#CYCLE!|#CYCLE!|
+=IF($B4,COUNT(C5:C$5),2)
+||-9|
+|||
+2|156|a|1
+|0|13|#REF!
+-9|65||
+0||2|
+||-9|
+|||
+2|156|a|1
+|0|13|#REF!
+-9|65||
+0||2|
+(empty)
+2
+(empty)
+=A8
+||-9|
+#CYCLE!|||
+2|82|a|1
+2|0|13|#REF!
+80|-9||
+0||2|
+(empty)
+10||-9|
+#CYCLE!|||
+2|#CYCLE!|a|1
+2|0|13|#CYCLE!
+80|-9||
+1||#CYCLE!|
+error: bad formula
+10||-9|
+#CYCLE!|||
+2|#CYCLE!|a|1
+2|0|13|#CYCLE!
+80|-9||
+1||#CYCLE!|
+1
+error: bad formula
+=IF($C1,SUM(1),(2=2))
+2
+#DIV/0!|7|-9|
+#CYCLE!|||
+2|#DIV/0!|a|#CYCLE!
+2|0|13|#DIV/0!
+80|2||
+#CYCLE!||#CYCLE!|
+(empty)
+#DIV/0!|7|-9|
+#CYCLE!|||
+2|#DIV/0!|a|#CYCLE!
+2|0|13|#DIV/0!
+80|2||
+#CYCLE!||#CYCLE!|
+(empty)
+(empty)
+error: bad formula
+=IF(B3,"B,)",(D$1>=B3))
+=2
+-9
+#DIV/0!
+error: bad formula
+error: bad formula
+(empty)
+(empty)
+error: bad formula
+59
+=2
+=SUM(B2:$B3,B3:$A$2)
+80
+|46|#REF!|
+B,)|0|#VALUE!|
+30|7||44
+44|#REF!|#CYCLE!|
+||#REF!|
+|#VALUE!|80|
+=SUM(B4:C$2)+#REF!+#REF!
+error: bad formula
+30
+46
+#VALUE!
+7
+46
+|-1|-46|
+B,)|0|#VALUE!|
+30|7||44
+44||#CYCLE!|
+||#REF!|
+|#CYCLE!|80|
+=#REF!
+(empty)
+-1
+(empty)
+error: bad formula
+error: bad formula
+=#REF!-IF("a b",7,3)
+(empty)
+-1
+(empty)
+(empty)
+|-1|#REF!|70
+#REF!|#REF!|#VALUE!|#CYCLE!
+#CYCLE!||#REF!|
+|#CYCLE!|80|
+0||#REF!|
+#REF!||7|55
+(empty)
+=(70)
+0
+#REF!
+#CYCLE!
+(empty)
+#CYCLE!
+=(2*"a b"<#REF!-#REF!)
+#VALUE!
+=0
+(empty)
+#CYCLE!
+(empty)
+#CYCLE!
+#VALUE!|-3|#CYCLE!|70
+#CYCLE!|#REF!|#VALUE!|#CYCLE!
+#VALUE!|||
+#CYCLE!|#CYCLE!|0|
+|#CYCLE!|80|#CYCLE!
+0||80|
+#VALUE!
+(empty)
+10||#CYCLE!|70
+37|#REF!|1.5|-7
+#CYCLE!|37|0|
+|-13|#CYCLE!|#CYCLE!
+0||80|
+#REF!||#VALUE!|-13

@@ -1,0 +1,18 @@
+open a 1000000000
+trade b a 999999998 1000000
+trade c a 1 1000000
+S 1000000 1 1
+B -
+trade d a 1 1000000
+open d 4
+order a filled filled 1000000000 remaining 0
+trades 3 volume 1000000000 notional 1000000000000000 last 1000000 vwap 1000000.0000
+trade d e 4 1000000
+open e 999999996
+trade f e 400000000 3
+trade f e 400000000 3
+trade f e 199999996 3
+open f 4
+S -
+B 4 4 1
+trades 7 volume 2000000000 notional 1000003003999988 last 3 vwap 500001.5020

@@ -1,0 +1,23 @@
+message 1:
+[
+  1
+  [
+    true
+    null
+  ]
+]
+ok values=5 depth=2 sum=1
+message 2:
+{
+  10: "a"@[
+    "a"
+  ]
+  "b": {}
+}
+ok values=7 depth=2 sum=10
+message 3:
+error at byte 2: truncated
+message 4:
+error at byte 1: bad label
+message 5:
+error at byte 3: trailing bytes

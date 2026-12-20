@@ -1,0 +1,7 @@
+error line 1: wrong operand count
+error line 2: bad label
+error line 3: undefined label nowhere
+error line 4: unknown instruction Push
+error line 5: duplicate label start
+error line 6: bad operand 256
+failed: 6

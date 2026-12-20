@@ -1,0 +1,4 @@
+main.zepto:3:1: error: statements must be inside a function
+    UNDER = "stack underflow"
+    ^
+    help: put it inside `fn main() { ... }`

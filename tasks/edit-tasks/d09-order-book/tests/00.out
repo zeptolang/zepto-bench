@@ -1,0 +1,15 @@
+open a 10
+open b 3
+S 50 7 2
+B -
+trade c a 4 50
+trade c b 3 50
+trade c a 2 50
+S 50 2 1
+B -
+reduced a 3
+S 50 2 1
+B -
+order a open filled 6 remaining 3
+killed d
+trade e a 1 50

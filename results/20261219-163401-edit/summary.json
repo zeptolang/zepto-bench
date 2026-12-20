@@ -1,0 +1,201 @@
+{
+  "overall": [
+    {
+      "model": "claude-haiku-5-5@high",
+      "lang": "go",
+      "n": 36,
+      "pass@1": 1.0,
+      "pass@1_ci95": [
+        0.9035781695514236,
+        1.0
+      ],
+      "solved@3": 1.0,
+      "solved@3_ci95": [
+        0.9035781695514236,
+        1.0
+      ],
+      "avg_attempts_when_solved": 1.0,
+      "first_attempt": {
+        "pass": 36
+      },
+      "avg_output_tokens": 12751.166666666666,
+      "excluded": 0
+    },
+    {
+      "model": "claude-haiku-5-5@high",
+      "lang": "zepto",
+      "n": 36,
+      "pass@1": 0.9722222222222222,
+      "pass@1_ci95": [
+        0.8582996626496918,
+        0.9950797197044302
+      ],
+      "solved@3": 1.0,
+      "solved@3_ci95": [
+        0.9035781695514236,
+        1.0
+      ],
+      "avg_attempts_when_solved": 1.0277777777777777,
+      "first_attempt": {
+        "pass": 35,
+        "compile_error": 1
+      },
+      "avg_output_tokens": 13280.555555555555,
+      "excluded": 0
+    }
+  ],
+  "errors": {
+    "zepto": {
+      "compile": {
+        "syntax": 1
+      },
+      "runtime": {}
+    }
+  },
+  "tasks": {
+    "d05-stack-machine": {
+      "go": {
+        "first_try": 3,
+        "solved": 3,
+        "n": 3
+      },
+      "zepto": {
+        "first_try": 3,
+        "solved": 3,
+        "n": 3
+      }
+    },
+    "d07-falling-blocks": {
+      "go": {
+        "first_try": 3,
+        "solved": 3,
+        "n": 3
+      },
+      "zepto": {
+        "first_try": 3,
+        "solved": 3,
+        "n": 3
+      }
+    },
+    "d08-binary-dump": {
+      "go": {
+        "first_try": 3,
+        "solved": 3,
+        "n": 3
+      },
+      "zepto": {
+        "first_try": 3,
+        "solved": 3,
+        "n": 3
+      }
+    },
+    "d09-order-book": {
+      "go": {
+        "first_try": 3,
+        "solved": 3,
+        "n": 3
+      },
+      "zepto": {
+        "first_try": 3,
+        "solved": 3,
+        "n": 3
+      }
+    },
+    "d10-road-map": {
+      "go": {
+        "first_try": 3,
+        "solved": 3,
+        "n": 3
+      },
+      "zepto": {
+        "first_try": 3,
+        "solved": 3,
+        "n": 3
+      }
+    },
+    "e06-patch": {
+      "go": {
+        "first_try": 3,
+        "solved": 3,
+        "n": 3
+      },
+      "zepto": {
+        "first_try": 3,
+        "solved": 3,
+        "n": 3
+      }
+    },
+    "e07-spreadsheet": {
+      "go": {
+        "first_try": 3,
+        "solved": 3,
+        "n": 3
+      },
+      "zepto": {
+        "first_try": 3,
+        "solved": 3,
+        "n": 3
+      }
+    },
+    "e08-layout": {
+      "go": {
+        "first_try": 3,
+        "solved": 3,
+        "n": 3
+      },
+      "zepto": {
+        "first_try": 3,
+        "solved": 3,
+        "n": 3
+      }
+    },
+    "e09-sql": {
+      "go": {
+        "first_try": 3,
+        "solved": 3,
+        "n": 3
+      },
+      "zepto": {
+        "first_try": 2,
+        "solved": 3,
+        "n": 3
+      }
+    },
+    "e10-scheduler": {
+      "go": {
+        "first_try": 3,
+        "solved": 3,
+        "n": 3
+      },
+      "zepto": {
+        "first_try": 3,
+        "solved": 3,
+        "n": 3
+      }
+    },
+    "e11-terminal": {
+      "go": {
+        "first_try": 3,
+        "solved": 3,
+        "n": 3
+      },
+      "zepto": {
+        "first_try": 3,
+        "solved": 3,
+        "n": 3
+      }
+    },
+    "e12-resolver": {
+      "go": {
+        "first_try": 3,
+        "solved": 3,
+        "n": 3
+      },
+      "zepto": {
+        "first_try": 3,
+        "solved": 3,
+        "n": 3
+      }
+    }
+  }
+}

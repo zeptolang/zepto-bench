@@ -1,0 +1,50 @@
+cores 1 quantum 4
+proc p0 1 2
+lock m1
+prio 2
+run 8
+lock m2
+unlock m2
+proc Net1 13 1
+say 100%
+run 11
+run 11
+lock m1
+run 8
+run 12
+say 100%
+sleep 10
+unlock m1
+proc job2 5 2
+run 8
+lock m2
+run 10
+run 7
+run 8
+prio 2
+sleep 14
+run 2
+run 5
+prio 2
+unlock m2
+proc Net3 15 3
+lock m2
+run 6
+run 6
+unlock m2
+say step
+run 1
+prio 1
+sleep 8
+sleep 8
+run 11
+proc job4 17 2
+run 12
+prio 4
+lock m0
+run 3
+sleep 15
+prio 1
+run 8
+run 10
+unlock m0

@@ -1,0 +1,16 @@
+create h
+hunk 1 ok
+modify g
+hunk 1 ok
+delete f
+hunk 1 failed
+not deleted
+delete e
+hunk 1 ok
+file f 1
+
+file g 2
+a
+b
+file h 1 open
+h

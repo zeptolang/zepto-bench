@@ -1,0 +1,72 @@
+ push 3
+ push -626253139109
+ over
+ dup
+ push -2
+ mod
+ push -292
+ depth
+ over
+ push -502
+ lt
+ depth
+ neg
+ push 10
+ div
+ gt
+ push 86
+ storei
+L15: store 90
+ swap
+ push -2
+ div
+ over
+ push 109
+ loadi
+ not
+ neg
+ push 78
+ push 105
+ storei
+ sub
+ push 2
+ gt
+ push -6
+ neg
+L29: store 170
+ push 241
+ loadi
+ pop
+ neg
+ push 802
+ swap
+ push 3
+ mod
+ eq
+ neg
+ push -4
+ push 240
+ loadi
+ push -1000
+ div
+ add
+ swap
+ dup
+ pop
+ print
+ rot
+ push 614746265536
+ push -9
+ rot
+ add
+ lt
+ push -6
+ push 512492938842
+ depth
+ dup
+ print
+ swap
+ push 2
+ div
+ sub
+---

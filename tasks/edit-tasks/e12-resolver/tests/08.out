@@ -1,0 +1,32 @@
+ok 2
++ a 1.0.0
++ a_ 1.0.0
+a 1.0.0 by project
+a_ 1.0.0 by project
+ok 4
++ a1 1.0.0
++ z 1.0.0
+a 1.0.0 by project,z?
+a1 1.0.0 by project,z?
+a_ 1.0.0 by project
+z 1.0.0 by a?,a1,a_? (2.0.0 available)
+a 1.0.0 by project,z?
+a1 1.0.0 by z?
+a_ 1.0.0 by project
+z 1.0.0 by a?,a1,a_? (2.0.0 available)
+ok 2
+- a1 1.0.0
+- z 1.0.0
+a 1.0.0 by project
+a_ 1.0.0 by project
+ok 2
+- a_ 1.0.0
++ z 1.0.0
+a 1.0.0 by project,z?
+z 1.0.0 by project,a? (2.0.0 available)
+a 1.0.0 by z?
+z 1.0.0 by a? (2.0.0 available)
+ok 0
+- a 1.0.0
+- z 1.0.0
+nothing installed

@@ -1,0 +1,16 @@
+query 1
+name|level
+Dan|NULL
+Eve|low
+Cyd|low
+Bob|low
+Ann|high
+(5 rows)
+query 2
+dept|?|s|n
+dev|2|160|1
+ops|1|70|2
+NULL|0|NULL|0
+(3 rows)
+query 3
+error: column pay is not grouped

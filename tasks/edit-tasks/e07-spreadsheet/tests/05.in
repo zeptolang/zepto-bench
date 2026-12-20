@@ -1,0 +1,487 @@
+set A1 -37
+set A2 66
+set A3 16
+set A4 78
+set A5 -16
+set A6 97
+set A7 76
+set A8 55
+set A9 -7
+set A10 -23
+set A11 66
+set A12 33
+set A13 -39
+set A14 74
+set A15 -26
+set A16 79
+set A17 59
+set A18 -15
+set A19 4
+set A20 47
+set A21 64
+set A22 98
+set A23 4
+set A24 41
+set A25 65
+set A26 -14
+set A27 83
+set A28 29
+set A29 93
+set A30 23
+set A31 30
+set A32 -47
+set A33 43
+set A34 25
+set A35 69
+set A36 57
+set A37 -37
+set A38 41
+set A39 8
+set A40 16
+set A41 -23
+set A42 92
+set A43 75
+set A44 40
+set A45 30
+set A46 -46
+set A47 50
+set A48 -17
+set A49 -6
+set A50 42
+set A51 -3
+set A52 -27
+set A53 41
+set A54 -16
+set A55 -43
+set A56 32
+set A57 -48
+set A58 64
+set A59 -36
+set A60 -39
+set A61 53
+set A62 -3
+set A63 -50
+set A64 98
+set A65 2
+set A66 -45
+set A67 -19
+set A68 83
+set A69 45
+set A70 14
+set A71 54
+set A72 39
+set A73 61
+set A74 29
+set A75 89
+set A76 98
+set A77 33
+set A78 -41
+set A79 4
+set A80 -37
+set A81 21
+set A82 -10
+set A83 -25
+set A84 15
+set A85 15
+set A86 44
+set A87 -15
+set A88 94
+set A89 58
+set A90 52
+set A91 -1
+set A92 -44
+set A93 46
+set A94 39
+set A95 17
+set A96 -9
+set A97 -12
+set A98 -45
+set A99 20
+set A100 13
+set A101 52
+set A102 47
+set A103 -49
+set A104 14
+set A105 26
+set A106 -48
+set A107 -4
+set A108 27
+set A109 50
+set A110 -18
+set A111 73
+set A112 -47
+set A113 67
+set A114 -29
+set A115 -10
+set A116 -43
+set A117 40
+set A118 -32
+set A119 65
+set A120 -24
+set B1 =SUM(A$1:A1)
+set C1 =MAX(A1:B1)-MIN(A$1:$A1)
+copy B1 B2
+copy C1 C2
+copy B1 B3
+copy C1 C3
+copy B1 B4
+copy C1 C4
+copy B1 B5
+copy C1 C5
+copy B1 B6
+copy C1 C6
+copy B1 B7
+copy C1 C7
+copy B1 B8
+copy C1 C8
+copy B1 B9
+copy C1 C9
+copy B1 B10
+copy C1 C10
+copy B1 B11
+copy C1 C11
+copy B1 B12
+copy C1 C12
+copy B1 B13
+copy C1 C13
+copy B1 B14
+copy C1 C14
+copy B1 B15
+copy C1 C15
+copy B1 B16
+copy C1 C16
+copy B1 B17
+copy C1 C17
+copy B1 B18
+copy C1 C18
+copy B1 B19
+copy C1 C19
+copy B1 B20
+copy C1 C20
+copy B1 B21
+copy C1 C21
+copy B1 B22
+copy C1 C22
+copy B1 B23
+copy C1 C23
+copy B1 B24
+copy C1 C24
+copy B1 B25
+copy C1 C25
+copy B1 B26
+copy C1 C26
+copy B1 B27
+copy C1 C27
+copy B1 B28
+copy C1 C28
+copy B1 B29
+copy C1 C29
+copy B1 B30
+copy C1 C30
+copy B1 B31
+copy C1 C31
+copy B1 B32
+copy C1 C32
+copy B1 B33
+copy C1 C33
+copy B1 B34
+copy C1 C34
+copy B1 B35
+copy C1 C35
+copy B1 B36
+copy C1 C36
+copy B1 B37
+copy C1 C37
+copy B1 B38
+copy C1 C38
+copy B1 B39
+copy C1 C39
+copy B1 B40
+copy C1 C40
+copy B1 B41
+copy C1 C41
+copy B1 B42
+copy C1 C42
+copy B1 B43
+copy C1 C43
+copy B1 B44
+copy C1 C44
+copy B1 B45
+copy C1 C45
+copy B1 B46
+copy C1 C46
+copy B1 B47
+copy C1 C47
+copy B1 B48
+copy C1 C48
+copy B1 B49
+copy C1 C49
+copy B1 B50
+copy C1 C50
+copy B1 B51
+copy C1 C51
+copy B1 B52
+copy C1 C52
+copy B1 B53
+copy C1 C53
+copy B1 B54
+copy C1 C54
+copy B1 B55
+copy C1 C55
+copy B1 B56
+copy C1 C56
+copy B1 B57
+copy C1 C57
+copy B1 B58
+copy C1 C58
+copy B1 B59
+copy C1 C59
+copy B1 B60
+copy C1 C60
+copy B1 B61
+copy C1 C61
+copy B1 B62
+copy C1 C62
+copy B1 B63
+copy C1 C63
+copy B1 B64
+copy C1 C64
+copy B1 B65
+copy C1 C65
+copy B1 B66
+copy C1 C66
+copy B1 B67
+copy C1 C67
+copy B1 B68
+copy C1 C68
+copy B1 B69
+copy C1 C69
+copy B1 B70
+copy C1 C70
+copy B1 B71
+copy C1 C71
+copy B1 B72
+copy C1 C72
+copy B1 B73
+copy C1 C73
+copy B1 B74
+copy C1 C74
+copy B1 B75
+copy C1 C75
+copy B1 B76
+copy C1 C76
+copy B1 B77
+copy C1 C77
+copy B1 B78
+copy C1 C78
+copy B1 B79
+copy C1 C79
+copy B1 B80
+copy C1 C80
+copy B1 B81
+copy C1 C81
+copy B1 B82
+copy C1 C82
+copy B1 B83
+copy C1 C83
+copy B1 B84
+copy C1 C84
+copy B1 B85
+copy C1 C85
+copy B1 B86
+copy C1 C86
+copy B1 B87
+copy C1 C87
+copy B1 B88
+copy C1 C88
+copy B1 B89
+copy C1 C89
+copy B1 B90
+copy C1 C90
+copy B1 B91
+copy C1 C91
+copy B1 B92
+copy C1 C92
+copy B1 B93
+copy C1 C93
+copy B1 B94
+copy C1 C94
+copy B1 B95
+copy C1 C95
+copy B1 B96
+copy C1 C96
+copy B1 B97
+copy C1 C97
+copy B1 B98
+copy C1 C98
+copy B1 B99
+copy C1 C99
+copy B1 B100
+copy C1 C100
+copy B1 B101
+copy C1 C101
+copy B1 B102
+copy C1 C102
+copy B1 B103
+copy C1 C103
+copy B1 B104
+copy C1 C104
+copy B1 B105
+copy C1 C105
+copy B1 B106
+copy C1 C106
+copy B1 B107
+copy C1 C107
+copy B1 B108
+copy C1 C108
+copy B1 B109
+copy C1 C109
+copy B1 B110
+copy C1 C110
+copy B1 B111
+copy C1 C111
+copy B1 B112
+copy C1 C112
+copy B1 B113
+copy C1 C113
+copy B1 B114
+copy C1 C114
+copy B1 B115
+copy C1 C115
+copy B1 B116
+copy C1 C116
+copy B1 B117
+copy C1 C117
+copy B1 B118
+copy C1 C118
+copy B1 B119
+copy C1 C119
+copy B1 B120
+copy C1 C120
+set A107 38
+get B21
+get C33
+delete 32
+set A52 45
+get B92
+get C66
+set A89 93
+get B65
+get C89
+set A13 -23
+get B3
+get C97
+set A69 45
+get B77
+get C85
+set A17 -18
+get B33
+get C54
+set A38 29
+get B61
+get C88
+set A40 91
+get B57
+get C34
+set A114 68
+get B104
+get C82
+insert 37
+set A96 -48
+get B39
+get C51
+set A15 17
+get B91
+get C49
+set A92 10
+get B33
+get C102
+set A113 63
+get B89
+get C121
+set A104 81
+get B19
+get C111
+set A89 40
+get B84
+get C84
+set A53 -43
+get B15
+get C31
+set A7 31
+get B110
+get C90
+insert 49
+set A28 45
+get B37
+get C92
+set A29 -9
+get B104
+get C20
+set A36 22
+get B57
+get C61
+set A55 -43
+get B117
+get C19
+set A56 -19
+get B9
+get C116
+set A49 26
+get B87
+get C96
+set A70 24
+get B100
+get C17
+set A110 19
+get B51
+get C102
+insert 92
+set A105 -44
+get B111
+get C7
+set A4 -12
+get B110
+get C86
+set A95 91
+get B106
+get C116
+set A77 -19
+get B57
+get C65
+set A62 73
+get B9
+get C122
+set A85 -16
+get B89
+get C100
+set A45 89
+get B30
+get C26
+set A68 9
+get B49
+get C84
+delete 75
+set A55 -25
+get B25
+get C61
+set A15 -41
+get B71
+get C86
+set A76 24
+get B119
+get C26
+set A6 75
+get B61
+get C6
+set A37 -35
+get B104
+get C102
+set A102 79
+get B101
+get C16
+set A66 6
+get B85
+get C55
+formula C60
+show A1:C125

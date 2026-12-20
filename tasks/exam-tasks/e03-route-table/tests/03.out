@@ -1,0 +1,8 @@
+cannot split
+cannot split
+255.255.255.254/32 b
+255.255.255.255/32 a
+total 2
+128.0.0.0/1 c
+unreachable
+replaced c

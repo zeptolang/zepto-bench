@@ -1,0 +1,178 @@
+query 1
+val|v1|c|?
+NULL|NULL|blue|0
+NULL|NULL|it's|0
+NULL|NULL|it's|0
+NULL|NULL|10|0
+(4 rows)
+query 2
+?|c1|?|?
+NULL|50%|blue|10
+(1 rows)
+query 3
+val|k
+NULL|-2
+red|5
+red|7
+NULL|8
+Green|NULL
+10|4
+(6 rows)
+query 4
+error: unknown column nope
+query 5
+error: ambiguous column a
+query 6
+error: ambiguous column val
+query 7
+?
+(0 rows)
+query 8
+c0|n1|c2|n3
+3|NULL|3|5
+12|Green|12|5
+11|10|11|5
+(3 rows)
+query 9
+error: unknown column zz.x
+query 10
+k|n1
+-2|NULL
+5|red
+7|red
+8|NULL
+NULL|Green
+4|10
+(6 rows)
+query 11
+error: ambiguous column id
+query 12
+error: unknown column zz.x
+query 13
+id|a
+2|0
+3|8
+4|-1
+1|7
+(4 rows)
+query 14
+n0|val|?|?
+9|NULL|1|blue
+-2|NULL|2|10
+7|NULL|3|10
+6|NULL|4|50%
+1|NULL|5|NULL
+(5 rows)
+query 15
+error: ambiguous column b
+query 16
+id|a|b|val|id|a|b|val|id|a|c
+(0 rows)
+query 17
+error: unknown table ghost
+query 18
+val
+1
+1
+NULL
+3
+12
+11
+(6 rows)
+query 19
+error: unknown column val
+query 20
+n0|n1
+(0 rows)
+query 21
+c0|c1
+(0 rows)
+query 22
+?|n1|?
+10|red|5
+10|NULL|5
+10|red|5
+10|NULL|5
+10|10|5
+10|Green|5
+(6 rows)
+query 23
+error: ambiguous column c
+query 24
+error: ambiguous column id
+query 25
+id|a|b|val|sku|val|k|b
+5|4|NULL|1|red|1|5|Green
+2|12|10|-2|red|1|5|Green
+4|3|50%|6|red|1|5|Green
+1|-1|blue|9|red|1|5|Green
+2|12|10|-2|10|11|4|9
+3|5|10|7|10|11|4|9
+4|3|50%|6|10|11|4|9
+5|4|NULL|1|NULL|1|-2|Red
+5|4|NULL|1|NULL|3|8|NULL
+2|12|10|-2|NULL|1|-2|Red
+2|12|10|-2|NULL|3|8|NULL
+3|5|10|7|NULL|1|-2|Red
+3|5|10|7|NULL|3|8|NULL
+4|3|50%|6|NULL|1|-2|Red
+4|3|50%|6|NULL|3|8|NULL
+1|-1|blue|9|NULL|1|-2|Red
+1|-1|blue|9|NULL|3|8|NULL
+(17 rows)
+query 26
+error: ambiguous column id
+query 27
+sku|val|k|b
+NULL|3|8|NULL
+Green|12|NULL|NULL
+10|11|4|9
+red|1|5|Green
+NULL|1|-2|Red
+red|NULL|7|blue
+(6 rows)
+query 28
+n0
+(0 rows)
+query 29
+c0
+24
+(1 rows)
+query 30
+error: unknown column t2.nope
+query 31
+?|val|?
+(0 rows)
+query 32
+a|id|id
+(0 rows)
+query 33
+error: unknown column t9.id
+query 34
+id|a|c|id|a|c
+(0 rows)
+query 35
+error: ambiguous column id
+query 36
+?|?|a
+redred|3|8
+redred|4|-1
+redred|2|0
+redred|1|7
+(4 rows)
+query 37
+sku
+(0 rows)
+query 38
+?|?
+(0 rows)
+query 39
+val
+1
+6
+9
+7
+-2
+(5 rows)
+query 40
+error: ambiguous column id

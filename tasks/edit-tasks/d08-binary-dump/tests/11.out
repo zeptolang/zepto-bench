@@ -1,0 +1,3885 @@
+message 1:
+error at byte 6: bad text
+message 2:
+[
+  58479
+]
+ok values=2 depth=1 sum=58479
+message 3:
+error at byte 1: bad key
+message 4:
+error at byte 0: truncated
+message 5:
+error at byte 1: truncated
+message 6:
+65377
+ok values=1 depth=0 sum=65377
+message 7:
+error at byte 3: bad text
+message 8:
+error at byte 77: truncated
+message 9:
+error at byte 9: bad text
+message 10:
+error at byte 1: overlong varint
+message 11:
+error at byte 1: bad label
+message 12:
+error at byte 1: bad label
+message 13:
+error at byte 1: bad label
+message 14:
+<c02161083f2d278055>
+ok values=1 depth=0 sum=0
+message 15:
+error at byte 1: truncated
+message 16:
+error at byte 42: trailing bytes
+message 17:
+[]
+ok values=1 depth=1 sum=0
+message 18:
+error at byte 3: truncated
+message 19:
+error at byte 2: trailing bytes
+message 20:
+error at byte 1: trailing bytes
+message 21:
+error at byte 1: bad simple value
+message 22:
+error at byte 28: bad key
+message 23:
+error at byte 3: bad text
+message 24:
+error at byte 2: bad text
+message 25:
+error at byte 1: trailing bytes
+message 26:
+error at byte 7: truncated
+message 27:
+error at byte 1: bad digits
+message 28:
+error at byte 1: truncated
+message 29:
+error at byte 0: truncated
+message 30:
+error at byte 0: bad simple value
+message 31:
+[]
+ok values=1 depth=1 sum=0
+message 32:
+error at byte 1: truncated
+message 33:
+error at byte 2: truncated
+message 34:
+error at byte 11: bad text
+message 35:
+error at byte 2: truncated
+message 36:
+error at byte 1: trailing bytes
+message 37:
+error at byte 3: truncated
+message 38:
+error at byte 0: truncated
+message 39:
+error at byte 1: bad label
+message 40:
+error at byte 2: truncated
+message 41:
+-5528081002516082514
+ok values=1 depth=0 sum=-5528081002516082514
+message 42:
+error at byte 393: bad text
+message 43:
+error at byte 1: trailing bytes
+message 44:
+error at byte 13: bad simple value
+message 45:
+error at byte 0: truncated
+message 46:
+error at byte 1: trailing bytes
+message 47:
+"Y~"@32853
+ok values=2 depth=0 sum=32853
+message 48:
+error at byte 25: truncated
+message 49:
+error at byte 1: bad label
+message 50:
+error at byte 1: truncated
+message 51:
+-65281
+ok values=1 depth=0 sum=-65281
+message 52:
+error at byte 1: truncated
+message 53:
+error at byte 9: truncated
+message 54:
+error at byte 12: bad text
+message 55:
+error at byte 78: truncated
+message 56:
+error at byte 3: truncated
+message 57:
+error at byte 2: bad text
+message 58:
+error at byte 159: truncated
+message 59:
+error at byte 111: trailing bytes
+message 60:
+error at byte 7: bad text
+message 61:
+error at byte 1: bad key
+message 62:
+error at byte 4: truncated
+message 63:
+error at byte 0: bad simple value
+message 64:
+error at byte 0: truncated
+message 65:
+error at byte 0: bad simple value
+message 66:
+error at byte 80: bad text
+message 67:
+error at byte 96: bad text
+message 68:
+error at byte 15: truncated
+message 69:
+error at byte 95: overlong varint
+message 70:
+error at byte 39: truncated
+message 71:
+error at byte 1: truncated
+message 72:
+16501189037850503809
+ok values=1 depth=0 sum=16501189037850503809
+message 73:
+error at byte 5: truncated
+message 74:
+error at byte 1: trailing bytes
+message 75:
+error at byte 6: truncated
+message 76:
+error at byte 5: truncated
+message 77:
+error at byte 9: truncated
+message 78:
+error at byte 0: truncated
+message 79:
+[]
+ok values=1 depth=1 sum=0
+message 80:
+error at byte 2: trailing bytes
+message 81:
+error at byte 15: truncated
+message 82:
+error at byte 20: trailing bytes
+message 83:
+error at byte 4: truncated
+message 84:
+error at byte 1: truncated
+message 85:
+error at byte 40: truncated
+message 86:
+error at byte 36: bad text
+message 87:
+error at byte 12: bad text
+message 88:
+error at byte 0: truncated
+message 89:
+error at byte 4: bad text
+message 90:
+error at byte 5: bad text
+message 91:
+error at byte 1: truncated
+message 92:
+error at byte 3: truncated
+message 93:
+error at byte 252: bad digits
+message 94:
+error at byte 1: truncated
+message 95:
+error at byte 0: bad simple value
+message 96:
+error at byte 1: truncated
+message 97:
+error at byte 1: truncated
+message 98:
+1539302756
+ok values=1 depth=0 sum=1539302756
+message 99:
+error at byte 295: bad text
+message 100:
+error at byte 6: bad text
+message 101:
+error at byte 41: bad key
+message 102:
+[
+  "a "@{
+    100: 61396017434442569
+    233: 31
+  }
+  -1761240.296
+  -255
+  null
+]
+ok values=10 depth=2 sum=61396017434442678
+message 103:
+-253983925957394
+ok values=1 depth=0 sum=-253983925957394
+message 104:
+error at byte 2: truncated
+message 105:
+error at byte 12: truncated
+message 106:
+error at byte 2: bad digits
+message 107:
+400927142641867776
+ok values=1 depth=0 sum=400927142641867776
+message 108:
+error at byte 0: bad simple value
+message 109:
+error at byte 14: bad text
+message 110:
+error at byte 193: truncated
+message 111:
+error at byte 2: bad digits
+message 112:
+error at byte 0: truncated
+message 113:
+error at byte 26: truncated
+message 114:
+<d831485690c317>
+ok values=1 depth=0 sum=0
+message 115:
+error at byte 82: bad text
+message 116:
+error at byte 27: bad key
+message 117:
+<e5584330>
+ok values=1 depth=0 sum=0
+message 118:
+error at byte 9: trailing bytes
+message 119:
+{
+  102: "~YccX"@-3493
+  20877356538213113952: "b~0\"\"~_~1baX\"a90caa Y0_aaYc\\ 0"
+  "XZ1_ab\"\\\\ \"_Z 9abcaX9\"b~b\\_\"9\\": {
+    157: []
+    258: {
+      255: "XX11Z99_X\\__c1~bY a Y~bb10\\ ~_"@"Z"@[
+        " _ab_"@2851338034663852499392995174762281738160901790429511560044354557421105161765409851431568915178220522683953481142589350367342269530116404365696248020238827230559417917253684097398200022241366135453710979640132828161429589066086148061330.673
+        -24
+        -31
+        -1081822732175935307
+        188
+        0
+      ]
+    }
+    "__Z_YZY_\"\\Z~": "Z0Z~Z 0\"Z_bX"@[
+      {
+        "0": 0.022
+        "~~bbZ": ""@-2483428395608894646
+      }
+      -15041275208248254862
+      {
+        -9727238936159380112: 357734162310604087.92
+        232: -1006826155340300281
+        "X YcX_ 0X ba": 13251095934012544772
+        "bc": 9223372036854775808
+        "c9~": ""@36893488147419103231
+        "~Zb~ _Z1XYbX91c1cX1a1a~__ b9\"~": true
+      }
+    ]
+  }
+}
+ok values=47 depth=4 sum=50904721228966770199
+message 120:
+error at byte 151: bad key
+message 121:
+error at byte 0: truncated
+message 122:
+error at byte 2: truncated
+message 123:
+error at byte 3: bad simple value
+message 124:
+error at byte 78: bad text
+message 125:
+-3440981359274240733851
+ok values=1 depth=0 sum=-3440981359274240733851
+message 126:
+error at byte 3: trailing bytes
+message 127:
+error at byte 0: truncated
+message 128:
+error at byte 4: truncated
+message 129:
+error at byte 0: bad simple value
+message 130:
+error at byte 12: bad key
+message 131:
+error at byte 7: truncated
+message 132:
+error at byte 0: truncated
+message 133:
+error at byte 4: truncated
+message 134:
+error at byte 1: truncated
+message 135:
+error at byte 8: truncated
+message 136:
+error at byte 0: truncated
+message 137:
+error at byte 3: trailing bytes
+message 138:
+5390443608189173856
+ok values=1 depth=0 sum=5390443608189173856
+message 139:
+error at byte 0: truncated
+message 140:
+error at byte 9: bad text
+message 141:
+error at byte 15: truncated
+message 142:
+error at byte 8: truncated
+message 143:
+1404153640884930.042
+ok values=1 depth=0 sum=0
+message 144:
+error at byte 1: truncated
+message 145:
+<cbe6fa5ffdc407>
+ok values=1 depth=0 sum=0
+message 146:
+error at byte 73: truncated
+message 147:
+<ff>
+ok values=1 depth=0 sum=0
+message 148:
+error at byte 4: bad text
+message 149:
+{
+  "\"0": -135705358737350051125093214113065402124020790975981565598484485598325108774627040608296418434036693216463311180482123656656261438941197991257650803390528564457502596011823718011575570507666
+}
+ok values=3 depth=1 sum=-135705358737350051125093214113065402124020790975981565598484485598325108774627040608296418434036693216463311180482123656656261438941197991257650803390528564457502596011823718011575570507666
+message 150:
+error at byte 8: truncated
+message 151:
+error at byte 147: bad text
+message 152:
+1513284657367728206060301787653601549770585280191835897554693
+ok values=1 depth=0 sum=1513284657367728206060301787653601549770585280191835897554693
+message 153:
+error at byte 0: truncated
+message 154:
+error at byte 13: truncated
+message 155:
+error at byte 1: truncated
+message 156:
+error at byte 0: truncated
+message 157:
+error at byte 5: bad text
+message 158:
+error at byte 9: truncated
+message 159:
+{
+  -1242452070: " b"
+  -7: {
+    "a1acZ99~bZa_": "Y~"
+  }
+  5: {
+    29: " b"@{
+      126: -23828542439250058675
+    }
+    " aY~~Y Z\\Z1cZ0bYZc0\"b\\~0Y~b~91": 65.535
+  }
+  "X\"": 4294967295
+}
+ok values=18 depth=3 sum=-23828542436197543297
+message 160:
+error at byte 4: truncated
+message 161:
+error at byte 0: truncated
+message 162:
+error at byte 8: truncated
+message 163:
+error at byte 5: truncated
+message 164:
+<e6395b8e20ea41>
+ok values=1 depth=0 sum=0
+message 165:
+error at byte 13: bad text
+message 166:
+error at byte 1: trailing bytes
+message 167:
+error at byte 6: truncated
+message 168:
+error at byte 1: bad digits
+message 169:
+"9 \\ a\"_b\"1S\"\"1\"\\0\"9XX~\\0\"1c9 Z"
+ok values=1 depth=0 sum=0
+message 170:
+error at byte 233: bad label
+message 171:
+[
+  [
+    135
+    -85700123773036519635828637583713501386627646567289367198883161667702984126494861407490888747093801
+    1256197668
+    -36893488147419103232
+  ]
+]
+ok values=6 depth=2 sum=-85700123773036519635828637583713501386627646567289367198883161667702984126494898300979034909999230
+message 172:
+error at byte 1: bad text
+message 173:
+"9_ ab"@{
+  -4: [
+    "_XaZ9"
+    {
+      "Y\\ ": -418759311360
+    }
+  ]
+  246: {
+    178: {}
+    "_Xa": "\\c~"@"0"@"c~"@"Y9ca9"@"\"X\"Y_b1 0 01"@1204183794472022.887
+  }
+}
+ok values=19 depth=3 sum=-418759310940
+message 174:
+error at byte 245: bad key
+message 175:
+error at byte 73: bad label
+message 176:
+error at byte 0: truncated
+message 177:
+error at byte 1: truncated
+message 178:
+error at byte 2: bad text
+message 179:
+error at byte 1: truncated
+message 180:
+error at byte 1: truncated
+message 181:
+error at byte 9: trailing bytes
+message 182:
+error at byte 3: truncated
+message 183:
+error at byte 9: trailing bytes
+message 184:
+error at byte 94: bad text
+message 185:
+error at byte 1: truncated
+message 186:
+error at byte 7: bad text
+message 187:
+error at byte 161: truncated
+message 188:
+71776120602737629
+ok values=1 depth=0 sum=71776120602737629
+message 189:
+error at byte 1: truncated
+message 190:
+error at byte 2: trailing bytes
+message 191:
+error at byte 33: bad text
+message 192:
+4226662
+ok values=1 depth=0 sum=4226662
+message 193:
+error at byte 1: bad key
+message 194:
+9106575733216880914
+ok values=1 depth=0 sum=9106575733216880914
+message 195:
+error at byte 32: truncated
+message 196:
+error at byte 3: duplicate key
+message 197:
+0.4044192996
+ok values=1 depth=0 sum=0
+message 198:
+error at byte 85: bad text
+message 199:
+error at byte 4: truncated
+message 200:
+error at byte 3: trailing bytes
+message 201:
+error at byte 5: truncated
+message 202:
+error at byte 83: truncated
+message 203:
+error at byte 1: trailing bytes
+message 204:
+error at byte 9: truncated
+message 205:
+error at byte 158: truncated
+message 206:
+error at byte 2: trailing bytes
+message 207:
+error at byte 1: bad digits
+message 208:
+error at byte 0: truncated
+message 209:
+error at byte 0: truncated
+message 210:
+error at byte 1: bad text
+message 211:
+error at byte 8: truncated
+message 212:
+error at byte 15: truncated
+message 213:
+error at byte 12: truncated
+message 214:
+error at byte 4: truncated
+message 215:
+error at byte 53: bad text
+message 216:
+error at byte 3: bad simple value
+message 217:
+error at byte 3: truncated
+message 218:
+[
+  "XbXa\\0~~9 \\\" bYYbab1\\cYX\\b_19~"
+  "XbXa\\0~~9 \\\" bYYbab1\\cYX\\b_19~"
+  65829.46
+]
+ok values=4 depth=1 sum=0
+message 219:
+error at byte 1: bad text
+message 220:
+error at byte 7: truncated
+message 221:
+error at byte 0: truncated
+message 222:
+error at byte 1: trailing bytes
+message 223:
+error at byte 31: bad label
+message 224:
+error at byte 0: bad simple value
+message 225:
+error at byte 1: bad text
+message 226:
+" 0"@"1a9X  X a\\9 c1aa\\c9ZXb9aaY_\"9X"@[
+  [
+    -7233302092936393799
+    -6
+    3
+    "a _c1"
+    "0\\\" b\\ac1\\b\\_\\\\Z0  X ~ 0bbc99_"@11734657034331665088
+    false
+  ]
+  []
+  {
+    161: 19546807.86
+    229: 1819796538
+    262: ""@true
+    "11Z1b9_\"90c_ c\\c\"~~1Y0~XX\"cb1a": ""
+    "\\XbX1\\_cZ X~": "\"_"
+    "a": "1a9X  X a\\9 c1aa\\c9ZXb9aaY_\"9X"
+  }
+  null
+]
+ok values=27 depth=2 sum=4501354943215068476
+message 227:
+error at byte 48: trailing bytes
+message 228:
+error at byte 0: bad simple value
+message 229:
+error at byte 6: bad text
+message 230:
+{
+  228: {}
+  256: <eeff>
+  "Y": {}
+}
+ok values=7 depth=2 sum=484
+message 231:
+error at byte 2: truncated
+message 232:
+error at byte 59: truncated
+message 233:
+error at byte 152: bad text
+message 234:
+error at byte 0: truncated
+message 235:
+error at byte 1: trailing bytes
+message 236:
+error at byte 10: truncated
+message 237:
+error at byte 9: truncated
+message 238:
+error at byte 9: trailing bytes
+message 239:
+<f6822ca4f7f973fe>
+ok values=1 depth=0 sum=0
+message 240:
+error at byte 1: bad key
+message 241:
+error at byte 10: trailing bytes
+message 242:
+error at byte 26: truncated
+message 243:
+error at byte 84: bad key
+message 244:
+error at byte 1: bad key
+message 245:
+[
+  [
+    5
+    985694994432
+  ]
+  {
+    0: " \\\"9a"@1734867656
+    270: 3644009328
+    720270698150458754: 9223372036854775808
+    16429790069154394104: true
+  }
+  "\\"
+]
+ok values=15 depth=2 sum=26373433795233500357
+message 246:
+error at byte 42: bad text
+message 247:
+error at byte 1: truncated
+message 248:
+error at byte 2: truncated
+message 249:
+error at byte 1: truncated
+message 250:
+<e54525d1bca8>
+ok values=1 depth=0 sum=0
+message 251:
+error at byte 3: truncated
+message 252:
+error at byte 23: truncated
+message 253:
+error at byte 10: trailing bytes
+message 254:
+error at byte 18: bad text
+message 255:
+error at byte 0: truncated
+message 256:
+"\"_"@[]
+ok values=2 depth=1 sum=0
+message 257:
+error at byte 3: bad text
+message 258:
+error at byte 136: bad text
+message 259:
+[]
+ok values=1 depth=1 sum=0
+message 260:
+error at byte 52: truncated
+message 261:
+error at byte 39: truncated
+message 262:
+<6facf71d1fe4e485f5>
+ok values=1 depth=0 sum=0
+message 263:
+{
+  131: -5
+  6967900469377808994: {
+    -17: ""@{
+      64: [
+        7
+        -203211629158361547351983566910277477588339338223289788564009372537047354647505951633203837136093629057488686858654612302128013356065
+        ""@-4149456706
+        "0Z\\10a1a09a\""@"_"@3462847891
+        0.0882297480
+        -3900860385632613018
+      ]
+      85: null
+      "\"\\_ b": 12
+      "Y ZaYbac\\9\\ZX~Y_a~aY00~9\"0 \"9a": {}
+    }
+    3: <557a>
+    33: -45233
+    111: <50ae>
+    127: [
+      "b"@"ZZb~10\"a\"900"@-168417208163808336.37
+      [
+        1061616090
+      ]
+      {
+        -9: "~\""
+        193: "\""
+        1089754531: true
+        "bZ~0 ": "\""@393284004
+      }
+      [
+        7998791565385113096
+        "\""
+        1246462815239635131
+      ]
+      102768621.8
+      "~\""
+    ]
+    "~\"": 1940635424
+  }
+  "ac": "_\"a\\\\"
+}
+ok values=58 depth=4 sum=-203211629158361547351983566910277477588339338223289788564009372537047354647505951633203837136093629057488686858642300007659844775126
+message 264:
+error at byte 8: truncated
+message 265:
+error at byte 0: truncated
+message 266:
+error at byte 60: truncated
+message 267:
+"ab"
+ok values=1 depth=0 sum=0
+message 268:
+error at byte 15: bad text
+message 269:
+error at byte 1: bad label
+message 270:
+error at byte 51: bad text
+message 271:
+0
+ok values=1 depth=0 sum=0
+message 272:
+error at byte 0: truncated
+message 273:
+error at byte 10: truncated
+message 274:
+error at byte 0: truncated
+message 275:
+error at byte 7: truncated
+message 276:
+error at byte 0: truncated
+message 277:
+error at byte 23: bad text
+message 278:
+error at byte 1: bad text
+message 279:
+error at byte 11: bad simple value
+message 280:
+error at byte 109: bad text
+message 281:
+error at byte 19: bad text
+message 282:
+error at byte 10: trailing bytes
+message 283:
+error at byte 9: bad text
+message 284:
+error at byte 0: truncated
+message 285:
+error at byte 1: bad label
+message 286:
+error at byte 2: truncated
+message 287:
+error at byte 1: trailing bytes
+message 288:
+error at byte 20: duplicate key
+message 289:
+<e622>
+ok values=1 depth=0 sum=0
+message 290:
+error at byte 33: truncated
+message 291:
+error at byte 1: trailing bytes
+message 292:
+error at byte 0: bad simple value
+message 293:
+error at byte 0: truncated
+message 294:
+error at byte 10: bad key
+message 295:
+error at byte 130: bad text
+message 296:
+error at byte 127: truncated
+message 297:
+error at byte 8: truncated
+message 298:
+error at byte 78: truncated
+message 299:
+<db8dfd002422>
+ok values=1 depth=0 sum=0
+message 300:
+error at byte 0: truncated
+message 301:
+error at byte 283: bad key
+message 302:
+error at byte 4: truncated
+message 303:
+<a96f43a4e6>
+ok values=1 depth=0 sum=0
+message 304:
+error at byte 76: bad text
+message 305:
+error at byte 16: trailing bytes
+message 306:
+[]
+ok values=1 depth=1 sum=0
+message 307:
+error at byte 3: truncated
+message 308:
+error at byte 26: bad text
+message 309:
+error at byte 11: truncated
+message 310:
+error at byte 23: truncated
+message 311:
+error at byte 2: trailing bytes
+message 312:
+error at byte 9: trailing bytes
+message 313:
+error at byte 8: bad digits
+message 314:
+error at byte 35: bad text
+message 315:
+error at byte 4: truncated
+message 316:
+error at byte 2: bad simple value
+message 317:
+error at byte 2: truncated
+message 318:
+error at byte 0: truncated
+message 319:
+error at byte 1: bad label
+message 320:
+error at byte 7: truncated
+message 321:
+error at byte 0: truncated
+message 322:
+error at byte 10: bad key
+message 323:
+error at byte 0: truncated
+message 324:
+error at byte 3: trailing bytes
+message 325:
+error at byte 15: bad text
+message 326:
+"a_\"X\"901~a00\"\\\\X1c__X0X9 ~\\Zcc"@[
+  "~b\\90a99Xa\"Y"@204
+  true
+  "b\""
+  [
+    "Z~Z"@58407
+    []
+    {
+      -1569631487653790879: 4222397374
+      115: null
+      183: "~9\"YXcc\"Xa9\"\\Yb91_10\"~YZYc\\99a"@-3
+      "\"0 ": -5
+      "0": "9ZZ"
+      "Z": "Z"
+    }
+    61501577861568104283923723841611832207865934590357532972465351809127477760976746151505184346770074671911354525161107149776344601938347976800349887747194103071045442949864673913541659442291879217725274258783458313456274137454056383441015716964266784080483319808
+    2189087374511692299
+    5
+  ]
+]
+ok values=27 depth=3 sum=61501577861568104283923723841611832207865934590357532972465351809127477760976746151505184346770074671911354525161107149776344601938347976800349887747194103071045442949864673913541659442291879217725274258783458313456274137454056383441015716962697152597051985209
+message 327:
+error at byte 8: trailing bytes
+message 328:
+error at byte 1: truncated
+message 329:
+error at byte 5: truncated
+message 330:
+error at byte 6: truncated
+message 331:
+error at byte 0: bad simple value
+message 332:
+error at byte 3: trailing bytes
+message 333:
+error at byte 37: bad text
+message 334:
+-18
+ok values=1 depth=0 sum=-18
+message 335:
+error at byte 81: truncated
+message 336:
+[
+  <7ee42165>
+  false
+]
+ok values=3 depth=1 sum=0
+message 337:
+error at byte 14: bad text
+message 338:
+error at byte 10: truncated
+message 339:
+error at byte 79: bad digits
+message 340:
+error at byte 27: truncated
+message 341:
+0
+ok values=1 depth=0 sum=0
+message 342:
+error at byte 63: bad text
+message 343:
+error at byte 1: bad digits
+message 344:
+error at byte 517: trailing bytes
+message 345:
+error at byte 1: truncated
+message 346:
+error at byte 137: truncated
+message 347:
+error at byte 30: bad text
+message 348:
+error at byte 11: bad label
+message 349:
+error at byte 2: truncated
+message 350:
+error at byte 1: bad key
+message 351:
+error at byte 24: bad text
+message 352:
+error at byte 2: bad text
+message 353:
+error at byte 7: truncated
+message 354:
+error at byte 2: truncated
+message 355:
+error at byte 3: truncated
+message 356:
+error at byte 0: truncated
+message 357:
+error at byte 3: truncated
+message 358:
+error at byte 0: truncated
+message 359:
+error at byte 6: truncated
+message 360:
+error at byte 1: trailing bytes
+message 361:
+error at byte 49: bad simple value
+message 362:
+<f700>
+ok values=1 depth=0 sum=0
+message 363:
+error at byte 1: trailing bytes
+message 364:
+error at byte 0: truncated
+message 365:
+error at byte 8: trailing bytes
+message 366:
+[
+  "ZXaZX"@[
+    {
+      -6: -15363430240304345257
+      34: 18331392.74
+      145: "9"
+    }
+    [
+      16474378455639560301
+      24607228646309868613
+      "9"
+      -38
+      null
+      34833790995701134221
+    ]
+    6438636195139124254
+    65276
+    "1\\bX "@false
+    "c 0_1 aZ\"0b~"@"b XaY\\\\\\_0\"aYb~ b_Y0X10_bbc9Z_"
+  ]
+]
+ok values=23 depth=3 sum=66990604052485407543
+message 367:
+error at byte 1: bad text
+message 368:
+error at byte 238: bad text
+message 369:
+[]
+ok values=1 depth=1 sum=0
+message 370:
+error at byte 228: bad text
+message 371:
+error at byte 82: bad text
+message 372:
+error at byte 12: bad text
+message 373:
+error at byte 7: truncated
+message 374:
+error at byte 2: trailing bytes
+message 375:
+error at byte 1: bad label
+message 376:
+4682032213417452556
+ok values=1 depth=0 sum=4682032213417452556
+message 377:
+error at byte 10: truncated
+message 378:
+error at byte 0: truncated
+message 379:
+error at byte 3: truncated
+message 380:
+error at byte 3: truncated
+message 381:
+error at byte 13: trailing bytes
+message 382:
+error at byte 0: bad simple value
+message 383:
+2124551971267068394758352826209874509318372470908126495004468692609594901568481421144490124520100580322796844297807178544981345320341675688694642926768611334772189756998542759290732543
+ok values=1 depth=0 sum=2124551971267068394758352826209874509318372470908126495004468692609594901568481421144490124520100580322796844297807178544981345320341675688694642926768611334772189756998542759290732543
+message 384:
+error at byte 6: trailing bytes
+message 385:
+<e4b7ee8e>
+ok values=1 depth=0 sum=0
+message 386:
+error at byte 1: trailing bytes
+message 387:
+{
+  220: ""
+  278: "bY"
+  3714889610314220987: [
+    -23072389346681504514
+    13822416748615211593
+    "bY"@2771197373
+    -32892
+  ]
+}
+ok values=12 depth=2 sum=-5535082984980906955
+message 388:
+error at byte 1: trailing bytes
+message 389:
+-8860545714872151072
+ok values=1 depth=0 sum=-8860545714872151072
+message 390:
+error at byte 11: trailing bytes
+message 391:
+error at byte 6: bad text
+message 392:
+error at byte 0: bad simple value
+message 393:
+error at byte 1: trailing bytes
+message 394:
+<702daeffc648fdc7>
+ok values=1 depth=0 sum=0
+message 395:
+error at byte 1: bad key
+message 396:
+error at byte 22: truncated
+message 397:
+{
+  124: "\"X"@{
+    168: []
+    "\"_": 327131972005887936639
+    "1~\"Zcb_01Z9\"X_ _ \\c~cc1b9_c\\9 ": -0.0000000040
+  }
+  "1\"": []
+}
+ok values=12 depth=3 sum=327131972005887936931
+message 398:
+error at byte 5: bad text
+message 399:
+error at byte 141: bad text
+message 400:
+error at byte 30: bad text
+message 401:
+error at byte 57: bad text
+message 402:
+error at byte 5: bad text
+message 403:
+error at byte 1: trailing bytes
+message 404:
+error at byte 0: truncated
+message 405:
+error at byte 123: truncated
+message 406:
+error at byte 2: truncated
+message 407:
+[]
+ok values=1 depth=1 sum=0
+message 408:
+"X1\\\"10a9Y0~e"@-17
+ok values=2 depth=0 sum=-17
+message 409:
+error at byte 1: bad label
+message 410:
+error at byte 1: trailing bytes
+message 411:
+error at byte 9: bad digits
+message 412:
+error at byte 9: trailing bytes
+message 413:
+error at byte 1: bad key
+message 414:
+error at byte 1: trailing bytes
+message 415:
+error at byte 21: bad text
+message 416:
+[
+  {
+    1: "c\""
+    65: -27
+    185: 25957649030721503830
+    3770756909: 1
+    "": 0
+    "\"\"1X_9 _c_1Y": -8
+  }
+]
+ok values=14 depth=2 sum=25957649034492260956
+message 417:
+error at byte 18: truncated
+message 418:
+error at byte 2: truncated
+message 419:
+59.135
+ok values=1 depth=0 sum=0
+message 420:
+error at byte 23: truncated
+message 421:
+6998719783728953710
+ok values=1 depth=0 sum=6998719783728953710
+message 422:
+[
+  "0c~0\"a9bZ 0_"@{
+    "\"Zc 9": {
+      1281691903: "c  \\\" 11\\bXY"@"cZ"
+      " Y": [
+        " "@"Yc"@14456248492155422744
+        -14613695599414574021
+      ]
+    }
+    "X0cba\"1Z\"abaaZ\\Z9bZ\\cYb0Y1YZ b": "YXcb\"\"_ X_\\1\"cbaZ~1_ \"b_c999Ya"@-7
+  }
+  []
+  -6751048843386182975
+  " _9~0a09X~9_X\\aY~0aZ9 \\1c~c1Xb"@{
+    31: [
+      -0.2171232501
+    ]
+    122: {
+      -16: true
+      5: 19101020
+      45030: [
+        594618525
+        "~XZ1~ ZZ_9\"a"
+        "0c"@13150046129077040058
+        0.000000000000000000000000000027
+        null
+        -18446744073709551615
+      ]
+      "YbX _": true
+      "~\\a\"9\\\\\"~abc": "X~\\\\1"@"cb"@null
+      "~_": -14305843990657084804
+    }
+    "1a~": {
+      8895284581943376146: <3831c68ce3>
+    }
+    "9": "9"
+    "_\"1\"~a~~_\"ac": "X\""@true
+    "c~0": "~\\Za99XZb1XZ"@[
+      {
+        91: -14837085784645684531
+        "09": -10958184663110000980
+      }
+      "XZ9"@"9"
+      "~1_b_"@" ~_1\\ 0Y0a~ "@""@7
+    ]
+  }
+  []
+  3.2
+]
+ok values=72 depth=4 sum=-28573937965206098736
+message 423:
+error at byte 2: bad digits
+message 424:
+error at byte 11: bad text
+message 425:
+error at byte 54: truncated
+message 426:
+error at byte 649: truncated
+message 427:
+error at byte 11: trailing bytes
+message 428:
+error at byte 16: truncated
+message 429:
+error at byte 6: truncated
+message 430:
+error at byte 0: truncated
+message 431:
+""
+ok values=1 depth=0 sum=0
+message 432:
+error at byte 391: truncated
+message 433:
+error at byte 43: bad text
+message 434:
+error at byte 1: truncated
+message 435:
+error at byte 14: trailing bytes
+message 436:
+error at byte 57: truncated
+message 437:
+error at byte 1: bad label
+message 438:
+error at byte 16: bad key
+message 439:
+310384225
+ok values=1 depth=0 sum=310384225
+message 440:
+error at byte 1: truncated
+message 441:
+error at byte 6: bad text
+message 442:
+error at byte 1: trailing bytes
+message 443:
+error at byte 11: bad text
+message 444:
+error at byte 0: bad simple value
+message 445:
+error at byte 1: bad key
+message 446:
+error at byte 2: truncated
+message 447:
+75276779099928015.59
+ok values=1 depth=0 sum=0
+message 448:
+27303074888417280
+ok values=1 depth=0 sum=27303074888417280
+message 449:
+error at byte 1: truncated
+message 450:
+error at byte 51: truncated
+message 451:
+error at byte 11: bad text
+message 452:
+error at byte 6: bad text
+message 453:
+error at byte 3: truncated
+message 454:
+"Y9"@[
+  "\\\"Z~1a\\ZcbaXX0_0a \\Zc1~ZZc c1\""@"9Y1Z ~0~abYb"@"9Y1Z ~0~abYb"
+  []
+  "\""@{
+    "": {
+      279: 1914739950
+      2847481880: ""@-600014254
+    }
+    "Z ": {
+      74: -2015091819
+    }
+    "_": ""
+  }
+  [
+    [
+      true
+      1571210396018949288
+      -0.0233078534
+      null
+    ]
+    -110
+  ]
+]
+ok values=28 depth=3 sum=2147116110
+message 455:
+error at byte 7: trailing bytes
+message 456:
+error at byte 1: bad key
+message 457:
+error at byte 0: truncated
+message 458:
+error at byte 5: trailing bytes
+message 459:
+error at byte 8: bad text
+message 460:
+24246280630021347.56
+ok values=1 depth=0 sum=0
+message 461:
+error at byte 1: truncated
+message 462:
+0
+ok values=1 depth=0 sum=0
+message 463:
+error at byte 12: truncated
+message 464:
+error at byte 9: truncated
+message 465:
+[]
+ok values=1 depth=1 sum=0
+message 466:
+error at byte 11: bad text
+message 467:
+error at byte 10: trailing bytes
+message 468:
+error at byte 11: bad text
+message 469:
+[]
+ok values=1 depth=1 sum=0
+message 470:
+error at byte 35: trailing bytes
+message 471:
+" b"@-4898395290879983568
+ok values=2 depth=0 sum=-4898395290879983568
+message 472:
+error at byte 154: bad text
+message 473:
+error at byte 9: trailing bytes
+message 474:
+error at byte 96: bad key
+message 475:
+{
+  "\"190accb1\"~Y": 0
+}
+ok values=3 depth=1 sum=0
+message 476:
+error at byte 7: trailing bytes
+message 477:
+-27261142256650270657
+ok values=1 depth=0 sum=-27261142256650270657
+message 478:
+[
+  {
+    -674235831: {
+      -14: "\\ "
+      -13: 6507656495070514655
+      "": -5155010184378564644
+      "\"\"~ a__0~~Z_": 74100126
+    }
+    86: 90452786334808768.4
+    "": -11433
+  }
+  "a0Y~~ XcYa1_"@{
+    227: 22274565920725604911
+    "Y": "Y"
+  }
+  "c9"@[]
+  []
+  730365602290156426.4
+  ""@"Z\""@<c4e0e66f555a>
+]
+ok values=29 depth=3 sum=23627212230817408070
+message 479:
+error at byte 2: bad simple value
+message 480:
+[]
+ok values=1 depth=1 sum=0
+message 481:
+error at byte 4: bad text
+message 482:
+{
+  -7: [
+    2859873737.2173488193
+  ]
+  156: "\\ \\Yc"@{
+    -50: 11646936766316982296
+    7: false
+    13: "YZY~\"~a\"\\b0\"~ ca9ab\\a\\9cb\\c91~"
+    176: []
+    470340757: 11872041658561083997
+    "99Z9cYa\\1\"~Y": 149391982872672560.93
+  }
+  33071: "b"@[
+    <6fb392620d>
+    "b\\1 ~XXc\"Y9\""
+    "1\\\""@59468
+    "b\\1 ~XXc\"Y9\""
+  ]
+  48692: <7070cf0e0d87e9>
+  8702289695555007681: [
+    "Y"@"Xb0\\c"@[]
+    {
+      -28884908313553375066: "_19"@<>
+    }
+    [
+      -2147483647
+      <02b3f4e6>
+      8392581495009655305
+      2147483648
+      "b\\1 ~XXc\"Y9\""
+      "\"_~"@0
+    ]
+    {
+      46: 3454487249
+    }
+  ]
+  "Xc__b\"a\\Ya 9\\_\\cbb 1\\X\\~XZ9XZ\\": [
+    <0d4c7b060309>
+    1027403.739
+    {
+      -241: true
+      "": <750c53d47faf24e59e>
+      "00Xc_": -30
+      "cYY0cXZX9Z1a": "Y"
+    }
+    -11
+    [
+      <9dab>
+      4121926199
+      false
+    ]
+    -1642298855
+  ]
+}
+ok values=68 depth=3 sum=11728941308293950854
+message 483:
+error at byte 8: bad text
+message 484:
+error at byte 1: trailing bytes
+message 485:
+error at byte 0: truncated
+message 486:
+error at byte 3: truncated
+message 487:
+error at byte 8: truncated
+message 488:
+error at byte 1: truncated
+message 489:
+error at byte 0: bad simple value
+message 490:
+error at byte 1: bad label
+message 491:
+error at byte 1: trailing bytes
+message 492:
+error at byte 120: truncated
+message 493:
+error at byte 0: bad simple value
+message 494:
+"b1a 9"@"Y"@[]
+ok values=3 depth=1 sum=0
+message 495:
+error at byte 11: trailing bytes
+message 496:
+error at byte 0: bad simple value
+message 497:
+-27
+ok values=1 depth=0 sum=-27
+message 498:
+error at byte 101: bad digits
+message 499:
+error at byte 14: truncated
+message 500:
+error at byte 0: truncated
+message 501:
+error at byte 1: bad label
+message 502:
+error at byte 1: truncated
+message 503:
+error at byte 1: truncated
+message 504:
+"Y\"9b a\"a\\XY_"@-1781143968680176273
+ok values=2 depth=0 sum=-1781143968680176273
+message 505:
+error at byte 21: truncated
+message 506:
+error at byte 2: trailing bytes
+message 507:
+<80034c6631c6ab3dff>
+ok values=1 depth=0 sum=0
+message 508:
+error at byte 8: truncated
+message 509:
+error at byte 1: overlong varint
+message 510:
+[
+  {
+    104: ""@-1237320.581
+    251: 27839712443443851.22
+    258: ""@""@"9Z\\"@{
+      150: [
+        "1\"Zb9\"~\\Za0ZX9Z1~aYcZ0\\X1\\\" 9_"@-3
+        172954017547476234697076540164337389558950002660464037581246760520328101373614278655276638329118796971001707156639227975617914378679635385661379994192968249144380384729742704761064988750087282654377564511565610288880542949626318936155649166011237897797750201737498879
+        "0 \\ 9"
+        7927816383798849788
+        3606667671
+        "Xc0"@<>
+      ]
+      "": [
+        "0 b"
+        -26
+      ]
+      "\"Xc 9Z1Z\"9b0": {
+        "9Za?cX~ 1a~ Y_b\"cY9ca YY00Y_ 0": "Z0aZ_90Zca  "@-1503700540
+      }
+    }
+    "9 X\\Z": 1597321617327579509
+    "9\\a0 \"91_Y~ _\\91a9aZa_X1cc_cY_": [
+      1017012570.3344060063
+    ]
+    "Y\"~": <5e45d8fa47>
+  }
+]
+ok values=38 depth=4 sum=172954017547476234697076540164337389558950002660464037581246760520328101373614278655276638329118796971001707156639227975617914378679635385661379994192968249144380384729742704761064988750087282654377564511565610288880542949626318936155649166011237907322888204966896041
+message 511:
+-9808901043909202011.40
+ok values=1 depth=0 sum=0
+message 512:
+{
+  21: [
+    "91Y~ 9Z~9ab1"
+    {
+      944618969: <2a>
+      1824721863: []
+      "YZb": 6535621301018474256
+    }
+    [
+      [
+        -67026360072650246311265593356887652617576114628160678717721004827083143693168891650287004183039896012974723658612
+        2888544509
+      ]
+    ]
+    3
+    [
+      {
+        78: 25132169835142579409261530175372408514903
+        "Y~1": 2
+      }
+      866979824
+      [
+        713056026
+        "X_"
+        1977270767
+        false
+        2147483647
+        "9Xb9a1Z\" \" 1aZZ\\Zcb ~Y\"\\_ _ _X"
+      ]
+      {}
+    ]
+    [
+      "caYX\"X0_9\"cX"@{}
+      "~Z\\"@[
+        ""@9
+        null
+        2215965822
+      ]
+      10.82
+      null
+    ]
+  ]
+  214: 0.000000000000000000000000053059
+  2802820408876948786: [
+    [
+      48497236745352743077093364126205965598414812816836069992914723543364072489137485083349315998030694584202358567080182164012816190918914402053037924148779680227095430336501457548
+      "9Xb9a1Z\" \" 1aZZ\\Zcb ~Y\"\\_ _ _X"
+      1254861321653384442065651683893872846327827675435906660279554039075037798357975288477720567487773189364725606333567110485821634
+      -4.0
+    ]
+    "b_1\\ "@6473924.6921035339
+    [
+      0.04
+    ]
+    -208621590.4725921537
+  ]
+  "91Y~ 9Z~9ab1": "91Y~ 9Z~9ab1"
+}
+ok values=58 depth=4 sum=48497236745352743077093364126205965598414812816837324854236376860779778068171132644930050468818477873286523492958578484090169339124248454583803882193719632064401601565998716622
+message 513:
+"1"@[
+  ""@"cb"
+  [
+    "_\\b_!~ \\~9Z\"\\\\a~Z\\c\\0ZYc\\a0~1~"
+    35137775079621001240
+    263408649283511359
+  ]
+]
+ok values=8 depth=2 sum=35401183728904512599
+message 514:
+{
+  41: 17689669750342724.608
+  1820333937: true
+}
+ok values=5 depth=1 sum=1820333978
+message 515:
+error at byte 25: truncated
+message 516:
+error at byte 0: truncated
+message 517:
+error at byte 5: bad label
+message 518:
+error at byte 70: bad text
+message 519:
+error at byte 17: bad text
+message 520:
+error at byte 153: bad text
+message 521:
+error at byte 3: trailing bytes
+message 522:
+"bcZ\"~101_9\"X"@[
+  {
+    272: null
+    281: 4294967295
+    390218568789499028922699653724145788218574767833121393857394619953171467352470702515038262882936496394978366390175827861930996959911035663286271: 12248770506813408758
+  }
+  73800373708432788.94
+  255
+]
+ok values=11 depth=2 sum=390218568789499028922699653724145788218574767833121393857394619953171467352470702515038262882936496394978366390175827861931009208681546771663132
+message 523:
+error at byte 8: bad text
+message 524:
+error at byte 1: truncated
+message 525:
+error at byte 15: truncated
+message 526:
+error at byte 40: bad text
+message 527:
+error at byte 0: bad simple value
+message 528:
+error at byte 57: truncated
+message 529:
+error at byte 1: truncated
+message 530:
+error at byte 9: truncated
+message 531:
+error at byte 0: truncated
+message 532:
+error at byte 13: trailing bytes
+message 533:
+{
+  8456: [
+    -223
+    -148457046
+    16573246630623273068
+  ]
+}
+ok values=6 depth=2 sum=16573246630474824255
+message 534:
+error at byte 8: truncated
+message 535:
+error at byte 2: trailing bytes
+message 536:
+error at byte 12: truncated
+message 537:
+error at byte 33: truncated
+message 538:
+error at byte 2: truncated
+message 539:
+error at byte 2: truncated
+message 540:
+error at byte 5: truncated
+message 541:
+error at byte 1: trailing bytes
+message 542:
+error at byte 7: trailing bytes
+message 543:
+0
+ok values=1 depth=0 sum=0
+message 544:
+error at byte 18: bad text
+message 545:
+error at byte 10: trailing bytes
+message 546:
+error at byte 1: bad label
+message 547:
+error at byte 2: bad text
+message 548:
+error at byte 72: bad digits
+message 549:
+-1338476084164768718
+ok values=1 depth=0 sum=-1338476084164768718
+message 550:
+error at byte 82: truncated
+message 551:
+error at byte 19: truncated
+message 552:
+error at byte 1: bad label
+message 553:
+error at byte 4: trailing bytes
+message 554:
+error at byte 80: bad text
+message 555:
+error at byte 3: truncated
+message 556:
+error at byte 1: trailing bytes
+message 557:
+error at byte 0: truncated
+message 558:
+error at byte 70: bad key
+message 559:
+0
+ok values=1 depth=0 sum=0
+message 560:
+error at byte 1: bad label
+message 561:
+error at byte 5: truncated
+message 562:
+error at byte 7: bad text
+message 563:
+error at byte 32: bad text
+message 564:
+"\"0 "@[
+  0
+  1913054241
+]
+ok values=4 depth=1 sum=1913054241
+message 565:
+error at byte 1: bad label
+message 566:
+error at byte 2: bad simple value
+message 567:
+error at byte 1: bad label
+message 568:
+error at byte 2: trailing bytes
+message 569:
+error at byte 1: trailing bytes
+message 570:
+error at byte 1: bad text
+message 571:
+error at byte 528: truncated
+message 572:
+error at byte 1: truncated
+message 573:
+error at byte 7: truncated
+message 574:
+[
+  <7ca37b>
+  49156
+  [
+    true
+    -1
+    <5bf2b48fe8a3c496>
+    []
+    "1\\\\1X"
+    <16f6827d23>
+  ]
+  "0_"@-18446744073707782144
+  1921823278709606440370498928994576137522995327330846948519150
+]
+ok values=13 depth=3 sum=1921823278709606440370498928994576137522976880586773240737005
+message 575:
+error at byte 1: overlong varint
+message 576:
+error at byte 15: truncated
+message 577:
+[
+  -732144446434
+]
+ok values=2 depth=1 sum=-732144446434
+message 578:
+error at byte 1: truncated
+message 579:
+error at byte 0: truncated
+message 580:
+error at byte 1: truncated
+message 581:
+error at byte 17: truncated
+message 582:
+24
+ok values=1 depth=0 sum=24
+message 583:
+error at byte 2: truncated
+message 584:
+[]
+ok values=1 depth=1 sum=0
+message 585:
+error at byte 31: truncated
+message 586:
+error at byte 190: truncated
+message 587:
+{
+  -9223372036854775807: "~"
+  -7: [
+    44622
+    -5198738363556093146
+    "a"
+    -22
+    "0a\"\\a"
+    18478832705695364666
+  ]
+  11: {
+    3395836971904954519: 256
+    "1\\": false
+    "Z9\\a9Yca_aX11 b1a~\\cbX1\\Z9a~~ ": "~"@15958962498901033681
+  }
+  37: {
+    259: 1630570849
+    "": "1c"@23927052502296471037
+    " X ": 228734168
+  }
+  218: [
+    0
+    "a9\\"@"1"@"Y_"
+    9015
+    3803657526
+  ]
+  "Yc": 10
+}
+ok values=39 depth=2 sum=47338574284049971892
+message 588:
+error at byte 2: bad text
+message 589:
+{
+  18: {
+    0: -13888220412409286332
+    "": -7507769815277678641
+    "1cYaa b\"\\\\\\0": "~  "@""
+    "9Xc\\9": 11027439.74
+  }
+  31: "0Yc ca9 \\Z Y~1~bX\\c9ZcY_c 1Zab"@{
+    -3151066138252209927: 4635397819964071827
+    "a9\"ab": -2257409150
+  }
+  "\"\"b_\"_01a1ZYX\\Z\"ZY0\"caY\\\\0_ \\\"": -16451536654178939885
+  "9~0": <4637e4>
+  "Z~\"Y\\cYcYcYbb~0 \"~\\X\"\"09Y_\\9  ": "cX_1Y"@<f32d184c>
+  "b~1YZ_1YX_ZbZb0Y1Z9Z\\~99~X\"\"1Y": -3
+}
+ok values=28 depth=2 sum=-36363195202411452062
+message 590:
+error at byte 27: bad text
+message 591:
+error at byte 22: truncated
+message 592:
+"1"@2368389000838615400448
+ok values=2 depth=0 sum=2368389000838615400448
+message 593:
+error at byte 210: truncated
+message 594:
+error at byte 10: bad simple value
+message 595:
+error at byte 12: bad label
+message 596:
+error at byte 2: trailing bytes
+message 597:
+error at byte 7: trailing bytes
+message 598:
+error at byte 29: bad text
+message 599:
+error at byte 1: bad label
+message 600:
+error at byte 70: bad digits
+message 601:
+error at byte 28: truncated
+message 602:
+error at byte 14: bad simple value
+message 603:
+error at byte 392: truncated
+message 604:
+error at byte 0: bad simple value
+message 605:
+error at byte 0: truncated
+message 606:
+error at byte 0: truncated
+message 607:
+error at byte 1: trailing bytes
+message 608:
+error at byte 1: truncated
+message 609:
+error at byte 7: trailing bytes
+message 610:
+error at byte 3: trailing bytes
+message 611:
+error at byte 1: trailing bytes
+message 612:
+error at byte 2: truncated
+message 613:
+error at byte 3: truncated
+message 614:
+error at byte 251: truncated
+message 615:
+error at byte 8: truncated
+message 616:
+error at byte 66: bad text
+message 617:
+error at byte 169: truncated
+message 618:
+error at byte 175: truncated
+message 619:
+error at byte 1: truncated
+message 620:
+error at byte 296: truncated
+message 621:
+error at byte 1: trailing bytes
+message 622:
+error at byte 8: truncated
+message 623:
+63582686772344765
+ok values=1 depth=0 sum=63582686772344765
+message 624:
+{
+  "": "aX"@[]
+  "X": "b\""@"b\""
+  "Za1Y_X1ca~ac~199 X\\\"c~~0Zbb\\Z1": "ZY"@[
+    271700574
+    2418029877440992973
+  ]
+  "_X~ \\1Yc0baZaY 9Z\\ b0X~\"\"Y~\\b\\": {
+    -29952725356271717: -3881197400453734141460
+    42989: 0
+    "~Z\"": 212
+  }
+}
+ok values=20 depth=2 sum=-3878809323301377676429
+message 625:
+<1267eb8de6361aba>
+ok values=1 depth=0 sum=0
+message 626:
+error at byte 192: bad text
+message 627:
+-12635330109254289970
+ok values=1 depth=0 sum=-12635330109254289970
+message 628:
+error at byte 3: bad text
+message 629:
+error at byte 95: bad text
+message 630:
+error at byte 3: trailing bytes
+message 631:
+error at byte 8: truncated
+message 632:
+error at byte 8: bad text
+message 633:
+error at byte 18: bad text
+message 634:
+error at byte 153: bad text
+message 635:
+error at byte 26: truncated
+message 636:
+error at byte 0: truncated
+message 637:
+error at byte 0: truncated
+message 638:
+error at byte 10: truncated
+message 639:
+"9Y"@"\"\\_a\"1cY__Z\""@-16429131442059203457
+ok values=3 depth=0 sum=0
+message 640:
+{
+  3279: {
+    0: 4581326768804574312
+  }
+}
+ok values=5 depth=2 sum=4581326768804577591
+message 641:
+error at byte 4: truncated
+message 642:
+error at byte 3: truncated
+message 643:
+error at byte 5: truncated
+message 644:
+47481053
+ok values=1 depth=0 sum=0
+message 645:
+error at byte 9: bad text
+message 646:
+error at byte 9: trailing bytes
+message 647:
+error at byte 52: truncated
+message 648:
+[
+  [
+    [
+      <72>
+      0.000000000000000000000000000002
+    ]
+    2801382697185533229000
+    "a0~YY"@" \\ca\""@{
+      100000000000000000001: -0.0000047731
+      "": <425776c5c5>
+    }
+    ""
+    "1c\\ 0Z91bb\" "@680375230568110922
+    "b"@[]
+  ]
+  <f1bd5f1bb8>
+  -47073887105036207577830613838459112756
+  ""@[
+    {
+      -2147483647: <41>
+      8: -221595926371306630
+    }
+  ]
+  [
+    "cY_0c_b~cYc_X9\\X090ac~Z_ac\"_ac"@"cY_0c_b~cYc_X9\\X090ac~Z_ac\"_ac"
+  ]
+  0.0000030840
+]
+ok values=31 depth=3 sum=-47073887105036204675989137350876563102
+message 649:
+error at byte 42: bad text
+message 650:
+2815067444027122525
+ok values=1 depth=0 sum=2815067444027122525
+message 651:
+error at byte 1: trailing bytes
+message 652:
+error at byte 0: bad simple value
+message 653:
+error at byte 10: truncated
+message 654:
+error at byte 73: bad text
+message 655:
+4387849709916780484
+ok values=1 depth=0 sum=4387849709916780484
+message 656:
+[
+  ""@-0.000000000000000000004127327512
+  {
+    132: "X100~Y9\\ZY~~"
+    "11X~\\0\\0YX_Z": {}
+    "1XcXYbb \\YZ9": []
+  }
+  {
+    36893488147419103231: -27341052633512632247
+    "\" X__Y_c~\\Y9": "b~Z91ZZ0_\\c "
+    "\\~c_\\": 9223372036854775807
+    "b~Z91ZZ0_\\c ": [
+      "a0 \\~b11 \"YY"@0.0000000008
+    ]
+  }
+  "ca"@225466099177716954763292303615307069154078789491926996837932674234666302836935987770858742160680893609036119417215696428885095776333495144700375300248373353986219870558543890886691340063977111302534104.4140926439
+]
+ok values=23 depth=3 sum=18775807550761246923
+message 657:
+error at byte 163: bad text
+message 658:
+error at byte 58: bad text
+message 659:
+error at byte 1: truncated
+message 660:
+error at byte 4: truncated
+message 661:
+error at byte 22: bad text
+message 662:
+error at byte 47: bad key
+message 663:
+error at byte 15: bad digits
+message 664:
+error at byte 2: trailing bytes
+message 665:
+error at byte 4: truncated
+message 666:
+error at byte 2: truncated
+message 667:
+-3825205279
+ok values=1 depth=0 sum=-3825205279
+message 668:
+error at byte 0: truncated
+message 669:
+error at byte 0: bad simple value
+message 670:
+0
+ok values=1 depth=0 sum=0
+message 671:
+error at byte 726: bad reference
+message 672:
+error at byte 3: bad text
+message 673:
+{
+  7: "~Y1\\9"
+  1950083972: "X1"
+  "\\X9a9~\\1aa\"9": "a"@{
+    13736414255093514178: null
+    "X1": "caY_\"09\"_c\\\""@15442770235546530175
+  }
+}
+ok values=13 depth=2 sum=29179184492590128332
+message 674:
+-98
+ok values=1 depth=0 sum=-98
+message 675:
+718664779487312934045689364456867863164873624388854638686218954779201256207627123649848954137967751834233576101873692748987184763474592
+ok values=1 depth=0 sum=718664779487312934045689364456867863164873624388854638686218954779201256207627123649848954137967751834233576101873692748987184763474592
+message 676:
+error at byte 2: truncated
+message 677:
+error at byte 23: bad key
+message 678:
+error at byte 2: truncated
+message 679:
+[
+  false
+  261659581275393053
+  false
+  {
+    92814868: "cY"
+  }
+]
+ok values=7 depth=2 sum=261659581368207921
+message 680:
+error at byte 1: trailing bytes
+message 681:
+[
+  <7dcc613313>
+  28
+]
+ok values=3 depth=1 sum=0
+message 682:
+error at byte 61: bad text
+message 683:
+error at byte 73: bad key
+message 684:
+"Z"@[
+  {
+    133: false
+    250: <5e8796>
+    46184: 455208892
+    "1a\"0\"": 7
+    "XZ": 168
+    "XZ1Y0X9cX\"XX": "Y "@249614345
+  }
+  {
+    -3: <5e8796>
+    106: 0
+    132: " X"
+    177: 15008
+    "": 4722366487233331986432
+    "1b\"": 2645380893
+  }
+]
+ok values=29 depth=2 sum=4722366487236682252724
+message 685:
+-98540976311.1
+ok values=1 depth=0 sum=0
+message 686:
+<be005b>
+ok values=1 depth=0 sum=0
+message 687:
+error at byte 3: bad text
+message 688:
+error at byte 0: truncated
+message 689:
+error at byte 6: truncated
+message 690:
+[
+  [
+    -0.1830300772
+    <>
+    " "@false
+    {
+      -4011242674: <a36b>
+      -90: 193372076
+      252: -7
+      269: "Y9"@2281820159675236003
+      "\" ": 364364528308999185361296418782913339197778205410429783864188327610890005986369268820648961762834001752449009064401314605161539312873737583368288006726911597353538322503267727674371
+      "0\\": 122
+    }
+    11048094500633023381
+    "Y1"@[
+      17440458238426919930
+      -4294967295
+    ]
+  ]
+  -62.445
+  {
+    246: [
+      "Z0bab"@<4d973c9f>
+    ]
+    "\"c_bb": {
+      "XZ 9\"9X\"X~9 c1ZXc0~YZ19~~~\"b \"": 2147483647
+    }
+  }
+  50214
+]
+ok values=36 depth=3 sum=364364528308999185361296418782913339197778205410429783864188327610890005986369268820648961762834001752449009064401314605161539312873737583368288006726911597353569092876160497550445
+message 691:
+error at byte 3: bad key
+message 692:
+error at byte 4: truncated
+message 693:
+error at byte 8: truncated
+message 694:
+error at byte 0: truncated
+message 695:
+error at byte 70: bad text
+message 696:
+216
+ok values=1 depth=0 sum=216
+message 697:
+error at byte 1: truncated
+message 698:
+error at byte 9: trailing bytes
+message 699:
+error at byte 3: truncated
+message 700:
+[
+  " 1X_Y 00_0_a"@-4941116119968376287
+  [
+    " 1X_Y 00_0_a"
+    256
+    null
+  ]
+]
+ok values=7 depth=2 sum=-4941116119968376031
+message 701:
+error at byte 0: bad simple value
+message 702:
+error at byte 22: bad text
+message 703:
+error at byte 40: truncated
+message 704:
+error at byte 1: bad label
+message 705:
+error at byte 0: truncated
+message 706:
+error at byte 0: truncated
+message 707:
+error at byte 1: bad key
+message 708:
+error at byte 13: truncated
+message 709:
+error at byte 0: bad simple value
+message 710:
+error at byte 2: truncated
+message 711:
+error at byte 2: truncated
+message 712:
+error at byte 9: trailing bytes
+message 713:
+error at byte 10: trailing bytes
+message 714:
+error at byte 10: truncated
+message 715:
+65664
+ok values=1 depth=0 sum=65664
+message 716:
+error at byte 187: bad key
+message 717:
+error at byte 1: truncated
+message 718:
+error at byte 12: bad label
+message 719:
+"a"
+ok values=1 depth=0 sum=0
+message 720:
+{
+  -2616477056564535493: 7312552695478466755
+  150: {
+    -13583546467591462168: "1Z"@0.1503571195
+    183: false
+    290: {
+      20: 331388368265802964
+      102: "a\"Y"@444894999273864921281774710906961054354548203686961173417686734102446198271693125481241736023017356648792106894998447671837230481519836467036382015740545864280370449291687280061351191099708143137299998635
+    }
+  }
+  256: {
+    251: -41399
+    1286074147: <>
+    "Y0": []
+    "_Xca\"": [
+      [
+        "_Xca\""
+        <809742a3a290cbef>
+        5
+        "\"X "@-14443284804772976791
+      ]
+    ]
+    "a_": {
+      -1244399891: <40ebd23608dfe6>
+      44: [
+        "Y"
+        4304905838418263024
+      ]
+      "Y\\": ""
+      "Z": [
+        "b_9"
+        "ba  a9~10Z YY1\\0Y ~YZbc009aa\\_"@true
+      ]
+    }
+    "bc9Z_Z aY~b_Y Y 0~cc\"\\aZ~1_XZ\"": [
+      42949672.96
+      ""
+    ]
+  }
+}
+ok values=52 depth=4 sum=444894999273864921281774710906961054354548203686961173417686734102446198271693125481241736023017356648792106894998447671837230481519836467036382015740545864280370449291687280061351191081013681710575191084
+message 721:
+error at byte 1: bad digits
+message 722:
+error at byte 39: truncated
+message 723:
+error at byte 4: truncated
+message 724:
+error at byte 38: bad text
+message 725:
+error at byte 2: trailing bytes
+message 726:
+error at byte 38: bad key
+message 727:
+[
+  null
+  {
+    35239727870057659908: 354971215655388807.44
+    "Z\"Y": null
+  }
+]
+ok values=7 depth=2 sum=35239727870057659908
+message 728:
+""@{
+  -3650015341426416592: [
+    34
+    2
+  ]
+  123: [
+    "1cYZY"@"Zc\\"@"1Y\""@"1ab"@"0 _\\\"Y Y9bYX0\"_\" Y\"~YXY\"b\" 0a~"@7
+    null
+  ]
+  183: [
+    -20
+    " 90\"b"@7
+  ]
+  255: -1278686706
+  " Y\"1 aZ9_YYc9aX9a9 9 \"\"c_aZb0 ": [
+    " Y\"1 aZ9_YYc9aX9a9 9 \"\"c_aZb0 "
+    -3838846982
+    794518768
+    -6293751891205417976
+  ]
+  "Xa": <2b>
+}
+ok values=30 depth=2 sum=-9943767236954848897
+message 729:
+{}
+ok values=1 depth=1 sum=0
+message 730:
+error at byte 188: bad text
+message 731:
+error at byte 1: bad label
+message 732:
+error at byte 1: bad label
+message 733:
+error at byte 34: bad text
+message 734:
+error at byte 9: trailing bytes
+message 735:
+""@[
+  -3912737838118014152
+  -302229725521400383406.055
+]
+ok values=4 depth=1 sum=-3912737838118014152
+message 736:
+[
+  "cX\\X90 Xc\\a\"aX\\~0aabXZ_a_0X0Z1"@684299347274357054239006357495276811097264464478209631803301360102960772406438647207812194051983309219977383426650977738668183473829615879371121599553345222856359277189963945507993237077612938009569357033929042683177002765464116563941942539946514882402053320951
+  {
+    "9": 9230040201019199063
+    "Z0\"bcZ1\"Y 0X": "Z\"Y99"@"XbY"
+  }
+  null
+  {
+    100000000000000000002: {}
+    "": [
+      "X1b"@"a9\"1X9\\b9~_Z"
+      29
+    ]
+    "cX": "_a~1\""@840007344
+  }
+]
+ok values=21 depth=3 sum=684299347274357054239006357495276811097264464478209631803301360102960772406438647207812194051983309219977383426650977738668183473829615879371121599553345222856359277189963945507993237077612938009569357033929042683177002765464116563941942540055744922603912527389
+message 737:
+error at byte 5: truncated
+message 738:
+[]
+ok values=1 depth=1 sum=0
+message 739:
+error at byte 2: bad text
+message 740:
+error at byte 10: trailing bytes
+message 741:
+error at byte 15: bad text
+message 742:
+5906860597357354054108069858
+ok values=1 depth=0 sum=5906860597357354054108069858
+message 743:
+error at byte 0: bad simple value
+message 744:
+[
+  [
+    -2493179463
+    18374686481923057156
+    256
+    "Yb9"@"\\0b9Ya9a00 Zb9 \\\\c\"1X\"1Z\"Y_~~c"
+  ]
+  {
+    53: -18
+    "9": 78
+    "a\\9~\\": 32
+  }
+  {}
+  "9"
+  "\\1Z \\"@[
+    185
+    -26997874.32
+    false
+    "_Xba0YX\"~Y\"bb\"YZ_a bXba\\Y\\~aY9"@"cb9Y Za~~~a1"
+  ]
+  -3192672250990951341
+]
+ok values=24 depth=2 sum=15182014228438926938
+message 745:
+error at byte 64: bad label
+message 746:
+error at byte 1: bad digits
+message 747:
+{
+  "\"": 3367520991758525789297300425038926944613224808881442437565513513275591713278566346908469297051214411179000970827950795266407513343560693
+  "9~": [
+    [
+      -3937180793950154306
+      {}
+      [
+        -77151514079883452053436598222097496455358317091834623911057044215907288433053543139220919493931965193094029025613446904514886936811818520859605936949286452832584986888187551765640313756474713074696832051908925539951830200
+        <>
+      ]
+    ]
+    "b_"@0.00
+    {
+      -6436909299025370644: <61ff2d54ffa785>
+      7282: 13943209234689471174
+    }
+    {}
+    {
+      8888113256513149769: {
+        69: false
+        240: "Y\"ZZ\\"@<2005a3e8e4c5>
+        1358375864: -1947622739
+      }
+      "X": "c0 11\"Z9~\\XX"@"9~"
+    }
+    <85159a386c67>
+  ]
+  "Xc": 15615585269237396641
+}
+ok values=35 depth=4 sum=-77151514079883452053436598222097496455358317091834623911057044215907288433053543139217551972940206667304731725188407977570273712002937078422040423436010861119306420541279082468589099345295712103868881228569700359733016157
+message 748:
+error at byte 50: bad label
+message 749:
+error at byte 0: truncated
+message 750:
+[
+  0
+]
+ok values=2 depth=1 sum=0
+message 751:
+error at byte 223: bad text
+message 752:
+""@16126114152648624037
+ok values=2 depth=0 sum=16126114152648624037
+message 753:
+error at byte 132: bad text
+message 754:
+736055268171708524314934817507813763785068199783486401517837054763914825267656532179272686195380843932064307507422609909563267984889327153949.932330155520915260137242707551
+ok values=1 depth=0 sum=0
+message 755:
+[]
+ok values=1 depth=1 sum=0
+message 756:
+error at byte 0: bad simple value
+message 757:
+error at byte 12: bad text
+message 758:
+[
+  {
+    179: 4390306880704925492450
+    "c": 65536
+  }
+  false
+  1261540193
+  -0.000000000000000000000658294516
+  "1"@{
+    132: -20711
+  }
+  false
+]
+ok values=14 depth=2 sum=4390306880706187077779
+message 759:
+error at byte 0: bad simple value
+message 760:
+error at byte 17: bad text
+message 761:
+error at byte 81: truncated
+message 762:
+error at byte 1: trailing bytes
+message 763:
+error at byte 362: truncated
+message 764:
+error at byte 4: bad digits
+message 765:
+0
+ok values=1 depth=0 sum=0
+message 766:
+error at byte 1: bad label
+message 767:
+error at byte 39: truncated
+message 768:
+error at byte 1: truncated
+message 769:
+error at byte 8: bad text
+message 770:
+-3191053881677231518181
+ok values=1 depth=0 sum=-3191053881677231518181
+message 771:
+error at byte 3: truncated
+message 772:
+error at byte 5: truncated
+message 773:
+error at byte 1: truncated
+message 774:
+error at byte 6: truncated
+message 775:
+0.0000081792
+ok values=1 depth=0 sum=0
+message 776:
+error at byte 2: bad text
+message 777:
+error at byte 9: truncated
+message 778:
+549755877870
+ok values=1 depth=0 sum=549755877870
+message 779:
+error at byte 80: bad key
+message 780:
+error at byte 1: truncated
+message 781:
+error at byte 0: bad simple value
+message 782:
+[]
+ok values=1 depth=1 sum=0
+message 783:
+error at byte 1: truncated
+message 784:
+error at byte 7: truncated
+message 785:
+error at byte 20: bad text
+message 786:
+error at byte 15: truncated
+message 787:
+[
+  1995688303528454628
+  "c\\~Z\"aa~\"9c1b11Z0X1_Xb _c0\"_bb"@[
+    -25
+    "c c"
+  ]
+]
+ok values=6 depth=2 sum=1995688303528454603
+message 788:
+error at byte 1: trailing bytes
+message 789:
+error at byte 35: bad key
+message 790:
+error at byte 6: bad text
+message 791:
+error at byte 0: bad simple value
+message 792:
+error at byte 113: truncated
+message 793:
+error at byte 1: truncated
+message 794:
+error at byte 4: truncated
+message 795:
+error at byte 1: truncated
+message 796:
+error at byte 5: truncated
+message 797:
+error at byte 0: truncated
+message 798:
+[]
+ok values=1 depth=1 sum=0
+message 799:
+error at byte 0: bad simple value
+message 800:
+error at byte 18: bad text
+message 801:
+error at byte 2: trailing bytes
+message 802:
+<e441>
+ok values=1 depth=0 sum=0
+message 803:
+"X"@666206392
+ok values=2 depth=0 sum=666206392
+message 804:
+error at byte 1: truncated
+message 805:
+<c6e4445e59c7>
+ok values=1 depth=0 sum=0
+message 806:
+{
+  "9": <206230591e3105bdbf4bb52ec6e4e4c123655839613031e1ff>
+}
+ok values=3 depth=1 sum=0
+message 807:
+error at byte 1: truncated
+message 808:
+error at byte 19: bad digits
+message 809:
+error at byte 0: truncated
+message 810:
+error at byte 1: truncated
+message 811:
+error at byte 0: truncated
+message 812:
+error at byte 3: bad text
+message 813:
+error at byte 7: truncated
+message 814:
+error at byte 2: trailing bytes
+message 815:
+error at byte 1: truncated
+message 816:
+"1XXZ\""@{
+  -23: "c\""
+  -1: -71776120997648542
+  29621: 25811449213215547740
+  "91": {
+    -121: -201
+    218: <bb1638de16>
+  }
+  "bZ\\9Y": {
+    6: -120727384965957687331245372705622706925548342349005181676812768889505239084852398888984702163143179
+    70: "1XXZ\""
+  }
+  "c\"": -14764966096564425146
+}
+ok values=22 depth=2 sum=-120727384965957687331245372705622706925548342349005181676812768889505239084852387914277706509639558
+message 817:
+error at byte 35: bad key
+message 818:
+error at byte 46: bad text
+message 819:
+2803755419798.07
+ok values=1 depth=0 sum=0
+message 820:
+error at byte 4: truncated
+message 821:
+error at byte 0: bad simple value
+message 822:
+error at byte 1: truncated
+message 823:
+error at byte 5: bad text
+message 824:
+error at byte 2: truncated
+message 825:
+error at byte 11: truncated
+message 826:
+error at byte 0: bad simple value
+message 827:
+error at byte 5: truncated
+message 828:
+error at byte 9: truncated
+message 829:
+error at byte 1: trailing bytes
+message 830:
+error at byte 85: trailing bytes
+message 831:
+error at byte 30: bad text
+message 832:
+error at byte 0: bad simple value
+message 833:
+error at byte 27: bad text
+message 834:
+error at byte 172: truncated
+message 835:
+error at byte 26: bad text
+message 836:
+{
+  97: null
+}
+ok values=3 depth=1 sum=97
+message 837:
+error at byte 3: bad text
+message 838:
+error at byte 2: truncated
+message 839:
+error at byte 2: truncated
+message 840:
+error at byte 4: truncated
+message 841:
+error at byte 30: truncated
+message 842:
+0
+ok values=1 depth=0 sum=0
+message 843:
+error at byte 1: trailing bytes
+message 844:
+error at byte 6: trailing bytes
+message 845:
+error at byte 1: truncated
+message 846:
+error at byte 0: bad simple value
+message 847:
+error at byte 49: bad key
+message 848:
+error at byte 1: truncated
+message 849:
+22312962900860493797
+ok values=1 depth=0 sum=22312962900860493797
+message 850:
+error at byte 1: trailing bytes
+message 851:
+error at byte 1: bad key
+message 852:
+error at byte 1: truncated
+message 853:
+error at byte 8: truncated
+message 854:
+error at byte 135: truncated
+message 855:
+error at byte 1: truncated
+message 856:
+error at byte 19: bad label
+message 857:
+error at byte 1: bad text
+message 858:
+error at byte 9: truncated
+message 859:
+error at byte 11: trailing bytes
+message 860:
+error at byte 1: bad digits
+message 861:
+error at byte 0: truncated
+message 862:
+error at byte 1: truncated
+message 863:
+"c\\_Ya_X19cXXZX1Z1 Z\\_Y\\\\c_a_X "@"c\\_Ya_X19cXXZX1Z1 Z\\_Y\\\\c_a_X "
+ok values=2 depth=0 sum=0
+message 864:
+error at byte 27: trailing bytes
+message 865:
+error at byte 0: truncated
+message 866:
+error at byte 0: truncated
+message 867:
+[]
+ok values=1 depth=1 sum=0
+message 868:
+error at byte 1: bad key
+message 869:
+error at byte 6: truncated
+message 870:
+error at byte 0: bad simple value
+message 871:
+error at byte 1: truncated
+message 872:
+0
+ok values=1 depth=0 sum=0
+message 873:
+error at byte 17: truncated
+message 874:
+error at byte 60: truncated
+message 875:
+error at byte 177: bad simple value
+message 876:
+error at byte 105: bad text
+message 877:
+error at byte 3: bad text
+message 878:
+error at byte 0: bad simple value
+message 879:
+0
+ok values=1 depth=0 sum=0
+message 880:
+error at byte 129: truncated
+message 881:
+error at byte 76: bad text
+message 882:
+error at byte 59: bad text
+message 883:
+error at byte 0: bad scale
+message 884:
+error at byte 1: truncated
+message 885:
+error at byte 3: bad text
+message 886:
+error at byte 51: bad text
+message 887:
+error at byte 8: truncated
+message 888:
+error at byte 185: bad text
+message 889:
+error at byte 1: trailing bytes
+message 890:
+{
+  -9223372036854775807: true
+  "_~Yc\"": [
+    9223372036854775807
+    "90\\b~\\_\"b\"9Zb\\~9~ 0ab9Y~c9\"~~\\"@"~Y"@""@""@"b9b_YZXbZ\\_Yb1Y Y\\b\\c\"\"\"9 \"~Z~"@26763779036115949970
+    {
+      -54940: ""@"ZY"
+      "1 bXYb\\~9\\ \\\"_\"YX\\1119_c~1~1cZ": 24
+      "X9X\\\"9X__1 1": 3098822038148491516422936073363877746823061815343522785773291897215226901305436564269968279777537142876168931412301.280
+      "Z\"90aaZ\\a 0_1a\\cYc~X\\ \\Y~~_Xcc": 11766618646497120964
+      "\\a~": <b18d20>
+      "aXY __Z\"991b~\\b Z_b\"_b1b~9cZ_Y": -32368983903326883986725042957398975943878041675814196403137860386696299000239271684413593413051753799250146289646577543785280175134980839905627816663021499054272010989353
+    }
+    "0"@{}
+  ]
+}
+ok values=28 depth=3 sum=-32368983903326883986725042957398975943878041675814196403137860386696299000239271684413593413051753799250146289646577543785280175134980839905627816662982968656589397973335
+message 891:
+error at byte 1: bad key
+message 892:
+"aX_1Y0Y0 X9a"
+ok values=1 depth=0 sum=0
+message 893:
+error at byte 1: trailing bytes
+message 894:
+error at byte 1: bad key
+message 895:
+error at byte 1: truncated
+message 896:
+error at byte 59: truncated
+message 897:
+error at byte 99: bad digits
+message 898:
+error at byte 8: truncated
+message 899:
+0
+ok values=1 depth=0 sum=0
+message 900:
+error at byte 105: truncated
+message 901:
+error at byte 29: truncated
+message 902:
+error at byte 12: truncated
+message 903:
+error at byte 1: trailing bytes
+message 904:
+error at byte 2: overlong varint
+message 905:
+error at byte 12: truncated
+message 906:
+error at byte 1: bad digits
+message 907:
+error at byte 1: bad key
+message 908:
+error at byte 7: bad digits
+message 909:
+error at byte 99: bad text
+message 910:
+error at byte 0: truncated
+message 911:
+error at byte 2: trailing bytes
+message 912:
+error at byte 0: truncated
+message 913:
+1149520380880871003950
+ok values=1 depth=0 sum=1149520380880871003950
+message 914:
+error at byte 3: truncated
+message 915:
+error at byte 7: truncated
+message 916:
+error at byte 116: truncated
+message 917:
+error at byte 2: bad text
+message 918:
+error at byte 38: bad simple value
+message 919:
+{
+  -182: 28118211215894977393756718238923308947411619116230685585964728334174086789161992731831563697794309014764637108948935820334804978246545878982606311188729526484992
+  452504963: 0.07
+}
+ok values=5 depth=1 sum=28118211215894977393756718238923308947411619116230685585964728334174086789161992731831563697794309014764637108948935820334804978246545878982606311188729978989773
+message 920:
+[
+  {
+    -14: 1236433809
+    "\"9cYXa~\\Y0ca9 _0 \"0~1cX01a_1a ": 6
+    "\"aZbZ": ""@"\\\\\"0b"
+    "\"cZ0b": -29509493985074085753226429832550544596369209632634496324
+    "XZXcY_~0Y~X\\": 77
+    "Y\"c": 18446744073699196927
+  }
+  false
+  ""@{
+    1: 54003
+    "X 9": -36379009061559211429
+    "X\\YcaY1Zb9X\"~XZb0caaccY1~ \\_9 ": "a99b "@"XZXcY_~0Y~X\\"
+  }
+]
+ok values=25 depth=2 sum=-29509493985074085753226429832550544614301474619258022944
+message 921:
+error at byte 5: truncated
+message 922:
+error at byte 0: truncated
+message 923:
+error at byte 1: bad key
+message 924:
+error at byte 8: truncated
+message 925:
+error at byte 7: trailing bytes
+message 926:
+error at byte 16: trailing bytes
+message 927:
+{
+  -24029660303488476758: "\"Z"@{
+    -12: -60
+    227: [
+      -2006560738
+      "\"_Z9a_aZXYX "@{
+        116: -65535
+        "": "Y"@29811977664907437346
+        "aZ": -23071216968133147180
+      }
+      13473485711158443063
+      -10697319016115555899
+    ]
+    "90a": "~b0 1"
+  }
+  186: true
+  "9bb Z1b10 Xa": [
+    {
+      -8: "aZ"
+      36: [
+        true
+        -7
+      ]
+      " ": "Z1b~_Y0_9Y_c"@-8083103407993059498
+    }
+    ""@[
+      [
+        255
+        62667416366808449.73
+        -6473206983047043684
+        "0"
+      ]
+      20412228.11
+      {
+        200: "Xc990~Yc1\\a\\XZYYX~1 Y991YabXZa"@-127
+        "19_": 36893488147419103232
+      }
+      "\\_X0c9ba_9X9"@[
+        -6966654576960882436
+        "b1Y~X"
+        7848678783978827102
+      ]
+      <76db5053>
+      [
+        38474
+      ]
+    ]
+    -6949110.10
+    ""@-1015689407
+  ]
+  "XZ": [
+    true
+    "__ _b9bZa_0~0Z1\"Z X_\\a~b Z_1c "@[]
+    "b19"@0.7
+    "b19"
+    3214435159
+    24917756696219422911
+  ]
+}
+ok values=71 depth=4 sum=33624225748137227018
+message 928:
+error at byte 2: trailing bytes
+message 929:
+error at byte 0: bad simple value
+message 930:
+0
+ok values=1 depth=0 sum=0
+message 931:
+[
+  "Z\"0c1~a_ac\"a\\aX\\Y~c_a_~\\\\ba\\XX"@[]
+  false
+]
+ok values=4 depth=2 sum=0
+message 932:
+error at byte 1: trailing bytes
+message 933:
+error at byte 1: bad digits
+message 934:
+error at byte 2: truncated
+message 935:
+281364932504004
+ok values=1 depth=0 sum=281364932504004
+message 936:
+error at byte 1: trailing bytes
+message 937:
+error at byte 2: bad simple value
+message 938:
+error at byte 1: trailing bytes
+message 939:
+error at byte 0: bad simple value
+message 940:
+error at byte 1: bad text
+message 941:
+error at byte 4: truncated
+message 942:
+"1 Z \"b_0 __Y\"c\\\\b~0X_~\"~\"c\\9\\a"@"bbX~\\~X~ a9bcaZ~~abX1_ZZ\\\"ZZ\\\""@-237
+ok values=3 depth=0 sum=-237
+message 943:
+error at byte 13: truncated
+message 944:
+"0"
+ok values=1 depth=0 sum=0
+message 945:
+error at byte 43: bad key
+message 946:
+<1438a8abe4>
+ok values=1 depth=0 sum=0
+message 947:
+error at byte 1: trailing bytes
+message 948:
+error at byte 3: trailing bytes
+message 949:
+error at byte 6: bad text
+message 950:
+error at byte 3: bad text
+message 951:
+error at byte 1: truncated
+message 952:
+error at byte 0: bad simple value
+message 953:
+error at byte 2: truncated
+message 954:
+error at byte 4: truncated
+message 955:
+error at byte 31: bad text
+message 956:
+error at byte 23: bad text
+message 957:
+error at byte 20: truncated
+message 958:
+error at byte 1: trailing bytes
+message 959:
+error at byte 1: bad text
+message 960:
+error at byte 15: bad simple value
+message 961:
+error at byte 3: truncated
+message 962:
+error at byte 9: bad text
+message 963:
+error at byte 9: trailing bytes
+message 964:
+error at byte 2: truncated
+message 965:
+<1b80>
+ok values=1 depth=0 sum=0
+message 966:
+error at byte 4: trailing bytes
+message 967:
+error at byte 6: trailing bytes
+message 968:
+error at byte 9: trailing bytes
+message 969:
+error at byte 0: truncated
+message 970:
+"Z19\\c9ba9cc1a_Y\\cab0~cX YX_Xa "@{
+  -1917276557: 16840085397069630600
+  -65: "X_Y"@""
+  229: [
+    33333
+    31
+    <d70dbfb5ff4051546c>
+  ]
+}
+ok values=12 depth=2 sum=16840085395152387571
+message 971:
+error at byte 2: trailing bytes
+message 972:
+error at byte 1: truncated
+message 973:
+18439144249338363903
+ok values=1 depth=0 sum=18439144249338363903
+message 974:
+error at byte 10: trailing bytes
+message 975:
+error at byte 1: truncated
+message 976:
+error at byte 1: truncated
+message 977:
+error at byte 2: bad text
+message 978:
+<ffcbfffe>
+ok values=1 depth=0 sum=0
+message 979:
+error at byte 8: trailing bytes
+message 980:
+error at byte 0: truncated
+message 981:
+error at byte 13: bad text
+message 982:
+error at byte 9: trailing bytes
+message 983:
+error at byte 1: truncated
+message 984:
+[
+  [
+    null
+    {
+      18: {
+        -7: 178226462261248628.77
+        70: 44
+        108: "\"cYX\""
+        3356914891: "1c a\\"@36893488147419103231
+        "0XccbX9X9\\01Z1b~YZ0~0Z_~\\1\\_b9": 865721817
+        "\\b0~b9cYa0Y ": -15550903925989394255033590695461933308048842541866457196130931298631687478083639705251235209058
+      }
+      203: "\\YXYZ\\0c  abaYXY1ZZ1b 9b\\11~c0"@{
+        5: -8437931409211452212
+        20: "a\\"@-1977548480
+        "1": 4473151315742595649794
+        "99XX X Y0~\\_Y aa0Z\\_X\\ _9\"\" a~": -31
+        "b\"b": "0"
+        "c\"00a c\\YYb9bXb001a\\0~Z aX\"YX1": 219492632
+      }
+      217: true
+      19041: 751608708662741045.8
+      2028058554: 0
+      "X~1_\"1bZ\\c\\cXZ\\a 91\"~bcX_ b\" 9": [
+        null
+        "YX"@-61340475134597656.43
+        <a52c27bf051533>
+        8470201223827602.089
+      ]
+    }
+    1938.0
+    {
+      -9223372036854775807: -0.000000000000000000000000000256
+      -13: 7989043941717776.941
+      216: " \"Y"@"\\b0~b9cYa0Y "
+      "\\  ": 4623067477007013235
+    }
+    "19\"~\\"
+    2794760693288714986
+  ]
+]
+ok values=61 depth=4 sum=-15550903925989394255033590695461933308048842541866457196130931298631687473583838376632498296526
+message 985:
+error at byte 7: truncated
+message 986:
+{
+  29: [
+    -255
+    -16264541701525818535
+  ]
+}
+ok values=5 depth=2 sum=-16264541701525818761
+message 987:
+[
+  11435
+  {
+    16: ""
+    278: "\\Y_bc\"XYa0\"1"@[
+      <b0>
+      0.0000000004
+    ]
+    100000000000000000003: false
+    "": {
+      168: [
+        <ab1f8470459ec2266b>
+        2918395309549718551
+        1232777954
+        "ZbcY90\"0XYZ9"@-19
+        1311493.821
+        256
+      ]
+      277: "_099 Y~ bYXb10\"\" ~9c_\"\"a 0Z1\"\\"@<3e1e34cc7de3e5e6>
+      "\"Yb1 ": "X\"X_aY\"0 9YY1099 ba9YXZY1Xc_ X"
+    }
+    "1\\": "9ba"@{}
+    "c\\": [
+      "ca~a~"
+      [
+        -36554
+        -5
+        "9ba"
+      ]
+      -20
+      {
+        -4286644224: 817150322
+        179: "YbZ_\\\\0\\b0acZ1Y0\"_~a~a01\\Z\"ab\\"
+        251: -32
+        291: "\"1\\cXb9Z9\\X\""@<32>
+        "\"9Z001\"Y~\\1acbY~0Z~\"Y\"b1c \"b1~": -3
+        "a": -3193569809074423016.4
+      }
+      <3fb8dfe50050e1f2b7>
+      "cYZcbb_1 \\1\""@{
+        169: 3112908544147029453
+        1865189394: 4010014226
+      }
+    ]
+  }
+  "YbZ_\\\\0\\b0acZ1Y0\"_~a~a01\\Z\"ab\\"
+  []
+  "9ba"
+  {}
+]
+ok values=64 depth=4 sum=106031303857335212366
+message 988:
+error at byte 1: bad digits
+message 989:
+error at byte 0: bad simple value
+message 990:
+error at byte 0: bad simple value
+message 991:
+error at byte 0: truncated
+message 992:
+error at byte 164: truncated
+message 993:
+"~Z \\\""@64739245174333798
+ok values=2 depth=0 sum=64739245174333798
+message 994:
+error at byte 13: trailing bytes
+message 995:
+error at byte 2: bad text
+message 996:
+error at byte 283: truncated
+message 997:
+{
+  -30645548797692334283: {
+    9635632167685434316: -9
+    "": 171780460162839506518150185556662054515942497010974035112129459110302852068631937308598016258575117624095224025473388894281315824821454730365714024111235142293022396628
+    "9 X\"X\"b~\\a_X1Z\"Y0__09YZ01X\"Z1c": "0Y__Y\"1\"09a "@243
+  }
+}
+ok values=10 depth=2 sum=171780460162839506518150185556662054515942497010974035112129459110302852068631937308598016258575117624095224025473388894281315824821454730365714024090225225663015496895
+message 998:
+error at byte 3: bad label
+message 999:
+error at byte 105: truncated
+message 1000:
+error at byte 11: truncated
+message 1001:
+error at byte 7: truncated
+message 1002:
+error at byte 0: bad simple value
+message 1003:
+error at byte 8: truncated
+message 1004:
+error at byte 5: bad label
+message 1005:
+error at byte 1: bad digits
+message 1006:
+<fcb1ab>
+ok values=1 depth=0 sum=0
+message 1007:
+error at byte 2: truncated
+message 1008:
+error at byte 40: bad text
+message 1009:
+error at byte 4: bad text
+message 1010:
+error at byte 1: truncated
+message 1011:
+error at byte 14: truncated
+message 1012:
+error at byte 22: bad key
+message 1013:
+[
+  [
+    <a9de38a5b2>
+  ]
+  [
+    {
+      "": [
+        3.2
+        -15479600011772040086
+        "b_"@-1778997060
+        -9634524520772288249
+        -44063
+        "c"@3170731987
+      ]
+      "  aY~01X~  \\": [
+        9884518908533924738461472250
+        "a\"1"@255
+        2584335024201921055
+        "9b"
+      ]
+      "c0c\\X": false
+    }
+  ]
+  "\""@6627856876281741089
+]
+ok values=26 depth=4 sum=9884518892631992107792497178
+message 1014:
+error at byte 1: truncated
+message 1015:
+error at byte 92: truncated
+message 1016:
+-16372259.28
+ok values=1 depth=0 sum=0
+message 1017:
+error at byte 7: trailing bytes
+message 1018:
+error at byte 6: truncated
+message 1019:
+<6eda20ba4c9b0700>
+ok values=1 depth=0 sum=0
+message 1020:
+error at byte 4: truncated
+message 1021:
+error at byte 0: truncated
+message 1022:
+error at byte 1: bad label
+message 1023:
+[
+  240
+  <58a2a9634c21e5>
+]
+ok values=3 depth=1 sum=240
+message 1024:
+error at byte 101: truncated
+message 1025:
+error at byte 56: bad label
+message 1026:
+error at byte 0: truncated
+message 1027:
+error at byte 32: bad text
+message 1028:
+error at byte 32: truncated
+message 1029:
+<1f466c4df757b15d86>
+ok values=1 depth=0 sum=0
+message 1030:
+error at byte 36: bad text
+message 1031:
+error at byte 9: trailing bytes
+message 1032:
+<63e49a>
+ok values=1 depth=0 sum=0
+message 1033:
+error at byte 1: truncated
+message 1034:
+error at byte 1: bad label
+message 1035:
+error at byte 1: truncated
+message 1036:
+error at byte 3: bad text
+message 1037:
+error at byte 4: bad text
+message 1038:
+error at byte 12: truncated
+message 1039:
+error at byte 1: bad label
+message 1040:
+error at byte 0: truncated
+message 1041:
+error at byte 45: bad text
+message 1042:
+error at byte 1: trailing bytes
+message 1043:
+error at byte 0: bad simple value
+message 1044:
+error at byte 24: truncated
+message 1045:
+-58495
+ok values=1 depth=0 sum=-58495
+message 1046:
+error at byte 3: bad text
+message 1047:
+error at byte 1: truncated
+message 1048:
+{
+  -10854014686110161161: 456902605064247377
+  97: [
+    <cc51>
+    354.28
+  ]
+  199: -2012260821
+  205: -1.96
+  " ~0": "XX1Z0\\Y_9c\\\"_cb\\\"X1Z_aa01\"1cac"@""
+  "aY": ""@{}
+}
+ok values=17 depth=2 sum=-10397112083058174104
+message 1049:
+error at byte 1: truncated
+message 1050:
+error at byte 10: truncated
+message 1051:
+error at byte 1: bad label
+message 1052:
+error at byte 84: bad text
+message 1053:
+error at byte 32: truncated
+message 1054:
+error at byte 152: truncated
+message 1055:
+error at byte 1: trailing bytes
+message 1056:
+error at byte 32: bad text
+message 1057:
+error at byte 7: truncated
+message 1058:
+error at byte 1: bad text
+message 1059:
+92822850454929928
+ok values=1 depth=0 sum=92822850454929928
+message 1060:
+error at byte 1: trailing bytes
+message 1061:
+error at byte 14: truncated
+message 1062:
+error at byte 3: bad text
+message 1063:
+error at byte 3: trailing bytes
+message 1064:
+error at byte 19: truncated
+message 1065:
+error at byte 57: truncated
+message 1066:
+error at byte 10: truncated
+message 1067:
+152533082169369759
+ok values=1 depth=0 sum=152533082169369759
+message 1068:
+error at byte 381: bad key
+message 1069:
+error at byte 2: truncated
+message 1070:
+error at byte 5: bad text
+message 1071:
+<008b80>
+ok values=1 depth=0 sum=0
+message 1072:
+[
+  null
+  {
+    -30: null
+    186: 251790168044193
+    "X": 3395934974967477257411630849
+    "Ya9X1": 3612253696
+  }
+  [
+    <>
+    2.1
+  ]
+  true
+]
+ok values=15 depth=2 sum=3395934974967729047579675198
+message 1073:
+error at byte 2: bad digits
+message 1074:
+error at byte 89: bad text
+message 1075:
+error at byte 16: truncated
+message 1076:
+<9f984f8766e4>
+ok values=1 depth=0 sum=0
+message 1077:
+error at byte 2: truncated
+message 1078:
+error at byte 38: bad text
+message 1079:
+error at byte 15: truncated
+message 1080:
+error at byte 0: bad simple value
+message 1081:
+error at byte 9: trailing bytes
+message 1082:
+error at byte 323: bad text
+message 1083:
+error at byte 1: trailing bytes
+message 1084:
+error at byte 15: truncated
+message 1085:
+error at byte 0: truncated
+message 1086:
+error at byte 1: truncated
+message 1087:
+error at byte 4: bad text
+message 1088:
+error at byte 68: trailing bytes
+message 1089:
+error at byte 0: truncated
+message 1090:
+0
+ok values=1 depth=0 sum=0
+message 1091:
+215846116.7
+ok values=1 depth=0 sum=0
+message 1092:
+error at byte 187: truncated
+message 1093:
+error at byte 79: bad key
+message 1094:
+error at byte 1: trailing bytes
+message 1095:
+<1f4bb92fe58d1685>
+ok values=1 depth=0 sum=0
+message 1096:
+[]
+ok values=1 depth=1 sum=0
+message 1097:
+error at byte 2: truncated
+message 1098:
+error at byte 4: trailing bytes
+message 1099:
+"c c~aa 01YX9c\"~9YZ ~Z~1909910\""@[
+  "_~c\"101ba0_1"@{}
+]
+ok values=4 depth=2 sum=0
+message 1100:
+error at byte 38: truncated
+message 1101:
+error at byte 10: truncated
+message 1102:
+error at byte 1: bad label
+message 1103:
+error at byte 1: truncated
+message 1104:
+{
+  -9236600088072146135066114215025726692113503558017425056093000578745983101351490748359214350063092035360173123476902: {
+    "\"Z0~\"9ZZ9\\091Z_c_aXXY~90_X\\ac\"": 5816530713666728777
+  }
+  -9: "\\1 "@[
+    "~"
+    []
+  ]
+  27: -145
+  1737145475: 348255922736538625080190749600604404793416045010237074806471836581
+  2761697651: 288230376151711744
+  "ca\\~ b\"c0X_~": 7
+}
+ok values=18 depth=3 sum=-9236600088072146135066114215025726692113503558017076800170264040120902910601890143954420934018075693524272334356794
+message 1105:
+error at byte 2: bad text
+message 1106:
+1981583866490063031
+ok values=1 depth=0 sum=1981583866490063031
+message 1107:
+[]
+ok values=1 depth=1 sum=0
+message 1108:
+error at byte 48: trailing bytes
+message 1109:
+error at byte 6: bad key
+message 1110:
+true
+ok values=1 depth=0 sum=0
+message 1111:
+error at byte 615: bad digits
+message 1112:
+error at byte 28: truncated
+message 1113:
+error at byte 1: truncated
+message 1114:
+error at byte 20: truncated
+message 1115:
+[
+  "0ca~Z"
+  [
+    "0ca~Z"
+    2054603534
+    -21390193313957560871
+    17335069008439801175
+  ]
+]
+ok values=7 depth=2 sum=-4055124303463156162
+message 1116:
+error at byte 8: truncated
+message 1117:
+error at byte 1: bad digits
+message 1118:
+<e4860bc2096b442b>
+ok values=1 depth=0 sum=0
+message 1119:
+error at byte 173: truncated
+message 1120:
+error at byte 1: truncated
+message 1121:
+error at byte 1: bad digits
+message 1122:
+error at byte 1: bad key
+message 1123:
+error at byte 15: bad digits
+message 1124:
+error at byte 5: truncated
+message 1125:
+{
+  -26: 4965995508022953092
+  81: "Yc"@<0562d744bd00ee3d80>
+  "acbZ\\~Z00a~\"": {
+    "": "_aX\\_"@-1433974537
+    "1": {}
+    "bZ X9~a~Y\"c~": 3728965760
+  }
+}
+ok values=15 depth=3 sum=4965995510317944370
+message 1126:
+error at byte 19: truncated
+message 1127:
+{
+  -31: ""@"Ya"@[
+    "0\\9Z1"@-97585513
+    0
+    <db>
+    2364112985
+    34075288460317545525
+    ""@-0.0000000007
+  ]
+  -1: {
+    37: -4495062821980665627
+    "": 64531
+    "1 ": "1 "
+  }
+  "X91": {
+    -601524559: 19219
+    32: "a\\X1Y"
+    110: "90"@"X\"~"@-1791957823.5493310237
+    205: false
+    "\"  ": 41392
+    "b\\Y": <fa>
+  }
+  "YY__\\": -4
+}
+ok values=39 depth=2 sum=29580225637637895316
+message 1128:
+error at byte 33: trailing bytes
+message 1129:
+error at byte 1: bad key
+message 1130:
+{
+  -25: "1 0X\\b1 Z0\"XX_ZZ\\\\b~9b~c~bX9aY"@-2
+  53: 4
+  108: 97
+  65360: "b"@null
+  "Xa1b1cY9Z0\\Y\\0_  a\\\" 1a _X:XZ_": "bXc_a"@""@{}
+  "YaZ_~": 1211440789316132611
+}
+ok values=17 depth=2 sum=1211440789316198206
+message 1131:
+error at byte 9: trailing bytes
+message 1132:
+error at byte 91: truncated
+message 1133:
+error at byte 1: trailing bytes
+message 1134:
+error at byte 12: bad text
+message 1135:
+error at byte 22: bad text
+message 1136:
+error at byte 114: bad key
+message 1137:
+error at byte 15: bad key
+message 1138:
+error at byte 7: truncated
+message 1139:
+error at byte 1043: bad text
+message 1140:
+error at byte 19: bad text
+message 1141:
+error at byte 42: truncated
+message 1142:
+728597095361516738929147168299761869411742998917375633424559526954051880286126973570888296035889598719193406763513910902252280593269559
+ok values=1 depth=0 sum=728597095361516738929147168299761869411742998917375633424559526954051880286126973570888296035889598719193406763513910902252280593269559
+message 1143:
+error at byte 6: bad simple value
+message 1144:
+error at byte 2: bad text
+message 1145:
+error at byte 34: bad text
+message 1146:
+error at byte 22: bad text
+message 1147:
+"Ybb"@[
+  " 9\\_~abZ \"1c0X\"0cXYZXZ1_1 1Xa1"@[
+    [
+      -984421993263
+      413167832
+      25307690401607229943
+    ]
+    ""@null
+    {
+      11: 4044996209
+      214: -2
+    }
+  ]
+]
+ok values=15 depth=3 sum=25307689421643400944
+message 1148:
+error at byte 2: truncated
+message 1149:
+error at byte 0: truncated
+message 1150:
+0
+ok values=1 depth=0 sum=0
+message 1151:
+error at byte 1: truncated
+message 1152:
+-33214114632485325692771769701494764478273663973072725062290914310156349628426307571621841438996781396741425569070317548531026472749416
+ok values=1 depth=0 sum=-33214114632485325692771769701494764478273663973072725062290914310156349628426307571621841438996781396741425569070317548531026472749416
+message 1153:
+null
+ok values=1 depth=0 sum=0
+message 1154:
+error at byte 1: truncated
+message 1155:
+error at byte 32: truncated
+message 1156:
+error at byte 0: truncated
+message 1157:
+error at byte 3: bad text
+message 1158:
+""@[
+  -1367711789646854226
+  {
+    -4: 26155558417239750118
+    25: []
+    "\"b": " ~"@[
+      true
+    ]
+  }
+  "\"b"
+  [
+    <7b55b0605caed4>
+    "1c 0c a1\"\"Y0_Y0a\"~cb~0_9_\\Z0YZ"@<7b55b0605caed4>
+    [
+      null
+    ]
+    [
+      {
+        "": 190
+        "b0_~1": true
+      }
+      []
+      3549672550.1253700535
+      "\\ Y"
+      ""@-2
+      [
+        2
+      ]
+    ]
+  ]
+]
+ok values=32 depth=4 sum=24787846627592896103
+message 1159:
+<2208e4ff>
+ok values=1 depth=0 sum=0
+message 1160:
+error at byte 36: bad text
+message 1161:
+error at byte 9: trailing bytes
+message 1162:
+error at byte 8: truncated
+message 1163:
+error at byte 6: truncated
+message 1164:
+[
+  "Z "@[
+    "X9Xb0Z0ab\"0a\\~a~ab0Z ~0c1Y9 ZY"@<3d6839f30b32>
+    ""@[
+      [
+        <3d6839f30b32>
+        -24
+        -15041
+        ""@null
+      ]
+      [
+        1234063437470536029
+      ]
+      {
+        149: -29
+      }
+      "c~"@[
+        8544457732094581107
+      ]
+    ]
+    256
+    32
+    -27583623816115386604
+    [
+      [
+        41047
+      ]
+    ]
+  ]
+  false
+  -24545100383277641202175806933414416936568446235274351855558517547957358499287278517387755057996710322988510548891625863184355756134757937280124135771240877934686358882584052700155036783683442090288022936939098788000834667440736221102722747811221828881634949
+]
+ok values=29 depth=4 sum=-24545100383277641202175806933414416936568446235274351855558517547957358499287278517387755057996710322988510548891625863184355756134757937280124135771240877934686358882584052700155036783683442090288022936939098788000834667440736221102722765616324475431878027
+message 1165:
+error at byte 10: bad label
+message 1166:
+<005823>
+ok values=1 depth=0 sum=0
+message 1167:
+"b00a_Y 9\\Z~\"9 Z a1YX\"cYX9b__b "@-67174512618722738683267029178137027019482545814982044455829648636692201638488216415348201980399685274274838449322
+ok values=2 depth=0 sum=-67174512618722738683267029178137027019482545814982044455829648636692201638488216415348201980399685274274838449322
+message 1168:
+error at byte 0: truncated
+message 1169:
+error at byte 0: truncated
+message 1170:
+error at byte 0: truncated
+message 1171:
+error at byte 108: truncated
+message 1172:
+error at byte 8: truncated
+message 1173:
+error at byte 3: truncated
+message 1174:
+error at byte 1: truncated
+message 1175:
+[
+  {
+    21: ""
+    173: 1522693275950128.762
+    "": -0.000000000002939434261730666241
+    "Xb": "c"@"cX9a00Z~_aZ9"@"aa"@-8106578802401505582
+  }
+  true
+  {}
+  "Xb"
+  <a555cd7243ede0af>
+  "9\"__~~Yb0Yc0"
+]
+ok values=18 depth=2 sum=-8106578802401505388
+message 1176:
+<cf1f97bbcdae6f>
+ok values=1 depth=0 sum=0
+message 1177:
+error at byte 35: bad text
+message 1178:
+error at byte 85: bad text
+message 1179:
+error at byte 2: bad digits
+message 1180:
+error at byte 4: truncated
+message 1181:
+error at byte 196: bad text
+message 1182:
+{
+  -70326243145251547189511861944649838679153562254369793517684513523172: -118436811893342562150002705887775767099703899761506304862040318958514774382215134548419524896394
+  -12: <47d982b2>
+  6: {
+    -9: 6015372265161621774
+    66: [
+      -10498
+    ]
+    1797917109: {
+      551287093949: "\\\\a"@6
+    }
+  }
+  "": {
+    70: "_0"@{
+      89: 1062388066
+      "Z1\\\\ 1Z1XZXZ": 222
+      "_Xaba": "01"@-32
+      "a": 216
+    }
+    135: [
+      -26671
+    ]
+  }
+  "19_Z90b~X~\"09Y0\\0a00_a0\\9ZZZ_0": {}
+  "\\": "\\"
+}
+ok values=38 depth=3 sum=-118436811893342562150002705958102010244955446951018166806690157637668336636578912693284729435080
+message 1183:
+error at byte 3: truncated
+message 1184:
+error at byte 0: bad simple value
+message 1185:
+error at byte 1: truncated
+message 1186:
+error at byte 0: truncated
+message 1187:
+error at byte 34: truncated
+message 1188:
+0
+ok values=1 depth=0 sum=0
+message 1189:
+error at byte 1: bad text
+message 1190:
+error at byte 10: truncated
+message 1191:
+error at byte 1: truncated
+message 1192:
+error at byte 9: bad text
+message 1193:
+error at byte 8: truncated
+message 1194:
+error at byte 44: bad text
+message 1195:
+error at byte 5: truncated
+message 1196:
+error at byte 1: bad key
+message 1197:
+error at byte 2: trailing bytes
+message 1198:
+error at byte 4: truncated
+message 1199:
+error at byte 16: bad key
+message 1200:
+error at byte 7: trailing bytes

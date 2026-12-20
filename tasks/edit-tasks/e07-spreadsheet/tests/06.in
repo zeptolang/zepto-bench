@@ -1,0 +1,57 @@
+set A1 tRuE
+get A1
+formula A1
+set A2 FALSE
+copy A2 B2
+formula B2
+set A3 TRUE FALSE
+set A4 TRUE1
+set A5 -TRUE
+set A6 "TRUE"
+set A7 ="TRUE"
+set A8 = true
+set A9 =(false)
+set B1 =A1=TRUE
+set B2 =A2=TRUE
+set B3 =A3=TRUE
+set B4 =A4=TRUE
+set B5 =A5=TRUE
+set B6 =A6=TRUE
+set B7 =A7=TRUE
+set B8 =A8=TRUE
+set B9 =A9=TRUE
+set B10 =A10=TRUE
+set C1 =NOT(A1)
+set C2 =NOT(A2)
+set C3 =NOT(A3)
+set C4 =NOT(A4)
+set C5 =NOT(A5)
+set C6 =NOT(A6)
+set C7 =NOT(A7)
+set C8 =NOT(A8)
+set C9 =NOT(A9)
+set C10 =NOT(A10)
+show A1:C10
+set D1 =TRUE()
+set D1 =TRUE FALSE
+set D1 =NOT TRUE
+set D1 =NOT()
+set D1 =NOT(1,2)
+set D1 =NOT(A1:A2)
+set D1 =NOT
+set D1 =-NOT(1)
+set D1 =NOT(NOT(not(A1)))
+set D1 =$TRUE
+set D1 =TRUE1
+set D1 =tru
+set D1 =T RUE
+set D1 =1=TRUE=1
+set D1 =SUM(TRUE:A1)
+set D1 =true+TRUE&true
+formula D1
+get D1
+formula A8
+formula A9
+insert 1
+delete 3
+show A1:D10

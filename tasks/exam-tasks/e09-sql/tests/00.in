@@ -1,0 +1,19 @@
+table staff 5
+id:int name:text dept:text boss:int pay:int
+1|Ann|dev||90
+2|Bob|dev|1|70
+3|Cyd|ops|1|70
+4|Dan||2|
+5|Eve|ops|3|40
+table dept 3
+code:text title:text
+dev|Development
+ops|Operations
+law|Law
+select * from dept where title not like '%e%'
+SELECT s.name, b.name AS boss FROM staff s LEFT JOIN staff AS b ON s.boss=b.id WHERE s.pay>=70 OR b.pay IS NULL ORDER BY boss DESC, s.name
+SELECT title, COUNT(*) AS n, SUM(pay)*12, MIN(name) FROM staff JOIN dept ON dept = code GROUP BY title HAVING COUNT(*)>1 ORDER BY n DESC, title DESC
+SELECT DISTINCT pay AS p FROM staff WHERE NOT pay IN (90, NULL) OR dept IS NULL ORDER BY p
+SELECT name FROM staff a JOIN staff b ON a.id = b.boss
+SELECT dept, pay, count(*) FROM staff GROUP BY dept
+SELECT COUNT(pay), MAX(pay) FROM staff WHERE id > 5

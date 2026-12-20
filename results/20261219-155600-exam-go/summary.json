@@ -1,0 +1,121 @@
+{
+  "overall": [
+    {
+      "model": "claude-haiku-5-5@high",
+      "lang": "go",
+      "n": 36,
+      "pass@1": 0.8055555555555556,
+      "pass@1_ci95": [
+        0.6497163793648479,
+        0.9024702798054665
+      ],
+      "solved@3": 1.0,
+      "solved@3_ci95": [
+        0.9035781695514236,
+        1.0
+      ],
+      "avg_attempts_when_solved": 1.2222222222222223,
+      "first_attempt": {
+        "pass": 29,
+        "wrong_answer": 4,
+        "truncated": 3
+      },
+      "avg_output_tokens": 31562.666666666668,
+      "excluded": 0
+    }
+  ],
+  "errors": {
+    "go": {
+      "compile": {},
+      "runtime": {
+        "panic": 1
+      }
+    }
+  },
+  "tasks": {
+    "e01-rate-limiter": {
+      "go": {
+        "first_try": 3,
+        "solved": 3,
+        "n": 3
+      }
+    },
+    "e02-image-edits": {
+      "go": {
+        "first_try": 3,
+        "solved": 3,
+        "n": 3
+      }
+    },
+    "e03-route-table": {
+      "go": {
+        "first_try": 3,
+        "solved": 3,
+        "n": 3
+      }
+    },
+    "e04-track": {
+      "go": {
+        "first_try": 3,
+        "solved": 3,
+        "n": 3
+      }
+    },
+    "e05-account-merge": {
+      "go": {
+        "first_try": 2,
+        "solved": 3,
+        "n": 3
+      }
+    },
+    "e06-patch": {
+      "go": {
+        "first_try": 2,
+        "solved": 3,
+        "n": 3
+      }
+    },
+    "e07-spreadsheet": {
+      "go": {
+        "first_try": 3,
+        "solved": 3,
+        "n": 3
+      }
+    },
+    "e08-layout": {
+      "go": {
+        "first_try": 2,
+        "solved": 3,
+        "n": 3
+      }
+    },
+    "e09-sql": {
+      "go": {
+        "first_try": 2,
+        "solved": 3,
+        "n": 3
+      }
+    },
+    "e10-scheduler": {
+      "go": {
+        "first_try": 3,
+        "solved": 3,
+        "n": 3
+      }
+    },
+    "e11-terminal": {
+      "go": {
+        "first_try": 2,
+        "solved": 3,
+        "n": 3
+      }
+    },
+    "e12-resolver": {
+      "go": {
+        "first_try": 1,
+        "solved": 3,
+        "n": 3
+      }
+    }
+  }
+}

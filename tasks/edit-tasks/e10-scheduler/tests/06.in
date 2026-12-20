@@ -1,0 +1,23 @@
+cores 1 quantum 4
+proc a 0 1
+say a1
+yield
+say a2
+run 4
+yield
+say a3
+proc b 0 1
+say b1
+run 2
+yield
+say b2
+run 2
+proc c 2 3
+yield
+yield
+say c
+run 1
+yield
+proc d 6 0
+yield
+say d

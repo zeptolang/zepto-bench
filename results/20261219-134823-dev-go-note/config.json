@@ -1,0 +1,82 @@
+{
+  "created": "20261219-134823-dev-go-note",
+  "harness_version": "0.1.0",
+  "models": [
+    "claude-haiku-5-5@high"
+  ],
+  "model_specs": [
+    {
+      "spec": "claude-haiku-5-5",
+      "effort": "high"
+    }
+  ],
+  "thinking": "model default (adaptive on current Claude models)",
+  "max_tokens_per_reply": 64000,
+  "samples": 3,
+  "max_attempts": 3,
+  "jobs": 10,
+  "tasks": [
+    "d01-receipt",
+    "d02-text-box",
+    "d03-standings",
+    "d04-checked-registers",
+    "d05-stack-machine",
+    "d06-term-rewrite",
+    "d07-falling-blocks",
+    "d08-binary-dump",
+    "d09-order-book",
+    "d10-road-map"
+  ],
+  "task_fingerprints": {
+    "d01-receipt": "d898c77d06b73f32",
+    "d02-text-box": "bfa80958feab7bb2",
+    "d03-standings": "bffba3459a194454",
+    "d04-checked-registers": "74b45c1d95320c90",
+    "d05-stack-machine": "6009df4056c12806",
+    "d06-term-rewrite": "cdb2a46c8955e64b",
+    "d07-falling-blocks": "b4931ad36680f663",
+    "d08-binary-dump": "4a30239b0396a67e",
+    "d09-order-book": "2cefe3e03c268c00",
+    "d10-road-map": "847ba28967a866e5"
+  },
+  "time_limits_cpu_seconds": {
+    "d01-receipt": 5.0,
+    "d02-text-box": 5.0,
+    "d03-standings": 5.0,
+    "d04-checked-registers": 5.0,
+    "d05-stack-machine": 5.0,
+    "d06-term-rewrite": 5.0,
+    "d07-falling-blocks": 5.0,
+    "d08-binary-dump": 5.0,
+    "d09-order-book": 5.0,
+    "d10-road-map": 5.0
+  },
+  "host": {
+    "os": "macOS-27.2.1-arm64-arm-64bit",
+    "machine": "arm64",
+    "cpus": 15,
+    "python": "3.12.16"
+  },
+  "executor": {
+    "kind": "docker",
+    "image": "langbench-toolchains:2026.12",
+    "image_id": "sha256:e06bf52e7bbe6567d262ba9b448a768c7a0c6a9cc877a0962d4bf5b1a975feae",
+    "repo_digests": [
+      "langbench-toolchains@sha256:e06bf52e7bbe6567d262ba9b448a768c7a0c6a9cc877a0962d4bf5b1a975feae"
+    ],
+    "memory": "8g",
+    "network": "none"
+  },
+  "languages": {
+    "go": {
+      "version": "go version go1.27.5 linux/arm64",
+      "build": "go build -trimpath -o prog main.go && ./prog"
+    }
+  },
+  "language_references": {
+    "go": "Plan the algorithm, then write the program once. Do not draft it twice and do not re-check its syntax: the compiler finds such mistakes and reports them, and you get another attempt.\n"
+  },
+  "system_prompts": {
+    "go": "You are an expert Go programmer taking part in a programming benchmark.\nWrite a complete, self-contained Go program that solves the task.\n\nRules:\n- Read all input from standard input and write the answer to standard output, exactly in the specified format. Print nothing else to stdout.\n- Exit with status 0.\n- Use only the standard library.\n- Toolchain: go version go1.27.5 linux/arm64. The program is a single file `main.go`, built and run with: `go build -trimpath -o prog main.go && ./prog`.\n- Use `package main`.\n- Reply with exactly one fenced code block (```go) that contains the whole file.\n\nReference for go version go1.27.5 linux/arm64:\n\nPlan the algorithm, then write the program once. Do not draft it twice and do not re-check its syntax: the compiler finds such mistakes and reports them, and you get another attempt.\n"
+  }
+}

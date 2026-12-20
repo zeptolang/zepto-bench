@@ -1,0 +1,35 @@
+ push 2
+outer: dup
+ push 256
+ lt
+ jz show
+ dup
+ loadi
+ jnz skip
+ dup
+ dup
+ mul
+inner: dup
+ push 255
+ gt
+ jnz donei
+ dup
+ push 1
+ swap
+ storei
+ over
+ add
+ jmp inner
+donei: pop
+ dup
+ print
+skip: push 1
+ add
+ jmp outer
+show: pop
+ push 79
+ emit
+ push 75
+ emit
+ ret
+---

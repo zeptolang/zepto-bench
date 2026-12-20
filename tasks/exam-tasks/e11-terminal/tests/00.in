@@ -1,0 +1,4 @@
+12 4
+\e[1;31mError:\e[0m disk full!\r\n
+\e[44mretry\e[Kok?\a\e7\n
+\e[0mlast\\line\e[1A\e[3D\e[4mX\e8!\n

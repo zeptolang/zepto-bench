@@ -1,0 +1,1003 @@
+8 30
+drop S >>>
+garbage 3 4
+drop L l>!
+drop O <<<vv
+drop T r<vv
+drop Z >!
+drop T l>>>>vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+drop J rr>!<<r
+drop I r>>>
+drop S <<vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+drop T l>>>!<<r
+drop T r<<<vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+drop J rrvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+drop I vv
+drop S r<<<v!
+drop O rr>>!
+drop Z rr<
+drop I l>!<<r
+drop S r<vv
+drop I l>>>>vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+drop S rrr!<<r
+drop I r<<<vv
+drop J rrr>>>vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+drop L r<<!
+drop I r<<<<v!
+garbage 1 4
+drop T l>>!<<r
+drop J r>!<<r
+drop J r!<<r
+drop I l>>>!
+show
+drop O !
+drop J r>>vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+drop J >>!<<r
+drop T l>>!<<r
+drop O rr>v!
+garbage 2 6
+drop O >vv
+stats
+garbage 3 1
+drop O >!
+drop Z r>
+drop O rrr>v!
+drop I l>>>>vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+drop O >v!
+drop T <<v!
+drop J r<!
+drop I l<<<!
+drop L l>>>>!
+drop T <vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+drop J l>>>>vv
+drop J r>>>vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+drop J l>>>>!<<r
+drop I r>>v!
+drop O rrr>v!
+drop I l
+drop I rr<<vv
+drop O rr<<<!
+drop S rrr<!
+drop O >!
+drop O rr>vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+drop I rr<<vv
+drop I <<!
+drop S r<<vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+show
+drop O rr>vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+drop O rrr>!
+drop J rrr>>vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+drop J l!<<r
+drop S l>>>>!<<r
+drop L <<!
+drop T rrr>>>>!
+drop S l!<<r
+drop T r>>>!<<r
+drop T rrrv!
+drop L rrr<<!
+stats
+drop T rrr<<!
+drop S r>>>!
+drop L rrr>>>>!
+drop I r<<<<!
+drop L r>>>v!
+drop L l>>>>vv
+drop S rrr<
+drop I r<<<<
+drop T rrrvv
+stats
+drop S rr<
+drop T r<<
+drop L r>>>vv
+drop Z <vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+drop S r<vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+drop T l!<<r
+drop O <<<!<<r
+drop J r>!
+drop L l>>>>vv
+drop J r<<<!<<r
+drop S <
+drop Z r<<<v!
+drop Z rr>>>vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+drop Z r>
+drop J l
+drop L l>>>vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+drop L rv!
+drop J rrr<vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+drop S rrr>!
+drop J r<<vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+drop J rrr<!
+drop S l>v!
+drop I r<<<<
+drop Z l<!
+drop Z rrr<vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+drop S rrr>
+drop T l>!<<r
+drop L r>>!
+drop J r<!<<r
+drop I l<<<!<<r
+drop O r<!
+drop T rrr>>>!<<r
+stats
+drop S rrr>>>
+drop L rrr>>!<<r
+drop S l>>>v!
+drop S l<<v!
+drop L rrr<<
+drop L rrr>>>>!
+drop I rvv
+drop Z r<<<
+drop Z <vv
+drop I
+drop S >>>!<<r
+drop O
+drop S
+drop L
+drop T
+drop O
+drop Z
+drop Z
+drop T
+drop O
+drop L
+drop O
+show
+drop L
+drop S
+drop J r<<<!
+drop S r<vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+drop L
+drop O >vv
+drop J
+drop O rrr<<<vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+drop T rrr>>>>vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+drop Z rrr>
+drop T rr<!<<r
+drop L r>>!
+drop T r<<<!
+drop I r>>>!
+drop I r>>>!<<r
+drop S l<v!
+garbage 2 0
+drop T r>!
+drop S rrr>>>>!
+drop Z r>>>
+drop J r!
+drop I rrr>>>vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+drop L rrr>>!
+drop J r<v!
+drop O rr<<<vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+drop S
+garbage 2 0
+drop I r>>>
+drop O <<<v!
+drop L rrr>>>!
+drop O rrv!
+drop O
+drop J r<
+drop I
+drop I
+drop L rrr>>>>!
+drop L l>>v!
+garbage 2 7
+drop I
+drop S <<
+drop Z
+drop S
+drop T
+drop Z
+drop L
+drop Z
+drop Z
+drop L
+drop J
+drop O
+drop Z
+drop Z
+drop O
+drop L
+drop J
+drop I
+drop Z
+drop T
+drop I
+drop I
+drop J
+drop O
+drop S
+drop T
+garbage 3 6
+drop Z
+drop O
+drop Z
+drop Z
+drop J
+garbage 2 7
+drop S
+garbage 2 3
+drop S
+drop Z
+drop T
+drop T
+drop L
+drop Z
+drop T
+drop O
+drop J
+drop S
+drop S
+drop J
+drop Z
+drop J
+drop L
+show
+drop J
+drop I
+stats
+drop J
+drop L
+drop Z
+show
+drop Z
+drop J
+drop S
+drop L
+drop I
+drop Z
+drop Z
+drop S
+drop T
+drop J
+drop S
+drop I
+drop O
+drop L
+drop Z
+drop J
+drop L
+drop I
+drop T
+drop T
+drop T
+drop O
+drop O
+drop I
+drop T
+drop L
+drop L
+drop L
+drop O
+drop T
+drop T
+drop I
+drop Z
+drop Z
+drop S
+drop T
+drop J
+drop O
+drop L
+drop T
+drop I
+drop Z
+drop S
+drop S
+drop S
+drop Z
+drop J
+drop L
+drop O
+stats
+drop O
+drop L
+drop I
+drop I
+show
+drop I
+drop L
+drop L
+drop Z
+show
+drop S
+drop I
+drop I
+drop L
+drop L
+drop S
+drop J
+show
+drop T
+drop O
+drop L
+drop L
+drop T
+drop Z
+drop I
+drop I
+drop J
+drop Z
+drop I
+drop T
+drop S
+drop O
+drop T
+drop I
+drop T
+drop S
+drop S
+drop S
+drop O
+drop Z
+drop O
+drop J
+drop J
+drop J
+drop T
+drop Z
+drop S
+drop L
+drop T
+drop J
+drop T
+drop T
+drop L
+show
+drop I
+garbage 2 5
+drop L
+drop I
+drop I
+drop L
+drop Z
+garbage 1 6
+drop I
+drop L
+drop J
+drop T
+drop I
+drop J
+drop O
+stats
+drop I
+drop T
+stats
+drop O
+drop L
+drop T
+drop I
+drop I
+drop L
+drop L
+drop I
+drop L
+stats
+drop Z
+drop J
+drop Z
+drop S
+drop L
+drop L
+drop J
+drop O
+drop S
+drop L
+show
+stats
+drop T
+stats
+drop J
+garbage 2 2
+drop J
+drop O
+drop L
+drop Z
+drop I
+drop J
+drop S
+drop Z
+drop I
+drop Z
+drop Z
+drop S
+drop L
+drop Z
+drop O
+drop O
+drop O
+drop T
+drop J
+drop T
+drop Z
+drop S
+drop J
+drop T
+drop Z
+drop O
+drop J
+drop I
+drop L
+drop J
+drop S
+drop I
+drop I
+drop Z
+drop Z
+drop O
+drop I
+drop I
+drop T
+drop L
+drop Z
+drop O
+drop Z
+drop S
+drop J
+drop J
+drop O
+drop O
+drop O
+stats
+drop S
+drop J
+drop I
+drop J
+drop O
+drop J
+drop I
+drop Z
+drop T
+drop Z
+drop S
+stats
+drop I
+drop J
+drop O
+drop Z
+drop T
+drop T
+drop O
+drop Z
+drop T
+drop O
+drop L
+show
+drop S
+drop L
+drop T
+drop I
+drop T
+drop O
+drop Z
+drop J
+drop L
+drop T
+drop O
+garbage 3 2
+drop O
+drop L
+drop O
+drop J
+drop T
+drop O
+drop T
+drop Z
+drop S
+drop T
+drop T
+drop S
+drop S
+drop S
+drop L
+garbage 1 1
+drop Z
+drop S
+drop I
+drop Z
+drop J
+drop I
+drop S
+garbage 2 3
+drop S
+drop I
+drop S
+drop J
+drop Z
+drop S
+drop T
+drop O
+drop Z
+drop O
+drop L
+drop L
+drop J
+drop S
+drop J
+show
+drop O
+drop S
+drop Z
+drop I
+drop L
+drop O
+drop J
+drop L
+drop O
+drop I
+drop I
+garbage 3 6
+drop Z
+drop S
+drop O
+drop S
+drop O
+drop O
+drop J
+drop T
+drop S
+drop O
+drop Z
+drop J
+drop L
+drop T
+drop T
+show
+drop S
+drop T
+drop Z
+drop I
+drop Z
+drop Z
+drop S
+drop T
+drop J
+drop S
+drop I
+drop J
+drop T
+drop O
+drop T
+garbage 1 1
+drop Z
+drop Z
+drop O
+drop Z
+drop T
+drop T
+drop I
+drop J
+drop T
+drop T
+drop Z
+drop J
+drop O
+drop I
+drop S
+drop T
+drop T
+drop L
+drop J
+drop J
+drop I
+drop S
+drop J
+drop L
+drop L
+drop T
+drop J
+drop I
+drop I
+drop O
+drop Z
+garbage 1 6
+drop T
+drop O
+drop I
+drop Z
+drop T
+drop J
+drop O
+drop L
+drop T
+drop S
+drop L
+drop T
+garbage 2 2
+drop O
+drop I
+drop J
+drop T
+drop O
+drop Z
+drop J
+drop T
+drop T
+drop S
+drop O
+drop O
+drop S
+drop Z
+drop I
+drop Z
+garbage 1 2
+drop S
+drop Z
+drop L
+drop O
+drop O
+drop J
+drop T
+drop Z
+drop T
+show
+drop S
+drop Z
+drop T
+garbage 2 2
+drop I
+drop J
+drop S
+drop O
+drop L
+drop O
+drop J
+drop L
+drop T
+drop S
+drop I
+stats
+drop Z
+drop T
+drop O
+garbage 3 6
+drop J
+drop J
+drop J
+stats
+drop Z
+drop J
+drop Z
+drop O
+garbage 3 1
+drop T
+drop O
+drop O
+drop Z
+drop I
+drop T
+drop Z
+drop S
+drop S
+drop O
+drop S
+drop I
+drop O
+drop Z
+show
+drop T
+show
+drop S
+drop Z
+drop O
+drop Z
+drop L
+drop T
+drop T
+drop T
+drop J
+garbage 2 6
+drop L
+drop T
+drop L
+drop I
+drop J
+drop J
+drop Z
+drop Z
+drop L
+drop T
+drop L
+drop Z
+drop O
+drop I
+drop T
+drop I
+drop J
+drop S
+drop O
+drop J
+drop T
+drop Z
+drop I
+drop T
+drop Z
+drop Z
+drop S
+drop J
+drop J
+drop O
+drop O
+drop S
+drop I
+drop O
+drop L
+drop Z
+drop I
+drop J
+drop O
+drop S
+show
+drop I
+garbage 2 4
+drop I
+drop L
+drop I
+drop L
+drop J
+drop S
+drop J
+drop T
+drop Z
+drop Z
+drop J
+drop L
+drop T
+drop S
+garbage 1 6
+drop T
+drop O
+drop O
+drop O
+drop T
+drop I
+drop J
+garbage 3 7
+drop T
+drop I
+drop J
+drop L
+drop L
+drop S
+drop O
+drop S
+stats
+drop I
+drop T
+drop O
+drop S
+drop J
+drop J
+drop L
+drop T
+drop L
+drop T
+drop I
+drop J
+drop L
+drop T
+drop Z
+drop Z
+drop Z
+drop S
+drop O
+drop O
+drop O
+drop Z
+drop T
+drop S
+drop L
+drop I
+drop I
+drop T
+drop Z
+drop L
+drop I
+garbage 1 2
+drop S
+drop S
+drop S
+drop T
+drop I
+drop I
+drop O
+drop S
+drop J
+drop S
+drop T
+drop S
+drop Z
+drop S
+drop S
+drop I
+drop J
+drop T
+drop J
+drop J
+drop O
+drop J
+drop I
+drop O
+show
+drop J
+drop J
+drop J
+drop Z
+drop J
+drop T
+drop I
+drop J
+drop J
+drop L
+garbage 2 4
+drop T
+drop I
+drop I
+drop L
+drop S
+drop J
+drop O
+drop S
+drop J
+drop J
+drop I
+drop O
+drop Z
+drop Z
+drop Z
+drop I
+stats
+drop T
+drop L
+drop O
+drop S
+drop L
+drop S
+drop I
+drop O
+drop I
+drop O
+garbage 1 7
+drop T
+drop J
+drop T
+drop L
+drop O
+drop O
+drop S
+drop Z
+drop S
+drop T
+drop Z
+drop I
+drop S
+drop I
+drop I
+drop J
+drop J
+drop T
+drop L
+drop I
+drop O
+drop J
+drop I
+drop S
+drop T
+drop T
+drop Z
+drop J
+drop I
+drop T
+drop T
+garbage 2 1
+drop I
+drop I
+drop L
+drop Z
+drop S
+drop J
+drop T
+drop S
+drop T
+drop Z
+drop Z
+drop Z
+drop O
+drop O
+drop J
+drop S
+drop J
+drop I
+garbage 2 6
+drop O
+drop I
+drop L
+drop T
+drop L
+drop S
+drop S
+drop I
+drop S
+drop L
+drop J
+drop O
+drop I
+drop I
+drop T
+drop T
+drop T
+drop J
+drop T
+drop J
+drop Z
+drop Z
+drop S
+drop O
+drop T
+drop Z
+drop S
+drop J
+drop I
+drop J
+drop J
+drop O
+drop I
+drop I
+drop T
+drop J
+drop I
+drop L
+drop L
+drop I
+drop J
+drop I
+drop S
+drop Z
+drop J
+drop T
+drop Z
+drop T
+drop Z
+drop T
+drop L
+drop S
+drop J
+drop J
+garbage 1 5
+drop Z
+drop O
+drop S
+drop L
+drop J
+drop S
+drop S
+garbage 2 4
+drop T
+drop O
+drop S
+drop Z
+drop S
+drop T
+drop S
+drop T
+drop L
+drop I
+drop O
+drop I
+drop S
+drop J
+garbage 1 1
+drop O
+drop I
+show
+drop O
+drop O
+stats
+drop T
+drop T
+drop T
+drop O
+drop T
+drop T
+drop L
+drop O
+show
+stats

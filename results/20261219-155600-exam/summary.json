@@ -1,0 +1,114 @@
+{
+  "overall": [
+    {
+      "model": "claude-haiku-5-5@high",
+      "lang": "zepto",
+      "n": 36,
+      "pass@1": 0.6944444444444444,
+      "pass@1_ci95": [
+        0.5314342132091627,
+        0.8199572971719464
+      ],
+      "solved@3": 0.9722222222222222,
+      "solved@3_ci95": [
+        0.8582996626496918,
+        0.9950797197044302
+      ],
+      "avg_attempts_when_solved": 1.2857142857142858,
+      "first_attempt": {
+        "pass": 25,
+        "wrong_answer": 2,
+        "truncated": 9
+      },
+      "avg_output_tokens": 37691.444444444445,
+      "excluded": 0
+    }
+  ],
+  "errors": {},
+  "tasks": {
+    "e01-rate-limiter": {
+      "zepto": {
+        "first_try": 3,
+        "solved": 3,
+        "n": 3
+      }
+    },
+    "e02-image-edits": {
+      "zepto": {
+        "first_try": 3,
+        "solved": 3,
+        "n": 3
+      }
+    },
+    "e03-route-table": {
+      "zepto": {
+        "first_try": 3,
+        "solved": 3,
+        "n": 3
+      }
+    },
+    "e04-track": {
+      "zepto": {
+        "first_try": 3,
+        "solved": 3,
+        "n": 3
+      }
+    },
+    "e05-account-merge": {
+      "zepto": {
+        "first_try": 2,
+        "solved": 3,
+        "n": 3
+      }
+    },
+    "e06-patch": {
+      "zepto": {
+        "first_try": 2,
+        "solved": 2,
+        "n": 3
+      }
+    },
+    "e07-spreadsheet": {
+      "zepto": {
+        "first_try": 0,
+        "solved": 3,
+        "n": 3
+      }
+    },
+    "e08-layout": {
+      "zepto": {
+        "first_try": 3,
+        "solved": 3,
+        "n": 3
+      }
+    },
+    "e09-sql": {
+      "zepto": {
+        "first_try": 0,
+        "solved": 3,
+        "n": 3
+      }
+    },
+    "e10-scheduler": {
+      "zepto": {
+        "first_try": 3,
+        "solved": 3,
+        "n": 3
+      }
+    },
+    "e11-terminal": {
+      "zepto": {
+        "first_try": 3,
+        "solved": 3,
+        "n": 3
+      }
+    },
+    "e12-resolver": {
+      "zepto": {
+        "first_try": 0,
+        "solved": 3,
+        "n": 3
+      }
+    }
+  }
+}

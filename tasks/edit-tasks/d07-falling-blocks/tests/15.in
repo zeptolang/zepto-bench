@@ -1,0 +1,903 @@
+8 30
+drop L >>>
+drop L rr>>
+drop B >v!
+drop O >
+drop T <vv
+drop T r<<<v!
+drop T lv!
+drop L r>>>!
+drop T rr<<
+drop J l>>vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+drop J <<!<<r
+drop I l>>>>vv
+drop T rrr>>>v!
+drop S r<<<vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+stats
+drop T rrvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+drop J rr!
+garbage 2 7
+drop L rrr>>>>vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+drop Z <<!
+drop O l>vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+drop O rrr<
+drop Z >
+drop S rr<<vv
+stats
+drop I <vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+garbage 1 3
+drop S l>>>v!
+drop O l<vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+drop J r<<<vv
+drop B <!
+drop O rr>
+drop L rrr>>>>vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+drop Z rrr>
+drop I vh
+drop I r>>>
+drop S r>>!<<r
+drop S r>>vv
+drop S r>>>!
+drop Z r
+drop B >>>
+drop O rr<<vv
+drop B >v!
+drop T rr<<vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+drop B >>>!
+drop Z r<vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+drop Z rrr<!<<r
+drop Z hlh<<<
+drop I >>vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+drop Z l>>>>!
+show
+drop S >>!<<r
+drop J r<<<!
+drop Z rrr>!
+drop S
+drop T vhr<v!
+drop Z rrrvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+drop Z r<!
+drop L >>>vv
+drop T l<<
+drop I l<<!
+drop L <rhlh>>vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+drop T r>>>vv
+drop Z <rhrr>>
+show
+drop S rr<!
+drop Z vhr<<!
+drop S r>!<<r
+drop O rrr
+drop L l>>>>!
+drop L rr<!
+drop L r>>>v!
+drop Z rrr>>>!
+drop S r>!<<r
+drop S vhr!
+drop J vhrrr>>>!<<r
+drop Z l>!
+drop J rrr<vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+drop T l>>>
+drop Z rrr>>>
+drop J r<<vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+drop I l<<<vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+drop S >>
+drop J r!
+drop I l<<<!
+drop O <<!<<r
+drop S <vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+drop I rrr>>>>!<<r
+drop I r<<<<v!
+drop O rr>
+drop I l>>>>!
+drop S rr
+drop I hr<<!
+drop I r<<<<!
+drop O rr<!
+drop Z r<<vv
+drop L l>>>v!
+drop O rr>vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+drop J >vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+drop J rrvv
+drop I l>>>>!
+drop O rrr<!<<r
+drop J rrr
+drop T rrr>>v!
+drop Z rrr>>vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+drop J <rhlh<<<!
+drop I r>>>!<<r
+drop J r<!
+drop Z r>>>
+drop O rr<!<<r
+drop L r<vv
+drop B <
+drop T r>>>v!
+drop S vhr<<<vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+drop S rrr>>>>v!
+drop O l<<<v!
+drop T r>
+drop I rrr<<!
+drop J l>>>>!
+drop T rrr>>v!
+drop J r>>>vv
+drop B <!
+drop S r>>>!
+drop B <!
+drop B >>>
+drop J r<<<vv
+drop Z r<<<v!
+drop I r<<<<!
+drop O hr!<<r
+drop L l>>>v!
+drop I l>>>>!
+drop I r<<<vv
+drop L rr>>!<<r
+drop J r<vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+drop O rr<!
+drop Z rrr>>>
+garbage 1 4
+drop O r<!<<r
+drop L rrr>>>>!<<r
+drop Z r>vv
+drop S l>!<<r
+drop Z l<<!<<r
+drop S rrr>v!
+drop T >>>!
+drop Z l<<v!
+drop I l<
+drop O r<vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+drop I r>vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+drop T r>!
+drop S r>>>
+drop I l<<<vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+drop J rr>!
+drop B !
+drop O rr!
+drop Z r<v!
+drop S r>>>!
+drop L l<<!<<r
+drop T hrr<<<vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+drop Z r<
+drop B hlh>>>>!
+drop O rr<<<vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+drop J >>>v!
+drop S rrr<<v!
+drop Z r>>>vv
+drop J r>!
+drop J l>>>>!
+drop I r>>vv
+drop S r>vv
+drop S <vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+drop O r
+drop J r>>!<<r
+drop T <rh
+drop T r<<<!<<r
+drop I r<<
+drop Z r>
+drop O r>!
+drop O hrrr<<!<<r
+drop O l>vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+drop L l>>>>!
+drop S r>>>!
+drop J l>>
+drop I lvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+drop J rr<<v!
+drop S <rhrr<!<<r
+drop Z hr>>>!
+drop S l>>>>!<<r
+drop S r>>>!<<r
+drop L l<<
+drop L <v!
+drop S rr<vv
+drop Z r<<!
+drop I r<<<<v!
+drop Z r<<v!
+drop J r>!<<r
+drop L >>!<<r
+drop S rr>>!
+drop T r<<v!
+drop Z rrr>>!
+drop L l>>>
+drop O r>>
+drop I r<<<<!<<r
+drop O l>>vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+drop B >>!
+drop O rr>>vv
+drop S r<<!<<r
+drop I l!<<r
+drop L r>>vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+drop T rrr<vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+drop T r<<vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+drop T l<vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+drop I r>>>!
+drop T r<<v!
+drop T l<v!
+garbage 1 6
+drop L rrr>>>vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+drop T rvv
+drop I rrr<<<!<<r
+drop O >>!
+drop Z l<!<<r
+drop Z r!
+show
+drop Z r!<<r
+drop O rrr>>
+drop T r!<<r
+garbage 1 5
+drop L l>
+garbage 2 0
+drop S r
+drop S <<!<<r
+garbage 1 6
+drop I r>>>!<<r
+drop O l
+drop I r>>>!
+drop L rrr>>>>vv
+drop L h
+drop O
+show
+drop T
+drop T
+drop T
+drop L
+garbage 1 5
+drop S
+drop I h
+drop I h
+drop B !
+drop I
+drop T l>!
+drop J <v!
+drop S
+drop L
+drop O
+drop I rrr<<<v!
+drop L rr>>>
+drop T !<<r
+drop I l<<<vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+garbage 1 4
+drop I rrr<<<!
+drop S <v!
+drop B <v!
+garbage 2 4
+drop S >>
+drop I r<<<<vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+drop T r<<<v!
+drop S <rhr>>>v!
+drop I >!
+drop I
+drop O r<<vv
+drop J rrrv!
+drop S >>>!
+drop T
+drop Z
+drop Z
+drop O
+drop I
+drop L
+drop L h
+garbage 2 2
+drop J r>vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+drop L <rhrr<<vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+drop J rr>>!<<r
+drop S rrr<vv
+drop T rr!
+drop O rr>>!
+drop I l>>>>!
+drop Z l>>vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+drop S rr<vv
+garbage 1 2
+drop T
+drop L rrr>>>!
+drop L r<<<
+drop S <vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+drop J
+drop I r>>>
+drop I r>>>vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+garbage 1 0
+drop S <<v!
+drop J r>vv
+drop Z rrr>>>>vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+garbage 1 5
+drop J
+drop T
+drop J
+drop S
+drop T
+garbage 1 1
+drop L
+drop L
+drop Z
+garbage 1 3
+drop I
+drop S
+stats
+garbage 2 3
+drop T
+drop B >>>>!
+drop O l>>>v!
+drop I
+drop L
+drop O
+drop O
+drop Z
+drop I
+drop O
+drop T
+drop B >>>!
+drop O r>>v!
+drop Z
+drop J
+drop J
+drop J
+drop S
+drop S
+drop T
+drop I h
+drop O
+garbage 1 4
+drop Z
+drop T
+drop O <rh
+drop S vh
+drop O
+drop S
+drop O
+drop L
+drop Z
+drop Z
+drop Z
+drop T
+drop I
+drop J
+drop J
+drop I
+drop L
+garbage 2 1
+drop Z
+drop L <rh
+drop T
+drop L
+drop Z
+drop Z
+drop Z
+drop O
+drop O
+drop J h
+drop L
+drop Z
+drop I h
+drop S
+drop S
+drop Z
+drop L
+drop I
+drop J
+drop Z
+drop S
+drop I
+drop T
+drop B >>
+drop O lvv
+garbage 2 2
+drop O rrr>>
+drop J
+drop O
+drop L
+drop Z
+drop O h
+drop T
+drop I
+drop Z <rh
+drop J
+drop T h
+drop Z
+drop O
+drop T
+drop J
+drop J
+drop O h
+drop Z
+drop J
+drop B v!
+drop L !<<r
+drop L
+drop B >v!
+drop Z hlhvv
+drop I
+drop I
+drop L
+drop I
+drop I vh
+drop B !
+drop L vv
+drop Z
+drop I
+drop B >
+drop J rr>!<<r
+drop T
+drop T
+drop Z
+drop J
+drop Z
+drop T
+drop O
+drop T
+drop J
+drop J
+drop L
+drop J
+drop T
+drop Z
+drop T
+drop I
+drop J
+drop Z
+drop I
+show
+drop O
+drop J
+drop T
+drop J
+drop T
+garbage 1 1
+drop L
+drop I
+drop J
+drop L
+drop J
+drop I
+drop S
+drop B >>>
+drop Z >>
+drop B >
+stats
+drop J >!
+drop J
+drop J
+drop S
+garbage 1 4
+drop L rrr>>>>!
+drop L rr<<vv
+drop Z >vv
+drop J r<<v!
+drop B <<!
+drop T rr<v!
+drop J hr<<<<v!
+drop I h>>>vv
+drop S l>!
+drop L rr<<vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+drop B vhlh>>>>
+drop L r>>!
+drop S rv!
+drop J l<
+drop Z r<<<vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+drop S rv!
+stats
+drop S h!
+garbage 1 4
+drop S r>>
+drop I <!
+drop O >>>vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+drop B h
+garbage 1 6
+drop J r<<<
+drop S >>
+drop Z <vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+drop I
+drop S >vv
+drop J
+drop Z
+drop T
+drop Z
+drop I h>
+drop L l>>>>v!
+drop B >>>!
+drop L >vv
+drop Z r<<<vv
+drop S >vv
+drop L rrr<vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+drop B <<
+drop J r>>>vv
+drop Z rr>>>!
+drop O <<<
+drop O l<<<
+drop L rrr!<<r
+drop T rrrv!
+stats
+drop L rrr<!<<r
+drop T rrr>>>>vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+drop J r>!
+drop O rr>>!<<r
+drop S rv!
+drop Z <rhlh<<<vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+drop L rr>>v!
+show
+drop S rrvv
+garbage 1 0
+drop O rr>>v!
+drop J l>!
+drop Z r<<vv
+garbage 2 5
+drop J l!
+drop I r>>>vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+drop Z rrr<!
+drop J r<<<vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+drop T rr>>>!<<r
+drop O hr>>v!
+drop O <<<vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+drop L r<vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+drop Z r>
+drop S >!
+drop I rrr>>>>!
+drop B <!
+drop I r>>v!
+drop O rr>vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+drop S r<<<v!
+drop Z rr<
+drop I r>>>v!
+drop O <<<!
+drop I r<!
+drop T >>!
+drop Z r<!<<r
+drop J l>>>>v!
+drop B h<<<vv
+drop T <rh>>>>
+drop B <<<
+drop S >>>!<<r
+drop Z r>>v!
+drop S <!
+drop T r<<<v!
+drop Z <<!
+drop T rrr!
+drop L l>>>>vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+drop Z rrr>>!<<r
+drop J <<v!
+drop I rvv
+drop L rr!<<r
+drop L rr<vv
+drop L >>>!
+drop J r>>>!
+drop I r!
+garbage 2 6
+drop S <
+drop S
+drop Z l!<<r
+drop L r>>>
+drop Z rrr<<!
+drop O r<<<vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+drop S r>>>!
+drop Z
+drop Z
+drop T l>>vv
+drop B v!
+drop Z l<<
+garbage 2 4
+drop L <rhrrr>vv
+drop S
+drop S
+drop J
+drop L l>>>>!
+drop I
+garbage 2 7
+drop I
+drop O
+drop B <<!
+drop J <<v!
+drop S v!
+drop T
+drop J r>>!
+drop L l<<!<<r
+drop L rr
+drop I
+garbage 1 4
+drop I
+drop S
+drop L
+drop I
+drop O
+drop B h
+drop J
+drop L
+drop L
+drop J
+drop B <<<!
+drop L
+drop J
+drop Z
+drop I
+drop B <
+drop I <<!<<r
+drop T
+drop I
+drop T
+drop I
+drop O
+stats
+drop T
+drop T
+drop L
+drop O
+drop J
+drop Z
+drop B vh>v!
+drop I r>
+drop I r<!
+drop J h!
+garbage 2 5
+drop Z
+drop I
+drop Z
+drop O
+drop L <rh
+drop S
+drop T
+drop I
+drop I
+drop J
+drop O
+drop O
+drop L
+drop T
+drop T
+drop L
+drop Z <rh
+drop O
+drop T
+drop T
+drop S
+drop S
+drop J h
+stats
+drop I h
+drop L
+drop J
+garbage 2 5
+drop T
+drop L
+drop J h
+drop B v!
+drop O <!
+drop L
+drop B <v!
+drop T h<vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+drop J
+drop S
+drop T
+drop I
+drop L
+drop J
+show
+drop T
+drop Z
+drop Z
+drop T
+drop S h
+drop L
+show
+drop J
+drop J
+drop Z
+drop L
+drop O
+drop S
+drop J
+drop O
+drop B <<!
+drop J r<<<!<<r
+drop I >!
+drop Z
+drop J l<vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+drop O
+drop S h
+drop Z
+drop Z
+drop I
+stats
+drop T
+drop J
+drop L rrr>>>>
+drop L rrr>v!
+drop B
+drop O rrr>>>
+drop T l<<v!
+drop T rrvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+drop T r<<<!<<r
+drop S <rhlh>>v!
+garbage 2 4
+drop S
+drop S
+drop L
+drop L
+drop Z <v!
+drop J vh>>>vv
+drop T
+drop O
+drop T
+drop T
+drop B >>>
+drop O r>>>vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+drop L <rh
+drop I
+drop O
+drop O
+drop I
+drop O
+drop L l>>vv
+drop L lvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+drop Z rr<<!
+drop I >>vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+drop J r<<<v!
+drop Z rrr>>vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+drop J l>>>>v!
+drop O r<
+drop Z r>vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+drop J r>>>v!
+drop L rr<!<<r
+drop S rr>!
+drop J r<<<
+drop J rr<<!
+drop S l!
+show
+drop S rrr>!<<r
+drop I hr>>>!
+drop S hrrr>>!<<r
+drop Z r>
+drop T r<vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+garbage 1 5
+drop O <<<!
+drop Z !
+drop J rrr<<!
+garbage 2 2
+drop I hr>>>!
+drop B hrrr<<<vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+drop S rrr>>>>vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+drop S h<<<
+drop T l<<v!
+drop Z rr>v!
+drop B <<
+drop O rr<<<vv
+drop Z lvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+drop J rr>>>!
+drop B !
+drop S l>>>>v!
+drop Z r>!
+drop O rrr<<<
+drop I rrr>>>>!<<r
+drop Z l>>!<<r
+drop S rrr
+drop I r>>!
+garbage 1 6
+drop I r>!<<r
+drop T rrr>>>>v!
+drop L r<<<vv
+drop B >>!
+drop J l>!
+drop Z r<vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+drop O r<<
+drop S rrrvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+drop J >>!
+stats
+drop S >>>vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+drop O r<<<
+drop I l>>!
+drop O rrr!<<r
+drop J r<<<vv
+drop Z r<
+drop T <<v!
+drop Z <v!
+drop S r>>>!
+drop S r>>>!
+garbage 2 7
+drop J r>vv
+drop J r<<<vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+drop S >>vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+drop L rrr>>>>!
+drop I rrr
+drop B
+drop J rr<<!
+drop S >>
+drop S rvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+drop S l>>>>!
+drop B >>>
+drop S >>v!
+drop J r<<!
+drop Z r<<<!
+drop T r<vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+drop J rr>>>!
+drop I r<<<<!
+drop O rr>>>!<<r
+drop I l>!<<r
+drop Z rrr<
+show
+drop B <<<v!
+drop S rr<<!<<r
+drop T rr>>!
+show
+drop I r<!<<r
+drop J rr>>>!
+drop O >>>!
+drop T r<<<!<<r
+drop T !
+drop L rrr>>!
+drop T r<!
+drop T rrr<<!
+drop I l>vv
+drop J hlh>>>!
+drop J rr<
+drop J r<<<!
+garbage 1 5
+drop I rrr>>>>v!
+drop L rrr>>>!
+drop Z <!
+drop L rr<<vv
+drop O vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+drop T >>>vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+drop S rrr>>!
+drop B >!
+drop J vhrr>>>!<<r
+drop O h<vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+drop L v!
+drop T r<<<vv
+drop O <vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+drop T >>>
+drop Z >
+drop Z r<<!<<r
+drop Z rrr<<vv
+drop Z vhr!<<r
+drop B <<
+drop S r>>>vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+drop B <rhlh>>>
+drop J <<vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+drop L
+drop L
+drop O vh>>>!
+drop L l>>>>!<<r
+drop O <<!<<r
+garbage 2 4
+drop T r>>!
+drop L rr>>
+drop I r<<<<!
+drop J rr<v!
+drop T rrr>>>>vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+drop T rrr>>!
+drop I l>>>
+drop T <vv
+drop Z r<<!
+drop Z r<<!
+drop Z l>>
+stats
+garbage 2 0
+garbage 1 5
+drop L l>>>>v!
+drop L r!
+drop J r<<<!
+drop T rrr>>vv
+drop Z hlh>>>
+drop I <<v!
+drop B >>>!
+drop I >>v!
+drop I <<vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+drop T r>
+show
+drop Z >>>
+stats
+drop B >v!
+drop O rr>vv
+drop T l!
+drop J r<<<!<<r
+drop L l>>>>!
+drop Z r<vv
+drop I rr>>!
+drop T l<<!<<r
+drop S r<<vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+drop S h>!
+drop B <<
+drop I l<<<vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+drop S rr<
+drop O rr>>>vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+drop Z l>>>!
+drop T rr>v!
+drop Z r<<vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+show
+stats

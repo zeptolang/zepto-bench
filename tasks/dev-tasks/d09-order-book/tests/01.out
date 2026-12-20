@@ -1,0 +1,13 @@
+trades 0 volume 0 notional 0 last - vwap -
+S -
+B -
+reject x not active
+reject x not active
+reject x not active
+reject x unknown
+expired x 5
+order x cancelled filled 0 remaining 0
+reject x duplicate
+killed y
+expired z 1
+trades 0 volume 0 notional 0 last - vwap -

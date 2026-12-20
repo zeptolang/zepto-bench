@@ -1,0 +1,2 @@
+10 4
+\e[31mmain\e[?1049l\e[42m\e[?1049h\e7\e[1;1Halt\e[?1049h\e[m\e[2;3r\e[?25l\e[?7l\a\eH\e[?1049lX\e[?1049l\e[4;1H\n\e[3;1H\n\n\e8Y\r\tT

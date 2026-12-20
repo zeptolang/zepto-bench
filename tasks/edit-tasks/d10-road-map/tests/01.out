@@ -1,0 +1,17 @@
+error: road b a exists
+error: road a b exists
+error: road a b is closed
+error: road b a exists
+no route
+regions 2: 1/a 1/b
+network 0 0
+none
+error: road b a is open
+error: no road b a
+error: no road a b
+error: no road a z
+error: no road z a
+no route
+1: a > b
+no route
+1: b > a

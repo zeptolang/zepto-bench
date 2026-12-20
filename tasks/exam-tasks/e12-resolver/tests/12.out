@@ -1,0 +1,587 @@
+error: a28 3.2.3 exists
+error: z_21 3.2.2 exists
+ok 24
++ a17 1.5.3
++ a28 3.6.4
++ a34 3.4.4
++ a8 3.3.4
++ lib19 3.5.1
++ lib29 3.3.1
++ lib33 3.5.6
++ lib35 1.5.5
++ lib36 2.2.6
++ lib4 3.6.6
++ lib7 3.5.2
++ q16 3.1.2
++ q22 1.2.3
++ q39 2.5.3
++ z_15 2.0.4
++ z_18 3.5.4
++ z_20 3.3.4
++ z_21 3.3.4
++ z_23 2.2.2
++ z_25 3.6.4
++ z_31 3.6.3
++ z_32 0.3.3
++ z_37 3.5.4
++ z_38 2.2.0
+a17 1.5.3 by project (2.5.2 available)
+a28 3.6.4 by z_18
+a34 3.4.4 by z_32
+a8 3.3.4 by lib4
+lib19 3.5.1 by a17
+lib29 3.3.1 by a28,z_20 (3.4.4 available)
+lib33 3.5.6 by lib29
+lib35 1.5.5 by lib33,z_15 (2.3.0 available)
+lib36 2.2.6 by a34,q22 (3.4.6 available)
+lib4 3.6.6 by project
+lib7 3.5.2 by lib4
+q16 3.1.2 by project (3.5.3 available)
+q22 1.2.3 by q16,z_15 (3.6.5 available)
+q39 2.5.3 by a34,lib29,lib36,lib7,z_15,z_20,z_37,z_38 (3.5.6 available)
+z_15 2.0.4 by a8,lib4 (3.2.6 available)
+z_18 3.5.4 by project
+z_20 3.3.4 by lib4
+z_21 3.3.4 by lib7 (3.5.5 available)
+z_23 2.2.2 by q22 (3.6.1 available)
+z_25 3.6.4 by z_20
+z_31 3.6.3 by a28,q22
+z_32 0.3.3 by a28,lib7 (3.5.6 available)
+z_37 3.5.4 by a34,lib35,lib36,z_32 (3.6.6 available)
+z_38 2.2.0 by a34,lib36,lib7 (3.3.5 available)
+error: lib0 is not required
+ok 15
+~ a28 3.6.4 -> 3.6.3
+- a34 3.4.4
+~ lib19 3.5.1 -> 2.5.2
+- lib29 3.3.1
+- lib33 3.5.6
+~ lib35 1.5.5 -> 2.2.4
+- lib36 2.2.6
+~ lib7 3.5.2 -> 3.0.1
+~ q22 1.2.3 -> 1.1.0
+~ q39 2.5.3 -> 3.5.4
+~ z_15 2.0.4 -> 1.2.3
+~ z_20 3.3.4 -> 2.6.5
+- z_21 3.3.4
+- z_23 2.2.2
+- z_25 3.6.4
+~ z_31 3.6.3 -> 1.1.1-rc.10
+- z_32 0.3.3
+- z_38 2.2.0
+ok 17
++ q6 3.4.6
++ z_10 2.5.1
+ok 18
++ q9 3.5.6
+~ z_10 2.5.1 -> 1.6.2
+ok 24
++ a34 3.3.1
++ lib0 3.3.6
+~ lib35 2.2.4 -> 2.3.0
+~ lib7 3.0.1 -> 3.5.2
+~ q22 1.1.0 -> 1.1.4
+~ q39 3.5.4 -> 2.5.3
+~ z_10 1.6.2 -> 1.6.3
+~ z_15 1.2.3 -> 2.0.4
++ z_21 3.3.4
++ z_25 3.6.4
++ z_32 3.3.1
++ z_38 3.3.5
+a17 1.5.3 by project (2.5.2 available)
+a28 3.6.3 by z_18 (3.6.4 available)
+a34 3.3.1 by lib0,lib35,z_10 (3.4.4 available)
+a8 3.3.4 by lib4
+lib0 3.3.6 by project
+lib19 2.5.2 by project,a17 (3.5.1 available)
+lib35 2.3.0 by z_15,z_31 (2.3.4 available)
+lib4 3.6.6 by project
+lib7 3.5.2 by lib4
+q16 3.1.2 by project (3.5.3 available)
+q22 1.1.4 by q16,z_10,z_15 (3.6.5 available)
+q39 2.5.3 by a34,lib7,q22,z_15,z_31,z_37 (3.5.6 available)
+q6 3.4.6 by project
+q9 3.5.6 by project
+z_10 1.6.3 by q6,q9 (3.6.1 available)
+z_15 2.0.4 by a8,lib4 (3.2.6 available)
+z_18 3.5.4 by project
+z_20 2.6.5 by lib4,q9 (3.3.4 available)
+z_21 3.3.4 by lib7 (3.5.5 available)
+z_25 3.6.4 by z_10
+z_31 1.1.1-rc.10 by lib19 (3.6.3 available)
+z_32 3.3.1 by lib7 (3.5.6 available)
+z_37 3.5.4 by lib35 (3.6.6 available)
+z_38 3.3.5 by lib35,lib7
+ok 24
++ lib36 3.4.6
+~ q9 3.5.6 -> 3.1.2
+~ z_10 1.6.3 -> 2.6.2
+- z_25 3.6.4
+ok 27
++ a13 3.5.5
+~ a28 3.6.3 -> 1.4.5
+~ lib19 2.5.2 -> 2.3.5
++ lib33 3.5.6
+~ lib35 2.3.0 -> 1.5.5
+~ q22 1.1.4 -> 1.2.3
+~ q9 3.1.2 -> 3.5.3
+~ z_18 3.5.4 -> 1.1.6
++ z_23 2.2.2
+~ z_31 1.1.1-rc.10 -> 3.6.3
+error: lib5 is not required
+ok 27
+error: a13 is not required
+ok 27
+error: q16 is not required
+ok 29
++ lib11 3.5.6
++ lib3 3.3.6
+~ lib33 3.5.6 -> 3.5.4
+~ lib35 1.5.5 -> 1.6.3
++ q24 3.4.5
+- z_37 3.5.4
+error: lib2 is not required
+ok 30
++ lib5 3.5.3
+ok 30
+ok 30
+ok 31
+~ lib19 2.3.5 -> 3.5.1
+~ q16 3.1.2 -> 3.5.3
+~ q22 1.2.3 -> 3.6.5
+~ z_20 2.6.5 -> 3.6.1
+~ z_23 2.2.2 -> 3.2.4
++ z_37 3.5.4
+error: z_14 is not required
+ok 32
+- a34 3.3.1
+~ lib0 3.3.6 -> 3.5.6-rc.0
+~ lib11 3.5.6 -> 3.2.6
+~ lib19 3.5.1 -> 1.5.5
++ lib29 3.3.1
+~ lib33 3.5.4 -> 3.5.6
+~ lib35 1.6.3 -> 1.5.5
+~ q22 3.6.5 -> 3.4.6
++ q26 0.2.5
+~ z_38 3.3.5 -> 1.1.1
+a13 3.5.5 by q9
+a17 1.5.3 by project (2.5.2 available)
+a28 1.4.5 by q9,z_18,z_23 (3.6.4 available)
+a8 3.3.4 by lib3,lib4
+lib0 3.5.6-rc.0 by project
+lib11 3.2.6 by lib3 (3.6.6 available)
+lib19 1.5.5 by project,a17,lib0 (3.5.1 available)
+lib29 3.3.1 by q26 (3.4.4 available)
+lib3 3.3.6 by project
+lib33 3.5.6 by lib29,z_18
+lib35 1.5.5 by a28,lib19,lib33,q26,z_15 (2.3.4 available)
+lib36 3.4.6 by a13,z_10
+lib4 3.6.6 by project
+lib5 3.5.3 by project
+lib7 3.5.2 by lib4
+q16 3.5.3 by a13
+q22 3.4.6 by q16,z_15 (3.6.5 available)
+q24 3.4.5 by lib3
+q26 0.2.5 by lib0,lib19 (1.5.0 available)
+q39 2.5.3 by lib29,lib7,q26,z_15,z_37,z_38 (3.5.6 available)
+q6 3.4.6 by project
+q9 3.5.3 by project (3.5.6 available)
+z_10 2.6.2 by project,q6 (3.6.1 available)
+z_15 2.0.4 by a8,lib4,lib5 (3.2.6 available)
+z_18 1.1.6 by project (3.5.4 available)
+z_20 3.6.1 by lib19,lib4
+z_21 3.3.4 by lib19,lib7 (3.5.5 available)
+z_23 3.2.4 by lib0 (3.6.1 available)
+z_31 3.6.3 by lib5,z_18
+z_32 3.3.1 by lib7,q26,q9,z_18,z_23 (3.5.6 available)
+z_37 3.5.4 by lib35,z_23 (3.6.6 available)
+z_38 1.1.1 by lib0,lib7,q16 (3.3.5 available)
+ok 33
++ a34 3.4.4
+~ lib11 3.2.6 -> 2.6.3
+~ lib36 3.4.6 -> 2.2.6
+~ q22 3.4.6 -> 3.6.5
+~ z_23 3.2.4 -> 3.5.0
+~ z_38 1.1.1 -> 1.1.0
+error: a1 is not required
+ok 33
+ok 33
+error: no q39 0.6.5
+ok 33
+ok 33
+a13 3.5.5 by q9
+a17 1.5.3 by project (2.5.2 available)
+a28 1.4.5 by q9,z_18 (3.6.4 available)
+a34 3.4.4 by lib11,q22
+a8 3.3.4 by lib3,lib4,z_38
+lib0 3.5.6-rc.0 by project
+lib11 2.6.3 by project,lib3 (3.6.6 available)
+lib19 1.5.5 by project,a17,lib0 (3.5.1 available)
+lib29 3.3.1 by q26,z_23 (3.4.4 available)
+lib3 3.3.6 by project
+lib33 3.5.6 by lib29,z_18
+lib35 1.5.5 by a28,lib19,lib33,q26,z_15 (2.3.4 available)
+lib36 2.2.6 by a13,a34,z_10 (3.4.6 available)
+lib4 3.6.6 by project
+lib5 3.5.3 by project
+lib7 3.5.2 by lib4
+q16 3.5.3 by a13
+q22 3.6.5 by q16,z_15
+q24 3.4.5 by lib3,q22
+q26 0.2.5 by lib0,lib19,z_23 (1.5.0 available)
+q39 2.5.3 by a34,lib29,lib36,lib7,q26,z_15,z_37,z_38 (3.5.6 available)
+q6 3.4.6 by project
+q9 3.5.3 by project (3.5.6 available)
+z_10 2.6.2 by project,q6,z_23 (3.6.1 available)
+z_15 2.0.4 by a8,lib4,lib5 (3.2.6 available)
+z_18 1.1.6 by project (3.5.4 available)
+z_20 3.6.1 by lib19,lib4
+z_21 3.3.4 by lib19,lib7 (3.5.5 available)
+z_23 3.5.0 by lib0 (3.6.1 available)
+z_31 3.6.3 by lib5,z_18
+z_32 3.3.1 by lib7,q26,q9,z_18,z_23 (3.5.6 available)
+z_37 3.5.4 by a34,lib11,lib35,lib36 (3.6.6 available)
+z_38 1.1.0 by a34,lib0,lib36,lib7,q16 (3.3.5 available)
+ok 33
+a13 3.5.5 by q9
+a17 1.5.3 by project (2.5.2 available)
+a28 1.4.5 by q9,z_18 (3.6.4 available)
+a34 3.4.4 by lib11,q22
+a8 3.3.4 by lib3,lib4,z_38
+lib0 3.5.6-rc.0 by project
+lib11 2.6.3 by project,lib3 (3.6.6 available)
+lib19 1.5.5 by project,a17,lib0 (3.5.1 available)
+lib29 3.3.1 by q26,z_23 (3.4.4 available)
+lib3 3.3.6 by project
+lib33 3.5.6 by lib29,z_18
+lib35 1.5.5 by a28,lib19,lib33,q26,z_15 (2.3.4 available)
+lib36 2.2.6 by a13,a34,z_10 (3.4.6 available)
+lib4 3.6.6 by project
+lib5 3.5.3 by project
+lib7 3.5.2 by lib4
+q16 3.5.3 by a13
+q22 3.6.5 by q16,z_15
+q24 3.4.5 by lib3,q22
+q26 0.2.5 by lib0,lib19,z_23 (1.5.0 available)
+q39 2.5.3 by a34,lib29,lib36,lib7,q26,z_15,z_37,z_38 (3.5.6 available)
+q6 3.4.6 by project
+q9 3.5.3 by project (3.5.6 available)
+z_10 2.6.2 by project,q6,z_23 (3.6.1 available)
+z_15 2.0.4 by a8,lib4,lib5 (3.2.6 available)
+z_18 1.1.6 by project (3.5.4 available)
+z_20 3.6.1 by lib19,lib4
+z_21 3.3.4 by lib19,lib7 (3.5.5 available)
+z_23 3.5.0 by lib0 (3.6.1 available)
+z_31 3.6.3 by lib5,z_18
+z_32 3.3.1 by lib7,q26,q9,z_18,z_23 (3.5.6 available)
+z_37 3.5.4 by a34,lib11,lib35,lib36 (3.6.6 available)
+z_38 1.1.0 by a34,lib0,lib36,lib7,q16 (3.3.5 available)
+error: no q12 1.2.3-beta.1
+ok 33
+ok 34
++ a1 3.4.1
+~ z_20 3.6.1 -> 2.6.5
+ok 34
+a1 3.4.1 by project (3.6.1 available)
+a13 3.5.5 by q9
+a17 1.5.3 by project (2.5.2 available)
+a28 1.4.5 by q9,z_18 (3.6.4 available)
+a34 3.4.4 by lib11,q22
+a8 3.3.4 by lib3,lib4,z_38
+lib0 3.5.6-rc.0 by project
+lib11 2.6.3 by project,a1,lib3 (3.6.6 available)
+lib19 1.5.5 by project,a17,lib0 (3.5.1 available)
+lib29 3.3.1 by q26,z_23 (3.4.4 available)
+lib3 3.3.6 by project
+lib33 3.5.6 by lib29,z_18
+lib35 1.5.5 by a28,lib19,lib33,q26,z_15 (2.3.4 available)
+lib36 2.2.6 by a13,a34,z_10 (3.4.6 available)
+lib4 3.6.6 by project
+lib5 3.5.3 by project
+lib7 3.5.2 by lib4
+q16 3.5.3 by a13
+q22 3.6.5 by q16,z_15
+q24 3.4.5 by lib3,q22
+q26 0.2.5 by lib0,lib19,z_23 (1.5.0 available)
+q39 2.5.3 by a34,lib29,lib36,lib7,q26,z_15,z_37,z_38 (3.5.6 available)
+q6 3.4.6 by project
+q9 3.5.3 by project (3.5.6 available)
+z_10 2.6.2 by project,q6,z_23 (3.6.1 available)
+z_15 2.0.4 by a8,lib4,lib5 (3.2.6 available)
+z_18 1.1.6 by project (3.5.4 available)
+z_20 2.6.5 by a1,lib19,lib4 (3.6.1 available)
+z_21 3.3.4 by lib19,lib7 (3.5.5 available)
+z_23 3.5.0 by lib0 (3.6.1 available)
+z_31 3.6.3 by lib5,z_18
+z_32 3.3.1 by lib7,q26,q9,z_18,z_23 (3.5.6 available)
+z_37 3.5.4 by a1,a34,lib11,lib35,lib36 (3.6.6 available)
+z_38 1.1.0 by a34,lib0,lib36,lib7,q16 (3.3.5 available)
+error: z_15 is not required
+conflict lib0
+a1 3.4.1 by project (3.6.1 available)
+a13 3.5.5 by q9
+a17 1.5.3 by project (2.5.2 available)
+a28 1.4.5 by q9,z_18 (3.6.4 available)
+a34 3.4.4 by lib11,q22
+a8 3.3.4 by lib3,lib4,z_38
+lib0 3.5.6-rc.0 by project
+lib11 2.6.3 by project,a1,lib3 (3.6.6 available)
+lib19 1.5.5 by project,a17,lib0 (3.5.1 available)
+lib29 3.3.1 by q26,z_23 (3.4.4 available)
+lib3 3.3.6 by project
+lib33 3.5.6 by lib29,z_18
+lib35 1.5.5 by a28,lib19,lib33,q26,z_15 (2.3.4 available)
+lib36 2.2.6 by a13,a34,z_10 (3.4.6 available)
+lib4 3.6.6 by project
+lib5 3.5.3 by project
+lib7 3.5.2 by lib4
+q16 3.5.3 by a13
+q22 3.6.5 by q16,z_15
+q24 3.4.5 by lib3,q22
+q26 0.2.5 by lib0,lib19,z_23 (1.5.0 available)
+q39 2.5.3 by a34,lib29,lib36,lib7,q26,z_15,z_37,z_38 (3.5.6 available)
+q6 3.4.6 by project
+q9 3.5.3 by project (3.5.6 available)
+z_10 2.6.2 by project,q6,z_23 (3.6.1 available)
+z_15 2.0.4 by a8,lib4,lib5 (3.2.6 available)
+z_18 1.1.6 by project (3.5.4 available)
+z_20 2.6.5 by a1,lib19,lib4 (3.6.1 available)
+z_21 3.3.4 by lib19,lib7 (3.5.5 available)
+z_23 3.5.0 by lib0 (3.6.1 available)
+z_31 3.6.3 by lib5,z_18
+z_32 3.3.1 by lib7,q26,q9,z_18,z_23 (3.5.6 available)
+z_37 3.5.4 by a1,a34,lib11,lib35,lib36 (3.6.6 available)
+z_38 1.1.0 by a34,lib0,lib36,lib7,q16 (3.3.5 available)
+error: q12 is not required
+conflict lib0
+conflict lib0
+conflict lib0
+a1 3.4.1 by project (3.6.1 available)
+a13 3.5.5 by q9
+a17 1.5.3 by project (2.5.2 available)
+a28 1.4.5 by q9,z_18 (3.6.4 available)
+a34 3.4.4 by lib11,q22
+a8 3.3.4 by lib3,lib4,z_38
+lib0 3.5.6-rc.0 by project
+lib11 2.6.3 by a1,lib3 (3.6.6 available)
+lib19 1.5.5 by project,a17,lib0 (3.5.1 available)
+lib29 3.3.1 by q26,z_23 (3.4.4 available)
+lib3 3.3.6 by project
+lib33 3.5.6 by lib29,z_18
+lib35 1.5.5 by a28,lib19,lib33,q26,z_15 (2.3.4 available)
+lib36 2.2.6 by a13,a34,z_10 (3.4.6 available)
+lib4 3.6.6 by project
+lib5 3.5.3 by project
+lib7 3.5.2 by lib4
+q16 3.5.3 by a13
+q22 3.6.5 by q16,z_15
+q24 3.4.5 by lib3,q22
+q26 0.2.5 by lib0,lib19,z_23 (1.5.0 available)
+q39 2.5.3 by a34,lib29,lib36,lib7,q26,z_15,z_37,z_38 (3.5.6 available)
+q6 3.4.6 by project (3.5.6 available)
+q9 3.5.3 by project (3.5.6 available)
+z_10 2.6.2 by project,q6,z_23 (3.6.1 available)
+z_15 2.0.4 by a8,lib4,lib5 (3.2.6 available)
+z_18 1.1.6 by project (3.5.4 available)
+z_20 2.6.5 by a1,lib19,lib4 (3.6.1 available)
+z_21 3.3.4 by lib19,lib7 (3.5.5 available)
+z_23 3.5.0 by lib0 (3.6.1 available)
+z_31 3.6.3 by lib5,z_18
+z_32 3.3.1 by lib7,q26,q9,z_18,z_23 (3.5.6 available)
+z_37 3.5.4 by a1,a34,lib11,lib35,lib36 (3.6.6 available)
+z_38 1.1.0 by a34,lib0,lib36,lib7,q16 (3.3.5 available)
+conflict lib0
+conflict lib0
+conflict lib0
+a1 3.4.1 by project (3.6.1 available)
+a13 3.5.5 by q9
+a17 1.5.3 by project (2.5.2 available)
+a28 1.4.5 by q9,z_18 (3.6.4 available)
+a34 3.4.4 by lib11,q22
+a8 3.3.4 by lib3,lib4,z_38
+lib0 3.5.6-rc.0 by project
+lib11 2.6.3 by project,a1,lib3 (3.6.6 available)
+lib19 1.5.5 by project,a17,lib0 (3.5.1 available)
+lib29 3.3.1 by q26,z_23 (3.4.4 available)
+lib3 3.3.6 by project
+lib33 3.5.6 by lib29,z_18
+lib35 1.5.5 by a28,lib19,lib33,q26,z_15 (2.3.4 available)
+lib36 2.2.6 by a13,a34,z_10 (3.4.6 available)
+lib4 3.6.6 by project
+lib5 3.5.3 by project
+lib7 3.5.2 by lib4
+q16 3.5.3 by a13
+q22 3.6.5 by q16,z_15
+q24 3.4.5 by lib3,q22
+q26 0.2.5 by lib0,lib19,z_23 (1.5.0 available)
+q39 2.5.3 by a34,lib29,lib36,lib7,q26,z_15,z_37,z_38 (3.5.6 available)
+q6 3.4.6 by project (3.5.6 available)
+q9 3.5.3 by project (3.5.6 available)
+z_10 2.6.2 by project,q6,z_23 (3.6.1 available)
+z_15 2.0.4 by a8,lib4,lib5 (3.2.6 available)
+z_18 1.1.6 by project (3.5.4 available)
+z_20 2.6.5 by a1,lib19,lib4 (3.6.1 available)
+z_21 3.3.4 by lib19,lib7 (3.5.5 available)
+z_23 3.5.0 by lib0 (3.6.1 available)
+z_31 3.6.3 by lib5,z_18
+z_32 3.3.1 by lib7,q26,q9,z_18,z_23 (3.5.6 available)
+z_37 3.5.4 by a1,a34,lib11,lib35,lib36 (3.6.6 available)
+z_38 1.1.0 by a34,lib0,lib36,lib7,q16 (3.3.5 available)
+conflict lib0
+error: z_15 is not required
+conflict lib0
+conflict lib0
+conflict lib0
+conflict lib0
+conflict lib0
+conflict lib0
+conflict lib0
+conflict lib0
+conflict lib0
+conflict lib19
+conflict lib19
+conflict lib19
+conflict lib19
+conflict lib19
+conflict lib19
+conflict lib19
+a1 3.4.1 by - (3.6.1 available)
+a13 3.5.5 by q9
+a17 1.5.3 by project (3.3.3 available)
+a28 1.4.5 by q9,z_18 (3.6.4 available)
+a34 3.4.4 by lib11,q22
+a8 3.3.4 by lib3,lib4,z_38
+lib0 3.5.6-rc.0 by project
+lib11 2.6.3 by project,a1,lib3 (3.6.6 available)
+lib19 1.5.5 by project,a17,lib0 (3.5.1 available)
+lib29 3.3.1 by q26,z_23 (3.4.4 available)
+lib3 3.3.6 by project
+lib33 3.5.6 by lib29,z_18
+lib35 1.5.5 by a28,lib19,lib33,q26,z_15 (2.3.4 available)
+lib36 2.2.6 by a13,a34,z_10 (3.4.6 available)
+lib4 3.6.6 by project
+lib5 3.5.3 by project
+lib7 3.5.2 by project,lib4
+q16 3.5.3 by a13
+q22 3.6.5 by q16,z_15
+q24 3.4.5 by lib3,q22
+q26 0.2.5 by lib0,lib19,z_23 (2.3.0 available)
+q39 2.5.3 by a34,lib29,lib36,lib7,q26,z_15,z_37,z_38 (3.5.6 available)
+q6 3.4.6 by - (3.5.6 available)
+q9 3.5.3 by - (3.5.6 available)
+z_10 2.6.2 by q6,z_23 (3.6.1 available)
+z_15 2.0.4 by a8,lib4,lib5 (3.2.6 available)
+z_18 1.1.6 by project (3.6.6 available)
+z_20 2.6.5 by a1,lib19,lib4 (3.6.1 available)
+z_21 3.3.4 by lib19,lib7 (3.5.5 available)
+z_23 3.5.0 by lib0 (3.6.1 available)
+z_31 3.6.3 by lib5,z_18
+z_32 3.3.1 by lib7,q26,q9,z_18,z_23 (3.5.6 available)
+z_37 3.5.4 by a1,a34,lib11,lib35,lib36 (3.6.6 available)
+z_38 1.1.0 by a34,lib0,lib36,lib7,q16 (3.3.5 available)
+conflict lib19
+a1 3.4.1 by - (3.6.1 available)
+a13 3.5.5 by q9
+a17 1.5.3 by project (3.3.3 available)
+a28 1.4.5 by q9,z_18 (3.6.4 available)
+a34 3.4.4 by lib11,q22
+a8 3.3.4 by lib3,lib4,z_38
+lib0 3.5.6-rc.0 by project
+lib11 2.6.3 by project,a1,lib3 (3.6.6 available)
+lib19 1.5.5 by project,a17,lib0 (3.5.1 available)
+lib29 3.3.1 by q26,z_23 (3.4.4 available)
+lib3 3.3.6 by project
+lib33 3.5.6 by lib29,z_18
+lib35 1.5.5 by a28,lib19,lib33,q26,z_15 (2.3.4 available)
+lib36 2.2.6 by a13,a34,z_10 (3.4.6 available)
+lib4 3.6.6 by project
+lib5 3.5.3 by project
+lib7 3.5.2 by project,lib4
+q16 3.5.3 by a13
+q22 3.6.5 by q16,z_15
+q24 3.4.5 by lib3,q22
+q26 0.2.5 by lib0,lib19,z_23 (2.3.0 available)
+q39 2.5.3 by a34,lib29,lib36,lib7,q26,z_15,z_37,z_38 (3.5.6 available)
+q6 3.4.6 by - (3.5.6 available)
+q9 3.5.3 by - (3.5.6 available)
+z_10 2.6.2 by q6,z_23 (3.6.1 available)
+z_15 2.0.4 by a8,lib4,lib5 (3.2.6 available)
+z_18 1.1.6 by project (3.6.6 available)
+z_20 2.6.5 by a1,lib19,lib4 (3.6.1 available)
+z_21 3.3.4 by lib19,lib7 (3.5.5 available)
+z_23 3.5.0 by lib0 (3.6.1 available)
+z_31 3.6.3 by lib5,z_18
+z_32 3.3.1 by lib7,q26,q9,z_18,z_23 (3.5.6 available)
+z_37 3.5.4 by a1,a34,lib11,lib35,lib36 (3.6.6 available)
+z_38 1.1.0 by a34,lib0,lib36,lib7,q16 (3.3.5 available)
+error: q12 1.5.5 is yanked
+conflict lib19
+a1 3.4.1 by - (3.6.1 available)
+a13 3.5.5 by q9
+a17 1.5.3 by project (3.3.3 available)
+a28 1.4.5 by q9,z_18 (3.6.4 available)
+a34 3.4.4 by lib11,q22
+a8 3.3.4 by lib3,lib4,z_38
+lib0 3.5.6-rc.0 by project
+lib11 2.6.3 by project,a1,lib3 (3.6.6 available)
+lib19 1.5.5 by project,a17,lib0 (3.5.1 available)
+lib29 3.3.1 by q26,z_23 (3.4.4 available)
+lib3 3.3.6 by project
+lib33 3.5.6 by lib29,z_18
+lib35 1.5.5 by a28,lib19,lib33,q26,z_15 (2.3.4 available)
+lib36 2.2.6 by a13,a34,z_10 (3.4.6 available)
+lib4 3.6.6 by project
+lib5 3.5.3 by project
+lib7 3.5.2 by project,lib4
+q16 3.5.3 by a13
+q22 3.6.5 by q16,z_15
+q24 3.4.5 by lib3,q22
+q26 0.2.5 by lib0,lib19,z_23 (2.3.0 available)
+q39 2.5.3 by a34,lib29,lib36,lib7,q26,z_15,z_37,z_38 (3.5.6 available)
+q6 3.4.6 by - (3.5.6 available)
+q9 3.5.3 by - (3.5.6 available)
+z_10 2.6.2 by q6,z_23 (3.6.1 available)
+z_15 2.0.4 by a8,lib4,lib5 (3.2.6 available)
+z_18 1.1.6 by project (3.6.6 available)
+z_20 2.6.5 by a1,lib19,lib4 (3.6.1 available)
+z_21 3.3.4 by lib19,lib7 (3.5.5 available)
+z_23 3.5.0 by lib0 (3.6.1 available)
+z_31 3.6.3 by lib5,z_18
+z_32 3.3.1 by lib7,q26,q9,z_18,z_23 (3.5.6 available)
+z_37 3.5.4 by a1,a34,lib11,lib35,lib36 (3.6.6 available)
+z_38 1.1.0 by a34,lib0,lib36,lib7,q16 (3.3.5 available)
+conflict lib19
+a1 3.4.1 by - (3.6.1 available)
+a13 3.5.5 by q9
+a17 1.5.3 by project (3.3.3 available)
+a28 1.4.5 by q9,z_18 (3.6.4 available)
+a34 3.4.4 by lib11,q22
+a8 3.3.4 by lib3,lib4,z_38
+lib0 3.5.6-rc.0 by project
+lib11 2.6.3 by project,a1,lib3 (3.6.6 available)
+lib19 1.5.5 by project,a17,lib0 (3.5.1 available)
+lib29 3.3.1 by q26,z_23 (3.4.4 available)
+lib3 3.3.6 by project
+lib33 3.5.6 by lib29,z_18
+lib35 1.5.5 by a28,lib19,lib33,q26,z_15 (2.3.4 available)
+lib36 2.2.6 by a13,a34,z_10 (3.4.6 available)
+lib4 3.6.6 by project
+lib5 3.5.3 by project
+lib7 3.5.2 by project,lib4
+q16 3.5.3 by a13
+q22 3.6.5 by q16,z_15
+q24 3.4.5 by lib3,q22
+q26 0.2.5 by lib0,lib19,z_23 (2.3.0 available)
+q39 2.5.3 by a34,lib29,lib36,lib7,q26,z_15,z_37,z_38 (3.5.6 available)
+q6 3.4.6 by - (3.5.6 available)
+q9 3.5.3 by - (3.5.6 available)
+z_10 2.6.2 by q6,z_23 (3.6.1 available)
+z_15 2.0.4 by a8,lib4,lib5 (3.2.6 available)
+z_18 1.1.6 by project (3.6.6 available)
+z_20 2.6.5 by a1,lib19,lib4 (3.6.1 available)
+z_21 3.3.4 by lib19,lib7 (3.5.5 available)
+z_23 3.5.0 by lib0 (3.6.1 available)
+z_31 3.6.3 by lib5,z_18
+z_32 3.3.1 by lib7,q26,q9,z_18,z_23 (3.5.6 available)
+z_37 3.5.4 by a1,a34,lib11,lib35,lib36 (3.6.6 available)
+z_38 1.1.0 by a34,lib0,lib36,lib7,q16 (3.3.5 available)

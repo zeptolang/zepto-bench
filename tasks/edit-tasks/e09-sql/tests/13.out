@@ -1,0 +1,135 @@
+query 1
+?
+it's
+it's
+it's
+it's
+it's
+it's
+(6 rows)
+query 2
+k
+27
+-11
+-15
+NULL
+(4 rows)
+query 3
+?|?
+(0 rows)
+query 4
+c0|c1|?
+NULL|NULL|x
+-13|-10|'
+-12|1|NULL
+-11|-2|NULL
+-9|0|NULL
+-7|3|NULL
+-5|4|NULL
+-3|4|NULL
+(8 rows)
+query 5
+c0
+(0 rows)
+query 6
+id|c
+187|it's
+566|it's
+(2 rows)
+query 7
+?|n1
+redred|a b
+redred|a b
+redred|a b
+redred|a b
+redred|a b
+(5 rows)
+query 8
+?
+(0 rows)
+query 9
+val|?
+(0 rows)
+query 10
+val|b
+(0 rows)
+query 11
+n0|?|val
+NULL|0|NULL
+(1 rows)
+query 12
+val|b|b|n3
+(0 rows)
+query 13
+id|a|b|val
+10|60|50%|-2
+184|60|blue|57
+213|60|a b|-7
+219|60|Green|46
+230|60|it's|24
+(5 rows)
+query 14
+?|?
+NULL|NULL
+(1 rows)
+query 15
+sku|?|b
+redred|NULL|9
+redred|NULL|a b
+redred|48|Red
+(3 rows)
+query 16
+c0|n1|?
+51|38|-12
+49|31|-12
+(2 rows)
+query 17
+?
+(0 rows)
+query 18
+?|c1|?
+NULL|NULL|NULL
+NULL|NULL|NULL
+NULL|NULL|NULL
+10|10|10
+10|10|10
+10|10|10
+(6 rows)
+query 19
+val|?|id|n3
+(0 rows)
+query 20
+?
+(0 rows)
+query 21
+c0|n1|c2|n3
+NULL|-3|1|NULL
+NULL|15|3|NULL
+NULL|9|2|NULL
+(3 rows)
+query 22
+val|?|?|c3
+491|a_b|5|9
+535|a_b|5|9
+569|a_b|4|9
+672|a_b|10|9
+(4 rows)
+query 23
+c
+red
+red
+red
+red
+red
+red
+red
+red
+(8 rows)
+query 24
+c0|b
+a_b|NULL
+(1 rows)
+query 25
+?|?|?
+NULL|0|4
+(1 rows)

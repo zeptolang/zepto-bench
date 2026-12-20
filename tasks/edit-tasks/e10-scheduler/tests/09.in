@@ -1,0 +1,25 @@
+cores 1 quantum 50
+proc h 0 1
+lock a
+lock b
+run 10
+unlock a
+run 5
+unlock b
+proc w9 1 9
+lock a
+say got
+proc w3 2 3
+lock a
+say w3
+run 1
+proc mid 3 5
+run 20
+proc killer 4 10
+kill w9
+sleep 3
+say awake
+kill h
+sleep 30
+lock b
+say b

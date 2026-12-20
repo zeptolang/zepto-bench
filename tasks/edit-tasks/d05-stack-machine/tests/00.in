@@ -1,0 +1,12 @@
+const big 1000
+top: const slot 7
+ push big
+ store slot
+ load slot
+ push -1000
+ add
+ jz top2
+ halt
+top2: push top
+ const top -5
+---

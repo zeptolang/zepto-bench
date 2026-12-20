@@ -1,0 +1,9 @@
+6 5
+drop O <<!
+garbage 2 5
+show
+garbage 2 5
+show
+drop O
+stats
+show

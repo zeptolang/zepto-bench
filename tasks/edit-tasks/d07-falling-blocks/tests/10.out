@@ -1,0 +1,28 @@
+score 5 rows 0 level 1 pieces 2
+heights 3 4 3 0
+holes 2
+held B
+|.T..|
+|TTT.|
+|.OO.|
+|.OO.|
++----+
+blast 2
+|.T..|
+|TTT.|
+|.O..|
+|.O..|
++----+
+score 30 rows 0 level 1 pieces 3
+heights 3 4 3 0
+holes 4
+held B
+blast 1
+blast 3
+score 72 rows 0 level 1 pieces 5
+heights 0 2 0 0
+holes 0
+held B
+|.O..|
+|.O..|
++----+

@@ -1,0 +1,50 @@
+modify src/f0.txt
+hunk 1 ok
+modify A/f1.txt
+hunk 1 ok
+delete src/f2.txt
+hunk 1 ok
+modify A/f3.txt
+hunk 1 ok
+modify src/f4.txt
+hunk 1 failed
+modify doc/f5.txt
+hunk 1 ok
+file A/f1.txt 4 open
+++ y=2
+x=1 y=2
+if
+{ end
+file A/f3.txt 8
+if
+++ @@
+return
+x=1
+@@
+delta if
+y=2 return
+if
+file doc/f5.txt 8
+@@ x=1
+++ begin @@
+@@ end
+++
+{ loop
+if
+@@ } x=1
+else loop
+file src/f0.txt 9
+x=1 ++ loop
+gamma
+y=2 ++ ++
+end ++ begin
+y=2 alpha gamma
+++
+return {
+beta end
+-- @@ loop
+file src/f4.txt 4
+} y=2
+-- y=2 end
+
+-- @@

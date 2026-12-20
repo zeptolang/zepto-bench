@@ -1,0 +1,15 @@
+3 2
+abc
+def
+rotate 90
+print
+rotate 180
+print
+rotate 270
+print
+rotate 270
+print
+flip h
+print
+flip v
+print

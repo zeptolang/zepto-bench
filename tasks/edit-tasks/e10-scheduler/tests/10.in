@@ -1,0 +1,33 @@
+cores 2 quantum 100
+proc a 0 1
+lock x
+run 2
+lock y
+say a
+unlock x
+proc b 0 1
+lock y
+run 2
+lock x
+say b
+proc c 0 1
+wait z
+proc d 3 1
+sleep 6
+kill b
+kill z
+proc z 500 1
+say z
+proc e 1 1
+wait f
+proc f 2 1
+lock q
+wait g
+proc g 2 1
+lock q
+wait e
+proc i 4 2
+sleep 20
+kill j
+proc j 900 1
+run 4

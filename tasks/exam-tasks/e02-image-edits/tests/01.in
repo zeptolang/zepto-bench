@@ -1,0 +1,17 @@
+1 1
+Q
+print
+trim
+print
+stamp 0 0
+rotate 90
+crop 0 0 1 1
+crop 0 0 0 1
+crop 1 0 1 1
+fill 1 0 a
+fill 0 1 a
+fill 0 0 Q
+scale 501
+scale 0
+scale 4
+print

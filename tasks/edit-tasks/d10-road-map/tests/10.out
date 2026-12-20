@@ -1,0 +1,194 @@
+error: road x30 T8 exists
+error: road 34 T36 exists
+error: road x37 4 exists
+error: road 20 limit29 exists
+error: road limit29 load31 exists
+2: limit22 > 18
+4: x37 > 20 > 18 > 37
+6: 37 > limit29 > 34 > T36 > 20
+regions 1: 12/18
+no route
+error: unknown town limit26
+no route
+error: road 18 34 is open
+error: road x30 limit29 is open
+20=1 34=1 18=2 load31=2 x37=2 4=3 T8=3 limit29=3
+18=2 limit29=2 20=3 34=3 T36=4 limit22=4 x37=4 4=6 load31=6 T8=7 x30=8
+4-limit22 T8-x30
+error: no road 34 20
+network 9 14
+no route
+error: unknown town limit26
+error: road 18 34 exists
+regions 6: 7/20 1/18 1/4 1/T8 1/limit22 1/x30
+20=1 34=1 18=2 load31=2 x37=2 4=3 T8=3 limit29=3 37=4 limit22=4 x30=4
+no route
+18=2 limit29=2 20=3 34=3
+18=1 T36=1 20=2 limit29=2 37=3 limit22=3 load31=3 x37=3 4=4 T8=4 x30=5
+error: road T36 load31 exists
+error: road limit22 18 is open
+0: 20
+regions 2: 10/18 2/T8
+8: limit22 > 4 > x37 > 20 > limit29 > 37
+error: unknown town 37q
+1: 18 > 34
+T8-x30
+6: limit22 > 4 > load31 > T36 > 34
+error: unknown town limit26
+error: no road limit29 20
+4=1 T8=1 18=2 load31=2 x37=2 20=3 34=3 limit22=3 37=4 T36=4 limit29=5
+network 9 13
+5: limit29 > 34 > 18 > T8 > load31
+error: unknown town limit26q
+error: road load31 limit29 is closed
+1: 4 > x37
+error: unknown town limit26
+error: no road limit29 20
+error: road 37 limit29 exists
+9: T36 > 34 > limit29 > 37 > 18 > 20 > x37
+error: no road 34 20
+6: 4 > x37 > load31 > T36 > 34
+5: T36 > 34 > limit29 > 37
+T8-x30
+error: unknown town limit1
+2: 18 > 20 > x37
+2: 37 > limit29
+no route
+0: x37
+error: no road 20 limit29
+1: x30 > 4
+error: road x37 limit22 exists
+6: limit29 > 37 > 18 > T8 > x30
+network 11 15
+error: unknown town 4q
+error: unknown town limit26
+0: 18
+6: T8 > 18 > 20 > x37 > 4 > limit22
+5: x30 > T8 > 18 > 20 > x37 > 4
+regions 1: 12/18
+2: 20 > x37 > 4
+6: 34 > T36 > load31 > x37 > 20
+error: road load31 T36 exists
+error: unknown town limit1
+error: road limit22 4 exists
+5: limit22 > x37 > 20 > 18 > T8
+error: no road 34 18
+1: T8 > x30
+3: load31 > x37 > 4
+1: 4 > x30
+error: unknown town limit26
+2: 37 > 18
+no route
+error: no road 18 34
+error: road 37 18 exists
+error: no road 20 limit29
+error: road x37 20 is open
+error: no road limit1 34
+2: x37 > 20 > 18
+error: road load31 4 exists
+limit29=2 37=4
+regions 4: 7/18 3/34 1/T36 1/x30
+0: limit29
+regions 4: 8/18 2/34 1/T36 1/x30
+error: unknown town limit26
+none
+regions 4: 8/18 2/34 1/T36 1/x30
+error: unknown town limit26
+error: road T36 34 is closed
+error: unknown town limit26
+error: road load31 x37 exists
+3: 20 > x37 > limit22
+error: road 4 x37 exists
+2: limit29 > 34
+network 8 11
+none
+regions 5: 7/18 2/34 1/37 1/T36 1/x30
+error: unknown town limit1
+error: road 4 limit22 exists
+18-20 18-T8 20-x37 34-limit29 4-limit22
+no route
+no route
+3: T8 > 18 > 37
+no route
+network 8 11
+18-20 18-37 18-T8 20-x37 34-limit29 4-x30
+2: x37 > 20 > 18
+no route
+error: road T36 34 exists
+no route
+error: unknown town limit26
+1: 20 > 18
+error: no road x30 limit29
+no route
+error: no road limit29 x30
+error: road 34 T36 exists
+0: limit29
+no route
+6: load31 > 4 > x37 > 20 > 18 > 37
+none
+error: unknown town limit26
+error: road T36 load31 exists
+error: no road limit29 20
+0: 34
+18-20 18-37 18-T8 20-x37 34-limit29 37-limit29
+error: road 4 x37 is open
+error: road T36 20 is closed
+no route
+error: unknown town limit1
+none
+1: x37 > 20
+error: road limit29 34 is open
+no route
+3: load31 > 4 > x37 > 20
+18-20 18-37 18-T8 20-x37 34-limit29 37-limit29 4-x30
+error: road x37 20 exists
+5: T8 > 18 > 20 > x37 > 4 > load31
+error: no road limit29 20
+error: road limit29 load31 exists
+6: limit22 > x37 > 20 > 18 > 37
+regions 2: 11/18 1/T36
+7: load31 > 4 > x37 > 20 > 18 > 37 > limit29
+error: unknown town limit26
+error: road load31 T8 is closed
+none
+none
+4=2 x37=2 20=3 load31=3 x30=3 18=4 T8=5 37=6 limit29=7
+no route
+2: x37 > load31
+none
+3: limit22 > 4 > load31
+error: no road 20 limit29
+3: 20 > x37 > limit22
+no route
+20=1 T8=1 37=2 load31=2 x37=2
+error: road 20 T36 is closed
+no route
+1: 18 > T8
+error: road T36 34 is closed
+error: road limit29 load31 exists
+1: T8 > 18
+error: no road limit29 20
+18-T8 37-limit29 4-load31
+error: no road 20 limit29
+error: road 4 x37 is closed
+error: no road limit29 20
+error: unknown town limit1
+no route
+error: no road x30 T8
+no route
+none
+error: unknown town limit1
+no route
+37=1 20=2
+regions 2: 11/18 1/T36
+regions 3: 10/18 1/T36 1/x30
+regions 6: 4/20 2/18 2/4 2/limit22 1/T36 1/x30
+regions 8: 3/20 2/18 2/4 1/34 1/T36 1/limit22 1/x30 1/x37
+18-T8 20-load31 20-x37 34-limit29 4-load31 4-x30 limit22-x37
+18-20 18-T8 20-limit29 20-load31 20-x37 34-limit29 37-limit29 4-load31 limit22-x37
+18-T8 20-limit29 34-limit29 37-limit29 4-load31 limit22-x37
+18-T8 20-limit29 37-limit29 4-load31
+network 10 13
+network 9 12
+network 6 9
+network 4 5

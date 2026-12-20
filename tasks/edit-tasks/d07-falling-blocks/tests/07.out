@@ -1,0 +1,16 @@
+clear 1 combo 1 points 1100
+clear 1 combo 2 points 1150
+score 2266 rows 2 level 1 pieces 2
+heights 0 0 0 0
+holes 0
+held T
+clear 1 combo 1 points 100
+|..L.|
+|LLL.|
+|.T..|
+|TTT.|
++----+
+score 2378 rows 3 level 1 pieces 5
+heights 3 3 4 0
+holes 2
+held I

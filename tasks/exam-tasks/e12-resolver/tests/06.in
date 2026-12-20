@@ -1,0 +1,122 @@
+publish q5 1.0.0 q4@^0.2.2
+publish q5 1.0.2 lib0@*,!=1.1.1||~1.1.2 q4@>=0.0.0||>0.2.0-beta.10,<1.2.2
+publish q5 0.2.0 lib2@~0.2.0-beta.0 lib0@>=0.2.0-beta.1,<1.2.0
+publish q5 1.0.0-alpha.1 q1@>=0.0.0
+publish q5 1.2.0 lib0@<0.0.2
+publish q4 1.2.1
+publish q3 1.2.0
+publish q3 0.0.2-rc.10
+publish q3 1.0.1 lib0@>=1.0.2-rc.2,<=1.2.1
+publish q3 1.1.1 q5@^1.0.0-alpha.1 lib0@*,!=0.1.2||>=0.1.2
+publish q3 1.1.2 q5@>=0.0.1,<=1.0.2
+publish lib2 0.0.2
+publish lib2 1.2.1-beta.0
+publish q1 1.2.0 q3@^0.0.2-rc.10
+publish q1 1.1.2-alpha.2 lib2@=1.2.1-beta.0 q3@>1.1.2,<1.1.2||=1.1.1
+publish q1 1.1.2 q3@~1.1.2||^0.0.2-rc.10
+publish lib0 1.0.0 lib2@>=0.0.2,<1.2.1-beta.0
+publish lib0 1.2.2
+require lib2 ^1.2.1-beta.0
+resolve
+list
+require lib0 ~1.1.1||^1.2.2
+resolve
+drop lib0
+publish lib0 1.2.1 lib2@<=0.0.2 q1@~1.1.2
+publish q1 1.2.2 q4@=1.2.1 lib2@^0.0.2
+drop lib2
+resolve
+yank lib2 1.2.1-beta.0
+yank lib2 1.2.1-beta.0
+publish lib2 1.2.2 q4@!=1.2.1||^1.2.1 q3@^1.2.0||^1.0.1
+drop lib0
+resolve
+list
+publish q1 1.0.2
+drop lib2
+resolve
+yank lib2 0.0.2
+publish lib0 1.0.1 q3@^1.0.2-beta.1 q4@*,!=1.2.1
+require lib2 >=0.0.2,<=1.2.1-beta.0
+publish q4 1.2.2 q5@~1.0.2||^1.0.2 q1@>=0.0.0
+resolve
+list
+publish q1 0.1.0 lib0@<1.0.0||*,!=1.0.1
+require lib0 ^1.0.0
+upgrade
+yank lib0 1.2.2
+yank lib0 1.2.1
+upgrade
+list
+require lib2 >=0.0.0
+resolve
+list
+yank lib2 1.2.2
+yank q5 1.0.2
+require lib0 *
+require lib2 ^1.2.1-beta.0||*
+resolve
+list
+yank lib2 1.2.1-beta.0
+drop lib2
+publish q4 0.1.1
+yank lib0 1.0.0
+resolve
+drop lib0
+yank q1 1.2.0
+resolve
+list
+publish q4 0.0.1
+yank q1 0.1.0
+resolve
+publish q5 1.1.0-alpha.10 q4@>=0.0.1,<=1.0.2
+require lib2 =0.0.2
+resolve
+list
+yank lib2 1.2.1-beta.0
+resolve
+list
+drop lib2
+publish lib2 1.2.1
+drop lib0
+publish lib0 0.0.2 q1@^1.1.2
+resolve
+yank q3 1.1.2
+publish q5 0.2.1-beta.2 q3@>=0.0.0
+yank q5 1.0.0-alpha.1
+resolve
+list
+yank lib2 0.0.2
+upgrade
+yank lib2 0.0.2
+require lib2 *,!=1.0.2-beta.2
+resolve
+drop q1
+yank q1 1.2.0
+resolve
+require q1 *,!=1.0.2
+publish q5 0.2.2 q4@<=1.2.1 lib2@^1.1.0
+publish q3 0.1.0 q4@>1.2.2,<=1.2.2||=0.0.1 q5@~0.2.2
+resolve
+drop lib2
+require lib2 ^1.2.2||>0.0.0,<1.2.2
+publish q4 1.1.1-beta.2 q5@^0.2.0||~0.2.0
+publish q3 0.2.1 q5@>1.0.0-alpha.1 q4@<=0.1.1
+resolve
+list
+publish q3 0.2.0
+yank lib2 1.2.1
+publish lib2 0.0.0-rc.10 q4@>0.0.0,<0.0.1||>=1.1.1-beta.2,<=1.2.2 q3@>0.0.2-rc.10,<=1.0.1
+yank q5 0.2.2
+resolve
+yank q4 1.2.2
+upgrade
+publish lib0 1.0.2 q1@>=1.1.2,<=1.2.0
+publish q1 0.0.2-beta.1 q4@^1.1.1-beta.2 q3@>0.2.1,<=1.0.1
+resolve
+publish q5 1.1.1-rc.0
+publish q5 1.2.1
+publish q5 0.0.2 lib2@~0.0.2
+yank q5 1.1.0-alpha.10
+upgrade
+list

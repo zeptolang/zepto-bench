@@ -1,0 +1,419 @@
+file doc/f0.txt.new 24
+gamma if
+v27 v26
+v34 v5
+y=2
+v10
+if gamma
+if
+v24 v1
+else v27
+v26 y=2
+v14 v24
+{ v31 v19
+} v28 v1
+end
+@@
+begin v17
+
+v25 v8
+v3
+v20 x=1 v7
+v14 v36
+else
+v34
+{ v38 alpha
+file A/f1.txt 32
+begin
+return
+v17
+v34 v24
+v26
+v5
+v13
+v32 v23
+@@
+v26 v32
+v31 v16
+v10 else
+v34 v18
+{ v22
+v11
+v17 v6
+v20 v0 v38
+v1
+v21 -- v33
+loop v1
+return v15
+v15
+v9 {
+v19 v21 y=2
+{ delta v33
+begin v21
+v28
+v23 v27
+gamma gamma
+{
+}
+v11 v9
+file A/f3.txt 28
+v20
+v24
+loop
+v18
+else
+alpha v16 v31
+alpha alpha v29
+v2 --
+v34
+v2
+v11
+v38 beta
+v23 v3 v37
+end
+v8 v18 v26
+alpha v0 {
+v0
+y=2 {
+delta
+v29 v5 v3
+begin
+beta v1
+v33 v12 v36
+v32 v16 v17
+v39
+v24 v24 v6
+if v10 v20
+y=2
+file src/f4.txt 22
+v26 v38
+if beta
+v3 v29
+alpha
+@@ v10
+v15
+{ v15 v34
+v14 end alpha
+v14
+v19 v35 v12
+v19 v13 v23
+v5
+v13 v35 return
+v28 v23
+end v23 v19
+v3 delta
+end
+x=1 return v29
+v20 }
+v19 v11 loop
+return v25
+v25 return v19
+file doc/f5.txt 25
+delta --
+@@ v23 v9
+v32 v29
+end loop
+else
+begin v23 v7
+return v10 v5
+return v7
+v2
+v21 v8 v25
+v3 beta
+{ v25 else
+v16
+else }
+v38
+v13 v29 delta
+v6 -- v28
+v11 beta begin
+v28 v35
+v1 -- v0
+end
+v18
+v31 v32
+else v1
+v24
+file A/f6.txt 1
+in the way
+file doc/f7.txt 42
+v2
+v19 ++ v5
+end
+if v37
+x=1
+v17 v3
+alpha v20 if
+v32 return
+loop
+x=1
+return return v37
+v17 v10 v21
+v33 v31
+v12 v29
+beta v13 --
+v14 v26
+v25
+v22 v30
+v34
+v11
+delta v34
+++ y=2
+gamma delta
+v31 v17 v39
+v33 return
+v33 v0
+v38 -- v33
+v20
+v0 v9 v25
+v36 v21
+
+v27 begin
+v13
+y=2 v29 if
+gamma v10
+v21
+v25 v34 v8
+
+delta v7 --
+v35 ++ v3
+v5 v25
+v38 } v4
+patch reverse
+diff --git a/doc/f0.txt b/doc/f0.txt.new
+index 123..456 100644
+--- a/doc/f0.txt
++++ b/doc/f0.txt.new
+@@ -1,19 +1,18 @@
+ gamma if
+ v15
+-v25 v17 ++
+-v24 v35
+ v34 v5
+ v10
+ if gamma
+-v7 v30 v26
+-v25
+ if
+ v24 v1
+ v13 -- loop
++v26
++else v27
+ v26 y=2
+ v14 v24
+ { v31 v19
+ } v28 v1
++end
+ v25 v8
+ v3
+ v20 x=1 v7
+diff --git /dev/null b/A/f1.txt
+index 123..456 100644
+--- /dev/null
++++ b/A/f1.txt
+@@ -0,0 +1,34 @@
++begin
++return
++v4
++v11
++return { v17
++v17
++v34 v24
++v26
++v5
++v19
++v32 v23
++@@
++{ v22
++v11
++v17 v6
++v20 v0 v38
++v1
++v21 -- v33
++loop v1
++return v15
++v15
++v9 {
++beta
++v28
++v39 v29
++v19 v21 y=2
++{ delta v33
++begin v21
++v28
++v23 v27
++gamma gamma
++{
++}
++v11 v9
+--- a/A/f2.txt
++++ /dev/null
+@@ -1,30 +0,0 @@
+-} y=2 v0
+---
+-v6
+-v14
+-v18
+-v16 v26 v22
+-v36
+-v9 v2
+-delta v14
+-v28 v12 v30
+-y=2 v37 else
+-v35 alpha delta
+-v28 -- v27
+-else v35
+-x=1 v28 v10
+-v9 return
+-v7 v9
+-v17 beta
+-} else
+-v16
+-v11 v38
+-v2 v14
+-
+-v37 v1
+-v21
+-delta
+--- } v11
+-{
+-v1 @@ v27
+-v34 v28
+diff --git a/A/f3.txt b/A/f3.txt
+index 123..456 100644
+--- a/A/f3.txt
++++ b/A/f3.txt
+@@ -9,23 +9,15 @@
+ v34
+ v2
+ v0
+-else v6
+-v25 v13
+-++
+-v35
+-v30 v27 v25
+ y=2 {
+ delta
+ begin
+ v10 v30
+-v26 v37
+-gamma v23 v12
+ beta v1
++v33 v12 v36
++v32 v16 v17
+ v39
+ v24 v24 v6
+-v1
+-v36 v17 v20
+-v38
+ if v10 v20
+ y=2
+ v20 v14 else
+--- a/src/f4.txt
++++ b/src/f4.txt
+@@ -3,20 +3,21 @@
+ v3 v29
+ alpha
+ @@ v10
+-v39 v35
++v15
+ { v15 v34
+ v14 end alpha
+ v14
+ v19 v35 v12
+-end
+-alpha
++v33 ++
+ end v23 v19
+ v3 delta
+ end
+ x=1 return v29
+-v12
++v20 }
+ v24
+ v28 gamma
++v19 v11 loop
++v0 { beta
+ v1
+ return v25
+ v25 return v19
+diff --git a/doc/f5.txt b/doc/f5.txt
+index 123..456 100644
+--- a/doc/f5.txt
++++ b/doc/f5.txt
+@@ -7,14 +7,11 @@
+ { v25 else
+ v16
+ v28 v23 v22
+-v28
+-v14 v39
+ v38
+ v13 v29 delta
+ v2
+-v7 v29 v19
+-++ { v36
+-alpha v17 v10
++v11 beta begin
++v28 v35
+ v1 -- v0
+ end
+ v18
+diff --git a/A/f6.txt /dev/null
+index 123..456 100644
+--- a/A/f6.txt
++++ /dev/null
+@@ -1,31 +0,0 @@
+-v0 return alpha
+-v9 v21
+-v16
+-v19
+-v7 v28 v31
+-v39 v31
+-v18
+-v16 v4
+-if v35
+-y=2 v35
+-v7 {
+-v10
+-v18 v19
+-@@ beta
+-y=2
+-} v27 v28
+-v5
+-v4 v21
+-@@ v36
+-beta v27
+-v15
+-v11
+-v24 v38
+-v39 begin loop
+-v2 v2
+-v30
+-v17 beta v8
+-v37 alpha
+-begin v16 v1
+-loop
+-x=1
+diff --git a/doc/f7.txt b/doc/f7.txt
+index 123..456 100644
+--- a/doc/f7.txt
++++ b/doc/f7.txt
+@@ -1,5 +1,5 @@
+ if v37
+-v30
++x=1
+ v17 v3
+ alpha v20 if
+ v32 return
+@@ -15,9 +15,8 @@
+ delta v34
+ ++ y=2
+ gamma delta
+-v7 v22 v16
+-v0 v21
+-v13 v26 {
++v31 v17 v39
++v33 return
+ v33 v0
+ v38 -- v33
+ v20

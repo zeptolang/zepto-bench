@@ -1,0 +1,22 @@
+error line 2: duplicate constant a
+error line 3: wrong operand count
+error line 4: wrong operand count
+error line 5: wrong operand count
+error line 6: bad operand 5
+error line 7: bad operand a
+error line 8: bad operand 1x
+error line 9: bad operand 9223372036854775808
+error line 10: bad operand -9223372036854775809
+error line 11: bad operand +5
+error line 13: bad operand x
+error line 14: duplicate constant b
+error line 15: bad label
+error line 16: undefined constant c
+error line 18: duplicate label x
+error line 19: undefined constant d
+error line 20: bad operand a:
+error line 21: bad operand 1:
+error line 22: undefined constant e
+error line 23: unknown instruction Const
+error line 26: duplicate constant g
+failed: 21

@@ -1,0 +1,16 @@
+stopsell x 1 5
+buy m 3 5
+buy n 3 4
+sell o 1 5 ioc
+reprice n 5
+sell p 4 5
+reprice p 5
+buy q 2 7
+reprice q 8
+reprice m 2
+reprice n 6
+sell q2 1 6 fok
+sell r 9 1
+reprice r 9
+book 5
+stats

@@ -1,0 +1,28 @@
+modify t
+hunk 1 ok fuzz 1
+hunk 2 ok
+modify u
+hunk 1 failed
+hunk 2 ok
+modify v
+hunk 1 ok
+modify w
+hunk 1 ok offset 4
+hunk 2 failed
+file t 5
+a
+b
+n
+c
+d
+file u 2
+a
+b
+file v 1
+z
+file w 5
+x
+x
+1
+2
+LAST

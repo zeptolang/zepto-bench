@@ -1,0 +1,23 @@
+cores 2 quantum 3
+proc a 0 1
+run 1
+yield
+run 3
+yield
+say a
+run 2
+proc b 0 1
+run 1
+yield
+run 1
+say b
+proc c 0 1
+lock m
+yield
+run 2
+unlock m
+yield
+proc d 1 2
+lock m
+yield
+run 5

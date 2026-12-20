@@ -1,0 +1,4901 @@
+set C53 =SUM($G51:J28,M$43:o27)
+set Q66 99
+set S80 =59-B45
+set P53 =10
+set D78 =C$36
+set G51 ="a b"
+set K9 =C1&f6
+clear Q39
+set F59 =IF(c18,q21,Q49)
+set R31 =C$17
+set T21 =d10
+set T6 -0
+set S22 =0
+set I79 3
+set H59 =IF($A55,10,$s30)
+set D60 =2-S47
+set B50 =(1>10)
+set Q26 =10+K1
+copy J55 N69
+set M27 =H54
+set K27 =(T3=$J2)
+set K57 -2
+set E46 12a
+set Q26 13
+set K22 #REF!
+set H34 26
+copy M48 E15
+get R41
+set D41 =10
+copy J20 B52
+set M44 =(I10<=1)
+formula I9
+set M62 1.5
+set R47 =C29+$J40
+set N76 =O69/T16
+set D13 =B$1-S8
+set F53 =H1&$M$35
+set D64 92
+set C44 =C$40
+copy Q28 F63
+set K27 =10
+set Q32 =(70<>"a")
+set G31 =MAX(G16:P21,O23 :N8)
+set M79 =$c19
+set G58 =B$27
+set S38 =1
+clear P13
+formula O21
+set D23 ="B,)"-N$14
+set N34 =7-M$5
+clear K79
+set A10 =K$4
+set N77 27
+set E26 =$T9
+set C34 =(H13<Q16)
+set H72 =if(C15,$q48,$P8,
+formula C22
+set R45 -6
+set I52 30
+set I75 =Sum(S52)
+set B18 =-j16
+set J59 =0+ P8
+set P75 ="a b"/E26
+set R46 =C26+b$23
+set N25 -5
+formula G28
+set A36 =Q55+$O17
+set O10 =L7
+copy M50 H15
+set R8 =if $L$7,T$1,2)
+set K49 =(j$46=7)
+set D75 90
+set A18 22
+set P72 39
+set G30 58
+copy J26 L34
+set I40 =H38*0
+set C66 = 0
+clear L42
+set H28 =MAX(I67:$S3,O9:O9)
+set H4 52
+clear I34
+set E1 -19
+set E22 ="B,)"
+set S38 74
+set H79 =K77
+set C38 =$N37-"B,)"
+set E80 =$D22-20
+set L38 14
+clear F76
+set I71 =$O35
+set D27 007
+set D31 #REF!
+set F20 9
+set O19 =O$1+O4
+set L64 =r56
+set R19 17
+set Q28 ="B,)"
+set I16 = -"a"
+set F15 =-M8
+set A30 =0
+set O56 -20
+set A58 ="a b"
+set R64 =2+1
+set C15 =(H14< B13)
+set R23 35
+set B38 21
+set G41 -10
+set B39 = Sum(P37:$L18)
+set J22 =if(B$16,3,46)
+set H53 =F2
+set L79 =7
+set E53 83
+set T79 =COUNT(Q17 :L5)
+copy J49 L65
+set K2 =IF(1,1,2)
+set B6 =(B2)
+set N17 =J11* A5
+set L10 =7/2
+clear B6
+set O73 =3
+set A34 =o17+$M19
+formula T33
+delete 16
+clear I53
+set G25 -14
+set P21 = (1> $O2)
+copy B13 N12
+copy I79 N78
+copy A67 J8
+set H31 =IF(S$20,7,D18)
+set I47 ="a"
+set A30 =SU,(B12:A9)
+formula B69
+set H41 = -B12
+set F77 81
+set L22 24
+copy J51 J53
+get S76
+copy Q79 G54
+set M26 a
+set A14 =(1)
+set N55 25
+formula L57
+set R74 = IF(M37,G17,b7)
+set O79 =-C7
+set I71 = q$1/"a b"
+set K25 -16
+copy F26 Q56
+set K77 =G49* 1
+set I21 ="a b"*D5
+set K9 =0
+set K68 97
+copy T54 G27
+set H74 92
+set B49 =0+3
+set M41 =N$33-C$34
+set N15 =R9&"a b"
+set I55 =7
+set S69 =7
+set R56 = IF("B,)","",B$42)
+set O62 =C60
+set Q42 =if(S17,96,I40)
+set D20 =COUNT($S$4:$H5)
+copy G47 M12
+set D75 =0
+set D1 78
+set B66 =($E22>82)
+set N77 = P48 -R7
+formula B4
+set Q15 =(#REF!)
+copy F1 T36
+clear E78
+set N49 32
+set A71 =p16/0
+set A20 =IF("a b",10,$P14)
+clear S21
+set N38 -19
+set C36 33
+set E1 =6
+set H34 =0
+set H33 =H$4
+set D8 27
+set C7 =Sum($I5:R2)
+set S8 =0-3
+set P55 =-3
+clear G28
+set G3 -15
+set M3 =Sum(O2:l2)
+set T34 =G8
+set Q14 total sum
+formula J64
+formula S48
+set H21 =IF($S$12, O13,$J1)
+set N71 =7
+set I52 12a
+set C56 =L12
+set M44 a
+copy C20 B57
+set C39 30
+set A32 97
+set S59 = 2/7
+copy I27 J59
+set L28 =P15
+set B56 -20
+set R40 =J21
+set C46 1.5
+set N66 1
+copy O36 G58
+set B41 87
+set P68 =10-7
+set G17 =D$74+A9
+set E60 =COUNT(O42:a55)
+set A34 =Sum(T19:H23,G13:L19)
+set Q29 -14
+set L35 =-7
+set P39 =IF(N$:, h$11,N$27)
+set Q56 =(M55<$E29)
+set C79 =IF($H2,"","a b")
+set H1 =-56
+clear L1
+set F54 39
+copy R71 G51
+set C61 =T19+L50
+set Q28 =-P18
+set F35 =1-N12
+set N11 =$T$3-$J$8
+set T19 65
+set A38 66
+set I46 =K28
+set S52 =IF($H$49, R39,2)
+set C9 =(10)
+set E14 =$k$10+7
+set M6 =S$2
+set M4 =B$2
+get R51
+set D66 19
+get H29
+set H45 =$i$15
+set R69 =if(M40, F50,S$7)
+set A54 #REF!
+formula G7
+copy F14 R26
+set E35 1.5
+set S79 = 10/$D17
+set F77 =L16-$l74
+set M27 =(S$23<>E8)
+set F19 =$H9+T5
+set N36 =2+ H33
+get E63
+set T43 =MIN(k36:P21)
+copy K32 H25
+set B20 =-0
+set F23 77
+copy H72 E38
+set T8 =(H6=$I$5)
+set I80 =N23&3
+clear D66
+set S71 =O10
+clear F52
+formula G80
+set A51 =g46+"a b"
+copy D30 G57
+set H12 -0
+copy S12 A54
+set G38 =D5
+set T49 =2*0
+set H19 =P$5-2
+set P45 =S13+B12
+get H17
+get K44
+set T41 30
+get F31
+set P73 =COUNT(A4:F62)
+set J69 = T48-10
+set G39 54
+set G33 =$t8
+set L11 35
+set A6 =""
+copy L60 F58
+set M23 =89
+set D32 =E$25
+set P29 =10 -80
+set K18 92
+set T27 =IF(7,A13,"a")
+set E24 =J4+7
+set B46 =(k$39>=P29)
+set J6 =COUNT(E4:M5,L1:S$3)
+set T15 -17
+set N41 =7
+copy N59 E61
+set C74 19
+get G32
+formula K49
+set J21 =Sum(A19)
+set A13 =-42
+set A73 -19
+set T12 =I$47
+set D79 =IF("a", D29,M4)
+set M16 =10
+set O15 =$P$5
+set Q3 =0*O$1
+set P16 ="B,)"/7
+copy P47 L69
+copy O56 B37
+set O53 12a
+set D17 12a
+set D23 -3
+set H60 59
+copy B35 S79
+set A1 20
+copy D51 D61
+set J76 = 0+2
+set I62 =if(7,S50,S6)
+set F59 =MAX(t23,D$35:$B47)
+set C33 =IF(O$15,D16,N29)
+set J19 =I1+1
+set T62 =$O15*#REF!
+set Q45 32
+set B43 = 0-G26
+formula L30
+clear F63
+copy G28 C34
+set O60 48
+formula K24
+set B27 =3
+set J29 19
+set M78 =-C$64
+set B40 =K24)H1
+clear G75
+set S75 =L$24- "B,)"
+get G7
+clear E78
+set N59 =D$20
+set E56 =($F34>"a b")
+set K50 = if(2,0,T$23)
+set L75 =SUM(I74:e26)
+set L65 =SUM(G$53:$E23,S51)
+set K18 -4
+set A22 12a
+set D7 =COUNT("B,)")
+set J54 =Sum(Q9:C27,D21:D1)
+set C33 total sum
+formula G48
+set L29 78
+set C66 85
+formula C28
+copy B14 T23
+set P58 = T10*P23
+set T80 =0
+set K17 =0
+set D19 =1
+set D15 23
+copy D14 M38
+set G66 =1
+set B1 =(4)
+set B49 43
+set T56 =(3<=10)
+set T75 =IF($T52,7,10)
+formula C75
+set R18 -16
+copy P73 J37
+set Q72 -14
+set G48 =("B,)"=R38)
+set F77 = 1+ B26
+set D65 =(1>G21)
+set D14 =IF($C9,J$9,7)
+set R72 =P34
+set Q51 =1-b25
+set I7 =0* $K$2
+set M19 =Sum("B,)")
+set H25 = $a21
+set M13 -18
+set A4 83
+set S1 =IF(0,6,0)
+copy B6 F38
+set E55 =(""<2)
+copy I13 A70
+clear T12
+set I67 -0
+set I65 =(B6<=T$22)
+set C8 = K$6
+clear Q68
+set F10 =(0<82)
+set Q39 =7-K$10
+set S33 -15
+set K67 28
+set A36 57
+set G40 =if(L36,2,2)
+set I47 =L$37/P$39
+set J19 =(10>$M1)
+formula P28
+copy R79 T36
+set K8 =1*T3
+set Q42 =10+0
+set G30 -0
+set R67 11
+set R3 =$B2
+set C37 =$s10-7
+set S41 =P12
+set N4 82
+clear C21
+formula L67
+set M61 =if(10,H$9,M$56)
+set Q24 =$Q23&$g13
+set S46 =O$40+G$2
+copy E9 T23
+set M27 =B7
+set G78 2
+set I77 =O$1-l41
+set D16 =B2-$K$13
+set L22 24
+copy D66 S8
+set H78 =J$5*R45
+set K70 =3
+copy M36 E55
+set F40 =COUNT($E14:J$23)
+set B68 83
+copy L70 S74
+set M14 =C$6
+set D53 =b32
+get G69
+set I14 ="B,)"
+set A35 = 10
+clear I78
+set E78 =L52
+set L77 79
+set F26 =if(P19,$L20,95)
+clear N23
+copy O37 L79
+clear O12
+set T18 =COUNT($d1,T4:$G9)
+copy M31 D28
+clear C27
+formula R67
+clear P61
+set F33 -0
+copy N78 I17
+set B27 =D1
+set C55 -8
+set C60 =(3>=E$24)
+clear C47
+set T25 =10-#REF!
+set M47 =(K$46>=T35)
+set K31 -0
+set M71 =N$14
+copy C47 C53
+copy H49 A14
+set K63 =(r10=10)
+set A25 =G5
+set G59 =L$8+"a"
+set E34 =M27
+set K11 -18
+set A80 31
+set F9 71
+set J49 ="a"
+clear R18
+set N50 =(1=$D2)
+set K68 =$R4
+set G3 -16
+set C31 4
+set E77 27
+set O60 =(10)
+set F40 78
+set O60 =(7>=H$8)
+copy A75 R52
+set Q27 =$L8+10
+set O40 =Q8
+set H67 =COUNT($A13:s57,g$56:F35)
+set F5 =b$2
+set A42 =2+C8
+set I59 ="a b"
+set O72 -6
+set H43 =(Q5)
+set S30 82
+formula F33
+set S58 =L15
+set L33 =if(E2,N$11,Q")
+clear B22
+set G29 =IF(R$14,0,"")
+get I50
+clear B51
+set R65 49
+set A59 8
+set O35 =1-E$17
+set S35 =(7=32)
+set A43 =Sum(Q$41:D36)
+set O17 =f13*"a"
+set I31 4
+set J72 =MIN(G22:$c38)
+set G64 =-$E23
+copy G27 J10
+copy B51 E3
+set B11 =(A$1<=I$1)
+set N63 -0
+set D5 = 1 +A3
+set L24 =1
+clear E22
+set M53 =-A34
+set S3 =Q1
+set L59 =MIN($B7:R$27)
+clear I22
+copy E43 J26
+set T52 =-$P3
+insert 73
+set G51 total sum
+copy T32 H65
+set Q38 =1
+set B70 ="a b"-S35
+set J13 =$T11-F$7
+set E79 =$C,5
+formula D62
+set J50 =-R$1
+clear K21
+set Q3 =7&10
+copy T4 M74
+set A71 =B$36
+set A30 =T$11*"B,)"
+set B13 21
+set C23 =(#REF!>"")
+set F16 =P$1
+set I43 =J16/E$9
+set I31 =M26*1
+copy B7 B13
+set R4 =("a b")
+copy I24 H16
+set F59 =G$55*$T41
+set P1 =Sum(7 ,7)
+set L63 =(S49<= ,)
+set T37 =MAX(D$16:i31)
+copy N30 S9
+set G44 =D30-3
+set J19 =if(L8,H3,R$42)
+set I10 =MAX(T1:M2)
+set I6 =N1
+set N4 =(2<94)
+set Q33 total sum
+set J14 =SUM($O4:H7)
+set K76 =1*"a"
+set I76 =0-"B,)"
+copy F34 O5
+set J32 =31
+set L12 =$c$11
+set H25 76
+set D36 =$s1+R10
+set J35 65
+set F40 =7-I26
+set Q77 =L$51
+set F31 =10
+formula Q24
+set R57 12a
+set H49 66
+set O54 52
+set L44 81
+copy K33 F38
+set R46 =COUNT(t3:D$20)
+set O65 =H17
+set J29 =S16
+set L30 =COUNT ($m$13:S$14,I25:$J29)
+set T4 =(7<>0)
+copy G50 J22
+formula H58
+set J19 =M17
+set E22 =MAX(G79:J$21,3)
+set R78 -3
+set N68 = A61
+set P26 =SUM(G$17:$E$20,28)
+set I50 =52&$P38
+set B65 = G30*J54
+set Q54 =IF(3,N42,"a")
+clear O44
+set B75 89
+set R68 =Sum($B49:s61,M54 :H$12)
+formula L33
+set C44 8
+formula C10
+set Q18 =n3+G3
+set T33 -0
+set P7 =-G2
+set I40 51
+formula I48
+set T55 -9
+set N20 ="" &7
+copy K56 B63
+copy A11 F80
+set F80 =(O8)
+set A32 =(P1>10)
+set C18 = IF(T6,10,"a b")
+set F45 25
+set H25 30
+set F24 =7-10
+set N13 14
+set F8 -4
+set T76 50
+copy C40 Q4
+set B3 =COUNT($d1:M1)
+get T62
+set P6 -4
+copy C24 J49
+set N34 =t$30
+set I63 =7
+set O78 -8
+set P11 ="a b"*J$2
+set B13 6
+set O25 = IF(7, o14,19)
+set P41 =2
+set I4 =(F1<>"a b")
+set C60 =$G8+"a"
+set J50 ="a"+10
+set I20 =B$28
+set D22 =-p5
+set C20 =$M16
+copy K17 F17
+set A58 63
+set M3 71
+clear M65
+set A12 =0+1
+set T1 15
+copy K51 E40
+get J71
+set D59 =COUNT(I15:T$30,R22:K40)
+formula O45
+copy L63 N21
+copy O44 C23
+set G19 36
+set H20 total sum
+set R51 =SUM($C16:$Q3)
+set I7 =M3-1
+clear J40
+copy K77 N29
+copy P69 F75
+set T36 =-10
+copy M30 N43
+set J78 =2
+set O74 -
+set C43 99
+set J53 =$T48
+set H80 71
+copy K57 I69
+set T63 62
+set Q2 =if(3,F$74,0)
+set I4 =$O$3
+set A31 = o25&H29
+copy Q61 H58
+set Q12 97
+set D48 =Q30+ 7
+set I54 =f13/3
+copy A79 C2
+set N29 ="a"-"B,)"
+set M15 63
+formula T35
+set P32 a
+set K43 89
+set B39 =COUNT(C$35:A30)
+set T31 =D28
+clear B3
+set O2 =SUM(J$1:A1)
+set P50 =Sum(I6:O8)
+copy F47 E73
+set K51 =n21
+set R66 73
+set T64 =0
+set A61 = N12
+set M42 =2 -E$30
+set A45 =-#REF!
+copy I65 A55
+set T56 =$K$38*7
+set F37 36
+set P38 -9
+set D54 a
+clear D29
+set D19 =IF(F8,S$4,10)
+formula K48
+formula L30
+set P39 =C6+F30
+set Q42 =P30
+set O40 =10/96
+set N2 =2
+set A71 -20
+set S19 =10*R32
+set H45 =$C32+1
+clear L19
+copy M27 I25
+set C16 =7
+clear I70
+set B9 =O$8-2
+get E79
+set B74 007
+set M74 16
+set H54 =Q8-7
+set J75 =73+h13
+copy G26 T39
+set T19 =IF($T15,56,10)
+set N28 =72+1
+set H21 72
+set H67 =7
+set I23 =MAX(c15:H$1)
+copy H34 E18
+copy K31 C69
+copy G48 I10
+set J67 83
+set R36 ="B,)"*$G7
+set N40 =$Q4
+set B20 -14
+formula R54
+set Q15 =$N10
+set B79 =S$15- C$52
+copy R54 R4
+set D59 =7-S$54
+set J34 =10 / 2
+set T62 =IF(E44,$N57,$a17)
+set H79 =$P$33
+set G8 32
+set O17 =(K16>1)
+set S72 8
+copy T73 E24
+set E27 86
+set Q76 =$R$74-10
+set F22 97
+set Q75 57
+set D75 -9
+set B4 =IF(1, 3,S1)
+copy E23 S66
+set H49 =-"a"
+set L7 =-""
+set M49 ="B,)"+ 7
+set G57 87
+set H56 =1+I17
+set I44 =("B,A"<= "")
+set I64 = MIN(N20:E$13,$l4:$Q$3)
+set C46 =(m6<>0)
+set A54 =(s38=d39)
+set T24 =-1
+set O14 =$J$8
+set B76 =n$47
+set O1 =COUNT(3)
+set S8 =SUM(G3:B5,R4:P$3)
+set J64 =($J59="")
+set P59 =-1
+clear F37
+set A8 27
+set M79 =F19 -7
+set J48 =MIN(b$27:R36 ,O45:P26)
+set S2 =L$1-$C1
+set D2 99
+set I13 =$m8/J$8
+copy N63 A47
+set F12 =$R4-b6
+set A47 =L19
+set B31 =(2<1)
+copy R27 T30
+copy O8 K49
+set L6 =)3
+set I60 =$g26
+set E36 =55
+set J51 80
+set S20 =MAX($B$15:P14,A10:N17)
+set K10 =-J8
+set M53 =("a b">R23)
+set O9 =E$1/$H3
+set Q28 =1- K18
+set T40 =K32/c58
+copy E17 C26
+set Q18 a
+set O27 =7
+copy S47 G64
+set R53 =Sum(J$27:P33)
+set D70 -
+set C20 =7
+set G11 =D9!L1
+copy J5 O71
+formula Q59
+set J57 =(G35)
+set K61 =3-l$18
+set D62 24
+formula C61
+set M20 =!um("a b")
+set B6 =H2
+set E19 91
+copy S5 A15
+set L52 =J15
+copy N79 E73
+set D10 =7&"B,)"
+set P53 =COUNT($H$46:I61)
+set F77 = 0
+set P22 a
+copy T16 R37
+set C45 =N8
+set J37 =-B17
+set H59 =D28*B40
+copy F63 A71
+set S19 =25
+set Q51 =a15
+set R55 80
+get E18
+formula N3
+set C44 =SUM(Q40,$T22:N3)
+insert 69
+set M49 =(P42=$S8)
+set F25 = if(C$12,B$8,3)
+set C65 =10
+set D4 =g2
+set C18 =IF(I$10,P$11,$O$10)
+copy L26 S56
+set O41 =$C20-$$5
+formula T52
+set L27 =3
+clear Q52
+set B53 =10
+set O41 =(3>=I13)
+set O29 = (N6<=S$24)
+set I53 =SUM(Q51:O$14)
+copy C12 H54
+set M69 -15
+set Q41 -14
+formula G20
+set E41 =7
+copy T79 F66
+set K47 -18
+set A68 =-""
+clear J44
+copy R50 D72
+copy J40 H15
+set J51 =-1
+set F69 =$B$20-0
+set H70 1
+set M50 =-G$49
+clear H25
+set A12 =Sum(L$10:C$11,k10:T8)
+set O28 =$P7*g$9
+set M30 -
+set A44 -0
+formula D11
+set G6 =($Q3<=D1)
+set J80 3
+formula C69
+clear A48
+set C66 =$R$21
+clear K18
+set A46 =r$26
+set A42 89
+set D2 78
+set C65 =MAX(L$47:B$53,P13:T50)
+set O8 =COUNT(E1:A6)
+copy H6 D3
+set H3 5
+set P37 =K$16-"a b"
+set E26 =if(0,2,P4)
+set I40 =R9
+set L4 =48
+copy B44 H58
+set D38 71
+set Q32 ="a b"
+set S66 =d23+D$45
+set C15 =H$4-"a b"
+set J52 ="a b"+ $D45
+set K75 =O23-P4
+set D24 =SUM($G4:F$13)
+formula M34
+formula I20
+get D11
+set N50 =O$13-11
+set J72 =$A44
+set J26 45
+set D67 91
+set H41 =3
+set C12 =7
+set C35 1
+set O8 =l3
+copy E36 L30
+set D32 =MAX(G12:$L4 ,T15:K1)
+copy F78 N51
+get B1
+set O54 =MAX($N32:L6)
+set O33 = -""
+set G40 25
+set D2 =$O1
+copy P21 O34
+clear D37
+set D35 58
+copy J13 J25
+set A66 =H39
+set Q3 =IF($L$74,7,C1)
+set T63 =q20
+copy E31 N73
+set S47 = 8
+set H28 =(52<=3)
+set Q44 =P7
+set J69 93
+set E43 =(0>="a b")
+set H13 a
+set B72 =J$59
+set I30 ="a b"
+set J62 =10 - R12
+set R13 a
+set M21 =P$9
+set S7 -0
+set A72 =7
+set O59 60
+clear Q61
+clear H38
+set F1 =(7>=0)
+copy A54 I62
+set C57 =(I45 >$J35)
+copy Q38 T63
+set R22 =0*$N21
+set C25 =O3 +$H$1
+copy H47 P16
+formula L45
+set N70 =10-B$2
+set S46 31
+set P78 =$m36
+set B6 70
+set B19 =MIN ($G2:$T15)
+set B68 =MIN(a$32:F67)
+set Q3 97
+set P36 =Q35
+set J60 =IF(2,N58,K47)
+set K62 12a
+set D27 =E2
+set L24 = d8
+set S48 =,F(J37,B27,M18)
+formula T79
+copy H5 G16
+get K61
+set C10 =L3+$P$3
+set N47 =1
+set M19 =2
+set S7 =P$1 + E$5
+set D8 -0
+set T25 =32
+formula I19
+set F52 =COUNT($S$20:S7,!)
+clear L80
+clear K39
+set I53 =SUM(J7:E52,T27 :I$31)
+set R41 =-g22
+set O14 =C2
+set A70 ="B,)"-$R6
+set B64 =(P1>l$29)
+set P46 =7
+set R66 =L13
+set I67 55
+set T29 =MAX(K$17:N10)
+copy N15 D48
+formula H1
+set I55 =H$35- $s31
+copy S16 L55
+set Q49 =I5
+set L44 =$C72
+set K50 =10&22
+formula T59
+copy B49 E60
+set P75 a
+set G23 49
+set J25 = $d$4-C8
+set A53 =IF(7,2,a$4)
+formula O25
+set C78 =7
+formula A80
+set I74 =1
+copy O43 E21
+clear G25
+set L69 74
+set G43 ="a"-k23
+copy Q55 D19
+copy J57 E53
+set T27 =MIN(R10:$f13)
+set F58 =q19+"a b"
+set J52 =I22
+delete 77
+copy F61 B57
+set C60 =1 -L39
+set K73 =B14+R42
+copy D16 F27
+formula T70
+set A34 97
+set P4 =D3
+set H54 86
+set T20 =$Q4
+copy Q41 A33
+set L58 =96
+formula E5
+copy I67 K1
+copy K46 J38
+copy A47 C24
+set N78 =E77
+set M36 =3
+set P12 =-0
+set G48 =M35+$L42
+set H37 =(2<>7)
+set O33 =if("B,)",$R22,C7)
+set A26 -
+set P67 =10
+set O70 =29-$p67
+set F33 =#REF!
+set J1 =(5<=4)
+set S37 =if("a b",85,R14)
+set E7 =Q$1
+set P75 =S23
+set E16 =N$6
+set A41 -
+set N40 55
+set Q66 #REF!
+set D6 =2-69
+set J70 9
+set A5 10
+set J76 =("a b"=M35)
+set P15 =3
+set E37 30
+set B40 =p14-P$31
+set R49 = $p$41-$K$36
+set J22 =k3-2
+formula O55
+set G27 =MAX(j$4:$M11,D20:$K18)
+set B47 =IF(2,T37,$M44)
+formula K20
+set T25 16
+clear H47
+clear L63
+set L16 =if(0,$C$9,$R8)
+set Q53 total sum
+set R69 =10
+set L47 76
+set T25 -
+set P8 =E$4*3
+set E71 =(""<>b47)
+set E65 =-G3
+set S39 =r$11 -G14
+set N9 =$T8/ Q6
+set S7 98
+clear J6
+set K18 =M8+I1
+clear I64
+set T67 =(S24=l40)
+set B64 =E36
+set G14 -12
+copy N21 P55
+copy P79 K21
+set N29 =-F$11
+set S40 =M14
+clear O53
+set S45 =3
+set H43 =MAX ($d35:$Q29,C37:O$41)
+set N70 ="a"
+set L65 1.5
+set E79 79
+set E19 007
+set O49 =($Q7>$C$23)
+set A29 70
+set D59 76
+set S74 =MIN(M$64:O$32)
+set L27 39
+set J52 1.5
+set J66 =C$24
+set J19 =$O$10+$T12
+set N62 =20
+set P50 =(2)
+get G53
+set G15 =(10>=J13)
+set D67 99
+set G1 55
+copy D6 M27
+set E10 =(""<I1)
+copy D21 M36
+set M48 59
+set H79 =F38
+copy N12 P23
+clear B50
+set S31 =M5&S17
+copy T56 P77
+formula B62
+set N35 =(J31>t29)
+set O41 =J$22
+set E18 -5
+set O36 =O2
+set B12 =(7)
+set O50 #REF!
+get K14
+set J9 =($H2)
+set H14 7
+formula N10
+set D63 =-$r10
+set Q28 =H17
+copy G53 R6
+set M49 88
+set C3 =SUM(H2)
+set E77 =(p48>$L$69)
+set O75 =$P14+10
+copy E69 B43
+set R55 95
+set K42 =0
+set L57 #REF!
+set J42 12a
+set P27 =IF(e$14,2,2)
+clear B26
+set L46 =(#REF!)
+set L7 24
+set T33 =A27-K28
+copy E70 M64
+set Q68 =3+2
+set C47 93
+set E26 =7+$J8
+set B76 =J35
+set K23 59
+set G16 =h13
+set G36 =1
+set J7 =O4
+set F51 =IF(R46,J24,10)
+set A22 =F8&G6
+set J8 =COUNT($t2:Q2)
+copy P39 G52
+copy I3 O2
+set N12 =0
+set B23 =$K14+$N$2
+set K30 =7
+set J8 43
+set S45 007
+get R59
+set J26 96
+set C4 =G1+B2
+copy P24 I27
+copy S3 A64
+set T12 =3-2
+clear S66
+set H31 3
+set K47 97
+set D63 =r41-r21
+copy I41 D56
+set M10 =Sum(C6:F4)
+formula E74
+set B27 =2
+set B39 =Q16*$L9
+set P58 =I10-"a b"
+set Q68 83
+set F47 =B$33+1
+set R50 ="a b"
+set M40 =MAX (E4)
+set A77 =73*m59
+set N20 =(7<=L9)
+set H67 9
+set J71 =1&B$41
+set K65 22
+set K29 =2- R13
+set L41 17
+set T43 =10&""
+set L29 =$G$22& ""
+set B22 =IF(7,2,0)
+formula J42
+set D55 =2
+set G23 52
+set R42 =(10>3)
+copy B68 F16
+set T17 =$Q5
+set Q14 =(3<=h10)
+set F33 66
+set P10 -
+set D62 =IF(I49,L19,2)
+copy Q37 M66
+set O39 =r26+$F24
+copy S29 Q48
+set N70 =(1>="a b")
+set A14 =if(B3,30,Q1)
+copy O65 L9
+set Q52 =IF(l40,13,T5)
+get B74
+copy B45 A38
+clear P2
+set M30 =E4&7
+set H34 17
+set S25 =7
+set D60 =K36/j45
+set P2 59
+set S63 =J28+10
+set N6 56
+set S48 =P33
+set S77 =1
+set F20 =E10
+set S59 =2
+copy P8 O45
+set S53 59
+set D8 =(N6<3)
+set A67 =0-R46
+set F4 =IF(10,N1,g$3)
+set N44 =#REF!
+set D77 =(H39<=7)
+set P13 =R5
+set A66 =n4$
+set A64 =P31*$l46
+set G37 =0- $L17
+formula I64
+set L67 82
+set N18 =Sum(K4:r4)
+set B26 13
+copy C75 T17
+set C40 16
+copy O38 A1
+formula L42
+copy B58 L21
+set Q49 =(3)
+set G74 007
+set R77 14
+clear S72
+set L71 = C41
+set S53 =$O49
+set L37 =T2
+set H41 =P40
+set R5 =H4
+copy T70 J7
+set S48 13
+set R18 -
+set R78 =IF(2,7,"a b")
+set O61 42
+clear T38
+copy T70 Q10
+set Q36 =M$24&B25
+set B21 =if($O5,M9,E$20)
+set G1 ="B,)"
+copy N78 F29
+set F72 =$J15+P68
+set D67 total sum
+copy C57 R46
+set C77 #REF!
+set F33 =(G11)
+set I57 =14
+set D54 1.5
+clear H5
+copy M52 H56
+set Q19 =7 &7
+set N3 -1
+set G7 =$T1
+set M20 41
+set N37 -0
+clear B21
+set T61 =MAX(L19:L39,R19)
+set T62 =57
+clear R29
+set O65 60
+set L51 -
+set B46 12a
+set P47 =$!29
+set E67 =C43
+set L43 = $I10 +H35
+set H8 11
+set H41 =(Q34="")
+set O74 =i67-3
+formula Q1
+copy M3 F80
+set H24 =(H15=$C$3)
+insert 36
+set N57 =(3>#REF!)
+set O8 = 3
+set K19 =41&O4
+set A47 93
+set J29 =-B16
+set N44 =1
+copy M75 D25
+formula S77
+copy O37 A3
+set J55 =K41
+set K45 =$I15 +7
+set G3 =C1
+set L47 =D32 -"B,)"
+set H79 = $f67 +"a"
+set L74 =B67
+copy P3 N51
+set L15 =(T10= 5)
+set S10 1.5
+set H46 53
+set I33 =h$15
+copy D24 O55
+set G35 =$R12&63
+set J68 =i10
+formula G21
+formula C28
+delete 77
+set G12 =q7
+set O75 =Sum (H63:$E21)
+set G54 52
+clear P5
+set B24 =0
+set P8 85
+copy F6 J33
+set G72 =$R44&M20
+set R32 =N12*"B,)"
+set D58 = Sum($D4:A11,A39)
+copy E38 L32
+set D42 =$S$26
+formula I60
+set B61 =1
+set G49 =($C27)
+set R24 =$M$13&3
+set K47 =N$27+$b14
+set J2 = (N1>#REF!)
+set I79 a
+set K73 =$O49
+set L46 =88
+set M36 =M4
+formula N4
+formula J40
+set R77 =B$46-7
+get S73
+copy M1 O48
+set F80 =""
+set C54 =$I$6/2
+clear N40
+copy S25 A63
+set H41 17
+set S70 =(3<=E22)
+set H76 99
+set F56 =IF(Q20,L51,$f44)
+set F56 =-2
+insert 42
+set L47 78
+set O3 27
+formula S69
+set J52 49
+clear O26
+copy G57 G31
+set N78 =3+55
+set Q71 38
+set P44 = (R36> $K31)
+set G5 81
+set T64 62
+set P78 =(P$59<=0)
+set R15 =22 /"B,)"
+formula R12
+formula I31
+set B18 =1
+copy N16 P64
+set P42 =7-0
+set C32 =SUM($F9:A27)
+formula F7
+set E54 29
+get C35
+set A65 =(T42>C53)
+set D40 total sum
+set G46 86
+clear M22
+copy M77 K34
+clear O2
+set P73 =COUNT(O23 ,N50:E9)
+copy B57 N10
+set Q3 1.5
+set F77 = SUM($C$3:t42 ,g24:a$6)
+set T74 =3
+clear A13
+set T50 -18
+set H7 =($R4=7)
+copy H69 D69
+set I10 =SUM(Q$1 :S5,$I$7:F3)
+set I32 =2
+set M20 =1-7
+set T45 =SUM(j15:M6)
+copy I50 S65
+set A28 =10
+set S36 14
+set D9 12a
+set D67 ="B,)"-$p15
+clear G28
+set K1 8
+set Q76 =IF(3,H61,1)
+set F68 =IF($P40,1,O41)
+set G77 =(O$6)
+set O12 =MIN(4)
+set N1 32
+formula S14
+clear S56
+copy Q24 G75
+get L67
+set E20 = T10
+set E76 46
+set H19 26
+clear A35
+set B31 =7
+set K33 5
+set E79 ="a b"
+copy T63 G67
+set J25 9
+copy R48 H4
+set P73 90
+set K12 58
+set L38 =$E36-3
+set K44 43
+formula I58
+formula G42
+formula B43
+set C5 ="a b"
+set C6 =$G5
+set C5 -12
+set O15 90
+set C70 =23
+copy J79 N65
+set R5 = ($G4)
+set J35 =Sum($C$52:K31)
+set K46 =L$31+0
+set D63 =""+P$26
+set B69 ="a" +H31
+set F40 =$L22
+copy J23 R51
+copy E74 B58
+clear L30
+set I2 53
+set R24 -17
+copy L24 I39
+set P42 50
+copy B53 T79
+set N15 =$k2
+copy C51 H66
+copy K65 A6
+clear N9
+set J6 =)
+set J76 -0
+set O58 =IF(7,D20,10)
+set S44 =$B$"0
+set J45 =10*b31
+set H40 =0
+set N18 =COUNT(L$14:D17 ,O17)
+set B10 =J$6
+set O43 =$G34*L37
+set O1 =Sum(3)
+set H65 99
+set I31 56
+set T19 -18
+set G59 26
+set T24 =F8 -K12
+set S58 =MIN("",$b52:P14)
+set I25 =J10
+formula M7
+set O10 =(D6>1)
+set M61 total sum
+set S12 -0
+set S71 12a
+set L8 =3+"a b"
+set E68 74
+copy M50 J70
+set L65 1.5
+set T37 64
+copy A63 P77
+clear I62
+set D25 =IF(B$23,S24,Q2)
+set T4 0
+set O39 =-2
+clear E53
+copy N28 C75
+formula T55
+set M45 66
+copy M63 N23
+set T41 =$H17
+set H35 =IF($K13,$I31,B24)
+copy O67 P47
+set M4 29
+set Q20 88
+set G49 = 3
+set B66 -
+set C78 -7
+copy F56 Q50
+set O33 33
+set G11 =K10-1
+set I2 =-G1
+clear M42
+set I48 42
+copy K75 E20
+set Q73 =10+j1
+set T31 =J$2*$I17
+set Q57 =Q4
+set O11 =(t9)
+set O55 =A37
+set N32 69
+copy A39 M54
+set G40 = S$39-1
+set C30 =-g28
+copy C15 I12
+formula T26
+get C18
+set T10 =4-P5
+set T66 75
+set H60 =MAX (E4:G42)
+set Q56 77
+set H80 =2-$N21
+set A72 -
+set O27 -5
+set T30 -0
+set J62 =A45
+set F63 24
+copy K56 C11
+formula I54
+clear H40
+set I1 67
+set K54 35
+copy L74 P5
+copy A14 I25
+set A3 =(1
+clear O71
+set J73 73
+set T69 =-E58
+set K3 -15
+set T60 =e37
+set P45 =B8-0
+set C11 =3-A<4
+set A26 =2&$k15
+set O17 80
+formula H48
+set L48 91
+clear S28
+set R34 99
+set B33 =H13
+set S10 a
+set P19 51
+set L1 =COUNT(10)
+set A8 =E2+2
+formula R9
+set Q53 =("")
+set B25 =SUM(M$7:Q13,O$12)
+set Q23 a
+set P40 =10+R15
+clear C34
+copy S80 D14
+set O53 77
+set H16 =T2&K12
+set H62 12a
+set Q31 1
+copy M29 G28
+set J23 =C2
+set N20 12a
+set O60 ="a"
+set I75 =COUNT(G3,T14:Q35)
+formula I24
+set P53 =Q15&S40
+set O16 -0
+copy R46 P19
+set A46 =-P$32
+set M17 61
+clear M29
+set M40 =C14- N15
+copy D13 G7
+set G28 12
+clear C49
+set L40 = SUM(10,J$28:N10)
+set K78 =$J73
+set R28 =B6
+set D2 77
+copy N57 R41
+set P75 44
+set J1 =COUNT(9)
+set J44 -0
+set J71 69
+set E37 -18
+set E36 =T$17-$J7
+set C56 =(1<>0)
+set S64 =2
+formula D10
+copy F70 C69
+set C50 =2&1
+set F46 =Sum($R13,R42:$G32)
+formula D40
+set H32 =(7<=K31)
+set B67 1
+set E45 97
+copy N75 R76
+clear K9
+set K75 =(p$42< A26)
+set S47 =(2<=3)
+set D68 = Sum(Q4 :R29,j47:$T19)
+set B37 =J34
+set Q75 =MAX(I46:S30)
+set C71 56
+copy S39 G49
+set P55 =R24
+set R35 =K10+s$8
+set S20 1.5
+set Q3 #REF!
+set R57 a
+set M15 =D$4
+set H7 =O3
+set L62 =0+ T4
+set M19 38
+copy M76 I74
+set C39 ="a b"&"a"
+set T74 39
+formula M61
+set H20 -1
+set A46 93
+set F58 32
+set L68 =-C25
+set O73 1.5
+set L9 =(10<T$7)
+clear P45
+set F59 -16
+set C61 total sum
+set G68 =1
+set D49 =$H11 -0
+set F6 31
+formula T62
+set J43 -0
+set I12 =e$2-10
+copy B17 E16
+formula S2
+copy G2 S61
+set H5 97
+set Q65 007
+set J18 10
+set R9 =IF(H$3,61,"a")
+set Q44 =-#REF!
+set N28 =3
+copy T75 H49
+set J29 -4
+set I59 =7
+copy O7 O46
+set M59 total sum
+set H29 =P27- F27
+set M2 =(A$1>="")
+set T40 =Q$39+0
+set M74 =""/C50
+copy F30 G38
+get B6
+formula Q37
+set O37 =n29
+set Q31 =$D15+1
+copy J26 K13
+set H30 -13
+set D63 10
+set I8 = (10)
+set C41 =F5
+set H23 =1+"a b"
+set R16 =COUNT(H$6 :P$7 ,Q$4:$p8)
+set G8 =$L7- Q5
+clear O20
+set I58 =$A30-n13
+copy A52 F44
+set F43 1.5
+set I68 =MIN(R53)
+set O14 =Q4
+set N31 = IF(2,Q$3,S18)
+copy H57 M31
+set S78 = 0 -7
+set P62 -18
+copy P71 I2
+set O56 =$N$2/O18
+set T28 =Q11-"B,)"
+set O64 =if(T63,N51,2)
+set R5 =K$3
+copy F71 M1
+set P17 -0
+set M5 =2-30
+set D56 007
+set P19 = COUNT(e4:$r18)
+formula E2
+set E13 =71&10
+copy C15 E9
+set N22 =1
+get S39
+copy P67 H49
+set S27 =G19*0
+copy J28 P66
+set T64 =1
+clear J15
+set D79 =$T54+R18
+set M12 =7
+clear G47
+copy D77 H32
+set E13 =F$10
+set D53 87
+formula A22
+set A32 =("">$C28)
+copy R60 L26
+copy R20 P14
+set T52 =L54&N17
+set N56 -4
+set M27 47
+set J20 =G3
+set J5 =SUM(M$4:Q2)
+set H74 =7
+set A34 =$b71
+set J6 =3
+set L63 =h33+1
+set S77 =E54&#REF!
+set Q45 89
+set T35 =$C29-0
+set K65 =-7
+set T23 =SUM(L$15:t15)
+set K25 =N$23
+get M50
+formula B72
+set E75 =MAX(G38 :D67)
+set I19 =L$6
+copy K34 N62
+clear C1
+copy O60 K12
+set L16 #REF!
+set L18 15
+set C30 =T$9-K$18
+set P70 84
+set A53 =(I14>=b$37)
+set Q74 85
+set S37 =SUM($K17:f$9,$P8:A15)
+set B37 007
+set P73 =$K40 *3
+clear B19
+set Q77 =$M63
+clear R18
+set L38 =MIN($i13:Q$11)
+set Q54 =N$A2
+set A39 =h$16
+set E62 =-$T<9
+copy N44 B11
+set Q38 12
+set L33 =0
+set R28 007
+copy T24 J78
+set N77 =IF(L15, I5,O$33)
+set K71 28
+set I65 =M:4
+set P57 -16
+formula D51
+copy O50 P51
+set C58 67
+set A79 60
+set C19 = MAX($j8:$K6)
+set O78 =1
+set O63 =-$S14
+copy A43 B47
+set T71 =E$29
+set I30 =SUM(A$29:E13)
+set A56 = -3
+formula I10
+set H15 =SUM(C6:N$2)
+set Q43 =MIN(2)
+formula B40
+set K73 77
+set Q72 =A
+set D9 =K1-J5
+set R71 ="B,)"
+clear R62
+set J68 =IF(R$19,G33,S$27)
+set B65 =IF(28,O18,$H20)
+set N38 = (0=1)
+set R20 =M10 +k13
+set P2 =") b"
+copy E9 L52
+set O37 =-2
+set G79 =(J66)
+formula T72
+formula B26
+set L16 =(10<1)
+set H80 =0
+set L74 =l$45
+set B33 =$H31
+clear T51
+set R46 =S30
+set G65 =3
+set L50 =Sum(R$20:D45,E$20)
+set S5 81
+set M49 = 3-67
+set Q33 =O23-R17
+set C71 =(1)
+set Q80 =2/10
+set D43 =$F30
+copy D37 M62
+set H80 = "a b"
+set D41 =1
+set M18 51
+set F3 =COUNT (p2:$P2,P$2:K$1)
+set R25 007
+set S68 =J6
+set F80 40
+set D33 =0+T28
+formula R9
+set R38 =-C18
+set C50 =SUM(O11:$E$10)
+set I14 =I11
+set M5 =#REF!&"a"
+set S5 =Sum(Q3:m$3)
+set A54 =3&B$15
+clear O68
+copy I28 O54
+set P8 31
+formula G28
+copy T43 R1
+set H77 =p$17/""
+set I17 =0
+set P4 007
+formula L14
+set L50 =7
+copy N20 R63
+set E78 =49
+set O60 a
+set P44 =10
+set L41 =IF(2,$N26,"a")
+clear K2
+copy N9 C24
+get I39
+set G15 =$L2-N10
+set R69 -17
+set N11 =50*2
+set O71 =-I62
+set T70 =COUNT(E$14:F$39)
+set I50 =$D11+S$14
+set N57 =b1<
+set D22 =C$13
+copy L78 G12
+set F56 -0
+set D23 72
+set G57 =R30
+clear G32
+set N69 total sum
+set T64 =B44-$B31
+set J32 =if(p15,$C11,D20)
+set T16 =(1>L2)
+set E22 =IF($R$16,$N15,7)
+set Q13 -0
+set D37 = "B,)"
+set R43 =3
+formula H76
+copy E51 O71
+formula H67
+set A73 =MAX((44)
+copy M2 R12
+copy C45 O73
+set I22 =$M5
+set K14 74
+copy I51 D46
+set H25 93
+set H19 42
+set J45 -10
+clear M1
+set E69 =("a"<A65)
+set D69 -0
+set R10 =1
+formula L4
+set P79 =7-62
+set N54 =R8&1
+set S52 = $R$14-7
+set J36 19
+set C47 =($D$24>0)
+set O72 =(B47)
+set O8 =10
+set E39 total sum
+set P3 -
+set E43 =1
+clear F53
+set N22 12
+set J14 =K4
+set E32 =0+$D16
+clear S19
+set E37 57
+set D4 65
+formula L24
+set G56 =MAX(F39:I10,L8:S$44)
+set I59 =(2)
+delete 47
+set C64 =2*"a b"
+set K29 =B26-j28
+copy E41 N33
+set F5 =$i3 -3
+set A1 =IF("a b",2,98)
+formula G67
+set C26 =2/G12
+clear F18
+set D30 52
+copy F6 F58
+set Q52 =Sum(J33:D3,$A7:P44)
+set Q11 =-1
+clear K41
+copy S77 O4
+set Q1 =9
+set S68 13
+copy Q61 I49
+copy S16 K70
+copy F20 F30
+set J6 =J$2&7
+set E73 007
+set T46 32
+set C43 =MAX(T37:B2)
+set A8 =(7<K2)
+set F29 -
+set A35 =(0<>Q8)
+set D60 =7
+set K48 =1-G46
+set Q68 = 7*0
+set E43 =-1
+set Q7 14
+copy N67 M71
+set S51 = $D31
+clear F59
+set Q10 =S15-1
+set Q36 -17
+set M49 -
+set T78 =($B65=0)
+set F26 = -N18
+set G68 67
+clear O17
+formula A21
+set T70 =SUM(M31:$G60)
+set P72 27
+set O43 =0
+set R35 =i18
+clear F36
+set J62 43
+set G34 =(b27>=O26)
+set I21 =H28
+copy H44 J32
+set J75 15
+set G42 =($R30)
+copy E19 E24
+copy K1 E44
+get P79
+set C55 a
+copy A2 J24
+set R18 =1
+set F23 = B7
+set M16 =$M13-"B,)"
+set K67 =L$2&54
+set D67 =K51
+get B10
+set G40 = M2 *P33
+set I10 =COUNT(O1:A3,A$5:$p$4)
+set F24 -0
+set E10 =R5"2
+set R32 95
+set I33 -12
+set S77 82
+set T54 =10
+set B54 =K$53-0
+set O76 =7
+set I46 = (a$44<66)
+copy Q26 G66
+set D76 =P$24
+formula T37
+set S74 =G42
+set Q26 =o25
+set Q25 =3 *R$20
+set R30 ="a!b"&7
+copy A36 G20
+set T6 =(j3<>1)
+formula L2
+clear B69
+set Q43 =($S37<="a")
+set C76 =I43+2
+set R56 =7+D31
+set S29 34
+set P53 =$j$19
+set B38 =($R36= 0)
+copy F17 D38
+set T35 66
+set O64 =COUNT($O52:K3)
+set M76 =SUM(O74:A3)
+clear N15
+set P72 ="a b"
+copy G57 H72
+set S76 =SUM(r17:O$63,M$33:r30)
+set D14 =MIN(10,P$1:E13)
+set F78 =(G2>q$21)
+set L61 =(D62<>40)
+set M58 7
+set D46 94
+set H62 =7
+set C27 94
+copy B15 T34
+set D26 =N18+N22
+set J23 =-1
+set I11 68
+set J55 =(1<>0)
+set C32 =IF(2,K$8,$B28)
+set H4 =$C3
+set I2 1.5
+set I61 =(J$58< $K17)
+set G21 =IF(e8,2,"")
+set C58 =MIN(F3:J54,K1:M9)
+set R8 =$Q$4
+set T39 =q$18-$P26
+formula K7
+set S51 =G22
+set E40 97
+set L58 22
+set N50 =-P$47
+set F2 =s1
+set D49 007
+clear Q3
+set E37 12a
+copy I68 F56
+set O24 =I52
+copy B29 T11
+set S76 =#REF! -""
+set L61 -1
+set J71 =1
+set N66 96
+copy G66 N11
+set J49 =#REF!/a45
+set M58 =if($D21,"a",N11)
+set B19 -1
+set E38 =$E7+ J23
+set E43 ="B,)"+$a5
+copy A63 I63
+set H35 -0
+clear R51
+set Q51 56
+set P10 -16
+set P51 =$C31
+copy A53 M62
+set J40 =MAX($S$19:D4,R2:M$80)
+set Q69 =0-A$10
+copy F18 Q10
+copy E5 P56
+set R34 =SUM (E3:$H27)
+set N36 =B1
+set J74 =b$38-$L8
+set K21 -6
+get S56
+set A25 =N22 &2
+set J22 =0-3
+set C59 -18
+set A46 ="a"-2
+set S9 =3/3
+set O37 = IF($B22,K21,J28)
+set R17 =I10-0
+copy Q68 C77
+set T28 = O17&55
+set A78 #REF!
+set M6 =SUM(F2:G1,S1:S4)
+set T24 =IF($E73,$D11,G20)
+set A49 12a
+set O18 2
+set E34 =MIN(N25:N11)
+set G53 90
+set O8 73
+set Q33 =$J$4+O$19
+set P50 28
+set Q76 =MAX(J32:T75,Q5:L27)
+set J72 =G$26- K24
+set H19 =3-s$17
+set R6 =j3
+copy L49 L25
+set Q22 =g8
+set R67 34
+copy C45 G16
+set J62 =MIN (A42:n46,O44:$E60)
+copy B35 M36
+set M39 =Sum(3 ,s34:E31)
+set E18 =2 +$D$11
+set S34 =COUNT($J31:e$32,D$15:P$18)
+set T26 -2
+set E75 =(3)
+set H71 =-L62
+set D42 =COUNT(S38,$p13)
+set H2 12
+copy D74 R11
+set A8 007
+copy H5 N31
+set F27 =(R21)
+set F46 =MIN(M$34 :Q18,$H37:$K7)
+copy H52 L45
+copy O41 O11
+copy R36 L56
+set L23 =-3
+set E69 007
+copy R29 E29
+formula T60
+set R70 =C59
+set Q29 98
+set G57 91
+set B11 =$R4
+clear B2
+set O44 =""+2
+set L69 =L52 /10
+set F28 =M8&"a b"
+set O26 =(N$3)
+set M67 =SUM(G34:g1,E61:$T15)
+set R11 32
+set O58 52
+set M1 =COUNT(3,"a")
+set J27 12a
+set N17 =O10A t5
+set R11 =-F8
+set K68 =IF("B,)",2,R14)
+set L52 =F$44-$B46
+set H39 a
+copy P41 B53
+set T29 -10
+set H25 =G22
+copy H30 J64
+set S9 =(K$7<=$R6)
+insert 24
+set I50 =$M$47
+set R13 =IF(7,"a b",a8)
+set O13 -3
+set H66 22
+copy R16 C39
+set E5 = ""
+set H55 =(3> $I$49)
+clear K58
+copy J3 A19
+set O75 =(R38>F30)
+copy A2 T58
+copy O70 H8
+set H3 84
+clear N54
+set G41 60
+set G80 =T$67& I57
+formula K57
+set L29 20
+set S17 70
+set J53 = 3/2
+set O13 =c5*C1
+formula Q28
+set I49 =10-T29
+set T43 2
+set B41 70
+copy G11 B3
+set A9 81
+copy I22 B75
+set G61 -9
+set O54 =
+set L18 68
+set M37 =-13
+set J46 a
+set T36 =R$26 +i$25
+set I28 =f7
+set E20 =(0<$A11)
+set Q26 =Sum($q15:j8,I1)
+set H23 a
+set C76 =if(r13,0,j6)
+set O79 =Sum(C6,i27:N9)
+formula I36
+formula G4
+set J61 31
+set A63 43
+copy R68 Q4
+set R70 =(a51< 11)
+set O73 =3
+set M75 =$G61- 1
+set B19 =T5
+copy S12 J51
+set H29 53
+clear E58
+set G48 98
+formula J14
+set N76 =(25>=D53)
+set T59 20
+set Q12 =$F$4-I$2
+set A29 = P2
+set I20 =$Q19+E$5
+set M70 96
+set A23 80
+set F1 30
+set G50 =7
+set J35 =$E5
+clear H25
+copy S32 K60
+set D53 =IF($K52,10,"a")
+set G28 =R23+1
+set L23 =K10
+set T77 =-L13
+set J56 =Q23
+set A20 =MAX(l1 :r15)
+formula O63
+set O64 =("a b")
+set M48 =SUM (I18:m$44)
+set K46 81
+set G64 =H31-$c41
+copy H78 P59
+set B59 =n53+2
+clear G21
+clear L72
+set S74 -8
+set L28 = 0
+formula P39
+clear M45
+set C36 =P$19
+copy I63 T6
+set I14 =IF(3,G9,1)
+set D38 =E15/$C21
+set P55 =3&$D10
+clear S36
+clear T28
+copy E34 T30
+set C64 =MAX ($B48:$m$63 ,S15:$O$34)
+set T14 =O$12
+clear Q44
+set C38 =Sum(L$2 :d36)
+set B72 =IF("a",3,67)
+copy J66 A56
+set H32 17
+set I42 =H29
+set K66 total sum
+set Q18 =$C15
+set T53 -
+set D76 =j60
+set D40 #REF!
+set T52 65
+copy H31 O54
+set K55 =(N34<>10)
+set H20 =C6-63
+set S62 =T29
+set K23 007
+set B24 -4
+copy O52 H65
+get N80
+set C35 =37+$J$17
+set T15 -6
+set S68 =(A65=$k52)
+set P48 =IF(G47,0,D25)
+get T56
+set K21 97
+set I8 12a
+set B74 =J21+$J66
+copy M59 F76
+set Q19 =2/R13
+copy B73 P11
+copy S42 B14
+set I7 =31
+set D32 =r$1
+set O71 total sum
+set A49 =M10+$i$26
+copy I15 L30
+formula O22
+set P25 =($H$6>P22)
+set N3 =m2-1
+set J7 =MAX(F2:R4)
+formula H68
+set R22 =1
+set K3 =if("", J1,$T1)
+set G44 1.5
+set Q56 =L35
+set A13 =E$12 *$S$12
+set M19 =(0>=1)
+set J37 = (0=#REF!)
+set T45 =G9+A30
+set G63 -14
+set O14 =MAX($A6:e3)
+formula M42
+set O55 =1+0
+set A66 =SUM(I24:I21,J52:O53)
+set M32 =(J10<>2)
+set E25 88
+set Q24 =1&3
+set Q77 =3
+clear B66
+set M35 =3
+set P46 a
+set F71 =F26
+set F65 -8
+formula Q42
+clear A45
+set P48 =("a",
+formula T44
+clear A12
+set K66 58
+set D6 ="a b"+N$4
+set K41 34
+copy A6 B77
+set D43 =10
+set T56 =(""
+copy H51 O64
+set A70 =7+7
+set L69 = ("B,)">=S34)
+set I36 =R20
+set A2 =1
+set P42 =1J6<= J19)
+set J68 16
+set F35 =2*H13
+set S57 = -$L18
+set C61 -13
+formula S32
+set P37 -
+set A14 =(1)
+set Q40 =3
+set A22 ="a b"- $O16
+set E11 =T9
+set D53 -12
+set Q23 =$C$16
+set I66 =2
+formula F55
+set A71 =J18* 3
+set I51 =0
+set S47 =1
+set J72 =K4-L64
+set S72 =K6&N$17
+set D27 =IF(K2,R11,J$7)
+set R36 =0
+set C72 -13
+set I79 =-R68
+set K41 45
+set G48 =K27
+set F59 =($r$52<$F54)
+set C71 =10
+set F66 =IF(K$19,H32,2)
+set R60 =SUM(G8 :B44)
+set R2 =1
+set G18 =MAX(I10:M9,F11:F9)
+set D41 =c29&P36
+set I65 =B$57-1
+set T56 18
+copy P80 H29
+set F11 96
+set D67 57
+set G75 =$R$39
+set S11 = (N2>A$6)
+copy A25 R70
+set O44 99
+copy J1 K19
+copy S6 K33
+set B35 =3*$N28
+set E49 12a
+formula M49
+copy R72 F38
+set Q55 =O18
+set M15 = MAX($D$27:$T8)
+formula T61
+set P48 =1
+set Q37 =IF("B,)",7,3)
+copy A41 P63
+set L40 =($T30<>2)
+set R73 =0
+set A44 =SUM(J11:B$19)
+set F18 =3
+set G76 =O80+56
+set K41 =IF(L40,25,10)
+clear J20
+set G59 =""
+set J10 23
+set D50 =1
+set D76 -12
+set N69 =COUNT(e$8 :L48)
+set L14 -2
+set S50 = S45+$N44
+copy H22 T68
+set P26 =(d3>K18)
+set K5 61
+set H19 =($N11>"a")
+set N14 -
+set D59 =SUM(b43:$A49,D$13:S18)
+set F14 =34
+set K54 -15
+set D13 =$C9
+set O41 =-M$13
+set H49 007
+set H18 =J$14-"B,)"
+clear G43
+set T35 =IF(H33,T$34,3)
+set J17 57
+set I78 78
+set O40 =COUNT(O22,$R32:B5)
+set G16 =-$q$8
+set F13 =G2+$l11
+set A11 =F1+7
+set R20 a
+set L57 =N30
+set S17 24
+copy P9 A73
+set B3 007
+set O11 =2 +10
+set L17 =SUM(H2)
+set D42 =T$33+3
+set I70 =COUNT(Q$27:$g$34,N58:G$46)
+clear Q36
+formula R45
+set D19 =-1
+set T67 -6
+set C73 007
+set C64 57
+set E35 -4
+get K52
+set E40 =3
+set S68 =COUNT(h55:$S50)
+get J77
+set E16 = -"B,)"
+set L1 = IF(1,2,0)
+set P3 = F$2
+copy C37 F42
+copy P56 E3
+set L44 =(T29<>$H43)
+set T19 = MAX(G$9:$B14,I1:I$15)
+set C32 = 7-l20
+set G50 48
+set F49 = s$20
+set N41 ="a"+$M19
+set L58 =SUM(H35:$n61,S27:$D54)
+copy A56 A33
+set S72 =Q41
+set C23 =MAX(10)
+set C58 total sum
+copy S76 C43
+set T46 59
+set J35 ="B,)"
+copy P79 O29
+set L77 =J49+I25
+set P28 = C24
+set J47 =SUM(B45:J31)
+set Q46 =-$D$4
+set S24 =COUNT(0)
+clear R49
+set P73 =$g$20&$P$22
+copy E5 K38
+set L76 -16
+set J28 =J12
+set R60 =$S59+Q$55
+copy D77 S59
+set N61 =7
+set G32 =$O4
+set E32 1.5
+copy N22 D28
+set P73 =(10<=p32)
+set G41 =(S34<7)
+set K48 =Sum(0,$d6:O$16)
+copy J36 J15
+set T15 83
+copy P45 B27
+set E65 -7
+copy K3 L37
+set T65 =IF($R32, "a b",82)
+set P29 =C$24
+set T63 48
+set B78 =("B,)">=H77)
+set F66 76
+set A72 1.5
+set G15 =SUM(M7:$G11,I13 :H3)
+set E9 =MIN (I5 :$d$2,$A5:B$4)
+set D4 =B2+B2
+set D52 =COUNT (o23:$s46)
+copy N59 P24
+set I33 86
+set H22 =(57<>1)
+set H56 =Sum(3)
+set R25 =F4+$D22
+set F64 =IF($n46,$E$15,66)
+set H53 =D35
+set Q55 ="a"+0
+set J77 80
+clear H22
+copy G27 R38
+set B16 ="a b"
+formula S72
+set C61 =L39&"B,)"
+set R5 =D$1+"a b"
+set L77 =$R34
+set Q24 =o11+$GA7
+set A4 = P$3-G$3
+set J43 73
+set G31 =o$20+ $L5
+set N68 ="B,)"*E$63
+set O10 =(S5>="a")
+set Q40 84
+set L15 =(B13>C2)
+set C38 83
+set I30 49
+copy Q73 A38
+set R29 =D3+ 3
+set E14 007
+set C25 =$C16/ 1
+clear T39
+set T61 -5
+set G44 -6
+set G36 =:
+set H67 =(0,
+set J15 =J7-3
+set J36 66
+set G64 12a
+set A58 =0*O19
+set H77 =MAX(10,B74:d74)
+formula T31
+set B58 -0
+set O77 =IF(0,#REF!,$F17)
+copy G79 E33
+set C79 1
+set G79 =Q$7+"a b"
+set B70 =7
+set T51 #REF!
+set L56 =A7-10
+set K7 =G6
+set R33 =J17
+set I34 =-AO2
+set E16 =I77-0
+set R70 98
+set D77 =Q67+""
+set G4 -0
+set C56 =T26-H53
+set T43 =25+A32
+copy S36 B25
+set M78 =MAX (1,T59:L61)
+copy A5 L63
+set N44 =H7-3
+set G77 =(J31<=2)
+set S79 =Sum(o$67:E19,$N$19:B67)
+set H19 =($t8<A2)
+set R12 19
+set S5 =C$2-H4
+set O42 =(L8<0,
+set H59 = $A2+S23
+delete 65
+formula Q37
+set G73 =T5-J$14
+set K45 = IF(3,10,L8)
+set E47 =N4
+set G7 =$T$1-12
+set S10 =$F5-g4
+set A48 14
+set T17 =N9-c11
+set T63 84
+copy T60 Q60
+set H76 =J65
+formula I52
+set D49 98
+set Q50 = 1
+set B24 32
+set Q44 ="a"
+set H19 =if(Q8, M15,86)
+set C21 =B$13
+clear Q7
+set G33 =3-10
+set O9 =H5+ 1
+get Q74
+set L24 34
+set H57 =(T$17)
+set P15 =MIN(P5:P$32)
+set K65 2
+copy B2 P54
+clear T10
+set N20 =3+0
+set O57 47
+set K24 =-O22
+set T28 =""
+set E27 #REF!
+set L19 =0
+set S4 =$R2
+formula F13
+set N39 =MIN(T27:N9 ,N3:i35)
+set L42 66
+set M78 =10
+set H61 52
+formula G54
+set L66 =G2-B6
+set I64 =IF($S55, Q1,"a")
+formula K48
+set G1 =1
+clear S1
+set C2 =0+E$1
+set C31 -1
+set T3 46
+set O11 =(M$8>=E7)
+set J68 =SUM($O35:K$37 ,I53:$G$67)
+set G50 40
+set B39 =7+l8
+set G5 96
+set L57 65
+formula G21
+set K60 =$P16-"a"
+set S47 =(1)
+set G36 27
+set J10 =(3<>0)
+set K36 =$e31
+formula B27
+set I74 =$E6&7
+set T69 =SUM(2,B17:C13)
+set T53 =$b$42*10
+set E39 ="B,)"-A65
+set P56 =(E52>=7)
+formula J77
+set S13 -20
+set B57 = (10>=H21)
+copy I28 D28
+set G43 =$H$36
+clear G29
+set M14 =$I$5&3
+copy A34 N24
+set M27 92
+set B31 =R19*Q$28
+set F65 =MIN(L41:F$49,K$31:S35)
+copy D4 L7
+set B9 =$G5
+set N15 39
+set P24 =78-G14
+get M9
+set J45 ="B,)"+78
+set P32 =2
+set S64 =MAX(n40:Q23)
+set S14 -13
+set O21 =COUNT($M$8:S$9,E20:$C$16)
+clear F12
+formula H71
+set C68 =0+e23
+copy Q37 N50
+get Q30
+clear A39
+set D17 -1
+set P20 -16
+set Q5 =0
+set O24 =-k12
+set B37 =-$H8
+set N2 =IF(R1,7,3)
+set H3 45
+set R51 =-$b6
+formula E38
+set A61 =1
+set C5 -0
+set G61 34
+set R9 69
+set H36 = $C10+$N20
+set S17 =if(57,Q1,G14)
+set G6 =-P4
+copy C55 O72
+set F19 42
+set K60 =61
+copy G53 G41
+set T35 =K$9
+copy E39 T60
+set H17 =2- E$2
+set Q30 =$M7/$m29
+set N31 =(#REF!>m$20)
+set R7 total sum
+set C40 =($M12>= 3)
+formula O31
+formula J3
+set H42 54
+copy H17 K7
+copy Q73 N58
+clear I55
+set Q35 =o22+o24
+set M67 ="a b"
+set T35 40
+set L58 =MIN($k$6,2)
+set E33 a
+set M48 =N6&$D42
+set Q8 =7
+set G37 = Sum(T11:P16,K$29:$I9)
+copy S17 A54
+set T72 -1
+set F27 #REF!
+set P71 =2/I$49
+set S17 =if(7,E12,2)
+set T53 =Q45
+set B44 =K10
+copy L36 P47
+set L46 ="a b"
+set E52 =$C19-P41
+set R80 =31&"B,)"
+set Q51 =a35+"a b"
+set M36 -18
+set K27 =a5-$P9
+clear F37
+set J72 =$j57
+set D28 =-$S$21
+copy E50 L33
+set G8 =3+70
+set N9 =R6
+set G61 45
+set B62 52
+set A56 =(M26<=G49)
+set H42 =1
+clear F56
+clear F21
+set R79 = 1-q51
+set O55 91
+set T12 =0 +36
+set F8 =("a")
+set G79 53
+set E40 1.5
+formula R72
+copy O58 N35
+set E72 =t62
+set B77 =M7
+copy S8 A61
+set A64 25
+set R10 = if(N4,D$8,L$1)
+clear H23
+set T60 86
+set Q62 =COUNT(J$59:C52 ,$C$45)
+copy F16 T67
+copy H43 E21
+set I64 =M14
+set G52 =($L47)
+set K69 =$D62*O2
+set Q78 =1
+set B54 -0
+set T57 =IF(T43,J16,0)
+set E75 =2+P58
+copy Q28 J7
+copy H9 E70
+set R54 99
+copy E36 J2
+set C31 ="a b"-10
+clear K20
+set I58 =$o17
+clear L76
+set F20 =0-0
+set A2 13
+set D26 = N17
+set N34 -14
+set T39 =MAX(I28:F20)
+formula T31
+set G24 69
+set E60 a
+formula M13
+copy J73 K55
+set O19 #REF!
+set P51 =$K$68*n12
+clear R46
+set F2 -5
+set T28 total sum
+set O48 =3
+set B59 99
+set M6 = P1
+set E64 =""&"B,)"
+set A49 72
+set T36 =(10<H24)
+set N66 a
+clear G72
+copy B37 O3
+set E47 =S41 - "a b"
+clear I36
+set R57 73
+copy O64 G31
+set G71 =(M61=L19)
+formula K3
+set P68 =SUM(O30 ,$L18:P53)
+copy I30 K33
+copy M62 B17
+set C32 21
+set G41 12a
+set O68 =(S34)
+set H1 ="a b"
+set P12 =COUNT(H74:O$6)
+clear T60
+set O68 22
+set M61 =$j$45
+set A1 =IF(9,3,7)
+set M48 69
+clear F76
+set B67 = (D53>F$34)
+set M41 -9
+clear G43
+set R20 86
+clear P52
+set C29 = 7
+set O72 -7
+set S29 = -""
+set K44 93
+set D37 =("a">c$7)
+set T73 = (7= 7)
+set H28 =0-K20
+set Q36 =88&3
+set G75 =A64
+set S38 =(54<E$4)
+set J22 =$J2
+set G42 =MAX($D$8 :O7)
+set E78 18
+set L20 =SUM(J19 :$i19,$C$12:L17)
+copy O9 N72
+set F41 88
+set M80 =T2
+set P20 =G12
+set F53 =1
+set N56 94
+set S52 = 2-R21
+set T23 =L$1
+set I29 =P20-2
+set R34 96
+set Q38 =N8-P$26
+formula N14
+set L34 -0
+clear N29
+set N27 =j$21+$J3
+set M59 48
+clear C10
+set F6 =I4
+set I17 =-45
+clear I3
+set C8 =D$4
+set J13 50
+set G56 =-3
+set F6 = $T4+ 3
+copy F2 T10
+set Q79 =$H33
+formula S14
+delete 68
+set I15 =A6
+set P72 =K$60
+set L51 =0/93
+copy N61 R22
+set B50 =(91<= 3)
+set F26 74
+set N16 =IF(1,"B,)","a")
+set F50 =SUM (s21:R$42)
+set J78 =Sum(G44:$D75,P$1 :A16)
+formula I75
+copy I79 T75
+clear G10
+set M12 32
+set P71 =K15-F54
+set C62 ="a b"-#REF!
+set R18 =g14-d3
+set K39 =45
+clear H59
+copy O41 I12
+set N24 =if(0,G19,3)
+set O23 ="a b"+ $B7
+copy M18 B43
+set S22 =$T15
+set N5 =(T4>=59)
+set F28 =COUNT(B4:B9)
+set R5 -0
+set S30 9
+set D50 007
+copy E33 F40
+set C13 =P7
+set K20 =3-L13
+set L46 =MIN(L20:F$44,$D16:M34)
+set E48 75
+set B76 1
+copy G79 E52
+set B68 67
+set G32 85
+formula G30
+clear R48
+formula O70
+set I61 = ""
+set E79 52
+set S56 =IF(A43,3,7)
+set I4 =10
+formula Q73
+clear E45
+copy M15 E65
+set N38 70
+get G70
+set M23 =Q"2
+copy S46 E32
+get B1
+set K80 ="a b"+N12
+set A37 93
+copy J66 M2
+set D67 =(I40>=3)
+set R76 =B28*3
+set G79 007
+set B39 =K10
+copy B55 G2
+formula H57
+set A46 63
+set E32 -14
+set R33 =I$26*E$19
+set E40 =Sum(O34:$K19,J$23:A1)
+get R39
+set T56 =MIN (I48:T16)
+formula T72
+set S13 =L$10*Q6
+formula E2
+clear G41
+copy H48 T58
+set G43 = $F37/31
+set O34 =I26+3
+set N63 =10-d$79
+set K69 -16
+set H9 =G8
+set O2 =H$1-F1
+clear Q64
+copy K2 Q1
+copy S69 S27
+set Q52 =SUM (R17:S$13)
+set F5 =(7)
+formula T6
+copy N27 K24
+set O9 =82
+formula A16
+clear I13
+formula B79
+set Q73 =83- C34
+set P39 =s2 +10
+set Q17 =40
+set T27 87
+set P57 = 7&k54
+set J6 =COUNT(45)
+copy G28 K73
+set D8 =K1+$t1
+set I58 =SUM(T5:B7,A50:i43)
+set B64 =(3)
+set B28 =A$17+$l$8
+copy O41 J32
+copy T66 A35
+set F63 =0*I33
+formula O10
+set P13 36
+set E22 =1
+set B68 =O$49+ B$66
+set L16 =$M10
+set Q44 =IF(T$34,F6,2)
+set J30 = P11
+set G44 =T$11-7
+set E56 =2-"B,)"
+formula Q44
+set K47 =COUNT(S18:B4,m11:D$24)
+set K50 =3* 2
+set K16 = (96=M$7)
+formula R34
+set S56 =$q$8
+set K66 60
+set T15 =($C12)
+set L73 =D45
+set B69 =98-$s45
+set S42 97
+set E17 =(3>p13)
+set T62 =COUNT($J,48:M27,G$60)
+get I28
+set R7 =C3+2
+clear K26
+set N50 ="a"&18
+clear G5
+set E3 =($T$1)
+set K23 =("B,)")
+set B38 =(L8>"a")
+set R51 =P4(-10
+set A1 =1
+clear E63
+set E27 =10
+set R76 =L$34/$H24
+set G65 =2
+set T30 =P26-i$22
+set L7 =MAX(Q1:g2,B$5:$O1)
+copy L75 A30
+copy O31 Q35
+set J68 91
+set O77 =-o73
+set K16 =$N$15 & 3
+copy Q75 H49
+set T74 =Q57
+copy M14 G23
+set L15 =$I5
+set H16 =C15
+set D14 =(7<="B,)")
+set D18 = H1
+copy I32 T46
+formula C61
+set N4 -2
+set D5 =$q2&N1
+set Q6 =IF(1,34,Q2)
+set Q44 =if(0,B9,3)
+set N37 =7
+set D72 = SUM(B23:E25 ,F51H$70)
+set I63 =(1)
+set E77 =SUM($P73:n15)
+copy K43 F44
+set G22 =7
+set D58 =10
+copy F26 Q62
+set D24 =N7
+get B35
+set M73 ="a b"
+set J31 =$l$4+P13
+set G76 56
+set D4 =$N2
+copy D9 L30
+get A23
+set E64 =T31
+clear K73
+formula K37
+set I32 77
+set H61 =3/r$20
+set K37 =P19&$G27
+set E55 =3
+set D34 =(2>=1)
+set Q10 =O5+f3
+set L70 =R37 -"B,)"
+set P26 39
+set P60 =IF(2,K14,$F$25)
+set I38 =2
+set A51 =("")
+set B65 =$S18+A9
+set Q34 -10
+copy F47 G29
+set R60 =($C8=c39)
+clear O65
+set K31 =E$55+E$14
+set C11 =1+95
+set T79 =0+$T16
+set K33 =
+set O1 =2
+set T17 =(E15)
+clear B59
+set Q19 =10
+set M40 -0
+set I7 =F6
+set C73 =-0
+set E13 82
+set J22 =M7-r$16
+set D38 1.5
+set R33 23
+set M20 = 0/7
+set C12 =$T$4 -S6
+formula M39
+copy G42 N41
+set D60 =2
+copy K57 R63
+copy B71 B39
+set I50 =G43+L11
+set F78 =0
+set N14 = ($M$4 <=#REF!)
+copy H21 Q65
+copy S75 F74
+formula D38
+set H67 =C$33
+set M44 =7
+formula J70
+set O56 =B46/$I44
+set O66 =MAX(T11)
+set M20 =($n18<"B,)")
+set O35 =$Q6+A$31
+set I35 =0+R25
+set D77 #REF!
+set C60 = SUM(E$43:S31,i45:G33)
+get D2
+set S60 =2
+set Q40 =$M12+10
+set B80 =0
+set Q56 =M50+A21
+set M19 =($L17>=I5)
+set F80 79
+set J28 =3
+set S2 ="a"/$k1
+set I53 =$p$49+10
+set O15 1.5
+set T14 =1+Q12
+set K63 =2!H34
+set T9 =(H$1)
+copy O14 B28
+set O49 46
+set F51 17
+set H49 =#REF!
+set I3 98
+copy B36 J27
+set O4 =0*M$3
+set K44 =$I$20
+set F5 -3
+set Q39 =$s5
+set K20 =(K6)
+set P39 =10
+set J40 -13
+set N25 =42
+set K33 79
+formula B7
+set L25 -4
+set H18 =K$9
+set C76 =7
+set T41 =COUNT (0,K10)
+set G50 =C33 -H20
+set H45 -18
+set L12 =T42- 3
+set I5 18
+copy Q58 A15
+set C74 =R62+I32
+set P4 =SUM(H$1 :S2,S2:H1)
+set L42 =$g$38-$R27
+copy S35 Q45
+copy E44 B15
+set C59 =(C54>l3)
+set J80 =H8
+set M71 =$a46 * $G30
+set O8 =P$2+$J$1
+set A25 =J12
+set N76 =N$53
+set O29 = if("",j22,$F16)
+set J24 -2
+set T46 ="a"-7
+set P78 =B10
+set P55 64
+set F48 = 93&2
+set K21 -12
+copy O29 I35
+set B10 =COUNT($I6:$G1)
+set N59 1.5
+set N26 18
+set Q62 a
+formula K13
+copy J44 A41
+set S76 =0 +10
+formula E13
+set E78 =(J$22>=L$19)
+set E37 =G$22 +$F$32
+set D63 =$l22
+set M11 -12
+set B9 =2
+copy Q63 Q59
+clear M27
+set L47 =C$4
+set M13 12a
+get I54
+set D66 -10
+set N19 -8
+copy D51 P44
+set E45 =IF(O8195,2)
+copy B35 B4
+copy N57 Q53
+set O41 81
+set E16 -15
+set E80 72
+set C43 =("a b")
+set D32 = 27
+set E3 =Sum(D2:N$1)
+copy O60 A76
+set L75 007
+set T57 =F61
+set M1 =2
+set F43 =10 -3
+get G70
+set P72 =10
+set D62 22
+set C72 =3- G48
+set R17 =$R$1+J15
+set P37 16
+set F16 -14
+copy E56 G12
+set A74 =$l68/C68
+set T12 =I$9+2
+set F48 -6
+copy N67 A21
+set S27 ="a b"
+set P46 =$S3
+set D52 68
+set J60 =7&$I50
+copy A79 H46
+set H45 =56+1
+formula L64
+set D3 =1-$J1
+set T75 =M4-$D$10
+copy J64 C73
+set O51 =E36
+copy J36 H1
+set C50 =0-Q20
+set D39 =o12* 0
+set N63 =10
+set K23 83
+copy E57 J48
+set F3 =D1
+clear F73
+set I1 =3-5
+set H64 =37
+set K80 007
+set H56 =$k43-2
+formula E63
+set E44 =T2
+set P5 =(D3>2)
+copy F7 F67
+set N72 =$K$62+E$51
+set T70 =MAX(S$11:S54)
+set I50 =(I$44)
+set G50 =-44
+set A76 =(7<>3)
+set H33 =-2
+set R66 =""*E47
+set P66 =-"a b"
+set Q64 =COUNT($L22:p45)
+formula T67
+set K6 =#REF!
+clear H66
+copy G3 J72
+set O43 007
+set H1 =7
+set L2 =T$1/""
+set K16 =($C3=f2)
+set D63 =$L$30
+set F28 =-j24
+set R46 =""
+set O8 50
+copy R61 M71
+formula H79
+set A57 =if(B1,7,10)
+set I30 =7/T26
+set H58 =MAX(I18:p15)
+set F10 =$C$6/T5
+set I33 a
+copy I11 M11
+set Q57 26
+clear A62
+copy E30 S28
+copy B30 K16
+set J58 15
+set N21 =IF(F17,1,$Q6)
+copy E48 S31
+set J36 =N23+"a"
+set G29 =if(K8,S10,L23)
+set H46 =IF(0,a$32,S45)
+clear S25
+set H60 =a59
+set D47 =$H71-#REF!
+set E16 =10
+set B64 = R18
+set A49 15
+set E51 =($Q$11)
+set B57 67
+clear A15
+copy L25 R59
+set G15 71
+clear K13
+set M46 21
+set N62 =G$41+2
+set M27 =C17*"a b"
+copy P1 R5
+set N10 =Q1
+set D40 =(B$12)
+set D8 =-O4
+set F74 =$h66&I$40
+set N57 =SUM(L18:J23,T54:$I48)
+set A42 =M52
+set L63 =1/$M17
+copy G13 I2
+set K41 =2*2
+set O77 =f46
+set D76 =B71
+set S44 =("a">="B,)")
+set T67 = O21
+set A23 79
+set Q77 =($T76<G4)
+copy H34 A74
+set H33 =E1-T8
+set N10 =(O4>= C1)
+set A41 =O$42-$O)0
+set A41 =1*L14
+copy L77 D80
+set F69 =(1= "a")
+clear D19
+set R9 =F6
+clear Q14
+set N32 =o31
+set L24 =G14/"a b"
+set C76 48
+set D54 =A26
+set O24 =T17 -1
+set H31 51
+set O20 =10
+set J31 =N24+2
+get D77
+set C30 7
+set G68 =($R38<>J$38)
+set E22 = MIN ($j9:$C3 ,D$19:F$15)
+set J52 21
+set T68 64
+set N43 77
+set C20 = MAX(7)
+set O6 = $D$4
+set M5 = C1
+set H31 =7&F28
+copy Q34 O64
+set T11 =""-$I$9
+set D59 =COUNT($T38:E55)
+copy F49 M16
+set P55 16
+set B28 =7-O24
+set R52 =G7-j12
+set C57 =B27&$Q54
+copy J61 O54
+set L21 1
+set A78 =$O39-$A11
+set P29 =MAX(T16:D9)
+set M78 =7
+set D75 46
+set I29 45
+copy O41 B34
+set M47 = e$45+""
+set F63 =-B9
+clear F77
+set S23 =-2
+set K67 =$C54+10
+set F31 =E$4
+copy K78 L44
+set G61 =2
+formula H55
+set P48 =85
+set P14 total sum
+copy G47 C18
+set J34 =(F27<>L10)
+set E1 #REF!
+set J74 =D60-N72
+clear S2
+copy L34 F8
+set H25 =COUNT($C23:I1)
+set M41 total sum
+set T51 ="" +H11
+set R63 =(97)
+set J16 69
+set J8 =IF(R$5,S41,#REF!)
+set F11 46
+set C5 =""+e4
+set G8 14
+clear K27
+set I77 30
+clear E37
+set T47 =2
+set F72 =($J63<"a")
+set I75 =(I28)
+clear N75
+set R62 =I17
+set C55 -
+set B37 -10
+set R57 =-7
+set S37 7
+clear R3
+set A38 =D33
+set I11 61
+formula B46
+set M38 5
+set O35 95
+set N26 =COUNT(Q6:C11)
+set S15 =10
+set H61 ="a"
+set P67 =Q1-""
+set L67 =I50+E46
+set A23 =K$7-j13
+set K9 25
+set R11 =P9-1
+set K17 93
+clear L25
+set T43 -0
+set M71 7
+set K21 =IF(S6,"a",1)
+set N70 #REF!
+clear T18
+set T45 =E3
+get F40
+set I40 =2&J30
+set P7 =c3
+set A9 =B$2
+formula O50
+set C58 =(0)
+set B5 =SUM (2)
+set O62 =(K18>=$B$5)
+set N26 =($J8<> $I4)
+set B28 =C$6
+set B38 -
+set F43 =COUNT(l25:S23,I23)
+copy F50 J53
+set P47 =("")
+set G19 =7
+set R32 =S26
+formula F12
+set E51 = (T22<=l21)
+copy D71 C69
+set A10 =(0>=2)
+formula O33
+copy J33 J62
+set L39 =MAX(r33:E$31)
+copy R69 D11
+set P51 =10
+set P6 =Sum(i$3:S4)
+formula D32
+set F42 90
+set F73 =($F$24>$Q5)
+set D18 = 1+$B2
+set E17 =S15
+set D45 = IF(1,P5,A13)
+clear G80
+set N1 =(0<>5)
+get Q14
+clear M66
+set Q33 53
+set J60 a
+set C45 =SUM(L36:H$27,Q16:$P42)
+set R17 =(H10)
+set M28 =IF(G6,K$13,I12)
+formula A26
+set J49 =7
+set J1 =if(7,5,8)
+set F27 total sum
+set S64 69
+set Q56 ="a b"+M$52
+set I24 =m$12
+set N41 =C12
+clear R20
+set M17 =P$4+B14
+set L60 52
+copy Q65 J50
+set T15 =if(i8,$S6,i9)
+set I21 -6
+set T57 = H16
+set I24 =J19-F15
+formula L29
+set H49 16
+set A77 #REF!
+set F23 55
+copy C10 O36
+set J5 #REF!
+set B12 49
+set T24 =3
+set T69 a
+set N14 88
+set A7 =(7>=O2)
+set C74 #REF!
+set I80 =1-j$18
+set O30 =1
+set H74 49
+set M72 =I26
+set N3 =MAX(Q2:A25,N1)
+set T65 16
+set G21 15
+set L14 1.5
+set N75 = T34-)31
+set J61 46
+set C55 =0+"B$)"
+set S2 =O1+L$1
+copy D51 P15
+set M77 =("a"<="a b")
+set O24 58
+copy P58 H16
+set B51 -1
+set E54 = 3/$A13
+set Q59 0
+set P78 =$K$51
+set T35 =(10)
+set Q8 =A6
+set C65 =$G10/0
+set R23 70
+get J24
+formula T63
+clear C75
+set S33 71
+set E47 92
+set J75 =I62
+copy N47 A51
+clear C76
+set C16 = (10)
+set D13 =$P6
+set T18 1.5
+set K52 92
+set F15 =(1>$I1)
+copy C74 D41
+formula P58
+formula T42
+clear M16
+set M29 =I8+K$7
+set N42 25
+set E77 =-1
+set S50 #REF!
+set M17 1.5
+set H58 =(I27)
+formula P1
+set B1 #REF!
+set E15 = (2<>L$13)
+set J71 -11
+set K50 =IF(7,7,"B,)")
+copy I36 R8
+set T18 =20-8
+set S17 =1-$F8
+set N69 = MAX(d$29:C$55)
+set E70 =(F30= O48)
+copy J10 P78
+set I9 0
+clear F34
+set F22 =(10>=7)
+set E6 -6
+formula D57
+formula C72
+set H75 total sum
+copy G7 K20
+copy T51 I52
+set K70 =SUM(10)
+set L7 33
+set A15 61
+set D45 = Sum(H$39:J6,O32:G42)
+set Q32 = 3-M25
+set S68 35
+formula R73
+set M46 =MIN(C41,P12:B23)
+set B56 =B39& C18
+set M22 =$B10
+set K38 =1
+set D49 =0
+set G78 -
+set A28 =F20+1
+copy Q61 K4
+set H21 =H13-29
+set C51 =Sum(B36:O29,$c43:T44)
+set I50 007
+copy S32 D29
+set H66 =("a"<98)
+set P35 =J$23+10
+set E34 =Q2*L27
+set D48 =COUNT($N51:B$31,K6:h10)
+set M35 12a
+copy G22 I62
+formula Q61
+set J78 40
+set M58 -3
+set E54 =A1-"a"
+set P53 =IF(1,F$50,I41)
+copy M15 O63
+set Q1 =3
+set Q68 54
+set P8 75
+clear L36
+formula G17
+set C43 -2
+set E76 =$N4 + $m11
+set R2 =-28
+copy I2 B37
+set C69 =if(0,L17,$O15)
+set B5 64
+set M27 78
+set L9 = MIN(d5:I7)
+set H37 =0*3
+set C60 =R59-54
+set Q67 =M$32-n19
+set A52 =S$37 +23
+set D66 =MIN(f13:$M58)
+set E63 =("B,)"<=10)
+set A34 = 10
+get J28
+set C1 =(10>G38)
+set A53 =$C14
+formula H78
+clear T63
+set A27 =(#REF!="")
+copy E6 G53
+set A28 46
+set N21 = (H18)
+set T39 =MIN(J27:k13)
+formula E22
+set N57 =7
+set O52 =M20*0
+set Q18 =("a b"<=H$16)
+clear J35
+set O43 =R$7&G6
+set S43 62
+set T79 =(F32<3)
+set P76 =COUNT(M70:P68,J71:I30)
+set N15 =J10+f13
+set J50 =1
+set C30 =H24-$N$4
+formula Q65
+formula I65
+set N19 =IF(G$8,0,3)
+copy Q75 Q22
+copy N34 D49
+set R18 =MAX(H16:$G16)
+set L53 =-l$2
+set F70 =N51+$C64
+get L24
+set F9 74
+set T20 = Sum(S8,N$17:$D$4)
+set T48 =Q16
+set D51 =(1)
+copy K26 N40
+set F58 93
+set F68 =K$44+g21
+set P70 53
+copy A62 I46
+set K67 -8
+set Q19 =MAX(S9:G17)
+set S17 =S2&O10
+set Q77 =D66+ D$40
+clear F74
+set A56 36
+set B22 =IF(Q19,B1,T16)
+set F20 =3
+set O49 =IF("B,)",10,"B,)")
+set H63 35
+set C11 =$S3-D10
+set A23 =$L1+A21
+set Q7 =I1 /1
+set S25 =MAX(j17:M$18)
+set J3 =q2
+set D14 =7
+clear S53
+copy S12 E50
+set J32 =(10<F10)
+set H65 54
+delete 52
+clear L18
+set D24 ="a b"
+set R68 =$s$13-F3
+set S47 =COUNT(E39:O5 ,M24)
+copy H73 J19
+set C65 80
+get M34
+copy L67 F70
+set N12 47
+set S45 =2
+set M3 =Sum($S1:D$2,$A2)
+set L30 88
+set L55 =B4- A9
+set E19 58
+formula C17
+set A56 =C$12
+clear B35
+set A64 =Sum(G14)
+set A8 =(a$7=F$7)
+set F1 1.5
+set S24 =($T19)
+get D26
+set A45 12a
+set J4 24
+set L78 =P$48
+copy S33 I59
+set Q43 =IF(10,I24,:")
+formula F70
+set L3 =O2
+set D51 =(C$26<10)
+set C36 total sum
+set E50 =MAX(I18:F$20,H20:M21)
+set D8 ="B,)"+S$6
+set N80 0
+set H57 =-J47
+copy O71 H67
+set K26 95
+set E76 -3
+set Q59 =46
+set L34 90
+set A77 =R$50
+set H60 = E41
+set L38 =MAX(s14:K32)
+set H72 48
+copy E79 E78
+set B58 57
+set Q42 =$K$10-3
+copy O41 R20
+formula T71
+formula B17
+set B44 =I$34
+set E48 =10
+set P37 =IF(D36,I20,"a b")
+copy E11 K70
+set O13 =10
+set J16 30
+set B64 47
+copy G74 K78
+set K77 =k$41*J11
+set R7 =$Q5
+set T52 -9
+set H5 007
+copy P72 E75
+formula J38
+formula C2
+set D34 =T16
+set R1 -2
+set N29 ="a"
+set J48 56
+set F50 =0
+set O21 total sum
+set M30 =L$27
+set G67 =COUNT(1,$B53:$K$14)
+set I20 =t$1
+set E74 =MAX($Q1,A54:D2)
+set O67 =-10
+set E43 10
+copy G31 T44
+set D38 =COUNT (Q$2:G67,R$19 :F29)
+formula G32
+set O34 89
+formula D64
+set O51 27
+formula G73
+set H56 75
+set D10 -7
+set E19 =(N3<>G14)
+set L74 =k$17-P55
+get A2
+set Q62 =110<>3)
+set E5 =(R2)
+copy T47 P33
+clear I22
+set D63 = G$54
+set N44 =10&1
+set I46 =MAX(D$7 :L22,$M$12)
+set J44 = H$30
+set R58 =IF(A17,2,M9)
+set C59 10
+insert 52
+set K26 77
+set K51 = 7
+set R27 =(1= 18)
+copy S68 Q47
+set G57 =1
+set R75 =S36
+set S26 =P14+ 78
+set E33 = IF(G$1,"",10)
+set G52 =1
+set M75 =C$62
+set F20 = G76-$R8
+set R37 =7+"B,)"
+set T14 =($L6> J5)
+set D79 =L76
+set K77 =C$41
+get D48
+set C10 =$M8
+set K12 3
+set O3 -20
+set H46 =Q32+$Q8
+set J76 1.5
+set N36 =$R17-J27
+set A76 =I18
+set H76 89
+copy Q27 O29
+set M42 =0-a$7
+set R35 =e8-51
+set L29 =IF(o8,F13,42)
+set T17 a
+set B5 80
+set T30 =(J10)
+set C68 #REF!
+formula J79
+set B43 =10
+set M62 =10*Q30
+set L5 60
+set A66 = (72>=37)
+copy J41 T68
+set B48 =g2
+set S25 =0-$D7
+set T15 =("B,)")
+copy H68 E30
+set O25 =if(L7,k12,D$23)
+set G4 59
+set Q43 =(10<1)
+set K57 =$G39&2
+set B71 81
+clear A15
+set F57 =38*2
+set F70 =I$6
+set M34 #REF!
+set N65 =B$15
+set G71 8
+set M20 6
+copy L42 L57
+copy P60 E25
+set Q73 =T11-"a"
+set K16 -
+set I24 -8
+set P52 =N48
+set B77 53
+set E25 ="a"
+set M53 =IF(J$26,R46,$N10)
+set Q17 =if($D10,$J5,h12)
+set A71 1.5
+set E41 =SUM(D19 :d$6)
+set E14 =1
+set B11 =($O1<O1)
+set Q63 =MIN($I15:E3)
+copy E20 M42
+set Q45 =G43
+set I63 =-P$9
+copy I48 F54
+clear A31
+set O39 =o8
+get O54
+set A72 -3
+get L11
+set L46 =P4
+set J20 =MIN (K$8:B19)
+formula G59
+set B11 =L10-H8
+formula N18
+set H34 =IF($O$17,$S6,3)
+copy A51 A55
+set K2 =!1
+set G63 31
+set O12 =1
+formula K21
+set R3 =Q$2&$T$2
+set N74 ="a"/m33
+set N44 =(1)
+set B64 69
+set E26 = MAX(2)
+set I58 4
+set I70 =-F34
+set J35 8
+set H27 =IF(q13, I11,O4)
+set A72 -10
+set M35 =j18+N6
+set I77 12a
+set H78 -7
+set I36 42
+set K19 =-j14
+set N74 =""
+copy G15 K32
+set S36 =(3)
+set H64 85
+set E79 =-T41
+clear G36
+set T16 -4
+set I70 22
+set I28 =if(F9,B14,T$5)
+formula E54
+set Q10 =2+2
+set D21 =#REF!
+copy Q46 K2
+insert 53
+copy H45 B74
+set G76 =F$36*17
+set L32 24
+set O8 =IF("a","a b","")
+set H31 =N27
+copy E7 C67
+formula I73
+set L55 =7& $N31
+set R44 =C5+T22
+set D15 -13
+set K41 85
+formula R60
+set S14 = ("a b">$P7)
+set H57 =$C$43
+set S50 007
+set R68 -13
+clear P61
+set F41 37
+set S37 =3
+set R3 =3
+clear J20
+set M9 =r5
+formula S44
+set J62 =$J$17
+set T41 = (C11)
+set S15 =M9
+set R69 -2
+copy F43 F18
+formula B44
+set K22 57
+set T54 =IF(F11,A$34,O$16)
+clear N61
+set M72 =7-$R38
+clear O11
+clear S32
+set L78 8
+set I27 -
+set Q68 12a
+set A51 =MAX(M46:$L37,A43:$D12)
+clear E16
+copy N30 N37
+set A55 66
+set E76 =COUNT(P9:c31,a$29:B$71)
+set K55 a
+copy E71 D15
+set J70 15
+set T36 =e2 /2
+get F66
+set I48 =Sum(k41:$K$1)
+set E11 =SUM(L9:G10)
+set I41 9
+set E26 =A11
+set S50 a
+copy L54 S62
+set B33 60
+set L33 =O$2-$A$13
+set T36 =("")
+set O33 ="a b"-K$11
+set P66 12a
+copy G60 G57
+set K10 =1
+set D56 =IF($F$23,P$4,C4)
+set S54 =K9& A3
+set S50 =T44&0
+set S64 =7&10
+set H50 68
+set O43 25
+set L58 =MIN($N7:d37,L40:$E53)
+set R68 27
+set I56 =""
+set A54 =10
+set R15 =7-$H14
+set F60 =o45
+set M45 =""
+set D37 65
+set G32 -20
+set I30 =s2!
+set T7 -14
+set C25 =10
+set D49 24
+set K38 =10
+set E45 =if(2,2,H$8)
+set L51 =D14*3
+set R32 -13
+set F4 =L1&7
+set I54 5
+set I56 -17
+set B73 =44
+get O64
+set I39 =a9&7
+set D54 =$E$21
+set O50 =3&10
+set I21 =H11
+set C64 59
+set T49 =$O14-""
+get I66
+set S2 99
+formula R40
+set O63 47
+clear O75
+set N3 -16
+set B50 69
+set L54 =SUM (H14:D1)
+set G50 = (B5>7)
+set R8 =COUNT(B1:A4)
+set J64 55
+set I77 =0*7
+clear P15
+set N49 =N24+0
+set I69 =S<
+clear H29
+set D63 =(O37)
+set F46 ="a b"*$F22
+set E57 =(R22<0)
+set D68 =7+"a b"
+set P39 =2-$n33
+set S1 =(0=10)
+set A25 7
+set G75 =-O71
+set K71 -8
+get Q64
+set M26 =COUNT (Q8:$Q13)
+set J49 86
+copy M67 G16
+copy R68 E19
+set I49 38
+set C77 =IF(I34,A46,2)
+copy A4 L64
+set T28 =85 &0
+set M44 74
+copy P25 H17
+set J14 =H)
+set J34 =if("B,)",$R25,3)
+set L60 =(T1<>15)
+set Q12 -15
+set N46 =L11+"a b"
+set K54 =1
+set R10 =M3+E3
+set E37 =C$6
+set E14 =$N4
+formula B15
+set N38 =E27-83
+set P61 =G22+T4
+set J79 = ($S20<=J33)
+set E33 = IF(F62,D22,"a")
+set J11 98
+set M16 94
+set I63 ="B,)"/A15
+formula E1
+set B75 =I$21
+set C80 =(10)
+copy P54 N67
+set R8 = (2<=$M3)
+set H7 -6
+copy H56 R37
+set R2 007
+set I14 =COUNT(E$6:$A$6)
+set G58 =(3)
+set K52 52
+set M3 -13
+set A63 -20
+set P64 =(2)
+set B17 =10-""
+set O71 =COUNT($N$36:Q$6,$i$63:C14)
+copy B59 L19
+set H52 -6
+set D3 ="a"
+set R8 = N7/G7
+set E6 =(E$80)
+clear J13
+set K59 007
+set M63 =-$O20
+set G64 32
+set R80 -5
+set S41 =3+J26
+set C58 =A16 *S53
+set Q75 =J10+$Q57
+set R48 -0
+set D49 -10
+set E67 =""
+set I10 12a
+set M11 ="a b"-B6
+set I74 =7*(
+set N36 30
+set I12 =if(G11,$M1,3)
+set J63 =C55-0
+clear N10
+set B42 =-R20
+set R10 =P3
+copy D44 D26
+copy A43 P61
+copy Q10 L20
+copy L7 L42
+set A35 36
+clear I45
+copy L76 S12
+set Q32 -13
+set J53 =IF(C48,2,k27)
+set K8 =$S2
+set D9 =(2)
+set N77 57
+copy A55 D42
+copy B63 J80
+set F30 7
+set C66 72
+clear Q58
+clear T74
+get D47
+copy F25 C37
+set D26 ="B,)"+3
+set G79 =7
+set P64 =(I$16<=$i12)
+set T19 =-P4
+copy F77 D53
+set B13 =$A9+$a1
+set R61 =I$30+P47
+set H66 =1-"B,)"
+copy B80 E68
+set P35 14
+set F62 =J4+a40
+set S23 =Sum($n5:B$7,J12:$G18)
+clear A61
+set A80 =O60 -1
+set M45 =Q$38
+set R59 -0
+formula H76
+set J60 =I13
+set P53 =MAX(m2:E4,D3:l17)
+clear G68
+set L70 75
+set M65 =E53
+copy K7 S21
+set J65 =L59+G8
+set C7 -
+set B80 =q$52-10
+set F39 =35-q8
+set N1 =MAX(0)
+set T33 =if(E32,$R$30,"a")
+set E77 55
+copy K50 O40
+set Q34 =$S11 &85
+set S33 89
+set O17 =-L$9
+set Q28 57
+set R36 =($N24 >=H9)
+set D60 1.5
+insert 29
+set I1 12
+copy F25 D25
+formula G13
+copy P50 R5
+set D40 = "a"/P38
+set Q19 =P17
+set S6 #REF!
+set S58 =7 -10
+set Q46 28
+set S66 =$T50-R10
+set J53 50
+copy L29 L58
+get H14
+set O38 =D16
+clear K25
+clear K38
+set E66 =(S14)
+set K50 007
+set T79 12a
+set T54 67
+copy F68 J11
+set K40 =-R25
+set N20 =if(H17,M$12,I13)
+set J7 =MIN (D5:i$6,N6:M3)
+get B10
+set A23 =MIN($M21:$A3,R$13:$B21)
+set E30 85
+set J40 =G$27+j30
+set C36 =0&"B,)"
+clear T78
+set H50 =MAX(L$4:Q13,N34:B26)
+copy P73 K59
+set T69 =MAX($M1:E36)
+copy R49 O76
+set T39 =COUNT(o3:J16,10)
+set G54 =$O19- $H38
+set G14 =G$3 - 0
+copy P77 T47
+set R71 a
+get C6
+set F73 13
+set K71 =MAX($q13)
+set D34 28
+set S7 =$H3
+set H77 =E7+A46
+set J3 -15
+set A36 =2&C16
+set L1 =2
+set R43 =MAX(D40:j4,1)
+set I61 1.5
+set R2 71
+set A79 =q47/C11
+set G66 49
+set S7 = 0&0
+set C59 20
+copy M1 N15
+formula D39
+set B32 =7-$B9
+set F75 =L$53 -2
+copy K79 M47
+set H61 =3
+set G36 22
+set S3 = COUNT(I2 :c1)
+set D7 =IF(C6, R$5,0)
+set T10 =MAX(I7:J$6)
+set H15 13
+set B47 94
+set I60 55
+set K70 49
+copy T68 H36
+set I10 48
+set S36 007
+copy F9 M64
+formula R43
+copy L53 N10
+set R27 = 31-$D4
+copy L74 E75
+copy G66 O64
+set H60 =Q26 *F25
+set N47 =1/"B,)"
+set D1 =1-9
+formula B17
+copy B1 C74
+set Q20 =K6+"B,)"
+copy K16 H62
+set I49 75
+set C18 =MAX($P1:I3)
+set R13 =""
+set P24 75
+set D42 =A11
+set G43 =$G$34
+formula L77
+formula O22
+set L53 =IF("a b",M41,$G$32)
+set Q18 -0
+set G62 =H$31
+set I63 =IF(2, 41,q57)
+copy J45 N39
+set Q8 22
+set B16 ="a"
+set M27 =IF(56,16,1)
+set J77 =3-G17
+set Q24 =D16
+set H49 =-$T19
+formula A21
+copy G28 G8
+set A45 =b20-$J24
+copy I57 R19
+set G68 = D46
+copy O22 B29
+formula R8
+set J77 =$N$61 &$K$27
+copy H72 T37
+set Q43 =(N36=10)
+copy H67 D62
+set R68 =3
+set Q79 5
+set B69 =IF("a",F15,$T59)
+set E46 =(G39)
+set D77 -8
+set R29 =$J$7
+formula G63
+set T13 ="a b"- C6
+set C15 =27-0
+set H18 =if(A11,R2,$B8)
+set F44 84
+set D72 26
+set T64 =P$62*50
+set C4 =f1
+set M61 =1
+set P50 =K!34-0
+set C7 =S64
+copy L62 R15
+set L56 007
+set A35 87
+set A2 =S1
+set B53 =3+"a"
+set R13 =M6
+set R59 =C$28
+set B75 =(3<=Q36)
+set Q20 =$P14
+set N59 =D$41
+set H62 =0
+set F27 =0-Q14
+set J57 -0
+set P36 =MAX(D5:$A$29)
+set T57 =P$33
+set I28 37
+set G31 =B8+7
+set S73 72
+set T12 =(10>"a")
+set E35 -5
+set I67 -0
+copy K61 J63
+copy M49 B45
+clear N8
+set I1 46
+clear O70
+set Q28 = (I8>= 46)
+set J2 ="B,)"
+formula N38
+set H72 =$H18-D11
+set L11 =L$2+c6
+formula R28
+set T75 =""
+set B56 =Q6
+set D14 =37-N6
+set D71 =M$70
+set R66 -3
+set S3 =MAX(M$1:Q2)
+copy O46 B36
+set O2 =(H1="B,)")
+set I3 =F1&O2
+formula B24
+set H18 =MAX($E9:E15,O16 :$D$17)
+set D49 =-$R18
+set P30 ="a b"
+clear M21
+set E56 =B17-7
+copy T42 B47
+set G23 =7
+set D2 1.5
+copy L60 Q65
+set L18 =D11
+set M25 -
+clear H80
+set G14 =T3*""
+set O34 =(F1>l$32)
+formula F16
+set H38 =if("a b",2,0)
+set J51 =COUNT(J$28:H11,S42:P42)
+set A33 =($F31)
+set R1 #REF!
+set C4 =MAX(K29:R$3,$e2:A$2)
+set S71 39
+set A60 73
+set L59 =R53
+set N28 =T11
+set L72 total sum
+copy F68 M50
+set G39 =Sum (I15 :L26,O35:C26)
+set G60 =2/$K(6
+set G63 =IF(L37,T40,"a b")
+set P8 =-B$7
+set L1 -12
+set Q64 =3
+set D40 =Sum($h12:j27,N23)
+set L26 =10
+set D51 64
+copy J67 E30
+copy D78 I15
+set B1 =""
+formula L48
+set K70 1
+set P67 12a
+set D75 = MAX(I$57:t$5)
+set F33 =S29-""
+set H2 -17
+copy G54 Q40
+set N71 =-7
+set N16 38
+copy D63 E77
+set J9 =H7+1
+set D64 79
+set B32 =10
+set R11 =3
+copy R61 H24
+set L41 = 3&R23
+set N10 =$A3
+get H46
+set N31 =($D1>=$L9)
+set H11 =Q8
+set R30 =MIN (q2)
+set R42 =$N29+$N$4
+set S11 -8
+set G1 total sum
+set H15 =Sum ($H2 :T$53)
+set P41 =MIN(H24:k$40,H58:I8)
+set D50 =H10
+set N8 =2
+set L60 =MIN(1)
+set O64 =(I56<>3)
+set F42 =if($H$19,j3,"B,)")
+set R37 = "a"+#REF!
+clear F34
+set S37 =SUM(G10:L1)
+copy G55 D58
+set L28 =(2>7)
+set Q58 =d$24*1
+set R28 =(0)
+set S32 15
+set B29 =""
+set A65 79
+set G25 =MIN(F$23:I13,M$17:E20)
+set L80 =""-P68
+copy F67 S54
+copy A76 P36
+copy C57 T25
+copy B60 L44
+formula E2
+set D42 52
+set A39 =10-3
+copy R9 S2
+set Q58 =$I16
+formula Q75
+set P22 58
+set H35 81
+set B69 69
+copy I64 T44
+formula E22
+set D4 =1
+copy B54 B28
+formula O71
+set L2 = (3=2)
+set Q33 2
+copy F3 S67
+set E77 61
+set T74 =F32&"B,)"
+set K34 =($S13 > l$22)
+copy L11 S52
+set D32 =COUNT($J$20:J21,H6:Q22)
+set O49 98
+set M50 =IF(3,"",$F6)
+set C43 =0+10
+set F37 =""
+set F73 74
+set M42 -1
+set H63 13
+clear Q36
+clear L32
+copy N34 F44
+set K16 -7
+set H8 -18
+set N46 =1
+set J59 =MIN($S39 :b47)
+set P30 =:J28
+set T73 -18
+set N32 63
+set L4 =(98)
+set O66 69
+set J15 76
+set J38 2
+set S80 =$"58/C69
+set Q22 =(f12)
+set J44 =2
+set O20 =M3
+set S53 =2-3
+set D30 ="a b" &1
+set M49 12a
+set C54 37
+set O73 =SUM(D$59:$b15,$j52:G$9)
+formula O25
+set R49 =-I11
+copy K59 L50
+set G18 = IF(f16,$C$3,R21)
+copy B68 K58
+set J17 93
+set T56 =$B3
+set O32 =-D14
+set C79 44
+set F44 =Sum(S40:D7,C$41)
+set C76 73
+set T57 65
+set M73 ="B,)"-B$25
+set C2 =(Q1> O1)
+get L42
+set F14 =($s13)
+set J17 -2
+copy R49 H59
+set J59 =("a b">=2)
+set A22 97
+set E4 =S$
+set F50 ="B,)"
+set K11 -19
+set E23 5
+set C45 -
+set T36 =M20
+set T26 =2+ L19
+set K26 80
+set T54 21
+formula F61
+set J15 =N8&0
+set R34 = $N10-I11
+set R38 8
+set H33 78
+set E16 a
+set E1 =(1)
+set F47 =($B65)
+set D60 =k37
+copy E80 B40
+set K26 = S$11
+set E43 99
+set D6 9
+set E1 4
+set D61 1.5
+set L1 =(0>0)
+set R21 60
+set O54 =$t38
+set O60 =$F$26-"a"
+formula Q41
+set G50 =C$19+2
+clear A11
+set G45 =P27+$N1
+set A39 =10
+set I15 74
+copy I4 L66
+set H20 = T13+$S13
+set F19 =(M5 <=T13)
+set Q46 =(r2<>L30)
+set E7 =-23
+set R4 =(M$3)
+copy O15 F33
+set K77 =J$24*""
+set M19 =(B4 <=7)
+clear M53
+set O18 =I17
+copy D13 A4
+set S33 85
+set P74 =1
+copy M9 T59
+set Q7 = M$5
+copy G12 D26
+set E62 =J17+$I25
+set T70 =(10<>7)
+set H63 =IF(B7,7,0)
+set B38 total sum
+set P58 =D$27
+set J19 =2
+copy S27 K49
+set A54 =10
+set Q26 =M13+R$25
+set M13 =2
+set R37 =7+K13
+set J49 46
+set I68 -20
+set F56 27
+set L45 =$O3 -H25
+set A54 54
+set O62 14
+copy A77 H69
+set D80 38
+set S57 =R48-0
+copy A76 F80
+set L63 =-M13
+set C57 =E16-"a"
+set B32 =(94<="B,)")
+set I79 =IF(J$21,"",$P4)
+set D37 -8
+set B78 82
+set I42 =S$6
+set L48 total sum
+set R37 25
+set L62 83
+set I53 =IF(O32,M51,1)
+set J18 13
+copy B77 M3
+copy S65 T14
+set M48 =$J26+$B36
+set D27 =10-1
+set E46 =(3=Q16)
+set I78 81
+clear H75
+clear A37
+copy P24 K47
+clear N28
+set D10 =-E3
+formula O12
+set D19 -13
+set C66 27
+clear R15
+set E48 = IF($F30,1,J9)
+set T33 84
+set P66 63
+copy B3 R48
+set R40 = (7)
+copy H37 H47
+copy O17 S75
+clear B32
+set T70 64
+set M45 91
+set T71 =MAX(I59)
+set B55 =$S22
+copy C45 A22
+copy M68 F39
+set H34 13
+set A23 =$M21
+set B57 a
+set Q41 35
+set I25 -4
+set P27 =7
+set N17 =(0)
+copy N17 T31
+set H77 =2
+clear Q60
+set F60 =C9
+copy C11 B43
+set T72 32
+set B46 =if(Q42,O20,3)
+set E53 =IF(M25,O$43,$P$14)
+set E68 =G59
+set L72 =(O$26)
+set M76 31
+copy C54 T31
+set D27 44
+set B3 =-m$1
+set M71 =0
+formula O54
+set D64 =($J39 >10)
+set C29 96
+get H48
+set R12 =if(2, 7,J8)
+set R75 71
+copy N62 K62
+set L33 =if("",H34,B$2)
+set E60 =3/O36
+copy B68 N31
+set P4 =$C$3-$O2
+formula R13
+set N40 -10
+set I2 a
+clear N4
+set I56 -
+set F56 =SUM(D$51,N28:m54)
+get H35
+set G8 17
+clear J61
+set B66 =2
+set R33 =0/Q4
+copy S52 M60
+set N3 =(I1>G2)
+set L12 95
+delete 73
+set B9 =t2*$K2
+set F56 ="B,)"+N$38
+set N38 =
+set I65 =P23-J36
+set G39 =D36+$K36
+set N32 -0
+set G52 007
+set F64 =MAX($H4:o$15)
+set E20 =COUNT($c3 :J17,O$11:o8)
+set K51 =J36-3
+set L64 =SUM(A13:J51,F13:$L$20)
+set G80 =B11+ 1
+set O15 =2-B7
+set O42 36
+copy Q59 B31
+set L42 = 28+A5
+formula C32
+set H75 -3
+formula G29
+copy L41 R29
+set F77 80
+copy S58 I24
+clear R75
+copy B58 T80
+set O11 =(3>7)
+set J3 =3+F$1
+set B72 =$E16+d23
+copy Q50 P55
+set G47 12a
+set L59 007
+set B55 59
+set C51 =l7
+set T27 =:
+clear N37
+copy D12 C32
+set H70 =$J65&10
+delete 62
+set S5 12a
+set P35 =k12/""
+set P19 =($D$2)
+set I6 a
+set I59 25
+set C38 =("")
+set L44 =A$24+E27
+set K4 ="B,)"+ 0
+get B38
+set K46 28
+formula Q42
+set G21 29
+formula R22
+get N12
+set O6 85
+set L44 =K17
+set L10 =-2
+set D40 =$h36+ 3
+set D74 =MIN(P18:$q49,S65:B67)
+copy P22 C62
+formula E70
+set D25 11
+copy Q55 J37
+get S65
+set P7 =E5
+set R50 94
+set H51 6
+set B56 73
+clear S8
+set F35 -5
+set N75 =3
+copy J12 L31
+formula S28
+set K13 =-a22
+set S51 =0
+set F38 =Sum($G21 :T4,M9:L3)
+clear S14
+set B61 =SUM(Q36:$M53,B52:$D37)
+set A38 =3
+set O67 =0
+set C43 =IF(O42, $L15,3)
+set G62 =$H54
+set G18 =I80 +N$10
+set M28 72
+set F54 = 2
+set C26 =MAX($M25:L10,C3 :F24)
+set L31 =$N30
+set H26 =(1)
+set M7 -11
+clear E31
+set S13 =0
+set C13 =10+$K11
+formula A45
+set A79 51
+set K45 =MIN(D21:$O8)
+set C37 =MAX(#REF!)
+set K67 -7
+set T50 =K8*S1
+set P61 =COUNT ($D58:M$14,f48:p12)
+set N64 =F$21-H37
+set F11 =I10
+set E79 12a
+get J76
+set J17 =7
+set C37 =-10
+set B27 =e13- P7
+set K22 =MIN("",10)
+set P56 =SUM(7,J38:l12)
+set M58 =(S$27)
+set N10 -12
+copy Q20 B54
+clear G78
+clear D72
+set A39 = ($N$63>=1)
+set S49 85
+set O65 93
+set O68 =R14
+set T43 =10 +10
+set Q13 =O8*3
+copy M33 K79
+set Q60 =S21&10
+set G42 =a$1-G9
+set C63 =(o4>2)
+set A31 a
+set P51 a
+set H12 =K4*J8
+set G12 =C$3+10
+set R5 =(D3)
+copy D28 O15
+set G68 =COUNT(O62:$s$11,M14:H$1)
+formula O6
+clear D21
+set L29 74
+set S79 88
+set F17 =$G$14+$G$9
+set S79 27
+set A19 =(7)
+set H39 =M:X($H14:R35)
+clear O23
+set H7 =(k3<L2)
+set P21 =Sum($s12:S$19,$q4:S5)
+set N52 27
+set R31 =(D6)
+set A67 =$E$27
+set J5 =(3<>3)
+set N12 = -$K$7
+copy A66 R21
+set T16 = 14
+set R31 =:UM(H$19:I5,O$29 :E21)
+set P1 =4
+copy T35 A3
+set N13 =IF(N3,$D2,$F$8)
+set B23 84
+set K74 -9
+clear M6
+set H4 =0-H$3
+set C66 =MIN(T27:$H7,K58:J21)
+set N31 88
+set H35 =68
+set I8 =IF("a b",P6,10)
+set C72 =(C47>=$S$37)
+set H8 59
+clear O63
+formula M4
+set L55 =$b30
+copy Q12 F5
+set I4 =M2
+clear K50
+set R65 4
+set L11 =$N6 +7
+set M73 -11
+set I48 =10
+set J8 =73&10
+set P17 =("a")
+copy H58 J77
+set S71 =SUM(J47:P7,Q35:J68)
+formula P74
+set E25 = J18
+set S69 80
+set E75 -4
+set M25 = (3<>$P$3)
+copy N58 B4
+set S49 =IF(10,10,H24)
+formula E64
+set B33 =if($Q22,S24,10)
+copy P25 P41
+set T30 =-A$18
+copy B58 J54
+copy L72 B64
+set L46 =(7<>7)
+set D6 ="a"
+set P66 75
+set L56 =SUM(B35:L26,2)
+set B44 -1
+set D29 total sum
+set I46 =D31
+set C78 =K56
+set S37 -14
+set K57 41
+set K30 =MAX(F24:f20)
+set N22 =MAX ($R6:K16)
+set P64 =IF("",32,G$2)
+set M28 =$L3-2
+formula R79
+set I24 007
+set A61 63
+set C79 21
+set I24 =Sum(F9:J18,$N15:F2)
+set R45 =D$26
+set F13 = G3
+set B52 -1
+set S37 1
+set Q79 =SA66
+set R26 =$F23-Q19
+set L75 =MAX(F6:$T2,A25:B23)
+copy Q76 I4
+clear C5
+get M70
+copy F70 E66
+set F39 =Q$16
+set N78 =10 +"B,)"
+formula B49
+set N74 28
+set L68 007
+set D59 =2+3
+set D14 = 7
+copy E13 R9
+set G62 =(m30<=43)
+set E26 =(O19)
+formula Q37
+set Q77 =m35-M68
+set T60 =1- 7
+copy M42 R25
+copy J75 M49
+set G75 =I11
+set E16 26
+set C47 =M$24
+set H20 =IF(1,Q$6,$g5)
+set S46 -6
+set Q22 63
+set O8 =IF("B,)",#REF!,"a b")
+formula A30
+set F14 =H$1
+formula H20
+set G78 73
+set A61 =1&0
+set R69 22
+set C44 =J10*$G9
+set L12 3
+set G13 =if(T$3,A3,$s11)
+set B77 =$L$30-D$54
+set S1 =SUM(3)
+set B23 =Q20
+set C65 89
+set E17 =$l3
+set I4 =n3-0
+set Q75 =("a b">19)
+copy T33 M28
+formula S2
+set C23 =(10)
+set M35 =C15 -H$16
+set E66 =IF(E8,"",M$18)
+set K44 50
+copy N56 O76
+set R48 31
+set S15 =COUNT(l7:A$2)
+set M36 34
+set G42 =P7* $S16
+copy A20 I56
+get K31
+copy C15 J35
+set C60 =7-Q45
+set J63 =(J10=$O15)
+set C1 =(0)
+set F44 =$F19-J26
+copy I79 D76
+set B80 a
+set I76 78
+clear N29
+set E35 =o$9
+set K34 =B2)
+set O36 =B16/7
+copy P70 S75
+set K63 =H27 +$Q$58
+set J34 =h6+2
+set Q59 77
+set O9 95
+set S57 -0
+set L54 =MAX($T48:$F$51)
+set A32 77
+set B79 =1
+set F66 -0
+set C65 =H$25*3
+set P29 95
+set D19 ="B,)"
+insert 49
+set R2 ="a b"&0
+set N23 1.5
+copy O17 L9
+set K40 =-S32
+set M8 ="a"
+set I14 =-A4
+set B68 =IF(3,C46,7)
+set A35 =k27+N30
+set C13 =C$4
+set G19 =($A9)
+set R59 =#REF!+$L27
+copy C16 A73
+formula H62
+set I45 =$C$3/$Q35
+set R67 =IF("a b",D17,0)
+copy E69 M11
+set I50 =B48-"a b"
+set G78 total sum
+formula B79
+set S44 =L6+10
+set Q77 -11
+set H66 91
+set I14 =(p$10<F7)
+formula I46
+set B7 67
+set Q39 =#REF!
+set I24 97
+clear L26
+set C9 #REF!
+set C9 20
+set E45 44
+get E44
+copy L63 Q10
+set Q2 10
+clear Q78
+set E80 =84
+set E56 =-$O40
+set K26 =B22-2
+set N62 =2
+copy I11 D10
+set G31 =2-H28
+set S7 =7
+set C23 =$R4
+set A15 =$D10+ 1
+set M30 94
+set O58 47
+set O79 =(F42)
+set O15 98
+set J47 a
+set B74 ="a b"
+set N58 -8
+set R26 =I24
+set L23 =(1)
+clear Q53
+set F79 =(7)
+set C34 =<t8
+set H58 59
+set K58 37
+set K39 =""
+set K30 = 8
+set S41 38
+clear M68
+set E66 =("a b"=R11)
+set H73 =t12-$J54
+set H38 66
+set L63 2
+set Q77 =(B25=E$49)
+set T9 =S7
+set L46 =o$8
+copy H13 H60
+set O5 =""-"B,)"
+set I74 =-D37
+set M50 =G8+3
+set C3 63
+set J27 =Q20
+set A59 =N37*0
+set H25 38
+set C67 =0&P34
+copy C74 R47
+formula P67
+set R36 -0
+formula O77
+set C47 =I44-""
+copy E53 M9
+set M48 =$N10
+set M19 =60+ 2
+set S57 =1
+set R60 =$D23
+show A1:T80

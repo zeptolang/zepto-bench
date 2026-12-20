@@ -1,0 +1,17 @@
+error line 3: bad operand over
+error line 4: bad operand minus
+error line 7: undefined constant nothing
+error line 8: undefined constant nothing
+error line 9: undefined constant nothing
+error line 10: undefined constant Zero
+error line 11: bad operand 0zero
+error line 12: bad operand -zero
+error line 13: wrong operand count
+error line 14: undefined label zero
+error line 15: undefined label top
+error line 16: wrong operand count
+error line 17: undefined constant here
+error line 18: undefined constant here
+error line 23: undefined constant bad
+error line 24: wrong operand count
+failed: 16

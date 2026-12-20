@@ -1,0 +1,40 @@
+open a 20
+open b 5
+reduced a 8
+S -
+B 10 10 2
+order a open filled 0 remaining 8
+reduced a 4
+S -
+B 10 9 2
+trade a s1 2 10
+reduced a 1
+S -
+B 10 6 2
+cancelled a 1
+trade b s2 1 10
+reject a not active
+order a cancelled filled 2 remaining 0
+open c 9
+trade b s3 1 10
+reduced c 3
+S -
+B 10 5 2
+trade b s4 3 10
+trade c s4 2 10
+trade c s5 1 10
+order c filled filled 3 remaining 0
+reject c not active
+reject c not active
+open d 9
+trade d s6 3 11
+S -
+B 11 1 1
+cancelled d 6
+order d cancelled filled 3 remaining 0
+open e 9
+cancelled e 9
+open s7 2
+S 1 2 1
+B -
+trades 7 volume 13 notional 133 last 11 vwap 10.2308

@@ -1,0 +1,26 @@
+get A1
+formula Z999
+show A1:B2
+copy A1 B1
+insert 999
+delete 1
+set Z999 x
+insert 1
+get Z999
+delete 1
+get Z998
+set A1 -0
+get A1
+set A1 0012
+formula A1
+set A1 1234567890123456
+get B1
+set A1 =000123456789012345
+formula A1
+get A1
+set A1 =000000000000012+$b$001
+set A1 =000000000000012-$b$1
+formula A1
+get A1
+set A1 =999999999999999
+get A1

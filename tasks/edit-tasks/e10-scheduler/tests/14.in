@@ -1,0 +1,2582 @@
+cores 8 quantum 6
+proc p0 23 29
+yield
+lock m0
+yield
+prio 75
+run 3
+sleep 3
+sleep 14
+say 100%
+prio 2
+yield
+yield
+say a:b
+yield
+unlock m0
+run 12
+run 10
+run 6
+run 6
+run 3
+lock m1
+sleep 3
+sleep 14
+say step
+prio 89
+run 12
+unlock m1
+lock m10
+sleep 13
+run 9
+unlock m10
+sleep 7
+sleep 2
+lock m1
+run 4
+sleep 10
+unlock m1
+lock m6
+unlock m6
+proc p1 292 87
+lock m10
+prio 38
+sleep 8
+prio 42
+unlock m10
+say a:b
+sleep 8
+run 10
+lock m7
+run 8
+yield
+unlock m7
+proc Net2 27 89
+run 5
+run 9
+run 8
+lock m6
+lock m8
+sleep 4
+sleep 5
+yield
+prio 56
+say a:b
+run 3
+sleep 9
+run 2
+unlock m6
+unlock m8
+proc Net3 7 36
+run 1
+run 12
+run 12
+run 7
+run 6
+run 6
+say step
+run 6
+proc io_4 76 80
+lock m3
+unlock m3
+run 3
+run 5
+run 12
+lock m7
+run 2
+sleep 3
+unlock m7
+proc io_5 300 63
+run 10
+proc p6 57 10
+prio 31
+say a:b
+proc job7 299 81
+yield
+lock m0
+run 5
+say 100%
+run 4
+sleep 11
+run 11
+unlock m0
+say 100%
+run 12
+run 12
+run 1
+prio 63
+run 11
+prio 13
+run 1
+run 3
+sleep 12
+run 5
+sleep 10
+proc Net8 205 43
+run 2
+lock m0
+sleep 8
+unlock m0
+sleep 14
+run 2
+run 1
+lock m4
+lock m9
+run 7
+prio 80
+run 8
+run 3
+run 8
+run 9
+unlock m9
+run 3
+run 3
+run 11
+unlock m4
+run 10
+say step
+lock m11
+lock m3
+run 10
+yield
+yield
+run 12
+run 7
+unlock m3
+run 9
+run 2
+unlock m11
+proc io_9 189 85
+run 5
+run 8
+run 1
+proc job10 46 73
+yield
+run 7
+lock m2
+prio 83
+sleep 8
+run 6
+run 8
+run 2
+lock m8
+run 5
+unlock m2
+yield
+run 3
+unlock m8
+sleep 9
+run 10
+lock m9
+run 5
+prio 26
+wait p6
+unlock m9
+lock m10
+run 12
+run 2
+unlock m10
+say a:b
+say 100%
+yield
+proc job11 290 68
+run 5
+yield
+run 1
+sleep 13
+run 2
+run 7
+lock m11
+lock m9
+run 4
+unlock m11
+say a:b
+run 8
+proc p12 167 98
+lock m1
+run 10
+prio 88
+prio 23
+yield
+run 1
+unlock m1
+lock m10
+lock m4
+run 9
+say 100%
+run 10
+run 8
+run 8
+run 10
+prio 9
+wait Net3
+yield
+prio 24
+wait p1
+say 100%
+run 2
+run 2
+wait p1
+run 3
+yield
+unlock m10
+run 3
+say step
+run 4
+say hi
+unlock m4
+proc io_13 130 87
+proc p14 190 83
+lock m9
+run 12
+run 4
+unlock m9
+run 6
+yield
+prio 95
+lock m2
+run 4
+yield
+yield
+wait p6
+run 10
+yield
+unlock m2
+run 3
+run 10
+lock m6
+wait Net3
+run 5
+unlock m6
+run 6
+lock m0
+run 12
+run 8
+yield
+run 8
+sleep 5
+run 3
+say hi
+lock m9
+unlock m0
+proc job15 142 22
+run 3
+say 100%
+wait io_9
+sleep 11
+run 12
+lock m11
+yield
+run 12
+lock m9
+yield
+run 1
+unlock m11
+say hi
+run 1
+run 5
+run 9
+run 3
+prio 54
+wait io_9
+sleep 7
+run 2
+unlock m9
+say step
+sleep 13
+sleep 6
+prio 68
+run 3
+say step
+prio 93
+run 3
+wait job10
+yield
+proc Net16 166 19
+yield
+yield
+run 12
+run 6
+lock m4
+run 5
+unlock m4
+proc p17 192 72
+run 6
+wait job11
+sleep 7
+wait p1
+say a:b
+run 3
+yield
+run 12
+yield
+run 3
+sleep 12
+run 5
+lock m7
+lock m8
+run 3
+wait p0
+sleep 11
+lock m9
+unlock m7
+prio 64
+yield
+wait io_9
+yield
+run 5
+say 100%
+run 6
+run 5
+run 9
+prio 45
+yield
+unlock m8
+unlock m9
+proc job18 221 27
+run 5
+lock m5
+wait io_9
+lock m8
+wait Net8
+sleep 7
+yield
+unlock m5
+run 1
+run 4
+run 10
+run 3
+run 10
+yield
+run 6
+run 1
+run 12
+run 8
+run 5
+run 9
+lock m9
+run 11
+run 2
+unlock m8
+run 1
+run 1
+run 11
+unlock m9
+run 6
+lock m5
+run 5
+say 100%
+yield
+yield
+run 12
+unlock m5
+proc Net19 53 35
+run 10
+run 10
+run 12
+prio 4
+yield
+lock m10
+unlock m10
+sleep 6
+wait job11
+prio 56
+run 3
+lock m1
+run 5
+unlock m1
+wait job11
+lock m4
+lock m9
+say hi
+unlock m9
+proc p20 2 31
+lock m11
+run 4
+say step
+unlock m11
+yield
+run 12
+run 10
+wait io_13
+run 4
+run 1
+sleep 3
+run 8
+sleep 9
+run 3
+wait Net19
+say hi
+lock m0
+run 12
+unlock m0
+say step
+sleep 13
+run 3
+prio 15
+sleep 1
+yield
+lock m4
+yield
+run 10
+run 7
+prio 9
+unlock m4
+proc job21 6 91
+yield
+run 1
+yield
+lock m0
+run 2
+prio 85
+yield
+say a:b
+yield
+run 1
+lock m11
+yield
+prio 21
+run 8
+run 2
+say step
+run 4
+sleep 10
+run 9
+yield
+say 100%
+run 1
+unlock m11
+sleep 1
+lock m5
+sleep 3
+say 100%
+yield
+unlock m5
+run 1
+sleep 9
+run 11
+yield
+unlock m0
+proc Net22 167 72
+lock m5
+run 6
+yield
+run 10
+unlock m5
+proc io_23 6 53
+run 9
+say hi
+run 4
+run 10
+run 2
+run 1
+run 10
+lock m6
+run 3
+run 12
+say step
+run 5
+run 10
+unlock m6
+run 6
+lock m11
+run 12
+sleep 15
+unlock m11
+lock m9
+unlock m9
+lock m9
+run 3
+run 12
+say hi
+run 4
+run 7
+prio 23
+run 5
+run 3
+proc p24 157 62
+lock m11
+run 11
+say a:b
+run 11
+run 10
+run 11
+run 11
+run 12
+yield
+run 11
+run 9
+run 5
+run 9
+sleep 13
+yield
+unlock m11
+sleep 12
+yield
+lock m11
+lock m4
+run 11
+yield
+yield
+run 8
+lock m6
+yield
+say hi
+wait Net2
+run 3
+say 100%
+run 5
+lock m7
+unlock m11
+unlock m6
+unlock m7
+proc job25 200 94
+prio 87
+say a:b
+sleep 13
+lock m7
+yield
+run 7
+unlock m7
+sleep 8
+lock m9
+run 4
+run 8
+run 1
+run 11
+run 2
+prio 76
+sleep 12
+unlock m9
+run 4
+run 1
+run 7
+run 9
+run 2
+run 6
+run 3
+yield
+yield
+run 11
+lock m3
+yield
+run 3
+run 10
+run 7
+unlock m3
+proc Net26 203 25
+run 5
+lock m5
+unlock m5
+run 3
+run 3
+yield
+run 1
+say 100%
+lock m7
+yield
+run 5
+run 7
+prio 45
+wait job21
+yield
+sleep 4
+lock m9
+sleep 12
+say hi
+run 2
+unlock m9
+lock m8
+sleep 13
+unlock m8
+yield
+prio 93
+run 9
+wait io_9
+run 4
+unlock m7
+proc io_27 285 74
+run 7
+sleep 15
+run 4
+yield
+lock m8
+run 2
+yield
+run 7
+lock m9
+run 7
+run 7
+run 1
+yield
+run 4
+prio 33
+wait p17
+prio 35
+say step
+sleep 7
+yield
+say a:b
+say a:b
+run 7
+run 4
+sleep 7
+unlock m8
+run 1
+prio 60
+run 11
+run 2
+yield
+run 4
+unlock m9
+lock m0
+unlock m0
+run 1
+lock m1
+unlock m1
+proc job28 61 3
+run 1
+lock m6
+run 1
+prio 68
+yield
+unlock m6
+run 5
+run 1
+yield
+lock m3
+say 100%
+run 10
+lock m9
+run 9
+run 3
+yield
+run 4
+unlock m3
+unlock m9
+proc io_29 34 51
+proc Net30 276 42
+yield
+run 4
+run 1
+sleep 4
+yield
+sleep 15
+run 8
+run 2
+lock m0
+sleep 5
+unlock m0
+proc p31 248 47
+sleep 9
+yield
+sleep 8
+lock m3
+lock m7
+yield
+lock m9
+say step
+run 3
+say step
+prio 22
+prio 92
+run 12
+sleep 15
+unlock m7
+run 4
+run 10
+run 9
+run 7
+run 7
+run 6
+sleep 1
+run 10
+unlock m3
+run 6
+unlock m9
+proc io_32 64 85
+run 11
+run 9
+sleep 6
+run 6
+proc io_33 161 65
+lock m2
+run 11
+run 4
+run 12
+run 8
+wait io_13
+sleep 11
+run 12
+run 4
+run 1
+run 2
+lock m6
+unlock m2
+unlock m6
+prio 78
+say 100%
+lock m5
+yield
+run 3
+unlock m5
+sleep 3
+sleep 10
+run 12
+yield
+lock m9
+run 11
+yield
+prio 53
+sleep 6
+unlock m9
+lock m3
+unlock m3
+lock m8
+yield
+run 1
+run 10
+run 7
+run 10
+unlock m8
+proc Net34 34 83
+run 3
+run 7
+kill p6
+lock m5
+run 10
+lock m8
+run 2
+unlock m5
+sleep 1
+wait Net30
+sleep 15
+run 2
+sleep 10
+lock m9
+run 8
+run 11
+run 4
+run 10
+sleep 7
+unlock m8
+unlock m9
+proc io_35 29 84
+run 10
+run 8
+say hi
+lock m2
+unlock m2
+run 7
+run 10
+yield
+lock m6
+run 3
+unlock m6
+wait Net26
+run 1
+lock m10
+unlock m10
+run 3
+run 8
+lock m7
+unlock m7
+run 4
+say hi
+wait job11
+prio 85
+lock m10
+run 5
+say hi
+run 7
+unlock m10
+lock m10
+sleep 3
+say hi
+run 2
+prio 8
+run 5
+proc job36 51 59
+run 6
+say step
+run 5
+prio 81
+lock m0
+unlock m0
+wait Net8
+run 8
+say step
+say hi
+run 9
+run 6
+run 10
+lock m7
+run 9
+run 11
+yield
+unlock m7
+proc job37 286 28
+yield
+run 3
+say hi
+prio 54
+yield
+say hi
+yield
+say a:b
+run 12
+yield
+yield
+prio 25
+run 6
+run 11
+run 7
+run 11
+run 5
+yield
+run 7
+proc Net38 138 19
+lock m5
+say a:b
+run 10
+lock m6
+run 6
+unlock m6
+proc job39 75 10
+sleep 11
+sleep 10
+lock m5
+unlock m5
+run 5
+say a:b
+run 8
+run 7
+run 11
+yield
+proc job40 135 71
+run 6
+run 7
+lock m4
+say 100%
+unlock m4
+run 10
+sleep 14
+run 10
+lock m11
+wait p20
+run 3
+lock m2
+unlock m11
+run 1
+yield
+run 3
+yield
+run 10
+say 100%
+unlock m2
+run 10
+run 3
+lock m1
+yield
+sleep 13
+prio 56
+say hi
+unlock m1
+proc io_41 169 13
+yield
+sleep 4
+say hi
+lock m11
+run 5
+run 3
+unlock m11
+proc p42 286 52
+lock m1
+run 4
+prio 4
+run 4
+run 9
+lock m2
+say hi
+run 8
+lock m4
+prio 85
+unlock m1
+prio 57
+run 6
+say step
+run 4
+say a:b
+lock m7
+say a:b
+say hi
+say step
+sleep 9
+prio 6
+run 7
+unlock m2
+sleep 9
+lock m8
+wait p31
+run 11
+run 7
+run 8
+yield
+say hi
+yield
+run 2
+run 4
+prio 88
+unlock m8
+unlock m4
+unlock m7
+proc job43 33 15
+run 8
+run 8
+run 2
+lock m9
+run 9
+run 1
+sleep 13
+yield
+run 12
+unlock m9
+run 12
+sleep 9
+run 6
+proc p44 218 20
+lock m2
+yield
+run 6
+run 9
+sleep 15
+run 2
+run 2
+say step
+run 4
+lock m9
+run 2
+unlock m9
+kill Net74
+prio 0
+prio 85
+yield
+run 11
+run 6
+unlock m2
+proc Net45 218 75
+lock m5
+run 4
+run 6
+yield
+run 12
+prio 61
+run 8
+run 7
+say hi
+lock m8
+run 6
+unlock m8
+say a:b
+say a:b
+run 6
+run 12
+run 8
+lock m6
+yield
+lock m8
+unlock m5
+unlock m8
+run 12
+run 11
+prio 48
+run 2
+wait Net19
+run 3
+run 5
+sleep 4
+run 12
+run 7
+proc job46 262 25
+lock m1
+say 100%
+unlock m1
+run 11
+proc io_47 280 34
+kill p82
+run 8
+prio 4
+run 3
+run 3
+run 12
+prio 67
+say 100%
+prio 64
+lock m4
+run 6
+unlock m4
+prio 49
+run 5
+prio 91
+run 7
+sleep 3
+yield
+run 11
+lock m5
+run 9
+run 7
+unlock m5
+run 12
+yield
+proc Net48 179 70
+run 11
+lock m1
+run 8
+run 5
+yield
+run 12
+run 4
+run 2
+say hi
+run 11
+lock m5
+say a:b
+yield
+run 12
+unlock m5
+run 9
+sleep 12
+run 12
+run 10
+run 11
+run 8
+yield
+run 4
+run 5
+run 3
+sleep 12
+unlock m1
+proc p49 237 14
+lock m5
+lock m6
+unlock m6
+proc p50 33 24
+yield
+prio 3
+run 8
+wait io_23
+lock m6
+run 2
+run 1
+prio 52
+yield
+lock m7
+run 3
+yield
+prio 2
+unlock m6
+unlock m7
+lock m2
+unlock m2
+run 2
+sleep 4
+say 100%
+prio 62
+run 5
+run 10
+run 8
+run 11
+yield
+lock m0
+run 5
+yield
+unlock m0
+say step
+proc Net51 205 62
+run 1
+sleep 15
+prio 22
+run 4
+yield
+run 2
+run 2
+lock m2
+unlock m2
+proc p52 35 44
+yield
+yield
+run 10
+say step
+lock m9
+sleep 7
+run 9
+yield
+run 8
+unlock m9
+prio 1
+run 11
+lock m2
+unlock m2
+prio 46
+run 6
+lock m0
+yield
+run 9
+run 4
+run 5
+yield
+run 5
+run 10
+run 9
+unlock m0
+proc p53 264 26
+run 1
+lock m10
+yield
+lock m9
+sleep 3
+unlock m10
+unlock m9
+run 6
+lock m11
+yield
+yield
+lock m8
+yield
+unlock m8
+prio 64
+lock m3
+kill Net38
+say step
+yield
+run 10
+sleep 9
+wait io_41
+run 1
+unlock m11
+unlock m3
+proc io_54 226 99
+lock m6
+unlock m6
+proc p55 126 51
+run 4
+lock m3
+lock m5
+prio 75
+say hi
+run 6
+run 9
+lock m6
+lock m7
+say a:b
+yield
+prio 6
+run 3
+say a:b
+lock m9
+unlock m6
+yield
+unlock m3
+unlock m5
+unlock m7
+unlock m9
+proc p56 257 23
+lock m1
+run 11
+yield
+run 4
+yield
+run 4
+run 2
+say hi
+run 5
+run 4
+run 10
+wait Net19
+run 3
+run 1
+run 7
+wait job40
+run 10
+kill Net104
+unlock m1
+lock m11
+unlock m11
+say step
+run 9
+run 5
+say a:b
+wait p50
+run 6
+say hi
+run 9
+sleep 11
+run 7
+run 10
+prio 13
+proc job57 45 17
+lock m10
+say 100%
+unlock m10
+run 7
+run 12
+run 9
+prio 10
+run 11
+sleep 13
+say step
+run 12
+lock m5
+prio 35
+yield
+lock m6
+run 6
+run 3
+run 8
+unlock m5
+run 9
+say a:b
+say hi
+say 100%
+run 5
+say 100%
+yield
+sleep 11
+lock m9
+prio 40
+run 12
+run 10
+run 8
+run 7
+yield
+run 3
+yield
+run 10
+say 100%
+unlock m6
+unlock m9
+proc Net58 77 91
+run 12
+prio 66
+say a:b
+run 3
+run 11
+lock m7
+prio 40
+run 6
+run 3
+unlock m7
+say step
+run 11
+say a:b
+say a:b
+lock m4
+run 6
+yield
+lock m6
+run 11
+unlock m6
+run 3
+wait Net38
+yield
+unlock m4
+sleep 14
+say a:b
+run 1
+say hi
+lock m5
+prio 65
+sleep 9
+run 6
+run 1
+run 1
+run 8
+wait Net38
+lock m6
+say step
+prio 43
+run 6
+unlock m5
+unlock m6
+proc io_59 116 90
+prio 26
+yield
+say hi
+yield
+run 5
+prio 65
+run 2
+yield
+say 100%
+run 6
+yield
+sleep 3
+run 3
+run 7
+yield
+say hi
+lock m8
+run 9
+run 10
+prio 87
+unlock m8
+run 3
+run 8
+prio 20
+run 4
+run 4
+proc job60 184 3
+run 11
+sleep 10
+wait io_9
+sleep 13
+sleep 12
+lock m2
+yield
+unlock m2
+yield
+lock m0
+run 12
+lock m10
+say hi
+run 10
+unlock m10
+run 9
+unlock m0
+proc p61 160 62
+proc job62 55 42
+run 2
+run 10
+sleep 15
+lock m9
+prio 23
+run 6
+run 2
+yield
+run 12
+sleep 4
+unlock m9
+proc job63 192 25
+say step
+run 4
+say 100%
+say 100%
+run 1
+run 6
+lock m10
+unlock m10
+proc job64 5 82
+sleep 10
+sleep 7
+say 100%
+yield
+yield
+run 12
+prio 48
+lock m10
+run 8
+yield
+run 2
+lock m2
+unlock m10
+unlock m2
+run 6
+prio 7
+lock m11
+prio 11
+unlock m11
+run 4
+sleep 15
+prio 70
+run 3
+say hi
+say step
+say step
+run 2
+lock m9
+run 2
+yield
+run 1
+sleep 3
+say hi
+unlock m9
+proc io_65 42 29
+lock m4
+prio 45
+say hi
+run 5
+unlock m4
+run 10
+wait io_4
+wait job39
+run 7
+run 12
+lock m8
+yield
+run 11
+yield
+run 1
+unlock m8
+sleep 10
+yield
+run 5
+run 12
+say a:b
+prio 85
+run 9
+yield
+run 7
+run 7
+yield
+prio 25
+proc job66 107 98
+run 9
+prio 57
+say step
+yield
+sleep 4
+lock m3
+run 2
+unlock m3
+sleep 1
+run 5
+run 7
+run 2
+run 7
+lock m9
+say 100%
+run 6
+prio 77
+run 5
+say a:b
+run 3
+prio 54
+proc p67 232 79
+run 12
+sleep 6
+run 3
+say hi
+sleep 7
+run 5
+say a:b
+run 10
+lock m6
+yield
+unlock m6
+lock m0
+run 3
+yield
+unlock m0
+wait io_47
+proc Net68 240 77
+sleep 14
+run 5
+run 6
+lock m4
+lock m7
+run 8
+prio 92
+yield
+say step
+unlock m4
+yield
+prio 31
+run 6
+run 6
+unlock m7
+proc job69 165 11
+lock m10
+unlock m10
+lock m1
+run 11
+run 5
+run 11
+say a:b
+lock m3
+say a:b
+yield
+unlock m1
+lock m6
+yield
+lock m8
+sleep 1
+prio 75
+run 9
+wait p53
+run 11
+unlock m8
+run 7
+run 11
+prio 14
+yield
+yield
+sleep 13
+run 8
+unlock m3
+yield
+unlock m6
+run 10
+run 2
+run 8
+run 4
+sleep 11
+proc p70 138 8
+run 7
+run 8
+run 10
+lock m2
+prio 47
+run 2
+run 9
+run 3
+lock m9
+run 2
+run 8
+yield
+run 9
+yield
+unlock m9
+sleep 4
+run 11
+run 3
+unlock m2
+yield
+say step
+lock m3
+run 1
+run 8
+run 10
+unlock m3
+proc Net71 159 15
+yield
+run 9
+sleep 3
+sleep 6
+run 11
+yield
+run 9
+run 1
+say step
+run 4
+prio 33
+yield
+lock m3
+run 12
+unlock m3
+run 10
+say 100%
+run 8
+run 11
+lock m7
+yield
+run 3
+unlock m7
+proc p72 268 12
+say 100%
+yield
+say a:b
+run 9
+run 9
+lock m6
+run 12
+prio 7
+run 7
+sleep 2
+prio 4
+unlock m6
+run 10
+lock m4
+lock m9
+yield
+say hi
+say hi
+run 9
+run 1
+unlock m9
+proc job73 263 94
+wait p49
+proc Net74 257 6
+proc p75 264 81
+say hi
+yield
+lock m3
+lock m9
+run 6
+unlock m3
+run 1
+run 4
+run 11
+run 3
+wait p14
+prio 13
+run 7
+run 6
+say 100%
+run 3
+yield
+run 1
+run 6
+run 5
+run 6
+unlock m9
+lock m7
+yield
+sleep 12
+run 1
+run 2
+say hi
+prio 14
+run 12
+yield
+run 12
+unlock m7
+proc Net76 165 45
+lock m4
+yield
+say a:b
+run 1
+run 8
+unlock m4
+lock m11
+run 12
+sleep 11
+yield
+prio 64
+run 5
+say a:b
+yield
+sleep 11
+run 1
+run 4
+unlock m11
+run 11
+run 2
+sleep 9
+lock m8
+say hi
+yield
+lock m9
+run 2
+unlock m9
+prio 91
+run 3
+yield
+unlock m8
+proc Net77 197 18
+run 3
+lock m6
+unlock m6
+lock m4
+run 9
+run 8
+unlock m4
+proc job78 153 20
+run 5
+run 6
+wait Net77
+run 3
+run 12
+sleep 9
+lock m11
+run 9
+yield
+unlock m11
+run 2
+prio 93
+prio 25
+run 6
+wait Net16
+proc job79 139 54
+run 4
+say 100%
+run 1
+sleep 14
+lock m1
+yield
+unlock m1
+run 6
+prio 49
+lock m4
+wait p42
+run 4
+prio 57
+say 100%
+sleep 4
+run 9
+say step
+run 11
+run 6
+kill p6
+unlock m4
+run 1
+lock m10
+run 12
+run 12
+proc io_80 13 43
+prio 41
+lock m4
+run 1
+unlock m4
+proc Net81 113 14
+yield
+run 10
+lock m3
+run 3
+run 7
+run 3
+run 5
+say step
+run 5
+run 9
+run 8
+run 8
+prio 50
+run 7
+unlock m3
+lock m1
+run 8
+say hi
+run 2
+run 8
+unlock m1
+run 4
+run 2
+run 8
+run 1
+lock m8
+run 6
+run 11
+unlock m8
+proc p82 56 22
+run 3
+run 1
+run 12
+wait io_59
+run 1
+say step
+sleep 2
+lock m3
+run 1
+run 1
+run 6
+wait p31
+run 5
+run 9
+run 5
+run 5
+unlock m3
+yield
+run 11
+lock m5
+say hi
+unlock m5
+sleep 15
+run 12
+yield
+proc job83 20 79
+lock m1
+say a:b
+prio 81
+run 9
+run 1
+sleep 12
+say hi
+run 5
+run 9
+unlock m1
+sleep 4
+lock m11
+lock m9
+yield
+run 6
+run 3
+yield
+run 5
+say hi
+run 7
+unlock m9
+proc Net84 94 53
+say 100%
+say 100%
+run 12
+wait io_32
+say step
+run 12
+run 11
+say hi
+lock m2
+lock m5
+run 2
+run 12
+run 2
+yield
+run 3
+prio 64
+run 12
+run 3
+say a:b
+lock m7
+run 11
+run 5
+yield
+run 5
+say a:b
+prio 90
+sleep 9
+lock m8
+lock m9
+run 7
+run 11
+run 5
+unlock m2
+unlock m5
+unlock m7
+unlock m8
+proc p85 257 54
+run 12
+lock m0
+sleep 4
+unlock m0
+say 100%
+lock m3
+run 6
+run 11
+say step
+wait job64
+sleep 14
+run 3
+lock m9
+run 8
+prio 25
+unlock m9
+say hi
+prio 57
+lock m6
+prio 75
+unlock m3
+proc job86 114 24
+run 9
+run 1
+lock m0
+sleep 9
+run 7
+run 5
+sleep 1
+run 5
+lock m9
+unlock m9
+run 5
+run 4
+run 4
+say a:b
+run 3
+run 12
+run 4
+run 10
+yield
+unlock m0
+run 1
+run 9
+run 6
+prio 16
+run 12
+sleep 13
+wait p70
+say hi
+prio 79
+run 1
+yield
+sleep 6
+prio 56
+yield
+lock m4
+yield
+unlock m4
+proc job87 93 80
+say step
+say 100%
+wait io_54
+run 4
+run 6
+run 11
+run 6
+lock m9
+prio 60
+run 12
+unlock m9
+run 12
+lock m9
+run 12
+say a:b
+run 10
+unlock m9
+lock m3
+run 11
+say step
+yield
+run 3
+unlock m3
+say step
+lock m8
+run 2
+run 2
+unlock m8
+say 100%
+lock m9
+unlock m9
+proc io_88 104 17
+run 7
+lock m1
+wait job39
+yield
+run 8
+yield
+lock m7
+run 7
+prio 75
+prio 29
+sleep 9
+sleep 10
+yield
+lock m9
+run 12
+run 2
+sleep 15
+sleep 2
+run 12
+yield
+run 12
+say step
+sleep 2
+run 7
+unlock m7
+proc job89 58 96
+run 7
+run 11
+sleep 14
+prio 32
+yield
+lock m0
+sleep 13
+wait p1
+run 4
+sleep 13
+wait io_33
+prio 38
+run 1
+lock m5
+run 12
+sleep 11
+run 5
+lock m9
+yield
+run 4
+unlock m0
+unlock m9
+say a:b
+sleep 13
+run 2
+say 100%
+say 100%
+run 4
+run 2
+run 10
+unlock m5
+wait job66
+proc p90 37 99
+run 4
+yield
+lock m10
+yield
+run 10
+unlock m10
+yield
+lock m9
+run 2
+unlock m9
+lock m3
+unlock m3
+run 6
+sleep 7
+run 10
+sleep 5
+run 5
+sleep 10
+prio 99
+run 4
+run 10
+run 3
+say step
+run 1
+run 9
+say hi
+run 10
+sleep 10
+sleep 5
+run 3
+say step
+say hi
+run 7
+prio 25
+lock m5
+proc io_91 14 29
+lock m8
+unlock m8
+run 1
+say hi
+wait io_4
+lock m11
+run 4
+unlock m11
+prio 4
+say hi
+run 10
+run 4
+say step
+run 6
+lock m9
+say a:b
+yield
+run 11
+run 5
+say step
+unlock m9
+run 3
+lock m2
+run 8
+lock m4
+run 8
+say a:b
+lock m8
+run 8
+lock m9
+prio 98
+run 4
+yield
+run 3
+say 100%
+say a:b
+run 8
+say hi
+unlock m2
+unlock m4
+unlock m8
+unlock m9
+proc job92 98 66
+run 10
+run 8
+lock m3
+lock m6
+lock m8
+sleep 3
+say hi
+say hi
+prio 35
+run 6
+yield
+say a:b
+run 1
+lock m9
+run 2
+run 2
+run 2
+sleep 4
+run 11
+sleep 12
+sleep 2
+run 1
+run 3
+run 5
+run 11
+sleep 8
+say 100%
+unlock m8
+run 10
+run 8
+say 100%
+run 9
+run 1
+yield
+prio 36
+run 10
+yield
+unlock m3
+unlock m6
+unlock m9
+proc p93 180 16
+run 11
+proc Net94 214 99
+prio 10
+sleep 15
+yield
+run 1
+yield
+run 11
+run 4
+wait io_88
+run 10
+lock m9
+run 7
+run 6
+yield
+unlock m9
+sleep 6
+yield
+run 9
+lock m11
+unlock m11
+proc p95 254 28
+prio 59
+say hi
+run 6
+lock m5
+run 2
+yield
+unlock m5
+yield
+run 8
+proc job96 39 10
+run 9
+run 2
+proc io_97 230 27
+run 1
+run 3
+wait job89
+yield
+lock m10
+run 1
+lock m11
+yield
+sleep 11
+unlock m11
+run 2
+sleep 8
+lock m6
+unlock m6
+unlock m10
+lock m9
+unlock m9
+proc job98 180 0
+run 8
+sleep 12
+wait job60
+lock m8
+run 12
+lock m9
+unlock m8
+unlock m9
+proc Net99 123 94
+run 3
+yield
+lock m0
+sleep 13
+sleep 11
+run 10
+unlock m0
+proc job100 192 30
+run 5
+run 4
+yield
+run 4
+run 4
+lock m10
+unlock m10
+lock m2
+say step
+run 11
+prio 96
+run 7
+run 4
+run 9
+prio 82
+wait job43
+lock m7
+unlock m2
+prio 70
+lock m9
+unlock m9
+run 3
+lock m9
+prio 52
+say hi
+run 6
+run 9
+unlock m9
+run 6
+unlock m7
+proc p101 300 40
+run 8
+yield
+wait io_97
+sleep 6
+lock m9
+run 9
+run 3
+unlock m9
+yield
+lock m2
+run 1
+sleep 15
+sleep 11
+wait p12
+run 8
+sleep 11
+lock m6
+run 3
+prio 75
+yield
+prio 96
+unlock m2
+lock m7
+unlock m6
+run 7
+prio 28
+run 2
+kill Net84
+unlock m7
+proc p102 81 67
+run 10
+run 8
+run 4
+sleep 7
+run 11
+run 12
+sleep 12
+yield
+lock m0
+run 3
+run 12
+yield
+run 3
+unlock m0
+proc p103 250 12
+run 2
+run 7
+run 10
+lock m2
+unlock m2
+proc Net104 285 17
+yield
+say 100%
+run 11
+yield
+run 5
+run 4
+lock m8
+sleep 3
+lock m9
+run 12
+run 8
+say a:b
+yield
+run 3
+say a:b
+yield
+unlock m9
+proc job105 173 68
+yield
+lock m0
+run 8
+lock m4
+sleep 13
+run 1
+sleep 12
+unlock m0
+run 1
+unlock m4
+proc Net106 115 48
+run 11
+prio 87
+run 3
+sleep 14
+prio 69
+proc io_107 59 24
+run 3
+run 5
+sleep 11
+say step
+run 8
+sleep 15
+lock m0
+run 5
+run 8
+say 100%
+yield
+wait job18
+run 3
+yield
+yield
+run 12
+unlock m0
+sleep 7
+lock m2
+say a:b
+wait job60
+run 3
+run 10
+lock m7
+lock m9
+prio 2
+prio 29
+run 2
+wait p56
+run 7
+say 100%
+unlock m7
+unlock m2
+unlock m9
+proc job108 263 7
+yield
+sleep 3
+run 11
+yield
+sleep 5
+lock m5
+run 3
+unlock m5
+run 8
+run 2
+sleep 4
+lock m0
+yield
+unlock m0
+run 1
+run 11
+yield
+lock m1
+run 9
+unlock m1
+run 4
+run 7
+sleep 7
+run 10
+wait job79
+run 10
+lock m2
+lock m9
+yield
+unlock m9
+proc Net109 245 2
+yield
+lock m1
+sleep 11
+run 2
+unlock m1
+say step
+run 3
+wait io_80
+yield
+lock m0
+say step
+lock m2
+run 7
+run 3
+run 11
+kill p53
+unlock m2
+sleep 10
+run 4
+unlock m0
+run 9
+say step
+yield
+run 2
+run 11
+yield
+lock m9
+unlock m9
+prio 74
+lock m7
+unlock m7
+proc io_110 237 92
+sleep 7
+run 12
+run 11
+run 5
+run 8
+lock m4
+run 6
+prio 91
+run 1
+run 10
+say hi
+run 10
+say step
+run 7
+unlock m4
+proc Net111 147 87
+lock m7
+run 3
+yield
+sleep 6
+unlock m7
+yield
+prio 4
+yield
+prio 39
+lock m1
+run 1
+lock m3
+prio 93
+run 2
+kill p53
+run 3
+prio 62
+unlock m1
+yield
+run 11
+lock m5
+run 7
+run 3
+unlock m5
+proc Net112 192 22
+lock m5
+yield
+unlock m5
+lock m8
+run 6
+run 5
+say step
+say a:b
+run 3
+run 4
+run 8
+run 8
+run 9
+run 6
+unlock m8
+proc job113 167 95
+lock m6
+run 5
+run 9
+wait Net81
+unlock m6
+proc job114 161 44
+say hi
+run 10
+lock m8
+run 2
+run 5
+unlock m8
+yield
+run 5
+wait Net34
+run 9
+run 4
+yield
+run 8
+proc job115 205 38
+run 5
+run 3
+lock m1
+lock m6
+yield
+run 2
+sleep 14
+run 11
+run 8
+unlock m1
+sleep 15
+run 10
+sleep 7
+run 6
+lock m9
+yield
+unlock m6
+run 6
+yield
+sleep 10
+run 2
+yield
+run 4
+unlock m9
+proc io_116 159 12
+lock m8
+run 12
+unlock m8
+yield
+proc job117 120 80
+say a:b
+sleep 3
+run 10
+sleep 11
+say hi
+say hi
+say 100%
+prio 22
+sleep 5
+run 3
+yield
+lock m10
+run 7
+run 6
+wait io_97
+yield
+run 6
+sleep 5
+run 3
+run 10
+sleep 13
+run 3
+yield
+lock m5
+prio 52
+run 7
+run 10
+run 7
+run 5
+run 8
+sleep 7
+sleep 15
+unlock m10
+sleep 15
+run 1
+unlock m5
+proc job118 72 32
+run 6
+run 9
+lock m7
+sleep 9
+prio 18
+wait p101
+unlock m7
+proc io_119 157 4
+lock m8
+run 8
+yield
+yield
+run 6
+sleep 11
+run 3
+run 11
+yield
+say hi
+prio 96
+run 11
+wait p75
+lock m9
+run 12
+prio 82
+run 1
+say a:b
+run 5
+run 2
+run 7
+unlock m8
+run 12
+wait job83
+unlock m9
+lock m2
+run 1
+lock m7
+sleep 4
+run 5
+run 8
+run 12
+unlock m7
+lock m4
+yield
+say a:b
+run 7
+unlock m2
+unlock m4

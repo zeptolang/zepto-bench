@@ -1,0 +1,6 @@
+1 blue 2 70 A:+,B:+
+2 red 1 70 A:+1,B:-2
+3 green 0 0 -
+==
+A 2 2 blue
+B 1 2 blue

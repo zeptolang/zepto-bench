@@ -1,0 +1,28 @@
+ok 3
++ a2 1.0.1
++ lib1 1.0.1
++ q3 1.1.2
+a2 1.0.1 by project,lib1 (1.2.2 available)
+lib1 1.0.1 by project
+q3 1.1.2 by lib1
+ok 3
+ok 4
++ q0 0.1.1
+a2 1.0.1 by project,lib1 (1.2.2 available)
+lib1 1.0.1 by project
+q0 0.1.1 by project (1.2.2 available)
+q3 1.1.2 by lib1,q0
+ok 4
+a2 1.0.1 by project,lib1 (1.2.2 available)
+lib1 1.0.1 by project
+q0 0.1.1 by project (1.2.2 available)
+q3 1.1.2 by lib1,q0
+conflict lib1
+ok 4
+conflict lib1
+ok 4
+conflict lib1
+error: q3 1.1.0-rc.1 is yanked
+conflict lib1
+error: lib1 1.0.1 is yanked
+conflict lib1

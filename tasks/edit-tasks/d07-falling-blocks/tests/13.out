@@ -1,0 +1,53 @@
+clear 1 combo 1 points 100
+blast 4
+clear 1 combo 1 points 100
+blast 2
+game over at command 14
+|..ZZ..|
+|..TZZ.|
+|..TT..|
+|..TL..|
+|.LLLJ.|
+|..T.J.|
+|.TTT..|
+|...JJ.|
+|...J.J|
+|...J.J|
+|..L###|
++------+
+score 375 rows 2 level 1 pieces 11
+heights 0 7 11 11 10 3
+holes 14
+held S
+score 375 rows 2 level 1 pieces 11
+heights 0 7 11 11 10 3
+holes 14
+held S
+|..ZZ..|
+|..TZZ.|
+|..TT..|
+|..TL..|
+|.LLLJ.|
+|..T.J.|
+|.TTT..|
+|...JJ.|
+|...J.J|
+|...J.J|
+|..L###|
++------+
+|..ZZ..|
+|..TZZ.|
+|..TT..|
+|..TL..|
+|.LLLJ.|
+|..T.J.|
+|.TTT..|
+|...JJ.|
+|...J.J|
+|...J.J|
+|..L###|
++------+
+score 375 rows 2 level 1 pieces 11
+heights 0 7 11 11 10 3
+holes 14
+held S

@@ -1,0 +1,448 @@
+road Ab92 Ab68 4
+road 66 x117 2
+road 36 Ab70 2
+road Ab14 Ab68 1
+road T75 T115 3 toll
+road Ab70 x35 3 toll
+road 36 66 3
+road T84 x117 3
+road x40 66 4
+road T75 Ab14 4
+road x24 x95 1
+road Ab28 T20 3 toll
+road T108 Ab84 1
+road Ab118 Ab14 3
+road T75 T108 3
+road x67 60 4 toll
+road Ab92 x117 4
+road 67 T75 4 toll
+road T75 x35 2 toll
+road T45 Ab84 2
+road x51 T8 2
+road x95 x117 2
+road Ab50 Ab118 2 toll
+road T20 T115 1
+road Ab68 x35 4 toll
+road T23 Ab68 1
+road x60 x51 1
+road 114 T75 2 toll
+road Ab50 T45 2
+road x64 Ab30 3 toll
+road T108 32 2 toll
+road x50 x95 4 toll
+road Ab68 Ab97 4 toll
+road Ab118 Ab68 4 toll
+road x40 67 4
+road T8 Ab19 4 toll
+road x51 x35 3 toll
+road x117 67 3 toll
+road Ab84 x51 4 toll
+road x35 T19 4
+road 105 x67 3 toll
+road x28 T84 1 toll
+road T108 x67 3
+road T45 x95 4
+road Ab92 x95 2
+road 114 Ab68 4
+road T19 x40 1
+road Ab97 Ab92 4 toll
+road x117 T115 4 toll
+road 114 T115 3 toll
+road x40 Ab97 4
+road T75 T20 4 toll
+road x60 T108 1
+road x95 T102 1
+road x40 T75 2 toll
+road Ab70 x51 4
+road 36 Ab19 3
+road T23 x67 2
+road T84 T19 4
+road T115 Ab118 3
+road 60 Ab14 1 toll
+road x67 T102 2
+road Ab28 T20 2 toll
+road x67 T84 2
+road Ab92 x35 1
+road T108 x95 2 toll
+road 105 x67 4
+road 66 Ab50 1
+road Ab118 Ab30 2 toll
+road 67 Ab28 4
+route T23 T75 0
+network
+route Ab97 Ab22 10
+close 105 x67
+close Ab70 x35
+route T19 T75
+route Ab28 T108 10
+route T23 T115 2
+route Ab70 x117
+remove x40 T75
+route T45 Ab19
+close T23 Ab68
+route T75 T108
+route Ab68 T84 1
+open Ab92 Ab97
+road x40 T75 3
+route T108 67
+route Ab28 x60
+close x51 T8
+route T115 T115
+close Ab70 x51
+near x60 8
+open T108 T75
+open x64 Ab30
+route x67 32
+road x117 T84 1
+route 36 Ab28
+route T45 Ab30
+close Ab92 T23
+road 105 x67 4
+near x50 14
+close x40 66
+open Ab70 x51
+route T115 Ab28 2
+close T75 T20
+route Ab68 x24 1
+road x40 T75 3
+near T45 7
+remove 67 x40
+near 60 8
+close Ab70 x51
+route Ab84 x60 3
+near Ab30 11
+open Ab68 Ab97
+close x95 x50
+route Ab92 x60
+open x35 T75
+route 60 32 1
+close x35 Ab70
+route x50 Ab50 0
+route Ab14q Ab70 0
+close x51 x35
+route Ab30 Ab92 2
+route x51 Ab97
+close Ab30 x64
+close 36 Ab70
+route T84 66 0
+route 67 x50 0
+close T75 T115
+route 60 Ab97
+remove Ab14 x67
+close Ab97 Ab68
+route x40 Ab30 1
+close Ab68 Ab14
+near x60 9
+route T84 T45
+route 66 60 2
+route Ab22 T20
+near T102 7
+critical
+open x67 T84
+near 36 7
+road T75 x35 4
+route x50q T23 1
+route x67 x67
+near T19 14
+near x51 0
+route x35 x67
+route Ab30 x51 10
+route Ab68 x50 2
+network
+network
+road T75 T20 1
+road T19 x40 1
+route x35 x67
+route x64 T20 0
+open Ab28 T20
+near Ab97 2
+close x95 T115
+open Ab14 T75
+route T20 Ab28
+close x35 x51
+close x117 Ab92
+close T75 x35
+close Ab118 Ab14
+route Ab118 x40
+close T115 114
+route T19 Ab70 0
+close x67 105
+route Ab19 60 2
+network
+road T108 x67 4
+remove x67 T108
+close T115 Ab118
+close T75 T108
+close x117 Ab92
+near x60 14
+route Ab19 x51 3
+regions
+near x51 15
+remove x67 T102
+open 36 66
+route Ab97 x67
+remove Ab68 114
+road x40 T19 3
+route Ab30 x60 1
+open T84 x28
+route T20 T23
+route 36 60
+near x35 5
+remove Ab68 Ab118
+close Ab118 Ab50
+remove Ab14 Ab68
+road Ab14 60 3
+route Ab92 60
+route Ab92 x24
+near 67 0
+near T108 10
+open Ab68 Ab92
+route Ab14 T23 10
+route T8 T23
+route x95 T115
+close Ab14 Ab118
+route x24 105 1
+route T20 T19 2
+near T20 6
+road x50 x95 3
+critical
+near 60 8
+route x67 60
+network
+road Ab118 T115 3
+near Ab68 14
+close x40 66
+route Ab19 Ab30 10
+near Ab118 5
+close x40 T75
+road T20 Ab28 1
+route T115 x67 3
+route x28 T8
+regions
+route T45 Ab68 3
+near 32 4
+near x67 1
+close x117 T115
+close x95 T108
+network
+route T23 36
+route T23 T102
+route T19 60 1
+route 67 Ab92
+near Ab84 16
+route Ab70 x64 0
+open 66 36
+route T20 x95
+open Ab28 67
+route Ab28 T23 0
+close 67 T75
+remove T115 T20
+road T45 x95 2
+near Ab14 3
+close T108 x60
+open T115 x117
+route 60 114
+road Ab68 Ab14 1
+route T84 x64
+critical
+close T108 T75
+road 114 Ab14 4
+route 66 T23 10
+regions
+network
+route x51 114
+near x60 12
+route T8 T102 10
+near T19 7
+route Ab28 T19
+route Ab19 Ab118 3
+close Ab19 T8
+road T8 Ab19 3
+close x35 Ab70
+close Ab68 114
+remove x67 105
+route Ab22 114
+close x24 x95
+route 32 x51 2
+close Ab118 T115
+route T19 Ab97 2
+route T115 T20
+network
+route 36 T102
+route 32 x35 1
+route Ab28 67 1
+remove T75 67
+close Ab92 Ab68
+close T8 Ab19
+close Ab68 Ab118
+road x117 66 3
+close T84 x117
+route 32 T84
+route Ab30 x35 2
+route x40 36 1
+close T84 x28
+near 105 14
+close T19 T84
+remove x117 66
+open T8 x51
+route x40 x60 10
+close x40 67
+route Ab92 66
+route T115 x95 0
+road Ab84 x51 3
+remove T75 T20
+route Ab70 x67
+route x51 Ab50
+close Ab14 x95
+road x51 x60 2
+close T19 x40
+close Ab68 T23
+route T23 Ab50
+route 114 105 0
+route 105 x95
+route x64 x28 0
+route Ab22 Ab118 1
+road T84 x67 2
+route Ab92 T8 10
+close T19 x40
+close x28 T84
+route T8 Ab92
+route Ab92 x51
+open T20 Ab28
+close T75 114
+open x117 Ab92
+road T20 Ab28 1
+close Ab84 Ab30
+route Ab84 x35
+near 36 12
+open x117 67
+route x60 x40 3
+route 114 Ab50 10
+open Ab50 T45
+route x60 T84 3
+close Ab50 Ab118
+route x28 x40 1
+open x51 Ab84
+close T102 x67
+route T108 x50 1
+route x51 x64
+route Ab30 x35 10
+route x40 x117 2
+open Ab118 Ab68
+road Ab14 Ab68 4
+open T84 x67
+remove x24 x95
+near 67 9
+open 67 x40
+close T84 x28
+near x95 12
+close 66 Ab50
+route Ab70 67
+open 32 T108
+route x95 67
+route 67 67
+remove x67 105
+open x35 Ab70
+route 32 x24 2
+road x24 x95 2
+open Ab50 66
+route T23 T19 3
+remove Ab84 T108
+route Ab19 T115 0
+near 105 4
+remove x24 x95
+close T20 Ab28
+open x117 66
+route 32 T75 10
+close x35 Ab68
+route 36 Ab14
+route Ab84 Ab50 2
+open x95 x117
+near 114 15
+remove T8 Ab19
+close x67 T108
+open T84 x67
+route Ab84 Ab68
+close 60 Ab14
+road x60 T108 2
+route Ab84 66 0
+regions
+road Ab28 67 2
+close x51 x60
+route Ab19 60
+road Ab50 Ab118 2
+route Ab19 Ab14 3
+close T19 x35
+route x40 32
+route x95 x35
+route 32 x95 1
+route Ab14 T45 1
+near 105 10
+remove 66 x117
+route Ab50 Ab28 3
+close Ab14 Ab68
+close 105 x67
+open Ab68 x35
+close Ab118 Ab14
+critical
+near T108 5
+close x95 T102
+route T20 T23 3
+remove T75 x40
+route T102 T84 0
+open Ab30 Ab118
+route Ab22 x117 10
+network
+route x95 x35 1
+road Ab118 T115 3
+open Ab30 Ab118
+route Ab97 x64
+critical
+close Ab19 T8
+route T45 Ab84
+route x28 T23 0
+close Ab50 Ab118
+close x60 x51
+route 32 T20 10
+close Ab84 x51
+remove x95 Ab92
+close Ab50 T45
+remove x60 x51
+open Ab118 Ab68
+route x50 T84
+route x60q x50 1
+close T115 T75
+near T45 3
+route x28 Ab84 3
+route 60 T20
+close 105 x67
+route 114 32 0
+open T84 x28
+route x40 T84
+near 114 16
+route T84 x35 1
+route x35 105 0
+road T75 T20 3
+close Ab118 Ab68
+open Ab14 Ab68
+road 36 Ab19 3
+route T20 x35
+road Ab68 Ab14 1
+route x60 T23
+road T108 Ab84 2
+road T108 Ab84 1
+close x117 T84
+remove T75 T20
+road x95 T108 3
+near 36 2
+route Ab84 T23 0
+near Ab19 15
+route T108 Ab118
+route 66 T75
+route T23 Ab118
+close T108 Ab84
+close Ab14 Ab118
+open T20 T75
+regions
+critical
+network

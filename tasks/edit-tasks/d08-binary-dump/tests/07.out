@@ -1,0 +1,99 @@
+message 1:
+"A"@5
+ok values=2 depth=0 sum=5
+message 2:
+error at byte 3: truncated
+message 3:
+error at byte 2: truncated
+message 4:
+error at byte 1: truncated
+message 5:
+""@5
+ok values=2 depth=0 sum=5
+message 6:
+"\"A"@"B"@0.10
+ok values=3 depth=0 sum=0
+message 7:
+"a"@[
+  1
+  "b"@null
+]
+ok values=5 depth=1 sum=1
+message 8:
+"a"@[]
+ok values=2 depth=1 sum=0
+message 9:
+"a"@{}
+ok values=2 depth=1 sum=0
+message 10:
+"a"@[]
+ok values=2 depth=1 sum=0
+message 11:
+"a"@{}
+ok values=2 depth=1 sum=0
+message 12:
+"a"@[
+  "a"
+]
+ok values=3 depth=1 sum=0
+message 13:
+"a"@"a"
+ok values=2 depth=0 sum=0
+message 14:
+error at byte 6: bad reference
+message 15:
+error at byte 7: trailing bytes
+message 16:
+error at byte 1: bad label
+message 17:
+error at byte 1: bad label
+message 18:
+error at byte 1: bad label
+message 19:
+error at byte 1: bad label
+message 20:
+error at byte 1: bad label
+message 21:
+error at byte 1: bad label
+message 22:
+error at byte 3: bad simple value
+message 23:
+error at byte 4: trailing bytes
+message 24:
+error at byte 2: bad text
+message 25:
+error at byte 3: bad text
+message 26:
+{
+  1: "a"@<62>
+}
+ok values=4 depth=1 sum=1
+message 27:
+error at byte 1: bad key
+message 28:
+{
+  "k": "r"@"b"
+}
+ok values=4 depth=1 sum=0
+message 29:
+{
+  2: "u"@{
+    "1": []
+  }
+}
+ok values=6 depth=3 sum=2
+message 30:
+error at byte 1: bad digits
+message 31:
+error at byte 5: truncated
+message 32:
+error at byte 4: truncated
+message 33:
+error at byte 9: truncated
+message 34:
+[
+  "k"
+  "a"@"a"
+  "b"@"b"
+]
+ok values=6 depth=1 sum=0

@@ -1,0 +1,27 @@
+4 4
+drop I
+drop I !
+drop O <!
+drop O >!
+show
+drop I
+drop I !
+drop O <!
+drop O >!
+show
+drop I
+drop I !
+drop O <!
+drop O >!
+show
+drop I
+drop I !
+drop O <!
+drop O >!
+show
+drop I l<<!
+drop I l<!
+drop I r!
+show
+drop I r>!
+stats

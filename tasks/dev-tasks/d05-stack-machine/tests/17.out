@@ -1,0 +1,912 @@
+error line 3: unknown instruction loadix
+error line 4: bad label
+error line 6: bad label
+error line 7: undefined label l6
+error line 13: bad operand 296
+error line 15: bad operand 381
+error line 22: undefined label l21
+error line 29: undefined label l217
+error line 30: undefined label l29
+error line 31: undefined label l30
+error line 32: unknown instruction depthx
+error line 33: unknown instruction overx
+error line 34: unknown instruction notx
+error line 35: unknown instruction storex
+error line 36: undefined label l35
+error line 37: unknown instruction storeix
+error line 38: bad operand 392
+error line 42: unknown instruction loadx
+error line 44: unknown instruction dupx
+error line 45: undefined label l94
+error line 46: bad label
+error line 47: undefined label l569
+error line 50: wrong operand count
+error line 51: undefined label l379
+error line 53: undefined label l52
+error line 57: unknown instruction overx
+error line 58: bad label
+error line 60: unknown instruction rotx
+error line 61: bad operand 399
+error line 62: bad operand 264
+error line 64: bad operand 370
+error line 65: wrong operand count
+error line 68: undefined label l600
+error line 69: bad operand 325
+error line 71: unknown instruction loadix
+error line 73: bad operand 371
+error line 75: unknown instruction rotx
+error line 76: unknown instruction rotx
+error line 78: unknown instruction storex
+error line 80: bad operand 303
+error line 87: unknown instruction storex
+error line 88: bad label
+error line 92: unknown instruction gtx
+error line 94: unknown instruction mulx
+error line 96: bad label
+error line 97: undefined label l420
+error line 100: bad label
+error line 101: undefined label l549
+error line 103: bad operand 322
+error line 104: bad label
+error line 105: bad operand 335
+error line 107: undefined label l247
+error line 108: undefined label l107
+error line 109: bad operand 322
+error line 112: unknown instruction swapx
+error line 114: bad label
+error line 116: unknown instruction storex
+error line 117: unknown instruction addx
+error line 118: undefined label l117
+error line 119: wrong operand count
+error line 120: undefined label l138
+error line 126: undefined label l93
+error line 128: undefined label l450
+error line 130: bad label
+error line 131: bad label
+error line 132: bad label
+error line 133: unknown instruction eqx
+error line 134: unknown instruction eqx
+error line 135: bad operand 320
+error line 139: undefined label l138
+error line 142: bad operand 276
+error line 145: wrong operand count
+error line 148: undefined label l147
+error line 151: bad operand 309
+error line 152: unknown instruction ltx
+error line 153: undefined label l152
+error line 155: unknown instruction depthx
+error line 156: undefined label l155
+error line 158: undefined label l508
+error line 159: bad label
+error line 162: undefined label l234
+error line 163: bad label
+error line 164: undefined label l4
+error line 165: undefined label l164
+error line 166: undefined label l410
+error line 168: undefined label l167
+error line 170: bad label
+error line 171: bad label
+error line 172: bad label
+error line 173: undefined label l114
+error line 174: unknown instruction overx
+error line 175: unknown instruction mulx
+error line 177: undefined label l160
+error line 179: undefined label l178
+error line 180: undefined label l474
+error line 181: bad label
+error line 183: undefined label l5
+error line 185: undefined label l184
+error line 187: unknown instruction loadix
+error line 188: unknown instruction divx
+error line 189: bad label
+error line 194: unknown instruction modx
+error line 195: unknown instruction rotx
+error line 196: undefined label l195
+error line 197: bad operand 284
+error line 199: unknown instruction ltx
+error line 201: undefined label l152
+error line 202: undefined label l492
+error line 203: undefined label l202
+error line 205: unknown instruction overx
+error line 206: bad label
+error line 208: wrong operand count
+error line 211: bad operand 332
+error line 214: undefined label l213
+error line 215: bad label
+error line 220: undefined label l50
+error line 222: bad label
+error line 223: undefined label l598
+error line 224: undefined label l421
+error line 225: undefined label l224
+error line 226: unknown instruction swapx
+error line 227: undefined label l536
+error line 231: undefined label l230
+error line 232: bad label
+error line 233: wrong operand count
+error line 235: unknown instruction rotx
+error line 236: bad label
+error line 238: undefined label l150
+error line 239: bad label
+error line 243: undefined label l242
+error line 244: bad label
+error line 245: unknown instruction eqx
+error line 247: undefined label l538
+error line 248: bad label
+error line 250: undefined label l203
+error line 251: duplicate label l38
+error line 254: unknown instruction subx
+error line 257: bad label
+error line 259: bad label
+error line 260: undefined label l476
+error line 262: bad label
+error line 264: undefined label l310
+error line 267: undefined label l579
+error line 269: unknown instruction swapx
+error line 270: undefined label l269
+error line 271: undefined label l270
+error line 272: undefined label l403
+error line 278: unknown instruction dupx
+error line 279: undefined label l417
+error line 282: bad label
+error line 283: wrong operand count
+error line 284: unknown instruction subx
+error line 290: undefined label l289
+error line 291: bad operand 392
+error line 292: undefined label l291
+error line 293: bad label
+error line 294: bad operand 400
+error line 295: bad label
+error line 300: undefined label l299
+error line 301: bad label
+error line 302: undefined label l301
+error line 303: unknown instruction storex
+error line 305: undefined label l304
+error line 307: bad label
+error line 308: unknown instruction loadx
+error line 309: unknown instruction loadix
+error line 311: undefined label l350
+error line 316: unknown instruction swapx
+error line 317: unknown instruction addx
+error line 318: unknown instruction swapx
+error line 319: wrong operand count
+error line 321: undefined label l415
+error line 322: undefined label l570
+error line 325: bad label
+error line 328: bad label
+error line 329: unknown instruction rotx
+error line 331: undefined label l330
+error line 333: bad label
+error line 334: bad label
+error line 335: bad label
+error line 336: unknown instruction mulx
+error line 338: unknown instruction dupx
+error line 339: undefined label l189
+error line 341: bad label
+error line 342: bad label
+error line 343: undefined label l342
+error line 347: unknown instruction storeix
+error line 349: undefined label l348
+error line 350: bad label
+error line 353: bad label
+error line 355: undefined label l354
+error line 356: unknown instruction gtx
+error line 357: bad label
+error line 360: unknown instruction negx
+error line 366: bad label
+error line 368: unknown instruction popx
+error line 371: unknown instruction notx
+error line 372: bad operand 342
+error line 373: wrong operand count
+error line 376: undefined label l375
+error line 377: undefined label l405
+error line 378: bad operand 301
+error line 379: bad label
+error line 381: unknown instruction swapx
+error line 382: undefined label l381
+error line 384: unknown instruction storex
+error line 385: undefined label l384
+error line 386: unknown instruction divx
+error line 389: unknown instruction dupx
+error line 390: bad operand 284
+error line 397: undefined label l351
+error line 398: bad label
+error line 399: undefined label l128
+error line 400: unknown instruction modx
+error line 401: unknown instruction negx
+error line 402: undefined label l384
+error line 405: bad label
+error line 406: bad operand 394
+error line 410: duplicate label l166
+error line 412: undefined label l538
+error line 413: unknown instruction divx
+error line 416: wrong operand count
+error line 417: undefined label l416
+error line 418: undefined label l514
+error line 419: bad label
+error line 422: bad operand 262
+error line 423: undefined label l356
+error line 428: bad operand 308
+error line 430: bad label
+error line 431: undefined label l430
+error line 432: unknown instruction storeix
+error line 433: unknown instruction rotx
+error line 434: bad operand 398
+error line 435: unknown instruction overx
+error line 437: unknown instruction storex
+error line 439: undefined label l112
+error line 445: undefined label l444
+error line 446: bad label
+error line 448: wrong operand count
+error line 451: undefined label l452
+error line 452: bad operand 332
+error line 454: undefined label l453
+error line 455: unknown instruction loadx
+error line 456: unknown instruction eqx
+error line 459: undefined label l150
+error line 460: undefined label l459
+error line 461: bad label
+error line 463: bad label
+error line 464: wrong operand count
+error line 466: unknown instruction printx
+error line 467: bad label
+error line 468: unknown instruction addx
+error line 469: bad label
+error line 470: bad operand 305
+error line 471: bad label
+error line 472: bad label
+error line 474: wrong operand count
+error line 476: bad label
+error line 477: undefined label l27
+error line 478: unknown instruction loadix
+error line 480: bad label
+error line 481: unknown instruction swapx
+error line 483: undefined label l482
+error line 484: bad label
+error line 485: bad operand 271
+error line 487: bad label
+error line 488: unknown instruction notx
+error line 489: undefined label l315
+error line 491: unknown instruction eqx
+error line 493: unknown instruction depthx
+error line 497: unknown instruction storeix
+error line 498: undefined label l451
+error line 500: undefined label l543
+error line 501: bad label
+error line 504: undefined label l409
+error line 505: undefined label l504
+error line 506: bad label
+error line 508: bad label
+error line 512: unknown instruction printx
+error line 513: bad label
+error line 514: unknown instruction modx
+error line 515: bad label
+error line 516: bad label
+error line 517: duplicate label l85
+error line 519: undefined label l518
+error line 520: undefined label l482
+error line 522: bad operand 384
+error line 523: bad label
+error line 525: undefined label l524
+error line 526: bad label
+error line 527: bad label
+error line 530: undefined label l529
+error line 531: bad label
+error line 532: bad label
+error line 533: undefined label l93
+error line 535: bad label
+error line 537: bad operand 396
+error line 538: bad label
+error line 539: undefined label l230
+error line 540: wrong operand count
+error line 541: undefined label l249
+error line 542: undefined label l541
+error line 543: unknown instruction mulx
+error line 545: unknown instruction negx
+error line 546: unknown instruction divx
+error line 547: bad label
+error line 549: bad label
+error line 550: undefined label l29
+error line 551: unknown instruction overx
+error line 552: unknown instruction popx
+error line 554: undefined label l553
+error line 557: bad label
+error line 558: unknown instruction storeix
+error line 560: unknown instruction ltx
+error line 561: undefined label l560
+error line 562: unknown instruction mulx
+error line 564: undefined label l563
+error line 565: unknown instruction printx
+error line 566: undefined label l356
+error line 567: bad label
+error line 568: undefined label l567
+error line 570: bad operand 278
+error line 571: duplicate label l331
+error line 572: bad label
+error line 573: bad operand 337
+error line 576: wrong operand count
+error line 578: bad operand 330
+error line 579: undefined label l578
+error line 580: undefined label l418
+error line 583: unknown instruction gtx
+error line 585: undefined label l537
+error line 586: unknown instruction mulx
+error line 587: bad label
+error line 591: bad operand 305
+error line 592: bad label
+error line 596: unknown instruction divx
+error line 599: bad label
+error line 600: undefined label l580
+error line 601: bad label
+error line 602: undefined label l332
+error line 603: duplicate label l79
+error line 604: unknown instruction loadix
+error line 605: unknown instruction ltx
+error line 610: bad label
+error line 612: undefined label l611
+error line 613: undefined label l612
+error line 614: bad label
+error line 616: undefined label l164
+error line 617: bad label
+error line 619: undefined label l618
+error line 621: bad operand 316
+error line 627: undefined label l626
+error line 629: wrong operand count
+error line 630: undefined label l502
+error line 631: bad operand 383
+error line 632: unknown instruction ltx
+error line 633: undefined label l117
+error line 634: duplicate label l10
+error line 639: undefined label l638
+error line 640: unknown instruction eqx
+error line 642: undefined label l641
+error line 644: unknown instruction divx
+error line 647: bad operand 284
+error line 648: undefined label l647
+error line 650: wrong operand count
+error line 651: unknown instruction swapx
+error line 652: unknown instruction storeix
+error line 654: duplicate label l85
+error line 657: undefined label l289
+error line 658: bad label
+error line 659: undefined label l381
+error line 661: undefined label l375
+error line 662: bad label
+error line 663: bad label
+error line 664: unknown instruction popx
+error line 666: bad operand 303
+error line 669: unknown instruction swapx
+error line 670: bad label
+error line 671: undefined label l333
+error line 673: wrong operand count
+error line 674: undefined label l55
+error line 675: unknown instruction mulx
+error line 676: bad label
+error line 677: undefined label l136
+error line 678: bad operand 289
+error line 679: bad label
+error line 680: unknown instruction mulx
+error line 681: undefined label l507
+error line 683: duplicate label l370
+error line 684: bad label
+error line 685: undefined label l684
+error line 690: undefined label l689
+error line 691: bad operand 376
+error line 692: unknown instruction notx
+error line 697: undefined label l696
+error line 699: unknown instruction swapx
+error line 702: unknown instruction loadix
+error line 703: unknown instruction rotx
+error line 704: undefined label l229
+error line 705: undefined label l475
+error line 706: bad operand 339
+error line 707: undefined label l706
+error line 708: bad label
+error line 710: bad label
+error line 711: bad operand 284
+error line 713: undefined label l712
+error line 714: bad label
+error line 715: bad label
+error line 716: undefined label l251
+error line 717: undefined label l716
+error line 719: undefined label l237
+error line 720: bad label
+error line 724: undefined label l529
+error line 725: unknown instruction addx
+error line 727: undefined label l521
+error line 728: wrong operand count
+error line 729: undefined label l728
+error line 730: unknown instruction mulx
+error line 732: undefined label l731
+error line 736: undefined label l230
+error line 740: unknown instruction notx
+error line 742: unknown instruction swapx
+error line 745: undefined label l744
+error line 746: bad label
+error line 749: undefined label l748
+error line 750: bad label
+error line 752: undefined label l598
+error line 753: bad label
+error line 755: bad label
+error line 757: unknown instruction mulx
+error line 760: undefined label l114
+error line 761: undefined label l760
+error line 763: duplicate label l385
+error line 764: unknown instruction rotx
+error line 766: unknown instruction rotx
+error line 767: undefined label l333
+error line 771: undefined label l770
+error line 772: unknown instruction dupx
+error line 773: unknown instruction addx
+error line 775: bad label
+error line 777: bad label
+error line 778: bad label
+error line 780: unknown instruction gtx
+error line 782: undefined label l781
+error line 784: undefined label l456
+error line 785: undefined label l784
+error line 786: bad label
+error line 788: bad label
+error line 789: undefined label l788
+error line 790: bad operand 385
+error line 791: undefined label l790
+error line 792: bad label
+error line 793: undefined label l792
+error line 794: unknown instruction modx
+error line 796: undefined label l4
+error line 797: undefined label l796
+error line 800: undefined label l799
+error line 801: bad label
+error line 802: bad label
+error line 803: unknown instruction overx
+error line 804: bad label
+error line 805: undefined label l461
+error line 809: undefined label l305
+error line 810: duplicate label l295
+error line 811: bad operand 326
+error line 812: undefined label l811
+error line 813: duplicate label l250
+error line 814: undefined label l544
+error line 815: wrong operand count
+error line 817: undefined label l816
+error line 820: unknown instruction negx
+error line 825: undefined label l824
+error line 826: bad operand 287
+error line 827: unknown instruction modx
+error line 829: unknown instruction addx
+error line 831: unknown instruction subx
+error line 832: undefined label l24
+error line 833: undefined label l832
+error line 834: bad operand 388
+error line 837: undefined label l336
+error line 838: unknown instruction storex
+error line 839: undefined label l561
+error line 841: bad operand 318
+error line 844: bad operand 310
+error line 845: unknown instruction notx
+error line 846: undefined label l117
+error line 847: duplicate label l334
+error line 849: bad operand 343
+error line 850: bad label
+error line 852: unknown instruction overx
+error line 853: duplicate label l44
+error line 855: bad label
+error line 857: duplicate label l218
+error line 858: undefined label l498
+error line 860: unknown instruction negx
+error line 862: bad label
+error line 864: undefined label l403
+error line 866: undefined label l865
+error line 868: bad operand 374
+error line 869: duplicate label l221
+error line 870: duplicate label l122
+error line 871: undefined label l870
+error line 872: duplicate label l290
+error line 873: undefined label l872
+error line 875: bad label
+error line 876: bad operand 363
+error line 877: bad label
+error line 878: bad label
+error line 879: bad operand 313
+error line 881: undefined label l880
+error line 882: undefined label l881
+error line 883: unknown instruction depthx
+error line 884: bad label
+error line 885: undefined label l249
+error line 887: undefined label l886
+error line 888: unknown instruction addx
+error line 891: unknown instruction loadix
+error line 892: unknown instruction addx
+error line 894: undefined label l236
+error line 895: unknown instruction addx
+error line 897: undefined label l896
+error line 898: undefined label l569
+error line 899: undefined label l898
+error line 900: wrong operand count
+error line 903: bad label
+error line 906: unknown instruction ltx
+error line 907: bad label
+error line 909: undefined label l908
+error line 910: unknown instruction modx
+error line 911: undefined label l910
+error line 914: undefined label l913
+error line 915: unknown instruction divx
+error line 916: undefined label l397
+error line 917: bad label
+error line 918: unknown instruction swapx
+error line 920: duplicate label l131
+error line 922: duplicate label l177
+error line 924: duplicate label l377
+error line 925: unknown instruction depthx
+error line 926: bad label
+error line 927: bad label
+error line 928: bad label
+error line 929: undefined label l928
+error line 930: undefined label l482
+error line 931: bad label
+error line 932: undefined label l495
+error line 935: undefined label l934
+error line 937: bad operand 385
+error line 939: undefined label l313
+error line 942: bad operand 330
+error line 944: bad label
+error line 948: unknown instruction printx
+error line 949: unknown instruction eqx
+error line 950: undefined label l949
+error line 951: wrong operand count
+error line 952: bad operand 261
+error line 956: bad operand 326
+error line 957: undefined label l305
+error line 958: undefined label l957
+error line 959: unknown instruction gtx
+error line 960: bad operand 362
+error line 961: bad label
+error line 962: duplicate label l121
+error line 963: bad operand 280
+error line 964: unknown instruction mulx
+error line 965: bad label
+error line 966: bad label
+error line 970: undefined label l969
+error line 971: duplicate label l377
+error line 972: bad label
+error line 973: unknown instruction gtx
+error line 974: undefined label l973
+error line 975: undefined label l152
+error line 976: unknown instruction rotx
+error line 978: undefined label l977
+error line 979: bad operand 337
+error line 981: undefined label l980
+error line 983: unknown instruction printx
+error line 988: bad label
+error line 989: unknown instruction negx
+error line 990: wrong operand count
+error line 992: bad operand 367
+error line 993: bad operand 266
+error line 994: bad label
+error line 996: duplicate label l190
+error line 997: bad label
+error line 998: bad label
+error line 999: unknown instruction storex
+error line 1000: bad operand 331
+error line 1001: undefined label l110
+error line 1004: bad label
+error line 1006: bad label
+error line 1007: bad label
+error line 1008: undefined label l150
+error line 1009: unknown instruction printx
+error line 1011: unknown instruction depthx
+error line 1012: undefined label l1011
+error line 1013: unknown instruction eqx
+error line 1014: undefined label l1013
+error line 1018: bad operand 278
+error line 1020: undefined label l1019
+error line 1022: bad operand 380
+error line 1023: unknown instruction rotx
+error line 1024: unknown instruction gtx
+error line 1025: bad label
+error line 1026: undefined label l246
+error line 1028: bad label
+error line 1029: bad label
+error line 1030: bad operand 265
+error line 1031: duplicate label l312
+error line 1032: bad label
+error line 1033: bad operand 315
+error line 1036: undefined label l1035
+error line 1038: undefined label l1037
+error line 1039: bad label
+error line 1040: duplicate label l119
+error line 1042: undefined label l1041
+error line 1043: undefined label l1042
+error line 1044: undefined label l1043
+error line 1045: bad label
+error line 1046: unknown instruction eqx
+error line 1047: undefined label l167
+error line 1048: bad label
+error line 1050: unknown instruction rotx
+error line 1052: undefined label l130
+error line 1053: duplicate label l118
+error line 1054: undefined label l1053
+error line 1055: undefined label l1054
+error line 1056: undefined label l1055
+error line 1057: bad operand 279
+error line 1058: bad operand 396
+error line 1061: duplicate label l179
+error line 1063: bad label
+error line 1064: unknown instruction overx
+error line 1066: duplicate label l101
+error line 1068: bad label
+error line 1069: bad operand 397
+error line 1071: bad label
+error line 1072: bad label
+error line 1073: undefined label l443
+error line 1075: undefined label l1074
+error line 1078: unknown instruction notx
+error line 1079: bad label
+error line 1080: bad label
+error line 1081: undefined label l1080
+error line 1082: bad label
+error line 1087: undefined label l483
+error line 1088: bad operand 368
+error line 1090: bad operand 264
+error line 1091: duplicate label l113
+error line 1093: undefined label l58
+error line 1095: bad label
+error line 1096: bad label
+error line 1097: unknown instruction printx
+error line 1099: undefined label l1098
+error line 1101: bad label
+error line 1102: undefined label l257
+error line 1105: bad label
+error line 1107: undefined label l41
+error line 1108: bad operand 317
+error line 1109: undefined label l1108
+error line 1110: undefined label l1109
+error line 1115: undefined label l1114
+error line 1117: bad label
+error line 1119: wrong operand count
+error line 1120: undefined label l35
+error line 1122: undefined label l87
+error line 1124: bad operand 302
+error line 1126: bad label
+error line 1127: unknown instruction ltx
+error line 1128: undefined label l279
+error line 1129: undefined label l438
+error line 1130: undefined label l1129
+error line 1131: bad label
+error line 1132: undefined label l1131
+error line 1133: undefined label l251
+error line 1135: unknown instruction notx
+error line 1136: undefined label l1135
+error line 1137: unknown instruction overx
+error line 1138: bad label
+error line 1141: wrong operand count
+error line 1142: unknown instruction storeix
+error line 1143: unknown instruction mulx
+error line 1144: undefined label l168
+error line 1145: unknown instruction depthx
+error line 1147: undefined label l1146
+error line 1148: undefined label l1147
+error line 1151: duplicate label l118
+error line 1152: bad label
+error line 1154: undefined label l1153
+error line 1155: unknown instruction rotx
+error line 1157: undefined label l246
+error line 1158: duplicate label l347
+error line 1163: unknown instruction ltx
+error line 1164: undefined label l1163
+error line 1165: undefined label l1164
+error line 1166: undefined label l1165
+error line 1167: bad label
+error line 1169: unknown instruction popx
+error line 1170: undefined label l468
+error line 1172: undefined label l587
+error line 1176: undefined label l1175
+error line 1177: undefined label l1176
+error line 1178: undefined label l535
+error line 1179: bad label
+error line 1180: unknown instruction mulx
+error line 1183: duplicate label l297
+error line 1184: undefined label l1183
+error line 1186: unknown instruction storeix
+error line 1187: duplicate label l331
+error line 1188: bad operand 259
+error line 1189: bad label
+error line 1191: undefined label l1190
+error line 1194: duplicate label l372
+error line 1196: bad label
+error line 1199: unknown instruction negx
+error line 1200: bad label
+error line 1202: duplicate label l225
+error line 1204: duplicate label l15
+error line 1205: undefined label l1204
+error line 1206: undefined label l1205
+error line 1207: bad label
+error line 1208: bad label
+error line 1209: bad label
+error line 1210: undefined label l1209
+error line 1211: bad label
+error line 1213: bad label
+error line 1214: bad label
+error line 1215: unknown instruction addx
+error line 1216: bad label
+error line 1217: unknown instruction notx
+error line 1218: bad label
+error line 1219: bad operand 399
+error line 1220: bad label
+error line 1221: bad operand 340
+error line 1222: undefined label l217
+error line 1228: undefined label l1227
+error line 1230: bad label
+error line 1231: duplicate label l358
+error line 1232: duplicate label l85
+error line 1234: undefined label l449
+error line 1235: undefined label l1234
+error line 1238: unknown instruction negx
+error line 1239: bad label
+error line 1240: undefined label l519
+error line 1241: bad label
+error line 1242: unknown instruction eqx
+error line 1243: undefined label l487
+error line 1244: duplicate label l297
+error line 1245: unknown instruction notx
+error line 1246: undefined label l74
+error line 1248: bad label
+error line 1249: bad label
+error line 1251: undefined label l481
+error line 1252: unknown instruction eqx
+error line 1253: unknown instruction storeix
+error line 1254: duplicate label l216
+error line 1255: undefined label l1254
+error line 1256: undefined label l497
+error line 1258: unknown instruction storeix
+error line 1259: bad label
+error line 1260: bad label
+error line 1261: bad label
+error line 1264: undefined label l402
+error line 1265: bad label
+error line 1268: unknown instruction gtx
+error line 1269: undefined label l1268
+error line 1270: undefined label l588
+error line 1272: duplicate label l173
+error line 1278: undefined label l1277
+error line 1279: undefined label l1278
+error line 1281: bad label
+error line 1282: bad label
+error line 1283: bad label
+error line 1287: bad operand 353
+error line 1288: unknown instruction modx
+error line 1289: unknown instruction rotx
+error line 1290: undefined label l1289
+error line 1291: wrong operand count
+error line 1292: wrong operand count
+error line 1293: unknown instruction printx
+error line 1295: unknown instruction popx
+error line 1296: unknown instruction storeix
+error line 1299: duplicate label l216
+error line 1300: unknown instruction overx
+error line 1302: unknown instruction mulx
+error line 1305: unknown instruction gtx
+error line 1307: undefined label l86
+error line 1310: bad operand 299
+error line 1311: unknown instruction mulx
+error line 1312: bad operand 338
+error line 1315: unknown instruction loadix
+error line 1316: unknown instruction subx
+error line 1318: unknown instruction ltx
+error line 1320: unknown instruction storex
+error line 1321: undefined label l1320
+error line 1322: bad label
+error line 1324: undefined label l1323
+error line 1326: bad operand 344
+error line 1327: unknown instruction rotx
+error line 1329: undefined label l201
+error line 1330: bad operand 256
+error line 1331: bad label
+error line 1333: unknown instruction storex
+error line 1335: undefined label l310
+error line 1336: unknown instruction gtx
+error line 1337: bad label
+error line 1338: undefined label l481
+error line 1339: bad operand 267
+error line 1341: unknown instruction modx
+error line 1343: undefined label l1342
+error line 1344: undefined label l412
+error line 1350: bad operand 320
+error line 1351: undefined label l398
+error line 1353: duplicate label l382
+error line 1355: unknown instruction loadx
+error line 1356: bad label
+error line 1357: undefined label l165
+error line 1358: bad label
+error line 1360: undefined label l149
+error line 1361: duplicate label l179
+error line 1362: bad label
+error line 1363: undefined label l1362
+error line 1366: bad label
+error line 1367: undefined label l559
+error line 1368: bad label
+error line 1369: bad label
+error line 1370: bad operand 382
+error line 1371: bad label
+error line 1373: unknown instruction eqx
+error line 1375: bad label
+error line 1376: undefined label l423
+error line 1377: unknown instruction notx
+error line 1378: bad label
+error line 1379: duplicate label l115
+error line 1380: bad operand 305
+error line 1382: unknown instruction overx
+error line 1384: undefined label l311
+error line 1385: undefined label l1384
+error line 1388: undefined label l1387
+error line 1389: undefined label l1388
+error line 1390: duplicate label l271
+error line 1391: unknown instruction mulx
+error line 1392: unknown instruction loadix
+error line 1394: unknown instruction ltx
+error line 1396: bad label
+error line 1399: duplicate label l252
+error line 1400: unknown instruction notx
+error line 1402: duplicate label l361
+error line 1403: wrong operand count
+error line 1404: unknown instruction gtx
+error line 1405: wrong operand count
+error line 1407: bad label
+error line 1408: unknown instruction divx
+error line 1409: unknown instruction dupx
+error line 1410: undefined label l1409
+error line 1411: unknown instruction depthx
+error line 1412: undefined label l1411
+error line 1414: bad label
+error line 1417: bad label
+error line 1418: unknown instruction depthx
+error line 1421: unknown instruction mulx
+error line 1422: bad label
+error line 1423: bad label
+error line 1424: wrong operand count
+error line 1425: bad label
+error line 1427: undefined label l1426
+error line 1428: undefined label l469
+error line 1429: undefined label l439
+error line 1430: unknown instruction popx
+error line 1431: unknown instruction loadix
+error line 1432: undefined label l1431
+error line 1433: unknown instruction storex
+error line 1436: undefined label l330
+error line 1437: undefined label l1436
+error line 1439: unknown instruction eqx
+error line 1440: undefined label l425
+error line 1443: undefined label l1442
+error line 1444: unknown instruction popx
+error line 1445: duplicate label l308
+error line 1448: bad label
+error line 1449: unknown instruction ltx
+error line 1452: undefined label l93
+error line 1454: unknown instruction gtx
+error line 1456: unknown instruction modx
+error line 1458: bad label
+error line 1459: duplicate label l154
+error line 1460: undefined label l314
+error line 1461: bad label
+error line 1462: undefined label l1461
+error line 1467: duplicate label l59
+error line 1469: bad label
+error line 1470: undefined label l1469
+error line 1471: duplicate label l309
+error line 1472: undefined label l316
+error line 1476: bad label
+error line 1478: bad label
+error line 1479: undefined label l340
+error line 1481: undefined label l24
+error line 1483: unknown instruction rotx
+error line 1484: undefined label l1483
+error line 1485: duplicate label l151
+error line 1486: undefined label l203
+error line 1487: bad label
+error line 1488: duplicate label l124
+error line 1489: undefined label l1488
+error line 1490: undefined label l1489
+error line 1491: undefined label l1490
+error line 1492: undefined label l1491
+error line 1493: bad operand 390
+error line 1497: bad operand 301
+failed: 911

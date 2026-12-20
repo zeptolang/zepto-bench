@@ -1,0 +1,133 @@
+cores 2 quantum 10
+proc p0 24 1
+prio 0
+lock m3
+run 6
+say step
+sleep 26
+run 12
+run 4
+run 20
+unlock m3
+proc Net1 40 2
+run 8
+sleep 10
+say 100%
+proc job2 16 2
+sleep 12
+sleep 4
+run 8
+lock m4
+unlock m4
+run 2
+run 22
+run 16
+run 20
+run 4
+lock m3
+prio 2
+run 16
+run 6
+run 10
+say step
+run 22
+unlock m3
+proc Net3 16 0
+run 2
+lock m0
+run 10
+say 100%
+run 18
+unlock m0
+run 14
+prio 3
+proc io_4 32 3
+prio 2
+run 8
+run 4
+sleep 28
+lock m1
+sleep 30
+run 14
+unlock m1
+proc job5 20 2
+sleep 10
+prio 2
+sleep 8
+prio 2
+run 16
+sleep 28
+lock m2
+run 18
+say step
+prio 2
+run 10
+run 18
+run 10
+lock m4
+unlock m2
+prio 4
+run 8
+unlock m4
+proc job6 40 0
+proc job7 38 4
+lock m3
+proc io_8 2 0
+run 6
+proc Net9 0 1
+run 20
+run 6
+lock m0
+run 4
+sleep 2
+run 6
+sleep 16
+run 10
+lock m1
+unlock m0
+unlock m1
+proc p10 0 3
+run 18
+run 2
+run 16
+run 6
+sleep 10
+say step
+run 22
+run 4
+run 8
+say hi
+run 14
+run 14
+sleep 16
+prio 1
+proc Net11 26 0
+run 24
+run 10
+sleep 24
+run 8
+sleep 6
+lock m1
+lock m2
+say hi
+unlock m2
+prio 2
+run 24
+unlock m1
+proc Net12 36 3
+run 10
+proc io_13 18 1
+wait Net3
+lock m4
+unlock m4
+run 24
+run 22
+lock m2
+run 4
+run 16
+run 14
+run 10
+unlock m2
+sleep 26
+run 2
+run 12

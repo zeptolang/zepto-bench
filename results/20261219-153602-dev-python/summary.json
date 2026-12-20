@@ -1,0 +1,107 @@
+{
+  "overall": [
+    {
+      "model": "claude-haiku-5-5@high",
+      "lang": "python",
+      "n": 30,
+      "pass@1": 0.9,
+      "pass@1_ci95": [
+        0.7437855868473339,
+        0.9654007400402839
+      ],
+      "solved@1": 0.9,
+      "solved@1_ci95": [
+        0.7437855868473339,
+        0.9654007400402839
+      ],
+      "avg_attempts_when_solved": 1.0,
+      "first_attempt": {
+        "pass": 27,
+        "wrong_answer": 2,
+        "runtime_error": 1
+      },
+      "avg_output_tokens": 12224.8,
+      "excluded": 0
+    }
+  ],
+  "errors": {
+    "python": {
+      "compile": {},
+      "runtime": {
+        "exception": 1
+      }
+    }
+  },
+  "tasks": {
+    "d01-receipt": {
+      "python": {
+        "first_try": 3,
+        "solved": 3,
+        "n": 3
+      }
+    },
+    "d02-text-box": {
+      "python": {
+        "first_try": 3,
+        "solved": 3,
+        "n": 3
+      }
+    },
+    "d03-standings": {
+      "python": {
+        "first_try": 3,
+        "solved": 3,
+        "n": 3
+      }
+    },
+    "d04-checked-registers": {
+      "python": {
+        "first_try": 3,
+        "solved": 3,
+        "n": 3
+      }
+    },
+    "d05-stack-machine": {
+      "python": {
+        "first_try": 2,
+        "solved": 2,
+        "n": 3
+      }
+    },
+    "d06-term-rewrite": {
+      "python": {
+        "first_try": 3,
+        "solved": 3,
+        "n": 3
+      }
+    },
+    "d07-falling-blocks": {
+      "python": {
+        "first_try": 2,
+        "solved": 2,
+        "n": 3
+      }
+    },
+    "d08-binary-dump": {
+      "python": {
+        "first_try": 3,
+        "solved": 3,
+        "n": 3
+      }
+    },
+    "d09-order-book": {
+      "python": {
+        "first_try": 2,
+        "solved": 2,
+        "n": 3
+      }
+    },
+    "d10-road-map": {
+      "python": {
+        "first_try": 3,
+        "solved": 3,
+        "n": 3
+      }
+    }
+  }
+}

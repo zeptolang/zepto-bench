@@ -1,0 +1,10 @@
+table staff 5
+name:text dept:text pay:int
+Ann|dev|90
+Bob|dev|70
+Cyd|ops|70
+Dan||
+Eve|ops|70
+select name, case when pay > 80 then 'high' when pay > 0 then 'low' end as level from staff order by case when dept is null then 0 else 1 end, name desc
+SELECT dept, COUNT(DISTINCT pay), SUM(DISTINCT pay) AS s, SUM(CASE WHEN pay = 70 THEN 1 ELSE 0 END) AS n FROM staff GROUP BY dept
+SELECT dept, CASE WHEN COUNT(*) > 1 THEN pay END FROM staff GROUP BY dept

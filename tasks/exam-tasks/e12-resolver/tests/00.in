@@ -1,0 +1,28 @@
+publish app 1.0.0 log@^1.0.0 net@~0.3.1
+publish app 1.1.0 log@^1.2.0 net@>=0.4.0,!=0.4.1
+publish log 1.1.0
+publish log 1.2.0 fmt@*
+publish log 2.0.0
+publish net 0.3.5
+publish net 0.4.1
+publish net 0.5.0-beta.2
+require app *
+resolve
+list
+publish net 0.4.0 log@<1.2.0||>=2.0.0
+resolve
+upgrade
+publish fmt 3.0.0
+publish net 0.4.2
+resolve
+upgrade
+yank net 0.4.2
+resolve
+drop app
+list
+require net =0.4.2
+require log >=2.0.0-rc.1
+resolve
+upgrade
+publish log 2.0.0
+yank log 7.0.0

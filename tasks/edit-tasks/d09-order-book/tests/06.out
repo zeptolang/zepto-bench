@@ -1,0 +1,49 @@
+open a 10
+open b 7
+open c 4
+open d 2
+S 50 12 3
+S 49 2 1
+B -
+trade x d 2 49
+trade x a 3 50
+trade x b 3 50
+S 50 9 3
+B -
+trade y b 2 50
+trade y c 4 50
+trade y a 3 50
+trade y b 2 50
+order a open filled 6 remaining 4
+order b filled filled 7 remaining 0
+order c filled filled 4 remaining 0
+S 50 3 1
+B -
+trade z a 3 50
+trade z a 1 50
+open z 96
+S -
+B 51 6 1
+order z open filled 4 remaining 96
+trade z e 6 51
+trade z e 6 51
+trade z e 1 51
+trade z f 5 51
+trade z f 6 51
+trade z f 6 51
+trade z f 6 51
+trade z f 6 51
+trade z f 6 51
+trade z f 6 51
+trade z f 6 51
+trade z f 6 51
+trade z f 6 51
+trade z f 6 51
+trade z f 6 51
+trade z f 6 51
+trade z f 6 51
+open f 917
+S 51 917 1
+B -
+order z filled filled 100 remaining 0
+trades 26 volume 119 notional 6044 last 51 vwap 50.7899

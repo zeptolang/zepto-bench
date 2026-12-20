@@ -1,0 +1,17 @@
+cores 1 quantum 4
+proc low 0 1
+lock disk
+run 6
+unlock disk
+say done
+run 2
+proc mid 2 5
+run 5
+proc high 3 9
+lock disk
+run 1
+unlock disk
+wait low
+proc late 20 1
+lock x
+unlock y

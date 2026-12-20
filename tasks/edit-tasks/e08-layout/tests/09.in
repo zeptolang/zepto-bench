@@ -1,0 +1,8 @@
+screen 16 7
+row border pad=1 id=o
+  col border margin=1 grow=1 id=p
+    text margin=1 id=q "inner text"
+  col border w=1 margin=1 id=s
+    text id=t "t"
+  row margin=1 align=stretch border id=u
+    text margin=2 id=v "v"

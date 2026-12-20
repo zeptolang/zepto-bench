@@ -1,0 +1,53 @@
+(empty)
+|2|
+||
+TRUE||
+||
+|TRUE|
+(empty)
+(empty)
+TRUE
+47|TRUE|
+||47
+TRUE FALSE|#CYCLE!|
+TRUE||
+|TRUE|#REF!
+(empty)
+(empty)
+47
+(empty)
+(empty)
+TRUE
+47
+(empty)
+1.5
+TRUE FALSE
+TRUE FALSE
+=COUNT($C5:A1)
+(empty)
+(empty)
+(empty)
+#CYCLE!
+(empty)
+47|#VALUE!|
+|#CYCLE!|
+||
+TRUE FALSE||
+1.5||
+TRUE FALSE
+=SUM(A$5+0,#REF!)
+(empty)
+=COUNT($C5:A1)
+(empty)
+(empty)
+=SUM(#REF!+0,B6:A4)
+|#CYCLE!|
+||
+00||TRUE
+TRUE FALSE|7|
+1.5|#CYCLE!|
+|#CYCLE!|
+7||TRUE
+#VALUE!|7|
+1.5|#CYCLE!|
+TRUE|-6|FALSE

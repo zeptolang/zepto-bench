@@ -1,0 +1,19 @@
+end: const end 3
+const push -0012 ; negative
+ jmp go
+const halt 255
+l1:	const	l2	0
+l2: const l1 1
+ push 1
+go: push push
+ push halt
+ store halt
+ load halt
+ load l2
+ push end
+ storei
+ load end
+ jnz l1
+ const const 9223372036854775807
+last: const low -9223372036854775808
+---

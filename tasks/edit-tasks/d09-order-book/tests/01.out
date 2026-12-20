@@ -1,0 +1,22 @@
+open a 10
+open b 10
+open c 10
+trade a s1 4 100
+reduced a 1
+open b 10
+S -
+B 100 21 3
+trade a s2 1 100
+trade c s2 4 100
+trade c s3 5 100
+order a filled filled 5 remaining 0
+order c open filled 9 remaining 1
+cancelled c 1
+order c cancelled filled 9 remaining 0
+reject c not active
+order c cancelled filled 9 remaining 0
+cancelled b 10
+reject b not active
+S -
+B -
+trades 4 volume 14 notional 1400 last 100 vwap 100.0000

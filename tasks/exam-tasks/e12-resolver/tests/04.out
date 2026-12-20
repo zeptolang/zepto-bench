@@ -1,0 +1,20 @@
+ok 3
++ top 1.0.0
++ x 1.0.0
++ y 0.9.0
+ok 3
+top 1.0.0 by project
+x 1.0.0 by top (2.0.0 available)
+y 0.9.0 by top (1.0.0 available)
+ok 3
+~ y 0.9.0 -> 0.8.0
+ok 3
+ok 3
+ok 4
++ extra 1.0.0
+~ x 1.0.0 -> 2.0.0
+conflict top
+extra 1.0.0 by x
+top 1.0.0 by project
+x 2.0.0 by project,top
+y 0.8.0 by top (1.0.0 available)

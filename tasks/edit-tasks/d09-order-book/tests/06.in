@@ -1,0 +1,20 @@
+sell a 10 50 show 3
+sell b 7 50 show 5
+sell c 4 50
+sell d 2 49 show 9
+book 5
+buy x 8 50 ioc
+book 5
+buy y 11 50 ioc
+order a
+order b
+order c
+book 5
+buy z 100 51 show 6
+book 5
+order z
+sell e 13 51
+sell f 1000 51 show 1000000000
+book 5
+order z
+stats

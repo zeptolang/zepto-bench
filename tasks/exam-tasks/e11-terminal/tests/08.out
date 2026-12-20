@@ -1,0 +1,13 @@
+cursor 7 0 visible
+bells 0
+history 0
+screen
+|        |
+|ijnop   |
+|        |
+|        |
+styles
+1 0-5: bg=1
+1 6-7: bg=6
+2 0-7: bg=6
+3 0-7: bg=6

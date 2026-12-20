@@ -1,0 +1,26 @@
+open a 1
+trade b a 1 50
+pending c
+triggered c
+expired c 5
+open d 10
+pending e
+pending f
+open g 5
+trade h d 1 60
+triggered e
+trade e d 5 60
+pending i
+triggered i
+trade g i 1 40
+triggered f
+trade g f 4 40
+expired f 1
+trades 5 volume 12 notional 610 last 40 vwap 50.8333
+S 60 4 1
+B -
+pending j
+triggered j
+trade j d 2 60
+trades 6 volume 14 notional 730 last 60 vwap 52.1429
+order f cancelled filled 4 remaining 0

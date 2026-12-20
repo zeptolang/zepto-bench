@@ -1,0 +1,82 @@
+{
+  "created": "20261219-153558-v-strict",
+  "harness_version": "0.1.0",
+  "models": [
+    "claude-haiku-5-5@high"
+  ],
+  "model_specs": [
+    {
+      "spec": "claude-haiku-5-5",
+      "effort": "high"
+    }
+  ],
+  "thinking": "model default (adaptive on current Claude models)",
+  "max_tokens_per_reply": 64000,
+  "samples": 3,
+  "max_attempts": 1,
+  "jobs": 15,
+  "tasks": [
+    "d01-receipt",
+    "d02-text-box",
+    "d03-standings",
+    "d04-checked-registers",
+    "d05-stack-machine",
+    "d06-term-rewrite",
+    "d07-falling-blocks",
+    "d08-binary-dump",
+    "d09-order-book",
+    "d10-road-map"
+  ],
+  "task_fingerprints": {
+    "d01-receipt": "d898c77d06b73f32",
+    "d02-text-box": "bfa80958feab7bb2",
+    "d03-standings": "bffba3459a194454",
+    "d04-checked-registers": "74b45c1d95320c90",
+    "d05-stack-machine": "6009df4056c12806",
+    "d06-term-rewrite": "cdb2a46c8955e64b",
+    "d07-falling-blocks": "b4931ad36680f663",
+    "d08-binary-dump": "4a30239b0396a67e",
+    "d09-order-book": "2cefe3e03c268c00",
+    "d10-road-map": "847ba28967a866e5"
+  },
+  "time_limits_cpu_seconds": {
+    "d01-receipt": 5.0,
+    "d02-text-box": 5.0,
+    "d03-standings": 5.0,
+    "d04-checked-registers": 5.0,
+    "d05-stack-machine": 5.0,
+    "d06-term-rewrite": 5.0,
+    "d07-falling-blocks": 5.0,
+    "d08-binary-dump": 5.0,
+    "d09-order-book": 5.0,
+    "d10-road-map": 5.0
+  },
+  "host": {
+    "os": "macOS-27.2.1-arm64-arm-64bit",
+    "machine": "arm64",
+    "cpus": 15,
+    "python": "3.12.16"
+  },
+  "executor": {
+    "kind": "docker",
+    "image": "langbench-toolchains:2026.12-zepto",
+    "image_id": "sha256:2fb826197342fbec5afea64357c18c422d68060810b98cde4813c994319ce3b8",
+    "repo_digests": [
+      "langbench-toolchains@sha256:2fb826197342fbec5afea64357c18c422d68060810b98cde4813c994319ce3b8"
+    ],
+    "memory": "8g",
+    "network": "none"
+  },
+  "languages": {
+    "zepto": {
+      "version": "Zepto 0.1.0",
+      "build": "zepto build main.zepto -o prog && ./prog"
+    }
+  },
+  "language_references": {
+    "zepto": "# Zepto 0.2\n\nZepto is a statically typed subset of Python 3.14 that compiles to a fast native program. Every Zepto program is also valid Python syntax. **Everything this sheet mentions behaves exactly as in Python, except where it says otherwise.** Write normal, simple, fully annotated Python.\n\n```python\nimport sys\n\nclass Stars:\n    n: int\n\nclass Unrated:\n    pass\n\ntype Rating = Stars | Unrated\n\nclass Song:\n    title: str\n    secs: int\n    rating: Rating\n    tags: list[str] = []\n\ndef describe(r: Rating) -> str:\n    match r:\n        case Stars(5):\n            return \"best\"\n        case Stars(n):\n            return \"*\" * n\n        case Unrated():\n            return \"-\"\n\ndef parse(line: str) -> Song:\n    parts = line.split(\";\")\n    if len(parts) != 3:\n        raise ValueError(f\"bad line: {line}\")\n    rating: Rating = Unrated()\n    if parts[2].isdigit():\n        rating = Stars(int(parts[2]))\n    return Song(parts[0].strip(), int(parts[1]), rating)\n\ndef main() -> None:\n    songs: list[Song] = []\n    skipped = 0\n    for i, line in enumerate(sys.stdin.read().splitlines()):\n        try:\n            songs.append(parse(line))\n        except ValueError as e:\n            print(f\"line {i + 1}: {e}\")\n            skipped += 1\n    songs.sort(key=lambda s: (-s.secs, s.title))\n    for s in songs:\n        print(f\"{s.title:<12}{s.secs // 60:>3}:{s.secs % 60:02d} {describe(s.rating)}\")\n    total = sum(s.secs for s in songs)\n    print(total, songs[0].title if songs else \"nothing\", skipped)\n\nmain()\n```\n\n## What differs from Python\n1. **Static types.** Parameters and results need annotations. Types of variables are inferred from the first assignment; write `xs: list[int] = []` or `d: dict[str, int] = {}` when it is not clear. A type error stops the compilation.\n2. **`int` is 64-bit.** Overflow raises `OverflowError`, it never wraps. `big` is an integer of any size: `big(x)`, `big(\"123\")`. All integer operators, functions and formats work on `big`, an `int` converts to `big` by itself, and `int(b)` raises `OverflowError` if the value does not fit. `wrap64(b)` keeps the low 64 bits as a signed `int`, like C.\n3. **`None` is checked.** A `T | None` must be checked before use: after `if x is None: return` or `if x is not None:`, `x` is a `T`. This also works for fields such as `node.next`, and with `and`, `or` and `while`. `if x:` is not allowed for an `int | None`, `float | None` or `str | None`.\n4. **Classes are like dataclasses.** Declare the fields with types; objects are created with `Song(\"a\", 60, rating=r)`, there is no `__init__` to write. Defaults such as `[]` are made anew for each object. `==` compares fields, `is` compares identity. There is no inheritance, except for exceptions.\n5. **Unions replace inheritance.** `type Expr = Num | Add | Neg`, also with `int`, `str`, `list[Expr]` and so on. Take them apart with `match` or `isinstance(x, Num)`. A `match` on a union must handle every case or have `case _:`.\n\n## Available\n- Types: `int big float bool str list[T] dict[K, V] set[T] tuple[A, B] T | None`, `Callable[[A, B], R]`, classes, unions, `class Color(Enum)` with members `RED = 1`.\n- Statements: `if while for` (also with `else`) `break continue return pass match try except finally raise assert del global nonlocal`, nested functions, `lambda`, unpacking `a, b = pair` and `first, *rest = xs`, `a = b = 0`, `x += 1`, `:=`.\n- Expressions: all Python operators, chained comparisons, slices with negative indexes and steps, conditional expressions, comprehensions and generator expressions as arguments, f-strings with all format specs, `print(*xs)`.\n- Exceptions: `Exception ValueError KeyError IndexError ZeroDivisionError OverflowError RuntimeError AssertionError EOFError`, your own `class ParseError(Exception): pass` (with fields if needed), `except (A, B) as e`, `str(e)`.\n- Built-ins: `abs all any bool chr divmod enumerate filter float input int isinstance len list map max min ord pow print range reversed round set sorted str sum tuple zip dict hex bin repr`, with `key=`, `reverse=` and `default=`.\n- All common methods of `str`, `list`, `dict` and `set`. Lists: `pop(0)` is fast.\n- Modules (import them as usual): `sys` (`stdin.read()`, `stdin.readline()`, looping over `sys.stdin`, `stdout.write()`, `exit()`), `math`, `heapq`, `collections` (`deque`, `defaultdict`, `Counter`), `bisect`, `functools` (`cache`, `cmp_to_key`).\n\n## Not available\n`*args`, `**kwargs`, decorators other than `@dataclass`, `@property`, `@staticmethod` and `@cache`, `yield`, `with`, `async`, `eval`, `getattr`, operator methods other than `__str__`, `__eq__`, `__lt__`, changing a variable's type in a loop, other modules (`re`, `json`, `datetime`, `decimal`, `fractions`, `itertools` and so on).\n"
+  },
+  "system_prompts": {
+    "zepto": "You are an expert Zepto programmer taking part in a programming benchmark.\nWrite a complete, self-contained Zepto program that solves the task.\n\nRules:\n- Read all input from standard input and write the answer to standard output, exactly in the specified format. Print nothing else to stdout.\n- Exit with status 0.\n- Use only the standard library.\n- Toolchain: Zepto 0.1.0. The program is a single file `main.zepto`, built and run with: `zepto build main.zepto -o prog && ./prog`.\n- Reply with exactly one fenced code block (```zepto) that contains the whole file.\n\nReference for Zepto 0.1.0:\n\n# Zepto 0.2\n\nZepto is a statically typed subset of Python 3.14 that compiles to a fast native program. Every Zepto program is also valid Python syntax. **Everything this sheet mentions behaves exactly as in Python, except where it says otherwise.** Write normal, simple, fully annotated Python.\n\n```python\nimport sys\n\nclass Stars:\n    n: int\n\nclass Unrated:\n    pass\n\ntype Rating = Stars | Unrated\n\nclass Song:\n    title: str\n    secs: int\n    rating: Rating\n    tags: list[str] = []\n\ndef describe(r: Rating) -> str:\n    match r:\n        case Stars(5):\n            return \"best\"\n        case Stars(n):\n            return \"*\" * n\n        case Unrated():\n            return \"-\"\n\ndef parse(line: str) -> Song:\n    parts = line.split(\";\")\n    if len(parts) != 3:\n        raise ValueError(f\"bad line: {line}\")\n    rating: Rating = Unrated()\n    if parts[2].isdigit():\n        rating = Stars(int(parts[2]))\n    return Song(parts[0].strip(), int(parts[1]), rating)\n\ndef main() -> None:\n    songs: list[Song] = []\n    skipped = 0\n    for i, line in enumerate(sys.stdin.read().splitlines()):\n        try:\n            songs.append(parse(line))\n        except ValueError as e:\n            print(f\"line {i + 1}: {e}\")\n            skipped += 1\n    songs.sort(key=lambda s: (-s.secs, s.title))\n    for s in songs:\n        print(f\"{s.title:<12}{s.secs // 60:>3}:{s.secs % 60:02d} {describe(s.rating)}\")\n    total = sum(s.secs for s in songs)\n    print(total, songs[0].title if songs else \"nothing\", skipped)\n\nmain()\n```\n\n## What differs from Python\n1. **Static types.** Parameters and results need annotations. Types of variables are inferred from the first assignment; write `xs: list[int] = []` or `d: dict[str, int] = {}` when it is not clear. A type error stops the compilation.\n2. **`int` is 64-bit.** Overflow raises `OverflowError`, it never wraps. `big` is an integer of any size: `big(x)`, `big(\"123\")`. All integer operators, functions and formats work on `big`, an `int` converts to `big` by itself, and `int(b)` raises `OverflowError` if the value does not fit. `wrap64(b)` keeps the low 64 bits as a signed `int`, like C.\n3. **`None` is checked.** A `T | None` must be checked before use: after `if x is None: return` or `if x is not None:`, `x` is a `T`. This also works for fields such as `node.next`, and with `and`, `or` and `while`. `if x:` is not allowed for an `int | None`, `float | None` or `str | None`.\n4. **Classes are like dataclasses.** Declare the fields with types; objects are created with `Song(\"a\", 60, rating=r)`, there is no `__init__` to write. Defaults such as `[]` are made anew for each object. `==` compares fields, `is` compares identity. There is no inheritance, except for exceptions.\n5. **Unions replace inheritance.** `type Expr = Num | Add | Neg`, also with `int`, `str`, `list[Expr]` and so on. Take them apart with `match` or `isinstance(x, Num)`. A `match` on a union must handle every case or have `case _:`.\n\n## Available\n- Types: `int big float bool str list[T] dict[K, V] set[T] tuple[A, B] T | None`, `Callable[[A, B], R]`, classes, unions, `class Color(Enum)` with members `RED = 1`.\n- Statements: `if while for` (also with `else`) `break continue return pass match try except finally raise assert del global nonlocal`, nested functions, `lambda`, unpacking `a, b = pair` and `first, *rest = xs`, `a = b = 0`, `x += 1`, `:=`.\n- Expressions: all Python operators, chained comparisons, slices with negative indexes and steps, conditional expressions, comprehensions and generator expressions as arguments, f-strings with all format specs, `print(*xs)`.\n- Exceptions: `Exception ValueError KeyError IndexError ZeroDivisionError OverflowError RuntimeError AssertionError EOFError`, your own `class ParseError(Exception): pass` (with fields if needed), `except (A, B) as e`, `str(e)`.\n- Built-ins: `abs all any bool chr divmod enumerate filter float input int isinstance len list map max min ord pow print range reversed round set sorted str sum tuple zip dict hex bin repr`, with `key=`, `reverse=` and `default=`.\n- All common methods of `str`, `list`, `dict` and `set`. Lists: `pop(0)` is fast.\n- Modules (import them as usual): `sys` (`stdin.read()`, `stdin.readline()`, looping over `sys.stdin`, `stdout.write()`, `exit()`), `math`, `heapq`, `collections` (`deque`, `defaultdict`, `Counter`), `bisect`, `functools` (`cache`, `cmp_to_key`).\n\n## Not available\n`*args`, `**kwargs`, decorators other than `@dataclass`, `@property`, `@staticmethod` and `@cache`, `yield`, `with`, `async`, `eval`, `getattr`, operator methods other than `__str__`, `__eq__`, `__lt__`, changing a variable's type in a loop, other modules (`re`, `json`, `datetime`, `decimal`, `fractions`, `itertools` and so on).\n"
+  }
+}

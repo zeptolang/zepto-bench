@@ -1,0 +1,52 @@
+publish q3 1.1.2
+publish q3 1.0.2
+publish a2 1.0.1
+publish a2 1.1.1 q3@>=1.0.2,<1.1.2
+publish a2 1.2.2 q3@>=1.0.2 q0@^1.2.1
+publish lib1 0.0.1
+publish lib1 1.1.0-rc.0 q3@>=1.0.2
+publish lib1 1.0.1 q3@^1.1.2 a2@^1.0.0
+publish q0 1.2.2 lib1@^0.0.1
+publish q0 0.0.0 lib1@>=1.0.1
+publish q0 1.1.1 lib1@^0.0.1 a2@>=0.0.0
+require a2 ~1.2.2
+require a2 ^1.0.1
+require lib1 ^1.0.1
+resolve
+list
+yank lib1 1.0.1
+publish q0 1.2.1 q3@>=1.1.2,<1.1.2
+publish a2 0.1.1
+publish a2 0.2.0
+resolve
+publish q0 0.1.1 q3@>=0.0.0
+require q0 >=0.0.0
+publish q3 1.0.0-alpha.0
+resolve
+list
+publish a2 1.2.1-alpha.0 q3@>1.0.0-alpha.0,<1.1.2
+resolve
+list
+yank a2 0.2.0
+upgrade
+publish q3 1.1.2-alpha.10
+yank lib1 0.0.1
+require lib1 >=0.0.0
+resolve
+yank q3 1.1.2
+yank lib1 1.1.0-rc.0
+publish q3 1.1.0-rc.1
+publish a2 0.1.0-alpha.10 q3@>1.1.2,<=1.1.2||>=0.2.1
+upgrade
+drop a2
+resolve
+require lib1 >1.0.1
+yank q3 1.1.0-rc.1
+require a2 >0.1.1,<1.0.2-rc.2
+resolve
+yank q3 1.1.0-rc.1
+resolve
+publish q3 0.2.0
+yank lib1 1.0.1
+yank q3 1.0.0-alpha.0
+resolve

@@ -1,0 +1,299 @@
+error: road Ab28 T20 exists
+error: road 105 x67 exists
+6: T23 > Ab68 > Ab14 > T75
+network 38 74
+error: unknown town Ab22
+3: T19 > x40 > T75
+10: Ab28 > T20 > T115 > T75 > T108
+8: T23 > Ab68 > 114 > T115
+7: Ab70 > 36 > 66 > x117
+9: T45 > Ab50 > 66 > 36 > Ab19
+3: T75 > T108
+11: Ab68 > Ab92 > x117 > T84
+error: road Ab92 Ab97 is open
+7: T108 > T75 > 67
+11: Ab28 > T20 > T115 > T75 > T108 > x60
+0: T115
+T108=1 x51=1 Ab84=2 32=3 x95=3 T102=4 T45=4 T75=4 x24=4 x35=4 x67=4 Ab92=5 x117=5 114=6 Ab50=6 T23=6 T84=6 66=7 T115=7 x28=7 x40=7 x50=7 60=8 67=8 Ab118=8 Ab14=8 Ab68=8 T19=8 T20=8
+error: road T108 T75 is open
+error: road x64 Ab30 is open
+5: x67 > T108 > 32
+error: road x117 T84 exists
+12: 36 > 66 > x117 > 67 > Ab28
+6: T45 > Ab50 > Ab118 > Ab30
+error: no road Ab92 T23
+error: road 105 x67 exists
+x95=4 T102=5 x24=5 Ab92=6 T108=6 x117=6 Ab84=7 x35=7 x60=7 x67=7 32=8 66=8 T45=8 x51=8 67=9 Ab50=9 T23=9 T75=9 T84=9 Ab68=10 Ab97=10 T115=10 x28=10 114=11 36=11 60=11 Ab118=11 Ab14=11 T19=11 T20=11 x40=12 Ab28=13 Ab30=13 Ab70=13 Ab19=14
+4: T115 > T20 > Ab28
+7: Ab68 > Ab92 > x95 > x24
+error: road x40 T75 exists
+Ab50=2 Ab84=2 66=3 T108=3 Ab118=4 x60=4 x95=4 32=5 T102=5 x117=5 x24=5 x51=5 36=6 Ab30=6 Ab92=6 T75=6 x67=6 Ab14=7 T115=7 x35=7
+Ab14=1 Ab68=2 Ab118=4 x67=4 T75=5 114=6 Ab30=6 Ab50=6 Ab92=6 Ab97=6 T102=6 T23=6 T84=6 x35=6 66=7 T108=7 T115=7 x28=7 x95=7 Ab84=8 T20=8 T45=8 x24=8 x40=8 x60=8
+2: Ab84 > T108 > x60
+Ab118=2 x64=3 Ab50=4 66=5 Ab14=5 T115=5 60=6 Ab68=6 T20=6 T45=6 x117=7 114=8 36=8 Ab84=8 T75=8 Ab28=9 T108=9 x95=9 67=10 Ab70=10 Ab92=10 Ab97=10 T102=10 T84=10 x24=10 x35=10 x60=10 x67=10 32=11 Ab19=11 x28=11 x40=11 x51=11
+error: road Ab68 Ab97 is open
+5: Ab92 > x35 > x51 > x60
+error: road x35 T75 is open
+no route
+error: road x35 Ab70 is closed
+no route
+error: unknown town Ab14q
+10: Ab30 > Ab118 > Ab14 > Ab68 > Ab92
+10: x51 > x60 > T108 > x95 > Ab92 > Ab97
+5: T84 > x117 > 66
+no route
+6: 60 > Ab14 > Ab68 > Ab97
+error: no road Ab14 x67
+12: x40 > T75 > Ab14 > Ab118 > Ab30
+T108=1 x51=1 Ab84=2 32=3 x95=3 T102=4 T45=4 T75=4 x24=4 x67=4 Ab92=5 x117=5 114=6 Ab50=6 T23=6 T84=6 x35=6 66=7 x28=7 x40=7 60=8 67=8 Ab118=8 Ab14=8 T19=8 Ab68=9 Ab97=9 T115=9
+8: T84 > x117 > 66 > Ab50 > T45
+7: 66 > Ab50 > Ab118 > Ab14 > 60
+error: unknown town Ab22
+x95=1 x24=2 x67=2 Ab92=3 T108=3 x117=3 Ab84=4 T23=4 T84=4 x35=4 x60=4 32=5 66=5 T45=5 x28=5 x51=5 60=6 67=6 Ab50=6 T75=6 Ab14=7 Ab68=7 Ab97=7 T115=7
+32-T108 36-66 36-Ab19 Ab118-Ab30 Ab19-T8 T23-x67 T84-x28 x24-x95
+error: road x67 T84 is open
+66=3 Ab19=3 Ab50=4 x117=5 Ab118=6 T45=6 T8=7 x95=7
+error: road T75 x35 exists
+error: unknown town x50q
+0: x67
+x40=1 T75=4 T84=4 x35=4 Ab92=5 Ab97=5 x28=5 114=6 x67=6 T108=7 x117=7 x95=7 67=8 Ab14=8 Ab68=8 Ab84=8 T102=8 T23=8 x24=8 x60=8 32=9 60=9 66=9 T115=9 x51=9 Ab50=10 T20=10 T45=10 Ab118=11 36=12 Ab28=12 Ab30=13
+none
+6: x35 > Ab92 > x95 > T102 > x67
+11: Ab30 > Ab118 > Ab50 > T45 > Ab84 > T108 > x60 > x51
+no route
+network 34 70
+network 34 70
+error: road T75 T20 exists
+error: road T19 x40 exists
+6: x35 > Ab92 > x95 > T102 > x67
+no route
+error: road Ab28 T20 is open
+none
+error: no road x95 T115
+error: road Ab14 T75 is open
+3: T20 > Ab28
+error: road x35 x51 is closed
+11: Ab118 > T115 > 114 > T75 > x40
+no route
+error: road x67 105 is closed
+17: Ab19 > 36 > 66 > x117 > T84 > x67 > 60
+network 34 72
+error: road T108 x67 exists
+error: road x117 Ab92 is closed
+T108=1 x51=1 Ab84=2 32=3 x95=3 T102=4 T45=4 x24=4 Ab92=5 x117=5 Ab50=6 x35=6 x67=6 66=7 67=8 Ab118=8 T23=8 T84=8 Ab68=9 Ab97=9 T115=9 x28=9 36=10 60=10 Ab30=10 T19=10 T20=10 Ab14=11 x40=11 Ab28=12 T75=12 114=13 Ab19=13
+14: Ab19 > 36 > 66 > Ab50 > T45 > Ab84 > T108 > x60 > x51
+regions 5: 35/114 1/105 1/Ab70 1/x50 1/x64
+x60=1 T108=2 Ab84=3 32=4 x95=4 T102=5 T45=5 x24=5 Ab92=6 x117=6 Ab50=7 x35=7 x67=7 66=8 67=9 Ab118=9 T23=9 T84=9 Ab68=10 Ab97=10 T115=10 x28=10 36=11 60=11 Ab30=11 T19=11 T20=11 Ab14=12 x40=12 Ab28=13 T75=13 114=14 Ab19=14
+error: road 36 66 is open
+11: Ab97 > x40 > T19 > T84 > x67
+error: road x40 T19 exists
+no route
+error: road T84 x28 is open
+12: T20 > T115 > x117 > T84 > x67 > T23
+14: 36 > 66 > x117 > T84 > x67 > 60
+Ab92=1 x95=3 Ab68=4 T102=4 T19=4 x24=4 Ab97=5 T108=5 x117=5 x40=5
+error: road Ab14 60 exists
+13: Ab92 > x95 > x117 > T84 > x67 > 60
+3: Ab92 > x95 > x24
+none
+Ab84=1 x60=1 32=2 x51=2 x95=2 T102=3 T45=3 x24=3 Ab92=4 x117=4 Ab50=5 x35=5 66=6 67=7 T84=7 Ab68=8 Ab97=8 T115=8 x28=8 36=9 T19=9 T20=9 x67=9 x40=10
+error: road Ab68 Ab92 is open
+7: Ab14 > 60 > x67 > T23
+19: T8 > Ab19 > 36 > 66 > x117 > T84 > x67 > T23
+6: x95 > x117 > T115
+error: road Ab14 Ab118 is closed
+no route
+12: T20 > T115 > x117 > T84 > T19
+T115=1 Ab28=3 x117=5
+error: road x50 x95 exists
+114-T75 32-T108 36-66 36-Ab19 Ab118-Ab30 Ab19-T8 T102-x95 T23-x67 T84-x28 x24-x95
+Ab14=1 x67=4 T75=5 T23=6 T84=6 114=7 x28=7 x40=8
+4: x67 > 60
+network 33 73
+error: road Ab118 T115 exists
+Ab92=4 x35=4 x95=6 T102=7 x24=7 Ab97=8 T108=8 T19=8 x117=8 Ab84=9 x40=9 x60=9 32=10 66=10 T45=10 x51=10 67=11 Ab50=11 T84=11 T115=12 T75=12 x28=12 36=13 T20=13 x67=13 114=14
+error: road x40 66 is closed
+no route
+Ab30=2
+error: road T20 Ab28 exists
+9: T115 > x117 > T84 > x67
+16: x28 > T84 > x117 > 66 > 36 > Ab19 > T8
+regions 6: 33/114 2/Ab118 1/105 1/Ab70 1/x50 1/x64
+10: T45 > x95 > Ab92 > Ab68
+T108=2 Ab84=3 x60=3 x51=4 x95=4
+none
+network 33 74
+12: T23 > x67 > T84 > x117 > 66 > 36
+10: T23 > x67 > T84 > x117 > x95 > T102
+10: T19 > T84 > x67 > 60
+7: 67 > x117 > x95 > Ab92
+T108=1 T45=2 x60=2 32=3 x51=3 Ab50=4 66=5 x95=6 T102=7 x117=7 x24=7 36=8 Ab92=8 x35=9 67=10 T84=10 Ab19=11 x28=11 Ab68=12 Ab97=12 x67=12 T19=13 Ab28=14 T23=14 T75=14 x40=14 T8=15 114=16 60=16
+no route
+error: road 66 36 is open
+12: T20 > Ab28 > 67 > x117 > x95
+error: road Ab28 67 is open
+no route
+error: road T45 x95 exists
+60=1
+7: 60 > Ab14 > T75 > 114
+no route
+114-T75 32-T108 36-66 36-Ab19 67-Ab28 67-x117 Ab118-Ab30 Ab14-T75 Ab19-T8 Ab28-T20 Ab84-T108 Ab84-T45 Ab84-x51 T102-x95 T115-x117 T23-x67 T84-x28 x24-x95 x51-x60
+error: road T108 T75 is closed
+9: 66 > x117 > T84 > x67 > T23
+regions 6: 33/114 2/Ab118 1/105 1/Ab70 1/x50 1/x64
+network 33 77
+21: x51 > Ab84 > T45 > x95 > Ab92 > Ab68 > Ab14 > 114
+x51=1 Ab84=5 T108=6 T45=7 32=8 Ab50=9 66=10 x95=11 T102=12 x117=12 x24=12
+15: T8 > Ab19 > 36 > 66 > x117 > x95 > T102
+x40=1 T84=4 x35=4 Ab92=5 Ab97=5 x28=5 x67=6 x117=7 x95=7
+14: Ab28 > 67 > x117 > T84 > T19
+no route
+error: road T8 Ab19 exists
+error: road x35 Ab70 is closed
+error: no road Ab68 114
+error: unknown town Ab22
+7: 32 > T108 > Ab84 > x51
+error: road Ab118 T115 is closed
+5: T19 > x40 > Ab97
+14: T115 > x117 > 67 > Ab28 > T20
+network 31 72
+8: 36 > 66 > x117 > x95 > T102
+12: 32 > T108 > Ab84 > T45 > x95 > Ab92 > x35
+4: Ab28 > 67
+error: road T8 Ab19 is closed
+error: no road Ab68 Ab118
+error: road x117 66 exists
+20: 32 > T108 > Ab84 > T45 > x95 > Ab92 > x35 > T19 > T84
+no route
+15: x40 > T19 > x35 > Ab92 > x95 > x117 > 66 > 36
+none
+19: x40 > T19 > x35 > Ab92 > x95 > T45 > Ab84 > x51 > x60
+error: no road x40 67
+9: Ab92 > x95 > T45 > Ab50 > 66
+no route
+error: road Ab84 x51 exists
+no route
+8: x51 > Ab84 > T45 > Ab50
+error: no road Ab14 x95
+error: road x51 x60 exists
+error: road Ab68 T23 is closed
+21: T23 > x67 > 60 > Ab14 > Ab68 > x35 > Ab92 > x95 > T45 > Ab50
+no route
+no route
+no route
+error: unknown town Ab22
+error: road T84 x67 exists
+14: Ab92 > x95 > T45 > Ab84 > x51 > T8
+error: road T19 x40 is closed
+error: road x28 T84 is closed
+14: T8 > x51 > Ab84 > T45 > x95 > Ab92
+12: Ab92 > x95 > T45 > Ab84 > x51
+error: road T20 Ab28 is open
+error: road T20 Ab28 exists
+error: no road Ab84 Ab30
+9: Ab84 > T45 > x95 > Ab92 > x35
+66=3 Ab19=3 Ab50=4 T45=6 Ab84=8 T108=9 x95=10 32=11 T102=11 Ab92=12 x117=12 x51=12
+error: road x117 67 is open
+21: x60 > x51 > Ab84 > T45 > x95 > Ab92 > Ab97 > x40
+18: 114 > Ab14 > Ab68 > x35 > Ab92 > x95 > T45 > Ab50
+error: road Ab50 T45 is open
+no route
+error: road Ab50 Ab118 is closed
+no route
+error: road x51 Ab84 is open
+error: no road T102 x67
+no route
+no route
+no route
+12: x40 > Ab97 > Ab92 > x117
+error: no road Ab118 Ab68
+error: road Ab14 Ab68 exists
+error: road T84 x67 is open
+x117=3 Ab28=4 x95=5 T102=6 Ab92=7 T115=7 T20=7 x35=8 T45=9
+error: no road 67 x40
+error: road T84 x28 is closed
+T102=1 Ab92=2 x117=2 x35=3 T45=4 67=5 Ab50=6 Ab84=6 Ab97=6 T115=6 66=7 Ab68=7 T108=7 T19=7 Ab14=8 32=9 60=9 Ab28=9 36=10 x40=10 x51=10 x60=11 114=12 T20=12 T75=12 T8=12
+no route
+error: road 32 T108 is open
+5: x95 > x117 > 67
+0: 67
+error: no road x67 105
+no route
+16: T23 > x67 > 60 > Ab14 > Ab68 > x35 > T19
+no route
+none
+error: no road x117 66
+no route
+no route
+4: Ab84 > T45 > Ab50
+error: road x95 x117 is open
+Ab14=4 60=5 Ab68=5 T75=8 x67=9 T23=11 T84=11
+error: no road x67 T108
+error: road T84 x67 is open
+no route
+error: road x60 T108 exists
+5: Ab84 > T45 > Ab50 > 66
+regions 11: 21/36 4/114 4/60 2/32 2/Ab118 1/105 1/T20 1/x24 1/x28 1/x50 1/x64
+error: road Ab28 67 exists
+no route
+error: road Ab50 Ab118 exists
+no route
+no route
+3: x95 > Ab92 > x35
+no route
+no route
+none
+error: no road 66 x117
+15: Ab50 > T45 > x95 > x117 > 67 > Ab28
+error: no road 105 x67
+error: road Ab118 Ab14 is closed
+114-Ab14 32-T108 36-66 36-Ab19 60-x67 66-Ab50 67-Ab28 67-x117 Ab118-Ab30 Ab14-T75 Ab50-T45 Ab68-x35 Ab70-x35 Ab84-T45 Ab84-x51 Ab92-Ab97 Ab92-x35 Ab97-x40 T102-x95 T115-x117 T23-x67 T45-x95 T8-x51 T84-x67
+32=2
+no route
+no route
+error: road Ab30 Ab118 is open
+error: unknown town Ab22
+network 25 72
+3: x95 > Ab92 > x35
+error: road Ab118 T115 exists
+error: road Ab30 Ab118 is open
+no route
+114-Ab14 32-T108 36-66 36-Ab19 60-x67 66-Ab50 67-Ab28 67-x117 Ab118-Ab30 Ab14-T75 Ab50-T45 Ab68-x35 Ab70-x35 Ab84-T45 Ab84-x51 Ab92-Ab97 Ab92-x35 Ab97-x40 T115-x117 T23-x67 T45-x95 T8-x51 T84-x67
+error: no road Ab19 T8
+2: T45 > Ab84
+no route
+error: road Ab50 Ab118 is closed
+error: road x60 x51 is closed
+no route
+error: no road Ab118 Ab68
+no route
+error: unknown town x60q
+error: road T115 T75 is closed
+Ab84=2
+no route
+no route
+error: no road 105 x67
+no route
+no route
+Ab14=4 T75=8
+no route
+no route
+error: no road Ab118 Ab68
+error: road 36 Ab19 exists
+12: T20 > T75 > Ab14 > Ab68 > x35
+error: road Ab68 Ab14 exists
+no route
+error: road T108 Ab84 exists
+error: road x117 T84 is closed
+error: road x95 T108 exists
+none
+no route
+36=3 66=6 Ab50=7
+no route
+no route
+no route
+error: road Ab14 Ab118 is closed
+error: no road T20 T75
+regions 14: 16/114 5/60 4/36 2/32 2/Ab118 2/T8 1/105 1/T102 1/T19 1/T20 1/x24 1/x50 1/x60 1/x64
+114-Ab14 32-T108 36-66 36-Ab19 60-x67 66-Ab50 67-Ab28 67-x117 Ab118-Ab30 Ab14-Ab68 Ab14-T75 Ab68-x35 Ab70-x35 Ab84-T45 Ab92-Ab97 Ab92-x117 Ab92-x35 Ab97-x40 T115-x117 T23-x67 T45-x95 T8-x51 T84-x28 T84-x67 x117-x95
+network 25 70

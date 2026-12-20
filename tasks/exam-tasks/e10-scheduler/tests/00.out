@@ -1,0 +1,10 @@
+7 low: done
+12 mid ended
+14 low ended
+14 high ended
+20 late killed
+low 14 8 6 0 3
+mid 12 5 5 0 2
+high 14 1 0 10 3
+late 20 0 0 0 1
+core 0 14

@@ -1,0 +1,7 @@
+fn main() {
+    let lines = read_lines()
+    let a = big(lines[0].strip())
+    let b = big(lines[1].strip())
+    let p = a * b
+    print(str(p))
+}

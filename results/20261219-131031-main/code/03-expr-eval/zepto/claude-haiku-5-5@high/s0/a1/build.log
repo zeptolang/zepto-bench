@@ -1,0 +1,4 @@
+main.zepto:36:1: error: statements must be inside a function
+    impl_placeholder_never_used = 0
+    ^
+    help: put it inside `fn main() { ... }`

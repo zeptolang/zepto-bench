@@ -1,0 +1,10 @@
+file x 1
+patch
+patch
+--- x
++++ x
+@@ -1,2 +1,2 @@
+ a
+-b
++c
+ 

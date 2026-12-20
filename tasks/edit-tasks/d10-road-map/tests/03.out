@@ -1,0 +1,13 @@
+2: s > a > t
+2: s > a > t
+2: s > b > t
+no route
+3: s > b > t > z
+no route
+3: s > a > t > z
+3: z > t > a > s
+100: s > z
+100: s > z
+no route
+no route
+2: u > t > b

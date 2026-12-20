@@ -1,0 +1,26 @@
+open a 5
+open b 5
+open c 5
+killed d
+reject d duplicate
+trade e a 5 10
+trade e b 5 11
+open f 5
+reject g would trade
+open g 1
+trade f h 5 11
+trade g h 1 11
+expired h 3
+open i 3
+reject i duplicate
+expired A 2
+S 12 5 1
+S 5 3 1
+B -
+trade z i 3 5
+trade z c 5 12
+expired z 92
+order h cancelled filled 6 remaining 0
+order z cancelled filled 8 remaining 0
+order d cancelled filled 0 remaining 0
+trades 6 volume 24 notional 246 last 12 vwap 10.2500

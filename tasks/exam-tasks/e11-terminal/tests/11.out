@@ -1,0 +1,23 @@
+cursor 8 0 visible
+bells 6
+history 9
+|a         |
+|         .|
+|fc geh bda|
+|          |
+|          |
+| ?25h     |
+|\ 5hafgha |
+|fg ddb h.f|
+|a de word |
+screen
+|\ mthe.g  |
+|          |
+|          |
+|          |
+styles
+0 0-2: fg=1 bg=0
+0 8-9: bg=0
+1 0-9: bg=0
+2 0-9: bg=0
+3 0-9: bg=0

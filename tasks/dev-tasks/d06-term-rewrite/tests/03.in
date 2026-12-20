@@ -1,0 +1,21 @@
+match a a
+match a b
+match () ()
+match (?*a) ()
+match (?*a) a
+match ?a (x (y))
+match (?a ?a) (b b)
+match (?a ?a) (b c)
+match (?a ?a) ((b c) (b  c))
+match ((?*r) (?*r)) ((1 2) (1 2))
+match ((?*r) (?*r)) ((1 2) (1 2 3))
+match (?x ?*x) (1 2 3)
+match (?a ?b ?*c) (1)
+match (?a ?b ?*c) (1 2)
+match (?b ?a ?*b ) (1 2 () (()))
+match (?a10 ?a9 ?a ?*z ) (p q r s)
+match (f (g ?x) ?x) (f (g (h)) (h))
+match (f (g ?x) ?x) (f (g (h)) h)
+match 1 01
+match (a) a
+match a (a)

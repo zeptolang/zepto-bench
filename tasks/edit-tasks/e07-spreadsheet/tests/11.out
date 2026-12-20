@@ -1,0 +1,216 @@
+(empty)
+(empty)
+(empty)
+(empty)
+(empty)
+(empty)
+(empty)
+(empty)
+error: bad formula
+|||
+|||
+|||
+|||
+|||
+|FALSE||31
+(empty)
+error: bad formula
+(empty)
+(empty)
+FALSE
+(empty)
+(empty)
+(empty)
+error: bad formula
+|||
+84|||84
+|||1.5
+|||
+|FALSE||1
+|||
+
+
+=MAX(C5:A$1)
+(empty)
+FALSE
+|#CYCLE!||
+84|||0
+|||
+|1||
+|#DIV/0!||-TRUE
+|FALSE||1
+=C2/FALSE+SUM(1)
+|#CYCLE!||
+84|||0
+|||
+|1|40|
+|#DIV/0!||-TRUE
+|FALSE||#REF!
+error: bad formula
+-TRUE
+84
+(empty)
+#REF!
+(empty)
+84|||0
+|||1
+|1|40|
+|||#REF!
+|||
+|||
+=B2
+(empty)
+(empty)
+error: bad formula
+84
+1
+(empty)
+1
+(empty)
+error: bad formula
+error: bad formula
+error: bad formula
+40
+=NOT((A5))
+40
+(empty)
+84|||0
+|||1
+1|FALSE|40|1
+|||
+67|15|#CYCLE!|#REF!
+|||
+#REF!
+(empty)
+=B2
+#CYCLE!
+1
+0
+90
+40
+90
+(empty)
+(empty)
+58
+40
+36
+error: bad formula
+TRUE1
+-9
+error: bad formula
+TRUE1
+error: bad formula
+(empty)
+FALSE
+84|total sum|#REF!|TRUE1
+|||FALSE
+#REF!|36|40|#REF!
+-9|36|#VALUE!|
+|-9||56
+||TRUE|
+TRUE1
+(empty)
+#REF!
+84
+TRUE1
+error: bad formula
+40
+#REF!
+=$D6
+-2
+TRUE
+-9
+(empty)
+84|total sum|#REF!|7
+||TRUE1|-2
+-9|TRUE|#VALUE!|
+FALSE|TRUE|TRUE|#VALUE!
+|0|TRUE|
+|||
+(empty)
+(empty)
+84|total sum|#REF!|7
+||TRUE1|-2
+-9|TRUE|#VALUE!|
+FALSE|TRUE|-20|#VALUE!
+||TRUE|
+|||
+(empty)
+total sum
+#VALUE!
+TRUE
+=(($B1>24)>39)
+=(($B1>24)>39)
+(empty)
+
+84|total sum|#REF!|19
+|TRUE|FALSE|
+|||
+FALSE|TRUE|-20|#VALUE!
+|#REF!|#REF!|
+|||
+84|total sum|#REF!|19
+|TRUE|FALSE|
+|||
+FALSE|TRUE|-20|#VALUE!
+|#REF!|#REF!|
+|||
+(empty)
+84|total sum|#REF!|19
+|TRUE|FALSE|
+0|||
+|#REF!|#REF!|
+|||
+|||
+(empty)
+(empty)
+error: bad formula
+TRUE
+0
+error: bad formula
+(empty)
+(empty)
+error: bad formula
+FALSE
+(empty)
+TRUE
+TRUE
+error: bad formula
+(empty)
+error: bad formula
+error: bad formula
+(empty)
+(empty)
+=(FALSE>(TRUE<>#REF!))
+(empty)
+FALSE
+TRUE|2||
+0|#VALUE!|#REF!|
+|#REF!||
+|2||
+|||
+|||
+#REF!|2||
+0|#VALUE!|#REF!|
+|#REF!||
+|||
+|||
+|||
+(empty)
+(empty)
+(empty)
+(empty)
+(empty)
+0|#VALUE!|#REF!|
+-11|#REF!||
+|||1.5
+||#REF!|
+|||
+|0||
+1.5
+0|#VALUE!|#REF!|
+-11|#REF!||
+|||1.5
+|#VALUE!||
+|0||
+|||

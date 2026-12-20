@@ -1,0 +1,50 @@
+file p 2
+1
+2
+file q 1 open
+q
+patch
+--- p
++++ p
+@@ -1 +1,2 @@
+-1
++A
+\ No newline at end of file
++B
+\ No newline at end of file
+@@ -9 +9 @@
+-9
++8
+--- p
++++ p
+@@ -1,2 +1,2 @@
+ A
+-B
++C
+@@ -2 +2 @@
+-2
++2
+\ No newline at end of file
+--- q
++++ q2
+@@ -1 +1,2 @@
+ q
+\ No newline at end of file
++r
+\ No newline at end of file
+--- /dev/null
++++ one
+@@ -0,0 +1 @@
++
+\ No newline at end of file
+--- q2
++++ /dev/null
+@@ -1 +0,0 @@
+-q
+@@ -2 +0,0 @@
+-r
+--- one
++++ /dev/null
+@@ -1 +0,0 @@
+-
+\ No newline at end of file

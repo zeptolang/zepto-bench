@@ -1,0 +1,382 @@
+120 80
+...............sssssssss................................................................................................
+...............sss......................................................................................................
+sssssssssssssssssssssssssssss..................................000000000...............................qqqqqqqqqqqqqqqqq
+sssssssssss....sssssssssssssss.................................0.......................................qqqqqqqqqqqqqqqqq
+s..............sssssssssssssssssssssssssssssssssssssrrrrrrrrrrr000000000000000000000000000000..........qqqqq..........rr
+ssssssssssssssssssssssssssssssssssssssssssssssssrrrrrrrrrrrrrrr0000ssssssssssssssssssssssss0...........qqqqqqqqqqqqqqqrr
+sssssssssss....sssssssssssssssssssssssssssssssrrrrrrrrrrrrrrrrr0rrrssssssssssss........................qqqqqqqqqqqqqqqrr
+sssssssssssssssssssssssssssssssss.............rrrrrrrrrrrr.....0000ssssssss0000000000000000000000......qqqqqqqqqqqqqqqrr
+...............sssssssssssssssss..............rrrrrrrrrrrrrrrrr00rrsssssssssssssssssssssssssssssss.....qqq..........ssrr
+..............................................rrrrrrr..........0000sssssssssssssssssssssssss...........qqqqqqqqqqqqqssss
+....qqqqqqqqqqqqqqqqqqqqqq....................rrrrrrrrrrrrr....0000ssssssssssssssssssssssss............qqqqqqqqqqqqqssss
+....qqqqqqqqqqqqqqqqqqq.......................rrrrrrrrrrrrrrrrr0000sssssssssssssssssssssssssssssssssssssssqqqqqqqqqqssss
+....qqqqqqqqqqqqqqqqq.........................rrrrrrrrrrrrrrrrr0000sssssssssr00000000000000000rrrrrrrrrrrrrrrrrrrrrrssss
+....qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqq..........................0000sssssss00000000000000000000rrrrrrrrrrrrrrrr......ssss
+...............................................................0000ssssssssssssssssssssss00000rrrrrrrrrrrrrrrr......ssss
+...............................................................0000sssssssssssssssssssss000000rrrrrrrrrrr...........ssss
+...............................................................00000000000000000..............rrrrrrrrrrrrrrrrrrrrrrssss
+...............................................................00..rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr..........ssss
+........000000000000000000000..................................0000000000000000000000000000000rrrrrrr00...............rr
+........000000............000000000000000000000000000..........00000000000000000000rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr.rr
+........0000..............000000000000000000rrrrrrrrrrr0000000.0000000000000000000000000000000rrr00000..................
+........0000..............0000000.ssssssssssrrrrrrrrrrrrrrrrrssssssrrrrrrrrrrrr00000000000000000000000000000000.........
+........000000000000000000000000000000000000rrrrrrrrrrrrrr.........rrrrrrrrrrrrrrrrr0...................................
+........000000000.........000000000000000000rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr...................
+........0000000000................ssssssssssr......................rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrppppppppppp....
+........00000000000000000000......ssssssssssrrrrrrrr...............rrrrrrrrrrrrrrrrrrrrrrrrrrrrrr..ppppppppppppppppppp..
+........000.......................ssssssssssrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr00pppppppppp00.........
+........0000000000................sss.......rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr000000000000ppppppppppppppppp....
+........00000000000000000000000000000000000000sssssssssssssssssssssrrrrrrrr000000000000000000000000ppppppppppp..........
+........00000000..................ssssssssss.......................rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrpppppppppppppppppp
+........00000000000000000000000000000000000000sssssssssssssssssss..rrrrrrrrr00000000000000000000000ppppppppppppppppppppp
+........0000000000000000000000....sssssssssssss....................rrrrrrrrrrrrrrrrrrrrrrrrrrrr....ppppp................
+........000000000000000000........ssssssssssssssssssssssssssssssss.rrrrrrrrrrrr....................qqqqqqqqqqqqqqqpppp..
+........00000000000000000000000000000000...........................rrrrrrrrrrrrrrrrrrrrrrr.........qqqqqqqqqqqqqqqqqqqqq
+........00000000000000000000000...ssssssssssssssssssssssssss.......rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrqqsspppppppssssssssss
+........0000000000000000000000000000000000000000ssssssssssssssssss.rrrrrrrrrrrrrr...............s..qqqqqqqqqqqqqqqqqqqqp
+..................................sssssssssssssssssssssssssssssssssrrrrrrrrrrrrrrrrrrrsssssssssssssqqqqqqqqqqqqqqqqqqqqq
+.........................................pppppp...........................sssssss...............sssqqqqqqqqqqqqqqqqqqqqq
+................0000000000000000000000000p000.............................sssss.................sssqqqqqqqqqqqqqqqqqqqqq
+................0000000000000000000000000ppppp0000rrrrrrrrrr..............sssssssssssssssssssss.sssqqqqqqqqqqqqqqqqqqqqq
+................000000000.......rrrrrrrrrppppppppppppppppppp..............sssssssssssssssssssssssssqqqqqqqqqqqqqqqqppppp
+................0000000000000000000000000ppppppppppppppppppppppppppppppppppssssssssssssssssssssssssqqqqqqqqqqqqqqqqqqqqq
+................0000000000000000000000000ppppppppppppppppppppppppppppppppppppppppssssssssssssssssssqqqqqqqqqqqqqqqqppppp
+................0000000000000000000000000ppppppppppppppppppppppppppppppp..sssssssssssssssssssssssssqqqqqqqqppppppppsssss
+................0000000000000000000000000ppppppppppppppppppppppppppppppppppppppssssssssssssspppppppqqqqqqqqqqqqqqqqqqqqq
+................0000000000000000000000000ppppppppppppppppppppppppppppppppppppssssssssssssssssssssssssssssssssssssssss...
+................0000000000000000.........pppppppppppppppppppp.............sssssssssssssssssssssssssssssssssssssssss.....
+................0000000000...ppppppppppppppppppppppppppp..................ssssssssssssssssssssssssssssssssssssssssssssss
+................0000000000000000000000000pppppppp000000...................sss...........................................
+................000000000000000000000....pppppppppppppppppppppppppppp.....sssssssrrrrrrrrrrrrrrrrrrrrrrrrrrr..........00
+................000000000000000000000000000000000000......................sssssssrrrrrrrrrrrrrrrrrrrrrrrrrrssss.......00
+.............................pppppppppppppp0000000000000000000............sssssssrrrrrrssssssssssssssssssssssssss.....00
+.............................ppppppppppppppppppp00000000000000000000000000sssssssrrrrrrrrrrrrrrr......................00
+.............................pppppp000...........................................rrrrrrrrrr...........................00
+.............................pppppppppppppppppppppppp............................rrrrrrrrr............................00
+.............................pppppppppppppp0.....................................rrrr.................................00
+...................................00000000000000000000..........................rrrrr................................00
+...................................0ppppppppppppppppppppppp0000000000000000......rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr......00
+...................................0ppppppppppppppppp............................rrrrr...................000000000....00
+...................................0pppppppppppppppppppp.........................rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr0000000
+...................................0pppppppppppppp00000..........................rppppppppppppppppppppppp000000000000000
+...................................0pppppppppppppppppppppppppppp0000.............rpppprrrrrrrrr..........000000000000000
+...................................0ppppppppppppppppp00000000000000000000........rpppppppppppppp.........000000000000000
+...................................0ppppppppppppppppppppp........................rprrrrrrrrrrrrrrrrrrrrrrrr0000000000000
+....ss.............................0pppppppppppppppp.............................rpppppppppppppppppppppprrrrrrrrrrr00000
+....ssssssssssssssssssssss.........0pppppppppppppppppppppppppp000000.............rpppppppppppppppppppppppppppppp00000000
+....sssssssssssssssssssssssssssssssspppppppppppppppppppppp0000...................rppppppppppppppppppppppppppprrrrrrrrr00
+....ssssssssssssssssssssssssssss...0ppppppppppppp000000q00000000.................rppppppppppppppppppppppppppppp000000000
+....ssss...........................0ppppppppppppppppppppppppppp...................pppppppppppppppppppp...000000000000000
+....ssssssssssssssss...............0ppppppppppppppppppppppppppppppppppppq.........ppppppppppppp..........000000000000000
+....sssssssssssssssssssssssssssssssspppppppppppppppppppppppppppppppppp............pppppppppppppppppppp...000000000000...
+....ssssssssssss....................ppppppppppppppppppppppppppppppppppppppppqqqqqqpppppppppppppppppppppppppppppp........
+....ssssssss........................pppppppppppppp.....qqqqqqqqqqqqqqqqqqqqqqqqqqqpppppppppppppppppppppppppppppppp000000
+....................................ppppppppppppppppppppppppppppppp...............pppppppppppppppppppppppppp...000000000
+....................................ppppppp............qq.........................pppppppppp...................000000000
+....................................pppppppppppppppppppppppppppppppp..............ppppppppppppppppp............0000000..
+....................................pppppppppppppppp...qqqq.......................pppppppppppppppppppppppppppp.qqq00000.
+....................................ppppppppppppppppppppppppppqqqqqqqqqqqqqqqqqqqqpppppppppppppppppppppppppppppppppppppp
+....................................pppppppppppppp.....qqqqqqqqqqqqqqqqqqqqqqqqqqqppppppppppp..................qqqqqqqqq
+....................................pp.................qqqqqqqqqqqqqqqqqqq........pp....................0000000000000000
+stamp 10 17
+fill 4 17 0
+stamp 86 76
+fill 35 60 r
+flip h
+count 0
+flip v
+stamp 10 61
+rotate 270
+flip h
+count .
+crop 11 0 70 79
+copy
+crop 9 3 66 78
+stamp 58 47
+crop 9 2 20 84
+count 0
+stamp 9 37
+trim
+crop 0 5 44 77
+rotate 270
+fill 68 41 0
+crop 11 1 75 53
+crop 3 15 34 62
+copy
+count p
+scale 2
+fill 21 8 p
+rotate 90
+scale 2
+crop 0 13 82 67
+fill 1 11 .
+stamp 45 1
+scale 2
+flip v
+rotate 90
+scale 2
+rotate 270
+rotate 90
+count q
+crop 8 5 5 79
+rotate 180
+fill 83 37 p
+crop 12 3 55 62
+crop 4 1 36 66
+fill 57 75 s
+crop 13 10 70 51
+flip h
+copy
+count q
+stamp 83 32
+count s
+fill 47 52 0
+scale 1
+rotate 180
+rotate 90
+stamp 12 61
+trim
+count 0
+rotate 90
+trim
+stamp 23 82
+crop 11 12 76 90
+crop 14 11 41 57
+rotate 180
+scale 2
+count q
+count p
+stamp 36 32
+rotate 180
+crop 8 5 62 53
+fill 71 7 q
+trim
+flip v
+trim
+count r
+trim
+fill 23 70 0
+fill 78 89 r
+trim
+count .
+flip v
+fill 72 21 r
+flip h
+fill 41 0 s
+crop 7 10 81 57
+fill 67 24 s
+count r
+flip v
+count q
+fill 47 17 r
+crop 12 9 21 86
+flip h
+stamp 53 25
+fill 65 25 r
+flip h
+fill 66 2 .
+crop 7 10 50 68
+count .
+rotate 180
+fill 74 65 0
+rotate 90
+trim
+rotate 180
+trim
+count r
+flip h
+count p
+count q
+fill 66 54 q
+stamp 0 2
+rotate 180
+rotate 180
+stamp 71 23
+rotate 270
+count 0
+trim
+rotate 270
+flip h
+trim
+crop 5 6 64 76
+count s
+stamp 36 43
+copy
+scale 1
+rotate 270
+fill 62 6 q
+stamp 61 49
+fill 78 24 p
+crop 10 10 41 75
+crop 13 4 88 59
+crop 11 1 71 63
+flip v
+flip v
+flip v
+fill 43 41 s
+count 0
+flip h
+rotate 90
+stamp 5 6
+fill 15 71 r
+stamp 28 6
+copy
+fill 22 7 0
+count q
+fill 42 10 r
+count q
+stamp 19 68
+stamp 43 71
+rotate 270
+crop 5 13 43 75
+stamp 75 57
+fill 53 89 q
+count .
+flip h
+flip v
+rotate 180
+flip v
+fill 28 9 0
+flip h
+count r
+fill 45 77 p
+fill 41 73 .
+rotate 270
+crop 14 9 41 61
+rotate 180
+rotate 180
+count 0
+flip v
+fill 64 50 s
+trim
+rotate 90
+flip v
+scale 3
+fill 36 57 p
+count s
+stamp 33 87
+flip v
+count 0
+flip h
+count p
+fill 49 32 .
+count s
+flip v
+fill 36 57 0
+rotate 180
+stamp 36 89
+stamp 7 81
+crop 2 8 56 49
+crop 12 5 70 56
+flip h
+fill 31 39 r
+rotate 90
+count r
+count p
+count s
+flip h
+rotate 90
+count .
+scale 2
+stamp 13 52
+crop 14 1 26 74
+rotate 180
+flip v
+count p
+trim
+rotate 180
+trim
+fill 69 82 p
+crop 5 0 48 62
+fill 88 43 0
+fill 75 53 .
+rotate 180
+fill 67 84 p
+count p
+flip v
+rotate 270
+fill 36 39 q
+count .
+stamp 51 38
+count q
+rotate 180
+trim
+scale 1
+rotate 90
+crop 10 2 56 63
+rotate 270
+fill 76 41 s
+fill 32 46 .
+stamp 12 82
+fill 42 4 q
+flip v
+rotate 180
+scale 1
+fill 61 76 s
+copy
+crop 6 1 71 75
+scale 2
+count q
+rotate 270
+rotate 270
+fill 8 67 0
+rotate 270
+count .
+fill 66 66 s
+fill 62 52 .
+fill 6 10 q
+fill 18 87 p
+scale 1
+flip h
+rotate 270
+fill 23 16 .
+flip v
+stamp 56 86
+crop 4 11 87 74
+count p
+rotate 180
+rotate 180
+stamp 15 34
+stamp 74 76
+flip v
+stamp 27 48
+fill 36 65 s
+flip v
+flip h
+rotate 270
+stamp 58 43
+flip h
+crop 1 7 50 88
+stamp 25 89
+copy
+stamp 53 84
+scale 2
+flip v
+crop 8 9 81 49
+rotate 90
+fill 42 38 .
+rotate 270
+rotate 90
+count r
+rotate 270
+rotate 180
+count 0
+fill 29 4 .
+scale 3
+crop 10 12 16 65
+count .
+copy
+stamp 84 56
+trim
+stamp 48 56
+rotate 90
+fill 41 37 r
+flip v
+crop 15 10 77 71
+flip v
+rotate 90
+count r
+fill 82 1 p
+stamp 6 26
+print

@@ -1,0 +1,14 @@
+sell a 1 50
+buy b 1 50
+stopbuy c 5 50
+sell d 10 60
+stopbuy e 5 51
+stopsell f 5 49
+buy g 5 40
+buy h 1 60
+stopsell i 1 60
+stats
+book 1
+stopbuy j 2 40
+stats
+order f

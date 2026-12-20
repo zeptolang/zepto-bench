@@ -1,0 +1,17 @@
+screen 30 9
+col border id=main
+  row gap=2 align=center
+    text id=title "Report"
+    text grow=1 align=end "page 1\nof 12"
+  row grow=1 gap=1 id=body
+    col border grow=1 max=9
+      text "a rather long line"
+    col border grow=3 align=end justify=between id=list
+      text "one"
+      text "two"
+      row border h=1 w=3 id=tiny
+screen 12 3
+row justify=center gap=1
+  text id=a "abcdefgh"
+  text id=b "ABCDEF"
+  text id=c min=3 "xyz"

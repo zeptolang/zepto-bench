@@ -1,0 +1,138 @@
+modify doc/f0.txt
+hunk 1 ok
+modify A/f1.txt
+hunk 1 ok fuzz 1
+hunk 2 ok offset -1 fuzz 2
+modify doc/f2.txt
+hunk 1 failed
+modify doc/f3.txt
+hunk 1 failed
+modify doc/f4.txt
+hunk 1 ok offset 1
+hunk 2 ok offset -1 fuzz 2
+rename src/f5.txt src/f5.txt.new
+hunk 1 failed
+modify A/f6.txt
+hunk 1 failed
+rename A/f7.txt A/f7.txt.new
+hunk 1 failed
+modify doc/f8.txt
+hunk 1 failed
+rename doc/f9.txt doc/f9.txt.new
+hunk 1 failed
+file A/f1.txt 9 open
+} delta end
+end if
+begin @@ loop
+
+begin if
+-- if
+-- end
+y=2 {
+return
+file A/f6.txt 8
+beta delta
+{ alpha
+begin {
+return return y=2
+
+{ -- begin
+return
+else } alpha
+file A/f7.txt.new 11 open
+++ beta
+@@ { delta
+end loop y=2
+
+beta delta gamma
+beta ++
+x=1 if alpha
+
+x=1
+beta --
+y=2
+file doc/f0.txt 11
+else ++ @@
+@@ delta
+return alpha
+if
+alpha ++ --
+else
+@@ begin
+-- x=1 x=1
+{ beta loop
+beta
+-- beta
+file doc/f2.txt 8 open
+begin
+delta
+loop else
+@@ beta }
+begin @@ {
+loop ++
+return
+end end
+file doc/f3.txt 13 open
+x=1 x=1
+if
+gamma
+else @@ y=2
+x=1 ++ @@
+} }
+delta
+begin return else
+alpha gamma
+loop x=1 gamma
+x=1 alpha
+y=2 beta gamma
+else end }
+file doc/f4.txt 7
+alpha loop if
+end
+delta x=1 }
+loop
+alpha begin loop
+
+{ @@ --
+file doc/f8.txt 14 open
+x=1 loop alpha
+} alpha
+x=1 gamma beta
+} alpha ++
+++ delta return
+loop {
+++ beta {
+else x=1
+delta -- if
+} return beta
+else begin begin
+delta x=1 delta
+else
+++
+file doc/f9.txt.new 13
+++ } if
+beta
+gamma
+delta
+else loop end
+else beta end
+gamma
+else
+loop
+begin @@
+delta ++ y=2
+end loop
+-- } end
+file src/f5.txt.new 12
+{ delta beta
+loop end gamma
+gamma alpha
+{ @@ end
+else delta {
+++ { begin
+} } loop
+alpha delta
+}
+x=1 x=1
+}
+beta --

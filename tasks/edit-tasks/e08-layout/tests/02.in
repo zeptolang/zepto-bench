@@ -1,0 +1,22 @@
+screen 20 1
+row gap=1
+  text id=a "aaaaaaaaaa"
+  text id=b "bbbbbbbbbbbb"
+  text id=c "cccc"
+  text id=d w=3 "dddd"
+screen 9 1
+row
+  text id=a min=6 "aaaaaaaaaa"
+  text id=b "bbbbbbbbbbbb"
+  text id=c min=5 "cccc"
+  text id=d w=5 "dddd"
+screen 4 3
+col gap=2
+  text id=a "a\na"
+  text id=b "b\nb"
+  text id=c "c\nc"
+screen 5 1
+row
+  text id=a w=4 "aaaaa"
+  text id=b w=4 "bbbbb"
+  text id=c "ccc"

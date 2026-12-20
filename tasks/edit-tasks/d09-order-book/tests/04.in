@@ -1,0 +1,8 @@
+sell a 999999999 1000000000000
+buy b 9000000 market
+stats
+buy c 222336 1000000000000
+stats
+buy d 1 1
+sell e 1 1
+stats

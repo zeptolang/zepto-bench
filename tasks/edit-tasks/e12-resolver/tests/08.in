@@ -1,0 +1,25 @@
+publish a 1.0.0 z?@*
+publish a1 1.0.0 z@*
+publish a_ 1.0.0 z?@^1.0.0
+publish z 1.0.0 a?@* a1?@*
+publish z 2.0.0 a?@<1.0.0
+require a *
+require a_ *
+resolve
+list
+require a1 *
+resolve
+list
+drop a1
+list
+upgrade
+list
+drop a_
+require z *
+upgrade
+list
+drop a
+drop z
+list
+resolve
+list

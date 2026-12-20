@@ -1,0 +1,51 @@
+error: road Ab5 Ab0 exists
+error: road Ab23 20 exists
+error: road 20 Ab5 exists
+error: road x7 20 exists
+3: Ab23 > 20 > T3 > Ab0
+0: 14
+x7=1 Ab0=2 Ab23=2 17=3 20=3 T3=3 14=6
+no route
+5: Ab0 > Ab5 > 20
+4: Ab0 > 17 > 14
+3: Ab23 > x7 > 20
+2: 17 > Ab0 > T3
+x7=1 Ab5=2 20=3
+Ab23=1 Ab5=1 20=2 17=3 Ab0=3 T3=3 14=6
+0: x7
+3: 20 > x7 > Ab5
+no route
+error: road 20 T3 exists
+0: Ab0
+4: Ab23 > x7 > 17
+1: 17 > Ab0
+error: road Ab5 20 exists
+error: road Ab5 20 is closed
+2: Ab0 > Ab5
+error: road Ab23 x7 is closed
+no route
+1: 17 > Ab0
+17=3
+error: road 20 Ab5 exists
+network 6 10
+error: road T3 Ab0 is open
+3: Ab5 > Ab0 > T3
+network 6 10
+error: road 17 x7 is open
+regions 2: 7/14 1/Ab23
+T3=1 Ab0=2 x7=2 17=3 Ab5=4 14=6
+14-17 Ab0-Ab5
+17=3 Ab0=4 T3=5 20=6 Ab5=6 x7=6
+error: road Ab23 20 is closed
+4: 20 > T3 > Ab0 > Ab5
+error: no road 20 Ab5
+no route
+20=1 Ab0=1 17=2 Ab5=3 x7=3 14=5
+error: road Ab0 17 exists
+17=1 T3=1 20=2 Ab5=2 x7=4
+error: road x7 Ab23 exists
+3: Ab5 > Ab0 > T3
+3: x7 > 17
+regions 3: 6/17 1/14 1/Ab23
+Ab0-Ab5
+network 5 7

@@ -1,0 +1,22 @@
+road a b 5
+road b a 6
+road a b 5 toll
+close b a
+close a b
+road b a 1
+route a b
+regions
+network
+critical
+open b a
+open b a
+remove b a
+remove b a
+open a b
+close a z
+remove z a
+route a b
+road b a 1 toll
+route a b
+route a b 0
+route b a 1

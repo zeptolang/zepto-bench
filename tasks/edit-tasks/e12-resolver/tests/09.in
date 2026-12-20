@@ -1,0 +1,67 @@
+publish q4 0.0.0-rc.1
+publish q4 1.2.0
+publish lib3 1.2.1 q4?@>=0.0.0-rc.1,<1.2.0
+publish q2 1.2.1-rc.0 lib3@~1.2.1||^1.2.1
+publish q2 0.0.1-rc.2 z_1?@>=0.0.0 q4?@>=0.0.0||^0.0.0-rc.1
+publish q2 1.0.2 q4@* z_0@^1.0.0||=1.2.1
+publish z_1 0.2.1 q2@^0.0.1-rc.2||^1.0.0 lib3?@<=1.2.1
+publish z_0 1.0.0 z_1@>=0.0.0||<=0.2.1 lib3?@>=1.2.1||>=0.0.0
+require q2 >=0.0.0||^1.2.1-rc.0
+resolve
+list
+publish lib3 0.1.1
+yank q4 0.0.0-rc.1
+publish q4 1.0.2-rc.10
+resolve
+drop z_0
+publish q2 1.0.0 z_1?@*
+yank lib3 0.1.1
+yank z_1 0.2.1
+resolve
+yank lib3 1.2.1
+resolve
+list
+publish z_1 1.2.0 q4@* q2@>=1.0.1||>1.0.0,<=1.2.1-rc.0
+publish lib3 1.0.1 q4@>=0.0.0
+require z_1 ^1.2.0
+drop z_0
+resolve
+list
+drop z_1
+yank lib3 1.0.1
+publish z_1 0.1.0
+resolve
+publish q2 1.1.0 lib3?@>=0.1.1,<1.0.1 q4?@*,!=1.2.0||~1.0.2-rc.10
+upgrade
+list
+yank z_0 1.0.0
+require z_0 ^1.0.0
+publish z_1 1.0.1 lib3@>0.1.1,<1.2.1
+resolve
+yank z_0 1.0.0
+resolve
+publish z_0 0.0.1
+require z_1 ~1.0.1
+upgrade
+publish q4 1.2.1-rc.2 z_1?@*
+require z_0 >0.0.1,<1.0.0||^0.0.1
+resolve
+yank z_1 0.1.2-alpha.10
+yank q2 1.0.0
+yank lib3 0.1.1
+require z_1 >=0.0.0
+resolve
+yank z_1 0.1.0
+yank lib3 0.1.1
+upgrade
+yank z_1 1.0.0-alpha.0
+upgrade
+list
+require q2 *||*
+require q2 *||*,!=0.0.1-rc.2
+require q2 ^1.2.1-rc.0
+publish q2 1.1.2-rc.10 lib3?@^1.2.1
+upgrade
+publish q2 1.0.2-beta.1 lib3@>=0.1.1,<1.2.1||*,!=1.2.1 q4?@>=1.2.0
+publish q2 1.0.1 z_1@~0.1.0 q4?@^1.2.1-rc.2 z_0?@>=0.0.0
+resolve

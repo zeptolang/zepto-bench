@@ -1,0 +1,45 @@
+const LIMIT 3000
+const STEP1 7
+const STEP2 11
+const SUM 200
+const I 201
+loop: load I
+ push LIMIT
+ lt
+ jz done
+ load I
+ push STEP1
+ mod
+ jz hit
+ load I
+ push STEP2
+ mod
+ jnz next
+hit: const unused 1
+ load I
+ load SUM
+ add
+ store SUM
+ push 1
+ load I
+ push STEP1
+ mod
+ storei
+next: load I
+ push 1
+ add
+ store I
+ jmp loop
+done: const NL 10
+ load SUM
+ print
+ push STEP2
+ push STEP1
+ sub
+ print
+ push NL
+ emit
+ push NL
+ push LIMIT
+ emit
+---

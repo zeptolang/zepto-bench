@@ -1,0 +1,2 @@
+6 6
+1\r\n2\r\n3\r\n4\r\n5\r\n6\e[2;4r\e[4;1H\nA\nB\e[6;1H\nC\e[5;1H\e[9A<\e[1;2H\e[9B>\e[6;3H\e[L\e[M#\e[3;3H\e[Lins\e[2;1H\e[2M\e[1;3r\e[3;1H\n\e[2S\e[T\eM\eM\eM\eMtop

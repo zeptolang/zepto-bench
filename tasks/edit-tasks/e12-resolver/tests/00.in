@@ -1,0 +1,16 @@
+publish app 1.0.0 log@* theme?@<2.0.0
+publish log 1.0.0
+publish log 2.0.0 theme@>=2.0.0
+publish theme 1.5.0
+publish theme 2.0.0
+require app *
+resolve
+list
+require theme *
+resolve
+list
+drop theme
+list
+resolve
+require theme >=2.0.0
+resolve

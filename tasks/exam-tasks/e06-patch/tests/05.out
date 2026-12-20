@@ -1,0 +1,19 @@
+modify t
+hunk 1 ok fuzz 2
+hunk 2 failed
+hunk 3 failed
+modify e
+hunk 1 ok offset -9 fuzz 1
+hunk 2 ok
+hunk 3 failed
+file e 2
+only
+more
+file t 7
+1
+2
+new
+3
+4
+5
+6

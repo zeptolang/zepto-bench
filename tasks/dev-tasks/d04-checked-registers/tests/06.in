@@ -1,0 +1,1034 @@
+set q -9223372036854775808
+shl q 0
+hex q
+set q -9223372036854775808
+shr q 0
+print q
+set q -9223372036854775808
+shl q 1
+hex q
+set q -9223372036854775808
+shr q 1
+print q
+set q -9223372036854775808
+shl q 31
+hex q
+set q -9223372036854775808
+shr q 31
+print q
+set q -9223372036854775808
+shl q 32
+hex q
+set q -9223372036854775808
+shr q 32
+print q
+set q -9223372036854775808
+shl q 62
+hex q
+set q -9223372036854775808
+shr q 62
+print q
+set q -9223372036854775808
+shl q 63
+hex q
+set q -9223372036854775808
+shr q 63
+print q
+set q -9223372036854775808
+neg q
+print q
+mode wrap
+set q -9223372036854775808
+neg q
+hex q
+mode sat
+neg q
+print q
+mode trap
+set q -9223372036854775807
+shl q 0
+hex q
+set q -9223372036854775807
+shr q 0
+print q
+set q -9223372036854775807
+shl q 1
+hex q
+set q -9223372036854775807
+shr q 1
+print q
+set q -9223372036854775807
+shl q 31
+hex q
+set q -9223372036854775807
+shr q 31
+print q
+set q -9223372036854775807
+shl q 32
+hex q
+set q -9223372036854775807
+shr q 32
+print q
+set q -9223372036854775807
+shl q 62
+hex q
+set q -9223372036854775807
+shr q 62
+print q
+set q -9223372036854775807
+shl q 63
+hex q
+set q -9223372036854775807
+shr q 63
+print q
+set q -9223372036854775807
+neg q
+print q
+mode wrap
+set q -9223372036854775807
+neg q
+hex q
+mode sat
+neg q
+print q
+mode trap
+set q -4611686018427387904
+shl q 0
+hex q
+set q -4611686018427387904
+shr q 0
+print q
+set q -4611686018427387904
+shl q 1
+hex q
+set q -4611686018427387904
+shr q 1
+print q
+set q -4611686018427387904
+shl q 31
+hex q
+set q -4611686018427387904
+shr q 31
+print q
+set q -4611686018427387904
+shl q 32
+hex q
+set q -4611686018427387904
+shr q 32
+print q
+set q -4611686018427387904
+shl q 62
+hex q
+set q -4611686018427387904
+shr q 62
+print q
+set q -4611686018427387904
+shl q 63
+hex q
+set q -4611686018427387904
+shr q 63
+print q
+set q -4611686018427387904
+neg q
+print q
+mode wrap
+set q -4611686018427387904
+neg q
+hex q
+mode sat
+neg q
+print q
+mode trap
+set q -4294967296
+shl q 0
+hex q
+set q -4294967296
+shr q 0
+print q
+set q -4294967296
+shl q 1
+hex q
+set q -4294967296
+shr q 1
+print q
+set q -4294967296
+shl q 31
+hex q
+set q -4294967296
+shr q 31
+print q
+set q -4294967296
+shl q 32
+hex q
+set q -4294967296
+shr q 32
+print q
+set q -4294967296
+shl q 62
+hex q
+set q -4294967296
+shr q 62
+print q
+set q -4294967296
+shl q 63
+hex q
+set q -4294967296
+shr q 63
+print q
+set q -4294967296
+neg q
+print q
+mode wrap
+set q -4294967296
+neg q
+hex q
+mode sat
+neg q
+print q
+mode trap
+set q -2147483648
+shl q 0
+hex q
+set q -2147483648
+shr q 0
+print q
+set q -2147483648
+shl q 1
+hex q
+set q -2147483648
+shr q 1
+print q
+set q -2147483648
+shl q 31
+hex q
+set q -2147483648
+shr q 31
+print q
+set q -2147483648
+shl q 32
+hex q
+set q -2147483648
+shr q 32
+print q
+set q -2147483648
+shl q 62
+hex q
+set q -2147483648
+shr q 62
+print q
+set q -2147483648
+shl q 63
+hex q
+set q -2147483648
+shr q 63
+print q
+set q -2147483648
+neg q
+print q
+mode wrap
+set q -2147483648
+neg q
+hex q
+mode sat
+neg q
+print q
+mode trap
+set q -10
+shl q 0
+hex q
+set q -10
+shr q 0
+print q
+set q -10
+shl q 1
+hex q
+set q -10
+shr q 1
+print q
+set q -10
+shl q 31
+hex q
+set q -10
+shr q 31
+print q
+set q -10
+shl q 32
+hex q
+set q -10
+shr q 32
+print q
+set q -10
+shl q 62
+hex q
+set q -10
+shr q 62
+print q
+set q -10
+shl q 63
+hex q
+set q -10
+shr q 63
+print q
+set q -10
+neg q
+print q
+mode wrap
+set q -10
+neg q
+hex q
+mode sat
+neg q
+print q
+mode trap
+set q -3
+shl q 0
+hex q
+set q -3
+shr q 0
+print q
+set q -3
+shl q 1
+hex q
+set q -3
+shr q 1
+print q
+set q -3
+shl q 31
+hex q
+set q -3
+shr q 31
+print q
+set q -3
+shl q 32
+hex q
+set q -3
+shr q 32
+print q
+set q -3
+shl q 62
+hex q
+set q -3
+shr q 62
+print q
+set q -3
+shl q 63
+hex q
+set q -3
+shr q 63
+print q
+set q -3
+neg q
+print q
+mode wrap
+set q -3
+neg q
+hex q
+mode sat
+neg q
+print q
+mode trap
+set q -2
+shl q 0
+hex q
+set q -2
+shr q 0
+print q
+set q -2
+shl q 1
+hex q
+set q -2
+shr q 1
+print q
+set q -2
+shl q 31
+hex q
+set q -2
+shr q 31
+print q
+set q -2
+shl q 32
+hex q
+set q -2
+shr q 32
+print q
+set q -2
+shl q 62
+hex q
+set q -2
+shr q 62
+print q
+set q -2
+shl q 63
+hex q
+set q -2
+shr q 63
+print q
+set q -2
+neg q
+print q
+mode wrap
+set q -2
+neg q
+hex q
+mode sat
+neg q
+print q
+mode trap
+set q -1
+shl q 0
+hex q
+set q -1
+shr q 0
+print q
+set q -1
+shl q 1
+hex q
+set q -1
+shr q 1
+print q
+set q -1
+shl q 31
+hex q
+set q -1
+shr q 31
+print q
+set q -1
+shl q 32
+hex q
+set q -1
+shr q 32
+print q
+set q -1
+shl q 62
+hex q
+set q -1
+shr q 62
+print q
+set q -1
+shl q 63
+hex q
+set q -1
+shr q 63
+print q
+set q -1
+neg q
+print q
+mode wrap
+set q -1
+neg q
+hex q
+mode sat
+neg q
+print q
+mode trap
+set q 0
+shl q 0
+hex q
+set q 0
+shr q 0
+print q
+set q 0
+shl q 1
+hex q
+set q 0
+shr q 1
+print q
+set q 0
+shl q 31
+hex q
+set q 0
+shr q 31
+print q
+set q 0
+shl q 32
+hex q
+set q 0
+shr q 32
+print q
+set q 0
+shl q 62
+hex q
+set q 0
+shr q 62
+print q
+set q 0
+shl q 63
+hex q
+set q 0
+shr q 63
+print q
+set q 0
+neg q
+print q
+mode wrap
+set q 0
+neg q
+hex q
+mode sat
+neg q
+print q
+mode trap
+set q 1
+shl q 0
+hex q
+set q 1
+shr q 0
+print q
+set q 1
+shl q 1
+hex q
+set q 1
+shr q 1
+print q
+set q 1
+shl q 31
+hex q
+set q 1
+shr q 31
+print q
+set q 1
+shl q 32
+hex q
+set q 1
+shr q 32
+print q
+set q 1
+shl q 62
+hex q
+set q 1
+shr q 62
+print q
+set q 1
+shl q 63
+hex q
+set q 1
+shr q 63
+print q
+set q 1
+neg q
+print q
+mode wrap
+set q 1
+neg q
+hex q
+mode sat
+neg q
+print q
+mode trap
+set q 2
+shl q 0
+hex q
+set q 2
+shr q 0
+print q
+set q 2
+shl q 1
+hex q
+set q 2
+shr q 1
+print q
+set q 2
+shl q 31
+hex q
+set q 2
+shr q 31
+print q
+set q 2
+shl q 32
+hex q
+set q 2
+shr q 32
+print q
+set q 2
+shl q 62
+hex q
+set q 2
+shr q 62
+print q
+set q 2
+shl q 63
+hex q
+set q 2
+shr q 63
+print q
+set q 2
+neg q
+print q
+mode wrap
+set q 2
+neg q
+hex q
+mode sat
+neg q
+print q
+mode trap
+set q 3
+shl q 0
+hex q
+set q 3
+shr q 0
+print q
+set q 3
+shl q 1
+hex q
+set q 3
+shr q 1
+print q
+set q 3
+shl q 31
+hex q
+set q 3
+shr q 31
+print q
+set q 3
+shl q 32
+hex q
+set q 3
+shr q 32
+print q
+set q 3
+shl q 62
+hex q
+set q 3
+shr q 62
+print q
+set q 3
+shl q 63
+hex q
+set q 3
+shr q 63
+print q
+set q 3
+neg q
+print q
+mode wrap
+set q 3
+neg q
+hex q
+mode sat
+neg q
+print q
+mode trap
+set q 10
+shl q 0
+hex q
+set q 10
+shr q 0
+print q
+set q 10
+shl q 1
+hex q
+set q 10
+shr q 1
+print q
+set q 10
+shl q 31
+hex q
+set q 10
+shr q 31
+print q
+set q 10
+shl q 32
+hex q
+set q 10
+shr q 32
+print q
+set q 10
+shl q 62
+hex q
+set q 10
+shr q 62
+print q
+set q 10
+shl q 63
+hex q
+set q 10
+shr q 63
+print q
+set q 10
+neg q
+print q
+mode wrap
+set q 10
+neg q
+hex q
+mode sat
+neg q
+print q
+mode trap
+set q 2147483648
+shl q 0
+hex q
+set q 2147483648
+shr q 0
+print q
+set q 2147483648
+shl q 1
+hex q
+set q 2147483648
+shr q 1
+print q
+set q 2147483648
+shl q 31
+hex q
+set q 2147483648
+shr q 31
+print q
+set q 2147483648
+shl q 32
+hex q
+set q 2147483648
+shr q 32
+print q
+set q 2147483648
+shl q 62
+hex q
+set q 2147483648
+shr q 62
+print q
+set q 2147483648
+shl q 63
+hex q
+set q 2147483648
+shr q 63
+print q
+set q 2147483648
+neg q
+print q
+mode wrap
+set q 2147483648
+neg q
+hex q
+mode sat
+neg q
+print q
+mode trap
+set q 4294967295
+shl q 0
+hex q
+set q 4294967295
+shr q 0
+print q
+set q 4294967295
+shl q 1
+hex q
+set q 4294967295
+shr q 1
+print q
+set q 4294967295
+shl q 31
+hex q
+set q 4294967295
+shr q 31
+print q
+set q 4294967295
+shl q 32
+hex q
+set q 4294967295
+shr q 32
+print q
+set q 4294967295
+shl q 62
+hex q
+set q 4294967295
+shr q 62
+print q
+set q 4294967295
+shl q 63
+hex q
+set q 4294967295
+shr q 63
+print q
+set q 4294967295
+neg q
+print q
+mode wrap
+set q 4294967295
+neg q
+hex q
+mode sat
+neg q
+print q
+mode trap
+set q 4294967296
+shl q 0
+hex q
+set q 4294967296
+shr q 0
+print q
+set q 4294967296
+shl q 1
+hex q
+set q 4294967296
+shr q 1
+print q
+set q 4294967296
+shl q 31
+hex q
+set q 4294967296
+shr q 31
+print q
+set q 4294967296
+shl q 32
+hex q
+set q 4294967296
+shr q 32
+print q
+set q 4294967296
+shl q 62
+hex q
+set q 4294967296
+shr q 62
+print q
+set q 4294967296
+shl q 63
+hex q
+set q 4294967296
+shr q 63
+print q
+set q 4294967296
+neg q
+print q
+mode wrap
+set q 4294967296
+neg q
+hex q
+mode sat
+neg q
+print q
+mode trap
+set q 3037000499
+shl q 0
+hex q
+set q 3037000499
+shr q 0
+print q
+set q 3037000499
+shl q 1
+hex q
+set q 3037000499
+shr q 1
+print q
+set q 3037000499
+shl q 31
+hex q
+set q 3037000499
+shr q 31
+print q
+set q 3037000499
+shl q 32
+hex q
+set q 3037000499
+shr q 32
+print q
+set q 3037000499
+shl q 62
+hex q
+set q 3037000499
+shr q 62
+print q
+set q 3037000499
+shl q 63
+hex q
+set q 3037000499
+shr q 63
+print q
+set q 3037000499
+neg q
+print q
+mode wrap
+set q 3037000499
+neg q
+hex q
+mode sat
+neg q
+print q
+mode trap
+set q 3037000500
+shl q 0
+hex q
+set q 3037000500
+shr q 0
+print q
+set q 3037000500
+shl q 1
+hex q
+set q 3037000500
+shr q 1
+print q
+set q 3037000500
+shl q 31
+hex q
+set q 3037000500
+shr q 31
+print q
+set q 3037000500
+shl q 32
+hex q
+set q 3037000500
+shr q 32
+print q
+set q 3037000500
+shl q 62
+hex q
+set q 3037000500
+shr q 62
+print q
+set q 3037000500
+shl q 63
+hex q
+set q 3037000500
+shr q 63
+print q
+set q 3037000500
+neg q
+print q
+mode wrap
+set q 3037000500
+neg q
+hex q
+mode sat
+neg q
+print q
+mode trap
+set q 4611686018427387904
+shl q 0
+hex q
+set q 4611686018427387904
+shr q 0
+print q
+set q 4611686018427387904
+shl q 1
+hex q
+set q 4611686018427387904
+shr q 1
+print q
+set q 4611686018427387904
+shl q 31
+hex q
+set q 4611686018427387904
+shr q 31
+print q
+set q 4611686018427387904
+shl q 32
+hex q
+set q 4611686018427387904
+shr q 32
+print q
+set q 4611686018427387904
+shl q 62
+hex q
+set q 4611686018427387904
+shr q 62
+print q
+set q 4611686018427387904
+shl q 63
+hex q
+set q 4611686018427387904
+shr q 63
+print q
+set q 4611686018427387904
+neg q
+print q
+mode wrap
+set q 4611686018427387904
+neg q
+hex q
+mode sat
+neg q
+print q
+mode trap
+set q 9223372036854775806
+shl q 0
+hex q
+set q 9223372036854775806
+shr q 0
+print q
+set q 9223372036854775806
+shl q 1
+hex q
+set q 9223372036854775806
+shr q 1
+print q
+set q 9223372036854775806
+shl q 31
+hex q
+set q 9223372036854775806
+shr q 31
+print q
+set q 9223372036854775806
+shl q 32
+hex q
+set q 9223372036854775806
+shr q 32
+print q
+set q 9223372036854775806
+shl q 62
+hex q
+set q 9223372036854775806
+shr q 62
+print q
+set q 9223372036854775806
+shl q 63
+hex q
+set q 9223372036854775806
+shr q 63
+print q
+set q 9223372036854775806
+neg q
+print q
+mode wrap
+set q 9223372036854775806
+neg q
+hex q
+mode sat
+neg q
+print q
+mode trap
+set q 9223372036854775807
+shl q 0
+hex q
+set q 9223372036854775807
+shr q 0
+print q
+set q 9223372036854775807
+shl q 1
+hex q
+set q 9223372036854775807
+shr q 1
+print q
+set q 9223372036854775807
+shl q 31
+hex q
+set q 9223372036854775807
+shr q 31
+print q
+set q 9223372036854775807
+shl q 32
+hex q
+set q 9223372036854775807
+shr q 32
+print q
+set q 9223372036854775807
+shl q 62
+hex q
+set q 9223372036854775807
+shr q 62
+print q
+set q 9223372036854775807
+shl q 63
+hex q
+set q 9223372036854775807
+shr q 63
+print q
+set q 9223372036854775807
+neg q
+print q
+mode wrap
+set q 9223372036854775807
+neg q
+hex q
+mode sat
+neg q
+print q
+mode trap

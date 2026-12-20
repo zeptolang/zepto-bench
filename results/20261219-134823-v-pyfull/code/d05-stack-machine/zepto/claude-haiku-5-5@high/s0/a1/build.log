@@ -1,0 +1,4 @@
+main.zepto:3:1: error: unexpected `class`
+    class Instr:
+    ^
+    help: use `struct Name { field: type ... }`

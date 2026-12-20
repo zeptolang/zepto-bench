@@ -1,0 +1,56 @@
+cores 2 quantum 7
+proc job0 20 2
+run 6
+proc job1 2 1
+run 12
+lock m1
+run 11
+unlock m1
+proc job2 14 0
+run 5
+proc io_3 19 1
+sleep 5
+run 11
+proc p4 8 0
+run 7
+say hi
+run 10
+proc job5 3 0
+run 8
+say 100%
+sleep 10
+prio 3
+run 2
+lock m1
+run 10
+run 7
+sleep 1
+sleep 11
+lock m2
+say hi
+unlock m1
+unlock m2
+proc p6 17 1
+proc io_7 3 1
+run 4
+run 3
+proc p8 16 4
+sleep 12
+run 10
+lock m1
+run 11
+lock m0
+sleep 10
+run 11
+run 3
+run 6
+unlock m0
+say 100%
+run 8
+run 3
+proc io_9 10 1
+sleep 14
+run 12
+sleep 4
+run 5
+say step

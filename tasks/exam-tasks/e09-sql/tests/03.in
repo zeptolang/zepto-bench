@@ -1,0 +1,27 @@
+table p 9
+w:text
+abc
+aXc
+ac
+a%c
+ABC
+a_c
+a.c
+it's
+ 'a'
+select w from p where w like 'a_c'
+select w from p where w like 'a%c'
+select w from p where w like '%'
+select w from p where w like '_'
+select w from p where w like ''
+select w from p where w like '%b%'
+select w from p where w like 'a.c'
+select w from p where w like '%''%'
+select w from p where w like 'a%%c'
+select w from p where w like '%_c'
+select w from p where w like '___'
+select w from p where w like '%c%c'
+select w from p where w like ''''
+select w,w as v from p order by w desc limit 3 offset 2
+select min(w),max(w) from p
+select w from p where w>'a' and w<'ab'

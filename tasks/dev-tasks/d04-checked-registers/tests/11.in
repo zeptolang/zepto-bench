@@ -1,0 +1,2882 @@
+mul b b
+sub c -10
+sub z -8
+add y -59
+shr a 3
+add z b
+xor b -2147483648
+mul a 26
+rem b z
+add c 1868195968759064121
+xor z 9116469723215973738
+add z 52
+neg a
+set y -39
+print b
+shr x 8
+mul a 9223372036854775806
+hex z
+add c z
+set x -1
+hex a
+and a -77
+set x 0
+hex y
+hex c
+and y -93
+set c -980112340326678791
+print b
+hex b
+xor y b
+xor y 70
+set x -73
+shl z 31
+set y x
+and a -1
+and z 18
+mul a 10
+print x
+shl a 3
+add z -4605308481414854250
+sub c -5711552661004503667
+sub y -9223372036854775807
+set c 72
+div c 3614191485790597583
+print c
+neg c
+mul x -2
+and y 1229109712004672073
+mul c 4319304387213548825
+rem b -4
+hex b
+print y
+div c 5827068189763136490
+add c 11
+mul z 4294967295
+shl a 3
+sub c 98
+set b -94
+div x 48
+add y 3
+and x 2
+print y
+and z -2
+print y
+rem y -9223372036854775807
+rem c z
+hex y
+set c 59
+hex c
+set z 4
+and z -98
+add a 9223372036854775806
+mul z 9223372036854775806
+add b -32
+rem a c
+shr a 32
+mul x 0
+shr z 32
+hex x
+set x 4294967295
+set a c
+shl y 32
+set c y
+set b 41
+shr x 33
+print a
+sub c 4611686018427387904
+mul c -5877768055135246104
+hex z
+set a 2
+sub c c
+print b
+xor z z
+mul a -65
+set c -4294967296
+div c -5369601431164406936
+set y 1
+shr a 33
+div y 1966748236031543554
+add b -1
+hex y
+hex a
+mul b -77
+add b 10
+and a -40
+rem a -1790146308350751661
+mul b x
+div z 1436411995075695024
+set y 3
+xor c 2147483648
+hex x
+print y
+mode wrap
+hex y
+mul a -4611686018427387904
+print x
+sub z 9223372036854775806
+hex a
+div z 9223372036854775806
+set c z
+add b -48
+set a -71
+hex c
+shr y 3
+hex z
+and z -68
+mode trap
+shr b 31
+shr x 33
+add a -9223372036854775807
+add c -2
+mode sat
+rem y x
+rem a -2975392163017213984
+rem y b
+mul a -2147483648
+set b 3414091376190631358
+and a -36
+xor b -4056474957559518850
+add a 3037000500
+shl z 1
+add b -8065476564483302894
+shl x 1
+shl c 52
+neg c
+rem y -13
+mul a -9099069119661587889
+sub c -54
+add z z
+div a 9223372036854775806
+div y 3037000499
+xor c x
+set c -4233329463364601779
+div y 2147483648
+shr c 3
+mul a 10
+neg a
+add z 8156532370539044531
+mode trap
+set c 51
+print z
+print z
+xor c -69
+print a
+print x
+xor x 2
+neg c
+rem y a
+div z 4611686018427387904
+print y
+set z x
+mul c -76
+neg c
+set a -7473231432408892372
+mul x c
+xor z 7094009774395615397
+mul b 6274183330748122450
+set x -2147483648
+rem a 4611686018427387904
+mul a -2147483648
+set b -17
+sub b 7700219769200022340
+shr b 8
+shr c 31
+div y b
+mul z -80
+shl y 0
+shl x 33
+set z -4611686018427387904
+set b -45
+set a 6092423517531479161
+shr c 19
+print x
+mul c 4611686018427387904
+rem b z
+mul c 6987369827268522225
+and c -2
+shr y 32
+sub c -7032240223099453920
+add b 5017518066583532124
+mul x -2722244717750626444
+shr x 1
+shl c 44
+mul y 33
+print y
+mul y -152564792265177591
+add c -3261219800597217132
+add c 8544033919335820790
+add c -4294967296
+print b
+xor z a
+shl c 63
+mul a 10
+mul z -100
+hex y
+sub z y
+print y
+add c 2603139812824806538
+print c
+set x -89
+neg y
+shr b 3
+neg y
+set x 8437209047128372860
+and z -5767446374573236400
+shl y 3
+shr b 1
+shl x 3
+shr a 32
+print x
+rem y 1
+add c -4468279635513969857
+mul a x
+xor x -9223372036854775807
+shr a 32
+mul c a
+rem z -8272633230182699435
+mul x -57
+xor z x
+print z
+mul z -2147483648
+print y
+set b -73
+mul b c
+neg b
+print y
+and c -8041667390198412978
+set z 2243538342684470162
+mul b b
+mul z a
+add y -9223372036854775807
+set c 2890886724843141072
+sub x 36
+rem b 10
+div x -5166374309466032651
+add z -6
+neg b
+mode trap
+shl y 0
+shr x 16
+set a 1444417681124640726
+print b
+div c a
+print a
+neg a
+shl z 11
+shl b 32
+mul a 37
+mode trap
+mul a b
+set a 4611686018427387904
+rem z -4294967296
+hex b
+print y
+print y
+sub x c
+neg c
+sub c -92
+shl z 63
+add b -2
+rem x -94
+mul b -69
+set c 1284259666597492358
+add z -27
+print a
+add x -34
+add a -2
+set a 4
+set z 42257861508485895
+and c -2
+rem a 606678488669960649
+shl x 3
+set a 3037000499
+add z 3037000499
+div a -59
+hex y
+shr c 1
+rem c -2147483648
+and x -9223372036854775807
+shr y 32
+add z -9223372036854775808
+rem b -55
+print y
+shr b 0
+shr y 28
+hex x
+set y 0
+mul c a
+mul z z
+mode sat
+add b 99
+neg a
+print b
+set a 2
+neg x
+xor b -9223372036854775808
+add x 2147483648
+shr a 0
+mul z 13
+mul y 41
+add c -1
+div a x
+div z -4611686018427387904
+set c z
+shl z 8
+xor a y
+print c
+sub b 71
+hex z
+shl a 3
+print y
+hex z
+set z 4294967296
+add y 0
+add y 40
+set a 3361998576801787173
+neg z
+print b
+and z -2770866991058851981
+add a 4294967296
+xor b 10
+print x
+set a -1
+shr y 3
+shl b 31
+xor x 40
+sub x -6802068558808958688
+shl a 33
+shl y 63
+set y b
+print c
+div c -28
+shr y 31
+shl b 32
+shr y 32
+set b -113317055246043779
+hex y
+shr b 0
+div a 8365688068350231785
+and a c
+add a 1335507091581263976
+set c -3
+hex a
+xor b -756584535334002020
+add b 61
+and c c
+print x
+add z b
+add a x
+and b 7045822447111230096
+shr b 32
+shr a 33
+and y z
+div x 2147483648
+xor b 10
+mul b -259174602498722574
+shl c 8
+set b -10
+and z 2070191372973573114
+mul z -80
+set y 65
+sub b a
+rem y y
+set b z
+div z -397463577019390726
+sub z x
+div b -76
+set x b
+xor x -5816799308287202811
+shl y 1
+rem a -62
+set c y
+div c -6549170723835985781
+hex z
+mul a 4337532963301548097
+xor b 1713833507570434832
+neg b
+set y 2
+set z a
+hex y
+set a -38
+shl b 17
+shl b 3
+add y 8542834239980100314
+xor b z
+shl z 40
+mode wrap
+shl y 3
+set c a
+mul x -10
+and a -6
+print a
+xor a -5245836736871359432
+print x
+add a 33
+mul x z
+set z -6771265972459534476
+set b -7882205062321619108
+shr z 39
+sub b z
+xor a c
+set a y
+rem x 3037000500
+rem c a
+print b
+mul z 1
+add b 11
+shr a 33
+mul b 5854163875949959090
+sub c y
+mul x -9223372036854775808
+mul c 1814368476418138644
+mul x -5502443863777166418
+mul y -33
+print y
+rem c z
+mul z 24
+rem z -1
+mul c -10
+and c 4611686018427387904
+add x 7992539020455981867
+print y
+neg a
+and x 0
+div z y
+neg c
+shl a 63
+print a
+xor a 96
+div a 4294967295
+add c c
+mul x 97
+mul c 4416667540435453235
+rem y y
+div x y
+neg b
+mode wrap
+set b -9223372036854775807
+rem y -39
+sub b x
+mode sat
+add y a
+set b 2
+add b -67
+set c 33
+neg z
+and x 74
+shl y 33
+set b -37
+shr x 33
+print x
+set z 0
+neg c
+add z 3927344019759599620
+add b a
+neg c
+neg x
+add a 1
+div x 4294967295
+set b -10
+shl y 1
+mul a 9223372036854775807
+shr y 63
+and a y
+shr a 32
+set y -67
+mul b -3960378140224265803
+rem c c
+and y 434645295497267159
+print c
+sub b 4294967296
+set b a
+and y c
+hex b
+set y y
+print x
+shr b 3
+print z
+neg a
+mul a x
+shl c 1
+add y 5
+mul c -79
+set x 5506934117911196341
+mode trap
+hex z
+div x 474390759500627516
+add a 5569807283359553293
+add c c
+set a 8
+sub z 0
+print z
+shl y 63
+mul a 87
+xor y y
+mul a 3037000500
+mode sat
+sub z 6404492114298363806
+div a a
+add a -1150051553911491315
+shr x 8
+set b -2
+neg y
+set b -6696803926493621084
+sub y 4294967295
+set c 57
+neg y
+add b -91
+neg x
+print a
+shl z 31
+xor a 1160236422624322020
+sub z -2155633922409166847
+set a c
+mul a b
+print a
+print z
+set y 3037000500
+div y 4012759380742726169
+shl z 31
+add b z
+print x
+sub y -10
+add x -49
+add a 3037000500
+shl z 1
+mul a 7870601268848115494
+rem y 10
+add z -1291089148883878572
+set c 84
+and z 4975266931574370312
+print c
+set z 11
+and b 23
+sub b z
+and y z
+div c -9223372036854775808
+sub a 5676191751805554125
+div b -86
+neg x
+shl z 33
+xor a 11
+print b
+xor a a
+shr a 33
+mul a -2779290246268317928
+div y 7028376901233340281
+add a c
+mul y 3037000499
+xor y -46
+mul z c
+neg x
+rem a 3109850846967347359
+sub c 9052602299857681662
+xor y 1
+add z c
+mode sat
+div b c
+print z
+shl z 32
+print y
+set a a
+xor c -234805740863991687
+shr z 31
+rem a 4611686018427387904
+shl y 3
+mul c -4876506476460797952
+mode wrap
+set x -7230010206213918912
+mul b -9223372036854775808
+sub b 3
+set c -34
+rem b -2147483648
+div x 6266508093906307630
+print a
+shl c 3
+hex x
+and z z
+neg z
+div x 1875089515035806186
+xor x 3037000500
+mul z 4611686018427387904
+set z -99
+mul x -2
+add a y
+and b 1
+rem a -9223372036854775807
+shl z 31
+shr y 33
+add b -41
+add x 2768933116411183124
+mul c -421249554617467377
+sub z 9223372036854775806
+print c
+shl z 0
+and z 10
+set c -75
+set b b
+rem z -9223372036854775808
+mul y -17
+rem y c
+add b -8724352645162554760
+hex z
+print c
+print x
+sub a -56510882936255799
+add x -8286429823478101153
+set b 8381981787119243009
+sub b -25
+add x b
+shr z 0
+and a -654867404081103929
+rem y 53
+sub z y
+print y
+mul b 28
+neg x
+and b -5836967433926006999
+shl b 0
+xor c 2
+div b 82
+mul x -3371947020165484192
+rem b c
+mul a -30
+set y 9223372036854775806
+add a 2
+and a -5062376006242390670
+set b -44
+and z 3037000499
+neg a
+print b
+hex y
+and z x
+sub y 10
+add b z
+set b -7645400107917875304
+add z -46
+neg b
+set b b
+set a 4598313392441342573
+print c
+hex a
+neg x
+print x
+and x x
+div c -38
+add y 57
+add a 86
+mode trap
+print y
+xor c 2589082101846923
+set x -34
+mul y 2
+add c y
+print z
+mul y 4294967296
+print y
+mul a -9223372036854775808
+and c -4348410403483272110
+mul b 10
+sub x -10
+div z -58
+neg b
+xor z -5229486813450788166
+shl b 8
+hex b
+and y 4979596849192786437
+rem c -851027869794111671
+neg c
+shl c 0
+rem c -3018723250152166347
+rem z x
+sub c b
+neg b
+and c 1126868145034133714
+print a
+set a x
+sub z -6898783524072635524
+xor b y
+set a 21
+print x
+mul y 3372535768872646153
+print y
+mul z 3
+shl c 31
+set c b
+set a -1
+sub a -10
+rem c 93
+sub x -84
+xor x 14
+mul x -53588618364039969
+rem a -1086923354772177347
+mul a y
+shl z 8
+shr z 63
+shr a 31
+print b
+neg y
+set z 1
+neg a
+and c 36
+print b
+shl z 1
+print b
+sub a z
+sub a -663626189957956151
+set b c
+print c
+div b -32
+mul a -4278745773317599756
+div y 10
+shl y 3
+set c 2
+sub b -73
+add c -9223372036854775807
+print x
+sub b 2
+xor x 9223372036854775807
+hex y
+add b z
+neg y
+print z
+add c -12
+print x
+and c 2
+mul a -4713039142859679687
+sub x -4101555935550723554
+hex y
+print b
+rem b y
+mul x c
+mul y -9223372036854775807
+set z -6
+add y a
+neg z
+set a -4
+rem y 4611686018427387904
+set y 3037000499
+div c -9223372036854775808
+set a b
+set b 81
+set z 3
+mul x 914705102547298896
+add c 66
+hex b
+hex c
+neg x
+set y a
+print y
+shl x 33
+div a -1392010935502232705
+mul y 6974665436245444845
+mul c -9223372036854775808
+xor a -3575522124903387948
+shr y 0
+print x
+mode sat
+print z
+mul c 9223372036854775806
+and b y
+add z -94
+xor y c
+print a
+shr z 0
+print b
+mul y 2147483648
+mul b y
+print a
+print y
+mul x b
+add a 8895661652209645261
+print c
+mul b 7435285387168158984
+hex y
+and y -2359362736137236012
+neg c
+hex z
+print a
+add z -2414086035920879797
+set b 227690362871674079
+sub b y
+add z 88
+div b 2147483648
+add a 4281473411702731932
+rem b -5921868310741105580
+sub z -74
+shl a 3
+neg z
+mode trap
+add z -70
+print z
+print y
+print y
+add y -3
+add z 4294967296
+set y -999274370322679664
+add z b
+and y 71
+hex z
+add c 4294967296
+sub b 92
+sub b 86
+mode trap
+add z b
+print y
+shr b 31
+print b
+set x -61
+xor x 4496289473312040590
+rem a -1
+and b -3
+print c
+set x a
+set a b
+set a -4611686018427387904
+mul x 3750295678541083789
+shr c 33
+add b -4611686018427387904
+sub y 9223372036854775806
+hex a
+div b -4294967296
+div c 3011467206119905196
+set z -2363456185359440930
+shl c 33
+div y c
+add a -3
+and c -2147483648
+set y b
+set z 63
+add c b
+sub z z
+mul c -58
+rem a x
+set x -52
+print a
+add c 0
+add x -8525833408919022940
+rem y 1
+shr b 60
+set y 9223372036854775806
+shl z 63
+add y -6274389437815150948
+neg a
+set x -83
+and x -6237663975354233775
+mode sat
+sub x -97
+rem x z
+print y
+hex y
+and x 0
+xor z 4294967296
+xor x 4336351438667485904
+rem b -4907798539030981904
+print x
+print b
+set b z
+print z
+set a x
+mul a -4611686018427387904
+shl y 8
+set x z
+shr z 3
+mode wrap
+and x -74
+rem c 2333873803981904797
+shl x 44
+xor z z
+set b c
+div b 2
+print b
+mode wrap
+set c 4357104287477005373
+add y -1617438849344059618
+add b -1658890956294515229
+print x
+and c -3337791513537689907
+hex x
+xor c -10
+xor z -10
+set c 46
+mode trap
+shl y 8
+sub a 1338180356742093004
+hex z
+set y 30
+shl c 31
+sub c -5781944121848543768
+div a 62
+set c 2147483648
+div a 28
+print a
+neg z
+print c
+neg c
+set z 1
+hex a
+hex a
+shr y 63
+hex z
+add c -69
+set a 10
+hex c
+rem a -2
+set y -91
+sub b -5511655689237527148
+shr a 51
+xor b 78
+neg y
+print z
+print x
+and z 4611686018427387904
+add b 7373895260875605515
+print z
+set b y
+add y b
+shl y 1
+print b
+rem c 51
+mul x c
+set x 99
+add y -4611686018427387904
+set x -2325591588722014764
+mul x b
+xor a -1143527810529924377
+sub a 7984291638597691512
+set c 0
+shl a 32
+set c -1253851660906272525
+print y
+set c 2508096527095381368
+rem a 5155598456990737135
+shl y 33
+neg y
+shr c 8
+shr y 63
+and a -769403634494484039
+shr c 1
+print a
+add b 41
+set y 2019991720199373888
+mul a -4294967296
+add a -1
+sub b a
+xor y a
+add a 3037000500
+sub c 1
+and y 25
+neg c
+add c -8556875694938478067
+shr c 5
+mul y -3224555094428521769
+neg z
+add a -3
+add c -8995029512995253687
+set z -71
+div a -329584720751226432
+mode trap
+mul y -4654281364772302548
+print c
+set y 3037000499
+set y 8
+rem y 3
+neg a
+set z -8379391123352739351
+shr a 0
+add a -4321828690590448853
+div z -6745249508745467775
+shl a 0
+xor y 1500939663091860598
+set a 7008637162501069806
+print b
+rem x 0
+rem y y
+mul x c
+rem x -6661997490464930806
+and c -39
+mul z 2
+set x x
+xor c b
+print c
+shl y 31
+mul x 6896969999350225925
+mul x y
+mul z -10
+add x -93
+xor z 7890869866211142457
+mul y -2
+print c
+set c -37
+shl z 1
+rem x x
+shl a 31
+add a 5
+shr y 33
+shl b 3
+shl y 33
+div c -3372210452278381710
+shl b 31
+xor c -9223372036854775807
+set a -71
+add a 3037000499
+xor c 6880849365045557611
+hex a
+shl a 1
+set c b
+print a
+shr z 49
+neg c
+shr c 1
+print z
+print a
+mul x 4259886653290651422
+set y a
+sub a -4294967296
+add c c
+mul c 4294967295
+div b 26
+mul y 4294967296
+mul a -7641759490641180156
+add y 82
+print x
+shl y 33
+set z a
+print y
+mul c 118049016219958656
+add x y
+sub x -9223372036854775807
+neg c
+shr x 55
+set a 5112223521106711478
+mul y c
+print a
+div a 1
+shr c 1
+sub y 4786841404524819962
+and x 9185119488352493891
+add x 3
+mul z -44
+set z -4611686018427387904
+hex y
+add a 5928084154001778225
+div c 8814128330637170491
+sub a 95
+div z 16
+xor z -5861992786096083645
+mul a -7
+neg y
+shr x 8
+shl x 31
+shr b 1
+set z 3037000500
+div x 4611686018427387904
+add x c
+shl x 3
+rem b b
+set x -4016147770678918270
+shr z 31
+mul b 2
+sub a 64
+shr a 61
+set z 3037000500
+print z
+neg b
+print b
+add a -4611686018427387904
+print b
+div b -2147483648
+mul b 2
+hex x
+set b a
+set y 4672008761673351893
+print y
+set b 4611686018427387904
+hex c
+print x
+neg x
+sub b -3
+neg z
+shr c 1
+rem x 2058446631934815550
+and z 4063934741443917956
+set z c
+print b
+mode wrap
+print a
+mode wrap
+print y
+and z 2
+hex c
+mul a -9223372036854775807
+and b -93
+div x -1063204612223245178
+add c z
+neg b
+set a a
+shr b 0
+and a -4611686018427387904
+add y -6
+sub y -5270264758659241645
+shl a 31
+neg x
+add b 0
+neg b
+shr z 63
+set b -6445132646474304431
+shr a 31
+mul b 91
+add b b
+mul x 41
+neg c
+xor z -10
+set c y
+print y
+add x 4294967295
+set x 2218759067820540555
+neg z
+shl x 8
+div x -9093677196133711234
+neg x
+mode trap
+and b 11
+set c 9223372036854775807
+mul c 1823942980279421882
+print x
+hex b
+rem x 28
+rem x z
+print x
+neg y
+sub a -2016167885183367101
+and c 1
+add c 15
+div b -50
+add z -82
+hex x
+shr z 46
+rem a 2448567351954019982
+add z 1487250126950018835
+mul a x
+set z 2147483648
+shl b 33
+add a 4294967295
+rem x -3524573423440809559
+add b -5636876719358950941
+add z b
+mul b 7120631949746373650
+shl z 33
+neg c
+set z b
+add x 10
+mul b x
+set z 35
+mul a z
+set y 6376195546415578196
+add y b
+mul b 6895281451003744174
+and x -56
+rem x -2147483648
+xor a 6552460067253493743
+neg z
+neg b
+neg c
+print x
+set y 3999564428894330954
+print y
+mul x 6288532859945700304
+mul y 9223372036854775806
+set z y
+add c c
+rem b 4377291432739276780
+shr x 63
+div x z
+shl b 0
+set a 2
+print y
+rem z z
+add a 93
+shr a 63
+xor a c
+add c -1662140141963783612
+mul b y
+add z -81
+div x 43
+sub z 8033093800758828315
+hex b
+mul b 8625189491863505301
+div y 0
+sub c 38
+mul c -37
+set c -9223372036854775808
+add c 9223372036854775807
+mul c -4611686018427387904
+xor a -4611686018427387904
+set a z
+rem y x
+print x
+sub y 8585502616726326955
+mul b -7645514810040148084
+set a 2013698044415882920
+mul a 2151793975961057444
+rem a 90
+shl c 8
+xor b 1
+hex c
+and b a
+add y 10
+and a 404745722026090583
+and z c
+mul b -3428738472983901395
+mul b 2
+mul c -53
+sub c z
+xor z b
+mul x y
+sub x 2550911978435695985
+add b -8659909527821895929
+div z -71
+set a c
+mul y 2147483648
+shl c 32
+div y 17
+and a -61
+set a -1791121709794941838
+div z -3979768312699826081
+print b
+mul b -1
+print y
+rem b -7377394781773539686
+mul z 12
+print c
+set z y
+print a
+xor c 52
+print z
+print b
+print a
+mul c z
+add a y
+div x c
+add y -54
+neg z
+set b 9223372036854775807
+mul c z
+set y 5397755858535817393
+hex b
+shl c 1
+and b -1
+print x
+and x -32
+rem a y
+and b 60
+hex a
+rem x 9223372036854775806
+print a
+sub y 3
+shl c 31
+neg y
+and y b
+set c -3545729321387696527
+shl x 63
+shl z 32
+print b
+add a b
+xor y 50
+mul x -29
+set y 36
+rem x 89
+sub a -28
+neg x
+set y -122807371846230168
+div y b
+shr z 31
+set a -4611686018427387904
+print y
+and z 55
+shr z 8
+add c 3037000500
+print z
+neg z
+add x a
+set c 10
+add b 4294967296
+hex a
+add c 35
+hex y
+div y 6186396319695855359
+mul x y
+print y
+xor a a
+shl y 33
+hex b
+add c c
+sub z -59
+add y z
+and z 73
+shl y 0
+mul x y
+sub b a
+xor a 2627890579759194291
+mul y -3
+xor a c
+add c 4294967295
+xor a 20
+rem x -5688614584416073431
+shl x 15
+and x 14
+rem y c
+hex b
+shl a 0
+add x -5075935996667337100
+hex z
+mul y -63
+shl c 32
+hex b
+and z 2147483648
+mul c -4294967296
+sub b x
+and a b
+set c -58
+add b c
+rem c -9223372036854775808
+print z
+mul a 2
+hex y
+mul b 8328449563240777836
+set a a
+shr x 32
+mul b 2843484089818929105
+mul y 1
+add y 9223372036854775807
+rem c 52
+mul c 8266984775366818761
+mul a 82
+add b 8865360951915922704
+add c z
+add z 3037000499
+mul c 4294967296
+shl y 63
+add b 7537441912161902807
+set y -2147483648
+and a a
+and c x
+shr a 15
+neg c
+set y b
+and c 17
+set b -27
+print z
+mul y -84
+neg x
+add c 64
+neg b
+mul b 542256071656535338
+print a
+add b -6315342089259239378
+shr x 31
+shr x 1
+print y
+rem c 7668588951140256697
+and b 0
+print c
+neg z
+shr b 3
+xor b a
+neg x
+sub a -67
+hex z
+add z y
+neg y
+xor y x
+set a 12
+add y y
+mul c 3644421530593407531
+xor x 3
+and a 4039700949620143605
+shl a 1
+hex b
+shl y 1
+sub b 4294967295
+hex z
+print a
+set y 0
+print b
+shr a 3
+rem c a
+neg c
+hex z
+shl c 63
+add x -32
+mode wrap
+rem z 30
+set z -5237778317753071225
+add b c
+add b -1109410926920720447
+set z -73
+print y
+and x 0
+print x
+set y b
+div y -470597773185361324
+set x 32
+print c
+add y 26
+neg b
+mul b 85
+shl b 31
+and c 40
+shr y 33
+add y -2702153280132923495
+set c 2092276410974040682
+and z -6382422486638132066
+set a 1
+print c
+mode trap
+and b 3037000499
+shr x 32
+xor a y
+print a
+add c 951784280978670595
+div c 4611686018427387904
+set z 8803004518527322165
+shr x 0
+set x -7338782955259419416
+add a -8410018172094207607
+set x 62
+set c 18
+and c b
+mul c -155456402978370118
+mul y c
+hex z
+set z 1330764479757459875
+set a 89
+print b
+sub x c
+add b -84
+sub z -4611686018427387904
+print b
+add c a
+and c -73
+and x 10
+xor c 4611686018427387904
+div x z
+add z -3323017233251177092
+shr a 33
+mul z z
+shl c 33
+add b 3037000500
+set z 47
+rem b z
+shl a 31
+mul a a
+add z x
+and z 9223372036854775807
+shl x 1
+print b
+add a -9223372036854775807
+mul b -55
+neg c
+sub c 0
+add a 10
+print x
+rem a -3380731544506361100
+and z -4294967296
+div z x
+sub c 0
+mul c a
+print c
+mul z 0
+mul x b
+mode wrap
+rem c 5348587036024725579
+add x c
+sub x 5805804812504071212
+add c 9
+sub c -3054938235424217326
+mul y 2147483648
+add z -62
+neg a
+print z
+neg x
+print c
+sub x -43
+print a
+add y 68
+print x
+mode sat
+rem z -9223372036854775808
+hex x
+xor y -1
+rem z 8929577045749437687
+add c a
+print b
+sub y 96
+xor c 2147483648
+mul x b
+and a 87
+mul a z
+set x y
+shl b 1
+add a -84
+set c -8078873152382952778
+shl c 1
+xor c y
+add y -4243906153181832549
+div b -6188180943911017195
+add z -7279634453529397473
+print a
+rem a 4294967295
+print a
+add c 8225144801312065973
+add y 16
+rem x c
+sub x 50
+shl a 32
+shr a 31
+sub a -65
+rem y -99
+add y b
+div a a
+set b 706750180226660274
+rem y z
+and c -9223372036854775808
+add c -1
+add c a
+add c z
+and a x
+shl c 59
+mul x 88
+shl a 8
+sub x -8256051127392000304
+neg y
+hex x
+sub b y
+add z c
+shl x 33
+shr c 8
+mode wrap
+mul z -2147483648
+mul c -10
+hex x
+hex x
+mul z -63
+div z 9223372036854775806
+mul y 0
+shl c 3
+rem y y
+xor x 55
+neg y
+mul y -16
+shl x 0
+add x 2
+shl a 63
+and c -9223372036854775807
+sub y -6122073363758143403
+print x
+rem x c
+print x
+rem x y
+sub c -3033110543960362557
+mul b c
+neg a
+rem b -77
+and c z
+mul c 4294967295
+xor z 8
+mul a 245312433162626215
+print x
+rem x -1
+print a
+set a -38
+print y
+print y
+div x b
+print a
+print x
+hex c
+and x a
+rem c b
+rem c -97
+print x
+rem z -10
+mul y -1
+hex x
+set x b
+print x
+add a 2147483648
+add x 5424801966550624690
+print z
+print b
+hex b
+set z 201874504343010732
+shr b 31
+add y -12
+mul y -3
+neg x
+neg z
+xor b -2147483648
+div x 4282072482271201865
+and a 3037000500
+add z 91
+add x -76
+neg a
+neg c
+sub y -5106618573476187595
+add z -4549997140742226971
+set b z
+mul c 3183883168861719226
+and b z
+set y c
+print c
+div x -16
+shl y 0
+hex a
+mul y y
+rem y 1
+add b -63
+neg b
+rem x -5120802354166079325
+shl c 3
+mul y 93
+shr x 8
+sub c -2955321144103948307
+neg b
+add x y
+mul y -18
+shr z 0
+shl y 63
+mul x -1119237995171365355
+sub x 2206641503270606216
+set a 79
+div b 36
+xor c -2147483648
+div a -2822909113195964233
+and y 9223372036854775806
+xor b -1
+sub a 3311232756957444994
+neg b
+print z
+set z a
+mul b 283778301232278538
+mul b 2131723360692095949
+xor x -32
+neg x
+print z
+neg a
+sub c 2
+print y
+print x
+neg z
+add b -5760022097217888981
+shr y 31
+set x y
+add c -2
+neg x
+set z -2
+set b 30
+set y 21
+rem y -3
+div y -36
+set a 14
+set x -9223372036854775807
+and b 9223372036854775807
+hex a
+print z
+print x
+mul b 8377472758358052299
+div b 5122610226748553904
+mul x 76
+shr y 8
+add a 4294967295
+hex z
+mul a 9223372036854775806
+shl b 3
+set c 29
+set x 74
+shl c 11
+rem z a
+xor c 7962148978252229993
+shr x 63
+neg x
+div x 940474578521796575
+set a x
+rem b 8910526230819221312
+shr z 0
+neg x
+xor z 53
+rem z 0
+rem c -69
+neg y
+hex x
+mul y -5446136105277287737
+and z 1736199942500040422
+shr x 3
+neg a
+shr y 1
+neg a
+add c -5866952529100324811
+shr a 0
+mul c 3878206644504386493
+sub c 4294967295
+set c 46
+add b z
+shl x 32
+add x 5222225575523249847
+div z z
+add b -5452751829915428398
+mul b -47
+neg x
+and a 6413365212841304513
+and y 17
+mul c b
+add b 4294967295
+rem c -63
+mul c a
+add c -2265737744700485555
+print y
+set c -61
+and x -6147070357971214410
+rem b -269816188006862123
+and y -50
+and b -2800362065051184598
+set b -6964530981644459782
+add c -7151105832332852611
+print z
+shr c 32
+xor x 27
+add x 2
+div z -4782291270258173227
+div z -4001320357029459585
+shr b 63
+hex z
+and c z
+xor y -12
+mul z -781214742801570426
+set y -1268163685357878745
+print c
+rem a 8
+shl a 7
+sub c -3085228241057943640
+neg z
+mul x 7
+mul x y
+div b 0
+neg c
+div z 9223372036854775806
+rem b 91
+print z
+mode sat
+sub c y
+div z -21
+and b -2
+sub y 1844649315576293951
+add y 42
+and c -3709760441241063933
+set y 2
+add x -91
+set z -10
+set c z
+sub y -5180077917381956074
+rem b 31
+set c 63
+mul a 3037000500
+add a 5081708364352409888
+xor x z
+mul c 10
+hex b
+add x 12
+sub z c
+neg z
+add z b
+add c 2
+shr z 33
+mul y 4294967296
+add x -9223372036854775807
+neg b
+mul y 25
+mul b -6321384408554252327
+xor y 18
+add z 4294967296
+sub z x
+mode sat
+sub c 7138034946920541906
+print b
+and a -9223372036854775808
+xor a 2695523337541717844
+shl a 33
+and x 5616296354967623960
+add y -53
+set a -82
+mul x -1
+div x -9223372036854775807
+shl z 63
+set z -6341835410950548149
+neg x
+shr b 8
+set b 89
+set z -1175589913007149243
+shr a 32
+and a y
+shr z 63
+print b
+add x -36
+shr b 1
+neg c
+shl a 63
+print y
+mode wrap
+div y z
+sub x -62
+div x c
+mul x -3
+add y a
+sub y y
+set y -9223372036854775808
+mul z -7939048899228836573
+shr y 36
+set b x
+hex c
+print y
+print x
+set a -2
+rem a -2
+add c 4294967295
+add z -202547004246050661
+set z 6541362985847599713
+print b
+set a 4611686018427387904
+add a c
+xor b a
+set a -1
+neg z
+set x x
+sub y y
+print x
+mul y 36828446949439624
+hex x
+set a 3
+mul c -11
+mul y 64
+set y -2044128036387351458
+set x 2147483648
+print z
+set c c
+mul b -37
+shl y 1
+rem x b
+set y 90
+shl b 8
+neg y
+set a b
+shl c 8
+set b 5547556064150242052
+print z
+mode sat
+add b 11
+and c -95
+hex b
+print b
+shl c 8
+shr x 63
+print b
+shr c 0
+set c 4634823109437583828
+add a 4294967295
+xor x -952248383704485042
+add x -8692039432217315611
+print z
+mul z c
+xor c z
+sub y -7
+shl z 0
+and c 5496515029667904975
+neg z
+print y
+sub c z
+and z 4120388894548581558
+add y 9223372036854775806
+set c -36
+sub z 4294967296
+add y 34
+hex c
+set c -2
+mul c 83
+mul z -2
+set y z
+rem y 5980496883340846381
+shl y 31
+rem a -10
+sub y z
+rem c 2
+shr b 8
+and a b
+add b a
+hex z
+neg a
+sub c y
+xor y 19
+mul a a
+shl b 3
+shl b 33
+shr b 32
+shl c 0
+div a 5
+add x 688835138528571127
+print b
+set z -7968426492400079872
+hex a
+print z
+set a -3
+mul x -60
+xor x -1495918908210686152
+div x 0
+shl z 8
+print y
+xor c -9223372036854775807
+set x y
+hex a
+add z 85
+shr y 8
+print y
+sub z 3
+set c 10
+sub x c
+add y c
+shl y 1
+add c a
+sub b 64
+neg x
+set c 4294967295
+sub z 7025372030591031192
+xor c z
+sub c a
+sub c 6008053219801898702
+sub a 4294967295
+div a -61
+div z -100
+div a -8200804679297901801
+mul c z
+mul b 7083339561931136803
+print z
+set x 63
+set x 18
+xor z -1
+set z z
+add x y
+set b x
+and b -41
+set a 6467039715142862753
+div c 59
+print y
+mul z 5640354466279243144
+mul c x
+add z y
+print x
+add y a
+set a a
+shr b 31
+rem z b
+set c 3241367119111945339
+xor x 0
+div b c
+set a 5480040120812328124
+add y 4294967296
+neg x
+div z b
+mode trap
+mul z 2147483648
+add x -75
+add a -341610253331027425
+shl y 3
+set b 30
+sub x -3810867800223186964
+mul a 2147483648
+add z a
+print b
+div c -13
+add x b
+and z y
+sub c -4294967296
+shr b 38
+div b 4592726304777046452
+print a
+mul z 2046979772436173443
+print b
+and c 3037000499
+set y 9223372036854775807
+print a
+set c 81
+print b
+mode wrap
+print c
+print z
+neg c
+set z -61
+set y 4294967295
+hex y
+mul y 0
+print c
+and c 73
+shr y 31
+mul x c
+set a -8538079719843613287
+set b c
+neg a
+mul a 3
+hex c
+shl b 33
+mul a -2
+add x 99
+sub y -1497880002794735844
+set c 4
+set a -84
+add c 7653853187394045824
+and x 30
+sub c 44
+add y -4611686018427387904
+sub b 3313377551352767654
+mul a 45
+and z -47
+add c b
+hex b
+sub z -1680416575850642853
+div x a
+set x 66
+set b 28
+mul y 2880647498602311441
+set c y
+add a b
+print a
+rem b c
+mode trap
+shr a 31
+mul b -5556189110402099193
+neg b
+shr z 63
+add z c
+set b b
+xor a -76
+mul x a
+sub b 9223372036854775807
+mul y 4611686018427387904
+mul y b
+set y -9223372036854775807
+add y 2
+set b 3037000500
+shl b 0
+div a -3
+sub b -78
+set a 5115379517690495186
+shl z 1
+neg z
+add x 4177057195838914539
+div x a
+sub b -28
+and z -8075112604057666427
+print b
+neg x
+print b
+set y -4019772298551166198
+add a -18
+xor b 4813619415203018158
+set y -2003154681607457729
+hex b
+shl z 33
+mul b -9223372036854775807
+sub y z
+shl c 8
+and z y
+mul a z
+set a 43
+div a 59
+rem z z
+shl a 32
+set b 2202621065181356182
+mul b b
+mul c 1
+rem a a
+neg b
+xor b 4294967296
+print b
+neg y
+div b x
+shr c 19
+div c -4294967296
+set x -3
+add z z
+sub c x
+set c 829501564176678
+print c
+add b -32
+set c -3
+div y c
+div b 25
+mul a 4611686018427387904
+print c
+shl a 31
+mul b 84
+rem a 38
+div y -5471599539731100863
+div x 10
+rem b -2
+neg y
+add x 3037000499
+div y c
+hex z
+hex y
+print c
+set z 6
+mul c a
+xor z -9223372036854775807
+rem a 5
+add b 9223372036854775807
+rem y 8805403079761312205
+print b
+hex y
+set b -95
+add z 21
+hex b
+xor a -2454382232609732675
+hex a
+add x a
+mul b -7779501678246625483
+shr z 32
+set z 16
+set c b
+xor z a
+div y x
+sub y x
+print z
+hex b
+xor c -3
+xor c b
+print c
+add y 3044028133163791144
+hex b
+mul x a
+hex b
+neg b
+xor y b
+hex y
+div b -1
+add a 24
+xor a 2011285280963433766
+and c 1997376887686212952
+shr b 8
+sub z 3305754896542645843
+add b 9223372036854775807
+xor c -1243738446475645329
+mul y -24
+xor a 0
+neg x
+print z
+mode wrap
+set z 835827283912524906
+mul z -7411455624578393774
+set x -73
+div y y
+mul c z
+add x 5798256637905852893
+neg c
+set b 4294967295
+mul c -30
+add a -7
+and x 5419902511271050922
+add y 8418308910982153737
+add b -8936643660448259047
+rem b b
+shl b 8
+hex z
+neg y
+div c -76
+add a -10
+print z
+print y
+print x
+xor y -7215778640788311487
+print x
+mul z 6978085487525561736
+shl x 8
+shl a 31
+mul b z
+rem c -3481139117750613563
+print z
+shr z 32
+shl x 0
+set y -4294967296
+print y
+hex a
+print x
+add b x
+shl y 33
+hex c
+hex z
+add x 3330906045562436130
+rem y y
+xor z -3981214787087841700
+div y -6594045111049062897
+mul a x
+rem a -2
+mul c 5932868056205404406
+set c x
+neg x
+add a -23
+and z 10
+xor c 3037000500
+xor z 2147483648
+add c -1152097855417668118
+shl a 33
+neg c
+set x 47
+mul c 6635248268797488552
+print c
+add a a
+print z
+print c
+xor x 4387194488921937398
+and y c
+mul b a
+neg c
+and x z
+neg z
+xor x a
+rem x -64
+neg a
+sub c c
+print x
+xor z 1
+shl c 32
+mul y -9223372036854775807
+mul x c
+sub y 4294967295
+hex z
+shr a 37
+hex b
+mul y -4
+print y
+add b z
+print b
+mul b z
+xor x 7016034873062423141
+rem z -329287749380607158
+sub y -2
+mul c 10
+div x 5852867172326139653
+hex y
+rem a -718324097618976008
+mul z 3037000500
+and z 10
+set a 3464086226085373528
+mul y -6990443956954523695
+shr c 8
+shl z 0
+shr a 3
+rem x 8450217300796984269
+rem a -53
+add z -6862537672153234608
+mul c 0
+div z -4611686018427387904
+add z c
+rem y b
+mul a 2
+shl z 8
+print b
+mul y -30
+mul c 50
+neg c
+xor x y
+mul x 3
+add c 2360015262162506800
+xor z x
+sub y c
+div x -1003372994496470534
+print b
+set c 37
+mul x 7980742672807464252
+print b
+print x
+set c -24
+add x -7
+mode trap
+shr c 32
+add z 59
+print a
+set b 3037000499
+set c 3037000500
+hex z
+add x 9223372036854775806
+shr c 31
+rem x -7684184703010843418
+mode sat
+mul x a
+xor c -35316675991664213
+div x c
+mul y -6441948617868706010
+print z
+set y z
+and y -16
+set z -52
+print x
+mul a -1
+hex c
+set c -12
+div z 7801591083504648715
+print a
+xor c -8493199297024774010
+div x 30
+xor y -27
+mul a -2147483648
+sub x 2192392431463069020
+shl y 3
+div x 49
+print c
+set y 66
+set y -62
+print a
+set y 59
+print c
+shl b 63
+hex c
+xor y 60
+set c 97
+add x 4294967296
+add b 6674048919387379385
+add x c
+hex z
+sub z 2
+shr c 32
+mul c b
+set a y
+shl a 3
+mul x 7966295023235108252
+xor c 4294967296
+print a
+div a -10
+add c -6115578080910407196
+set b 3037000499
+mul a c
+print c
+mul z -97
+sub a 1236090539444594497
+mul b b
+neg c
+print z
+and a 9223372036854775806
+mul x -42
+print z
+add c 13
+mul a 15
+mul a -53
+shr y 33
+add z -8942109876985630355
+mul c -2
+neg a
+div c b
+sub y 32
+sub a 37
+print y
+sub b c
+add y a
+neg z
+add y -9223372036854775808
+and x z
+shl a 3
+xor c 2153379671358566311
+div a 10
+set c 9223372036854775806
+and a -27
+add y -7131969804558451535
+set y 4294967296
+xor c -8102384038335582512
+and a b
+mul b -4294967296
+shl a 1
+and z 84
+hex z
+sub a -53
+set x 9223372036854775806
+add y 4085654814446001448
+add x 56
+div x -1
+set c 1
+shr b 31
+hex y
+neg a
+div y 20
+shr x 3
+sub a z
+mul z x
+mul c c
+rem c 50
+xor x x
+mul y 1660573583248417326
+neg b
+sub b 1
+mul c -7039253255508538757
+and a 7626971178704871280
+add x b
+print x
+add x -45
+add y 28
+rem b 2095189470593925389
+set a 2
+set b -4611686018427387904
+set y -81
+mul x y
+set a x
+shr z 10
+rem z 3
+mul x 63
+rem x -7205173617286650901
+shl z 36
+hex y
+print b
+set x z
+set a 92
+shr z 11
+add c a
+shl a 1
+shl b 0
+sub c a
+print b
+xor x z
+neg a
+shr c 31
+div c 3037000500
+shr x 1
+add c b
+shl x 31
+shr x 3
+add a b
+mul c -47
+mul a b
+and c -4294967296
+and x 2
+print x
+hex c
+print z
+and c 2754952898061894401
+shl c 32
+add c a
+neg b
+sub c y
+mul x -9223372036854775808
+mul x 3
+print c
+and y x
+print z
+shl b 32
+div x 4294967296
+and y 10
+hex a
+set c a
+rem z 2589208852566041446
+print x
+print c
+set c -93
+mul c c
+div z 20
+set a y
+neg y
+xor b y
+shl x 0
+add y 3333768396547740724
+shr y 31
+mul a 6366476936715169094
+print x
+add x 42
+print b
+rem b 92
+hex y
+add z c
+print x
+mul x 46
+shl z 1
+hex z
+add y 83
+div z 4294967295
+add z 41
+set b 3037000500
+neg c
+add c z
+add c -2147483648
+rem z b
+mul b 1
+sub a 3037000499
+and x z
+print x
+add c z
+div c 41
+shr a 41
+shr z 3
+rem y -52
+mul z 4294967295
+shr b 33
+mul c b
+div z 73
+print y
+sub b 3037000499
+rem z b
+hex x
+print x
+mode sat
+xor x -4575159387701364070
+shl y 42
+mul x 4294967296
+print c
+set c 4766533773794479966
+and a 6966620942906880893
+mul c -83645560672299800
+neg b
+hex z
+rem z 0
+shr a 33
+shr a 0
+print y
+mul b x
+rem z a
+xor z c
+set a 8696208407953561797
+shl z 8
+and c 9223372036854775806
+div a 2
+xor y b
+xor b 10
+xor a x
+mul a 6216114452545365559
+shl z 63
+print a
+add z 10
+mul y -9223372036854775808
+add a a
+shl z 1
+print b
+add a -68
+set z 60
+add z 9223372036854775806
+rem c 7034940715284213128
+div c b
+shr z 13
+rem z z
+set x 62
+print x
+shr a 63
+mul a 5967074873750018349
+div y x
+set a a
+xor b -2225469801123756454
+mul a 2522597950163574096
+xor z x
+neg y
+set c 3037000500
+neg x
+add b 9223372036854775806
+add z c
+print c
+print a
+print b
+hex z
+set x 2417478844737982476
+mode sat
+rem z 0
+set c 1464148967551124407
+sub a 8800207989246469777
+shl y 41
+sub b -2147483648
+print x
+add a 1
+print x
+print y
+shl x 1
+add z 4908050194064631090
+set b -76
+print c
+sub x y
+set y -6452756677074723918
+neg y
+mul y 48
+neg z
+neg c
+shl x 0
+shl y 3
+rem a y
+mul z x
+shl c 63
+xor b 22
+xor x -27
+and b x
+add b 0
+add a y
+sub y y
+sub x c
+neg y
+shl a 3
+add x -1
+rem z a
+rem z 1
+add x 1646421950104528932
+print x
+xor y -9223372036854775808
+div y x
+mul x -717585133355587685
+shl x 31
+hex z
+rem z 36
+mul c b
+print c
+set z z
+neg b
+and b -15
+mul c -2939016156922588406
+xor a z
+div x -4611686018427387904
+add z 10
+neg z
+rem b -3930557626747293528
+hex y
+add c -93
+neg a
+set x 13
+sub x b
+xor c -2147483648
+set b -8999245794488899887
+sub a 1
+neg y
+set x -79
+add c 2825326482089564138
+and a x
+add x -3
+shr z 32
+div c -496030699269022995
+div y -1
+rem x z
+div z x
+neg a
+mul a x
+print b
+add c a
+neg z
+neg b
+print x
+set c 42
+print b
+div a 28
+mul b b
+div y -6992615700601094141
+div c 8525402413662841220
+mul x -66
+shl b 0
+xor z z
+shl a 8
+add x z
+set c -7179324097715492708
+mul z -77
+xor z 89
+add y c
+and a 4611686018427387904
+sub y -10
+rem a 2147483648
+shr a 0
+rem y 4294967295
+shl x 17
+print c
+rem c -1
+div y 100
+xor x -3
+xor a 95
+mul x y
+print z
+mul c -70
+add y -70
+print y
+rem a x
+mode wrap
+print a
+neg b
+shl a 33
+shr x 1
+mul a -65
+rem z 0
+print y
+mul a -9223372036854775807
+neg c
+sub a 18
+div c -22
+neg x
+set x 45
+shr a 63
+and a -4611686018427387904
+add a 39
+sub a 2
+print a
+hex a
+mul a 50
+mul b -9223372036854775808
+mul z -5344333821386339727
+rem z -23
+and b 5782115282797972847
+shl c 33
+mul z 54
+neg b
+mul c 89
+set c 2813086759252632047
+sub z a
+print c
+neg x
+add c -4294967296
+sub z y
+set z -2147483648
+and x -4423013651687423608
+sub y 4
+div b -4618075020814983922
+div y 4434180314591229062
+print x
+set z -87
+print c
+neg x
+set b -33
+shl a 31
+shr x 3
+hex z
+shr y 3
+neg b
+print y
+add x -10
+print b
+neg x
+shl a 3
+neg x
+print x
+shl x 8
+set z 4294967296
+add a 4611686018427387904
+sub y b
+print x
+neg a
+print b
+add a 49
+and a 1
+print z
+print y
+add y -93
+shl y 63
+hex z
+set c 2
+and z -1
+add y 50
+set b 3037000499
+rem z 92
+set y a
+shr z 63
+neg z
+mul x y
+sub c -91
+shl c 63
+mul z 4259133949498809343
+set z -27
+neg y
+div b 398435689119217803
+mul c -62
+shl b 0
+mul a y
+set y 2147483648
+neg x
+neg b
+shr c 1
+rem y -3
+set b 11
+mul z 71
+mul z -9223372036854775807
+mul b -26
+print x
+add z 3037000500
+add y -7142054822207427266
+hex b
+shl b 31
+xor z z
+mul y -1
+xor x 4611686018427387904
+print a
+shl x 33
+div c c
+mul a 3037000499
+sub z a
+print a
+add b z
+mul b 13
+div b 282662222273698380
+hex y
+print z
+xor a -81
+and c -9
+shl c 63
+sub x 1903022174769210210
+print b
+xor b c
+neg c
+set b 39
+set b z
+add c 0
+add z x
+add a x
+add z x
+shr c 58
+shl z 63
+shr b 41
+rem a x
+print a
+div z 7573882220943841847
+add b -2493087244116338790
+print b
+print z
+xor z c
+sub y 4294967296
+shl b 6
+neg x
+neg b
+shr c 8
+neg c
+shl y 0
+add c 80
+shl x 0
+div x -2147483648
+shl y 32
+print c
+xor z 7026887907170730376
+set z 1
+sub x 95
+print a
+neg z
+print a
+add y -50
+print x
+set z 8277767295759702000
+xor b 3
+div y 45
+rem z 1765797681955205014
+print x
+div z 24
+add a 52
+set y -76
+shl b 32
+sub z a
+set a y
+sub b 6509332428931385467
+add z z
+sub c -9223372036854775808
+xor c -62
+shl b 39
+xor c 3
+set a 7064486742245156205
+mul c c
+hex a
+print b
+hex x
+hex a
+xor z 6817379462428227079
+add x 38
+mul y -46
+shl z 1
+add c 7667636199128506150

@@ -1,0 +1,9 @@
+cursor 29 3 visible wrap
+bells 0
+history 0
+screen
+|        a       b       c    d|
+|    1        2               3|
+|             a               b|
+|                             z|
+styles

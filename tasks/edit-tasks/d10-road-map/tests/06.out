@@ -1,0 +1,26 @@
+error: road b a exists
+error: same town
+5: a > b
+no route
+no route
+5: b > a
+no route
+5: b > a
+5: a > b
+5: a > b
+error: no road a z
+error: no road z y
+error: no road a a
+regions 1: 2/a
+7: a > b
+no route
+7: a > b
+error: no road a b
+3: load > limit
+no route
+limit=3
+none
+no route
+4: none > toll
+no route
+regions 6: 1/a 1/b 1/limit 1/load 1/none 1/toll

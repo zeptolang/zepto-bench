@@ -1,0 +1,20 @@
+road Oslo Bergen 460
+road Oslo Hamar 120 toll
+road Hamar Bergen 340
+road Oslo Voss 350
+road Voss Bergen 110 toll
+town Svalbard
+route Oslo Bergen
+route Oslo Bergen 0
+close Oslo Bergen
+route Bergen Oslo 1
+route Bergen Oslo 0
+near Voss 400
+road Hamar Lom 200
+critical
+regions
+network
+open Bergen Oslo
+open Bergen Oslo
+remove Lom Voss
+route Oslo Svalbard

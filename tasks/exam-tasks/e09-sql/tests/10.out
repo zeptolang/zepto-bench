@@ -1,0 +1,352 @@
+query 1
+?|n1|val|v3
+5|1|a_b|7
+5|1|red|5
+5|1|50%|4
+5|2|axb|23
+(4 rows)
+query 2
+c0|c1|c2
+8|redred|redred
+NULL|red|red
+NULL|red|red
+5|red|red
+11|red|red
+(5 rows)
+query 3
+n0|c1|c2|c
+NULL|-36|NULL|it's
+(1 rows)
+query 4
+n0|c1|?
+8|NULL|-9
+8|NULL|-9
+8|NULL|-9
+(3 rows)
+query 5
+b|?|?
+axb|axb|-1
+(1 rows)
+query 6
+?|?|?
+(0 rows)
+query 7
+?|n1|?
+7|NULL|NULL
+(1 rows)
+query 8
+?|c1|?|?
+0|9|Green|-7
+0|9|Green|-7
+0|9|Green|-7
+0|9|Green|-7
+(4 rows)
+query 9
+?|n1|n2
+(0 rows)
+query 10
+val|?|c2|?
+(0 rows)
+query 11
+?
+(0 rows)
+query 12
+val
+NULL
+NULL
+NULL
+(3 rows)
+query 13
+id|a|c
+(0 rows)
+query 14
+n0
+0
+(1 rows)
+query 15
+?
+7
+7
+7
+7
+7
+7
+(6 rows)
+query 16
+k|n1
+(0 rows)
+query 17
+?
+NULL
+(1 rows)
+query 18
+?|id|c2
+(0 rows)
+query 19
+n0
+9
+NULL
+(2 rows)
+query 20
+val|c1
+1|-9
+2|-9
+3|-9
+4|-9
+5|-9
+6|-9
+7|-9
+8|-9
+(8 rows)
+query 21
+val|v1|?
+(0 rows)
+query 22
+id|a|b|val
+(0 rows)
+query 23
+n0|?
+axb|15
+(1 rows)
+query 24
+c|c1|?
+(0 rows)
+query 25
+n0|c1|id|c3
+axb|4|1|10
+a b|4|2|10
+(2 rows)
+query 26
+error: ambiguous column id
+query 27
+val|c1
+blue|blue
+Green|Green
+9|9
+10|10
+10|10
+NULL|NULL
+(6 rows)
+query 28
+error: ambiguous column a
+query 29
+id|a|c|id|a|b|val
+1|NULL|NULL|10|1|axb|11
+2|6|NULL|16|2|a b|9
+9|7|NULL|15|9|a b|-3
+(3 rows)
+query 30
+id|a|b|val
+15|9|a b|-3
+2|9|50%|NULL
+(2 rows)
+query 31
+?|?|c2
+(0 rows)
+query 32
+error: ambiguous column c
+query 33
+?|c1
+NULL|NULL
+8|10
+-6|5
+NULL|-3
+NULL|NULL
+2|12
+(6 rows)
+query 34
+n0
+(0 rows)
+query 35
+val|v1|?|?
+(0 rows)
+query 36
+n0|b
+8|NULL
+8|a b
+(2 rows)
+query 37
+c0
+(0 rows)
+query 38
+n0|c1
+8|7
+10|7
+11|7
+(3 rows)
+query 39
+id|a|b|val|id|a|b|val|id|a|c
+(0 rows)
+query 40
+c0
+NULL
+NULL
+(2 rows)
+query 41
+val|n1
+(0 rows)
+query 42
+?
+(0 rows)
+query 43
+id|?|val|c3
+15|4|24|-3
+5|4|NULL|-3
+7|4|NULL|-3
+(3 rows)
+query 44
+c0|?
+(0 rows)
+query 45
+?|val
+(0 rows)
+query 46
+?|val|sku
+(0 rows)
+query 47
+n0|?|?
+1|10|NULL
+1|4|a b
+1|5|NULL
+(3 rows)
+query 48
+n0|?|?
+(0 rows)
+query 49
+val
+NULL
+NULL
+NULL
+NULL
+NULL
+(5 rows)
+query 50
+sku|val|k|b
+NULL|NULL|6|NULL
+NULL|NULL|6|10
+red|12|3|red
+Green|10|0|NULL
+Red|-2|-1|Red
+redred|NULL|NULL|NULL
+(6 rows)
+query 51
+sku|val|k|b|sku|val|k|b
+redred|NULL|NULL|NULL|NULL|NULL|NULL|NULL
+(1 rows)
+query 52
+?|n1
+(0 rows)
+query 53
+val|c
+NULL|10
+(1 rows)
+query 54
+?|val
+(0 rows)
+query 55
+?
+(0 rows)
+query 56
+c0
+-9
+-9
+(2 rows)
+query 57
+id|a|b|val|id|a|c|id|a|c
+16|2|a b|9|2|6|NULL|NULL|NULL|NULL
+(1 rows)
+query 58
+n0|c1|b|n3
+NULL|NULL|NULL|0
+NULL|NULL|NULL|NULL
+10|10|10|-3
+(3 rows)
+query 59
+n0|val
+(0 rows)
+query 60
+val|c1
+(0 rows)
+query 61
+n0|?|n2|n3
+12|redred|12|5
+11|redred|11|5
+10|redred|10|5
+(3 rows)
+query 62
+?|?|?|n3
+(0 rows)
+query 63
+k|n1|val
+(0 rows)
+query 64
+n0|b
+324|NULL
+289|Red
+256|a b
+225|a b
+(4 rows)
+query 65
+?|sku|?|sku
+(0 rows)
+query 66
+c0
+(0 rows)
+query 67
+c0|c1|?
+(0 rows)
+query 68
+c0
+(0 rows)
+query 69
+id|a|c
+1|NULL|NULL
+2|6|NULL
+3|NULL|NULL
+4|3|9
+(4 rows)
+query 70
+?|c1|?
+-2|12|9
+(1 rows)
+query 71
+id|a|b|val
+4|0|axb|12
+(1 rows)
+query 72
+c0|n1
+(0 rows)
+query 73
+val
+(0 rows)
+query 74
+n0|?|?
+7|3|9
+7|10|blue
+7|12|10
+7|7|NULL
+7|11|NULL
+7|NULL|10
+(6 rows)
+query 75
+val|c1|?
+(0 rows)
+query 76
+?|?
+1|1
+2|2
+(2 rows)
+query 77
+n0|val
+(0 rows)
+query 78
+b
+10
+red
+(2 rows)
+query 79
+n0
+(0 rows)
+query 80
+n0|k|k|n3
+(0 rows)

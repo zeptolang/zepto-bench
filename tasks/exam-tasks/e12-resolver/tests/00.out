@@ -1,0 +1,27 @@
+ok 3
++ app 1.0.0
++ log 1.1.0
++ net 0.3.5
+app 1.0.0 by project (1.1.0 available)
+log 1.1.0 by app (2.0.0 available)
+net 0.3.5 by app (0.4.1 available)
+ok 3
+ok 3
+ok 3
+ok 4
+~ app 1.0.0 -> 1.1.0
++ fmt 3.0.0
+~ log 1.1.0 -> 1.2.0
+~ net 0.3.5 -> 0.4.2
+ok 4
+app 1.1.0 by -
+fmt 3.0.0 by log
+log 1.2.0 by app (2.0.0 available)
+net 0.4.2 by app
+ok 2
+- app 1.1.0
+- fmt 3.0.0
+~ log 1.2.0 -> 2.0.0
+conflict net
+error: log 2.0.0 exists
+error: no log 7.0.0

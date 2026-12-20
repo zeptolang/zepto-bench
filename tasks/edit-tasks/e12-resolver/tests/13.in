@@ -1,0 +1,385 @@
+publish a29 0.3.1 q11?@^1.4.2||~3.3.4 a19@>=1.1.0,<2.1.2
+publish lib28 0.1.0
+publish lib28 3.0.3-beta.1 a29@>=0.0.0||~0.3.1 a24?@*,!=3.3.0
+publish lib28 0.3.1 a29?@^0.3.1
+publish lib28 1.1.4 q12?@>=0.0.0 z_10@*
+publish lib28 1.1.4-rc.1 a19?@^2.1.2 lib5@~2.0.2 lib16@^1.0.0-beta.2
+publish lib28 1.2.2-alpha.1 a20@*,!=1.2.2 a29@^0.3.1 lib2?@^1.1.1-rc.0
+publish lib28 0.3.2-rc.1 a19?@>1.0.0,<1.1.2 z_6@*,!=1.4.1||^1.2.1
+publish lib28 0.2.3 z_22?@^3.0.1
+publish lib28 2.0.3 q12@>=2.0.4
+publish lib28 1.0.0-alpha.0 lib26?@>=1.4.0
+publish lib27 2.3.2-alpha.10 lib26@*,!=2.4.0 z_9@>=1.0.2||^0.4.2-alpha.10 a29@*,!=0.3.1
+publish lib27 2.4.0 lib18@~1.0.3
+publish lib27 1.0.4-beta.0 lib28@>=2.0.3 z_21?@>=3.1.0,<3.2.3
+publish lib27 3.2.0 q12?@^2.3.4
+publish lib27 0.0.1 a7?@~3.0.2 q12@* a29@~0.3.1
+publish lib26 0.2.0 a29?@^0.3.1 lib2?@~3.3.3
+publish lib26 1.0.3 z_14?@* z_22?@*
+publish lib26 1.0.3-rc.0 lib28@>=0.0.0||>1.1.4-rc.1,<3.0.3-beta.1 a29?@>=0.3.1,<=0.3.1
+publish lib26 2.3.3 lib28@*,!=1.1.0||* a4@>=1.3.4-alpha.0 lib2?@~1.2.0
+publish lib26 1.1.2 lib28@>=0.3.2-rc.1,<=0.3.2-rc.1 lib27@>=2.3.2-alpha.10 a29?@>0.3.1,<0.3.1||<0.3.1 q23?@^0.0.1-rc.1
+publish lib26 0.0.4 lib28?@>0.2.3,<=0.3.1 lib27@^3.2.0||*
+publish lib26 3.2.0 lib28?@~0.3.1 z_21@>1.0.1,<=1.4.2-beta.1
+publish lib26 1.2.1 z_22?@* lib28?@*,!=0.2.3
+publish lib26 3.0.2 lib27?@^2.3.2-alpha.10 lib16?@*,!=1.2.3||>=0.0.0
+publish lib26 1.1.3 a29@^0.3.1||>0.3.1,<=0.3.1 z_10?@>=0.0.0 a7@>=0.0.0
+publish q25 2.2.1 lib27?@<3.2.0 lib26@>=0.0.0
+publish q25 2.2.2
+publish q25 2.2.0 lib13?@>=0.0.0||^1.0.1
+publish q25 0.1.2
+publish q25 0.4.3-beta.10 a29@>0.3.1 lib28@>0.3.2-rc.1 lib27?@*,!=3.2.0
+publish q25 1.1.2-rc.0 lib26?@^3.0.2 lib13?@>=0.0.0-alpha.1,<=3.1.2 q8?@>0.2.2,<2.1.2
+publish q25 1.3.4 q0?@^0.3.4-beta.10||* lib26?@>=0.0.0
+publish q25 3.4.2 lib1@^1.1.2 a19?@~1.4.2
+publish q25 1.0.3 z_14?@^1.1.2
+publish a24 1.0.4
+publish a24 1.1.2 z_21?@~3.3.0
+publish a24 0.0.1
+publish a24 3.0.1 q25@*
+publish a24 2.0.2 q25?@^0.1.3||*,!=2.2.1 a29@~0.3.1
+publish a24 2.0.1
+publish a24 3.2.2 lib28?@*||>=0.0.0 z_21?@>=0.0.3||>=1.2.3,<1.3.2 lib26@>2.3.3,<3.2.0 z_22?@*,!=2.4.4
+publish a24 2.3.4-beta.10 lib27?@<=1.0.4-beta.0 z_21@*||*,!=2.3.4-alpha.10 lib28@>=1.1.4
+publish a24 1.3.3 lib28@* q25?@^1.2.3
+publish a24 1.3.0-alpha.10 lib26@>1.0.3,<1.2.1 lib28@*||~2.0.3 z_22@>=0.0.0 q11?@*,!=1.0.0-alpha.0 a19?@*,!=0.3.1
+publish q23 1.3.2
+publish q23 2.1.3 z_9?@*,!=1.1.0||>=0.0.0
+publish z_22 1.3.1-beta.2
+publish z_22 1.3.1 q25@* z_6?@^1.4.4||>=1.1.2-rc.0,<2.1.0 a29?@*,!=1.4.1 lib27?@>0.3.3-rc.0,<2.3.2-alpha.10
+publish z_22 2.4.0
+publish z_22 2.4.1-beta.10 q25?@>=0.0.0||>0.1.2,<=1.1.2-rc.0
+publish z_22 0.2.4 lib28@>=0.3.2-rc.1,<=3.0.3-beta.1 a29@>=0.0.0||>=2.1.4
+publish z_22 0.2.2 lib1@>=0.2.4-rc.0 q25?@>0.1.2,<1.1.2-rc.0 z_9?@>=0.0.0
+publish z_22 0.2.1 a15?@>=0.2.0,<=1.0.4 lib28@>=3.0.3-beta.1||~1.1.0
+publish z_21 1.3.3
+publish z_21 2.3.3 lib27@*,!=0.0.1||* a24@>=0.0.0||>=0.0.0 q25@*,!=1.3.4
+publish z_21 0.0.3
+publish z_21 0.0.4
+publish z_21 2.3.0
+publish a20 0.2.0 lib27?@>=2.3.2-alpha.10
+publish a20 1.4.0 lib13?@^2.2.3
+publish a20 1.4.4 z_22@>=0.2.1,<3.1.1 a15?@*
+publish a20 1.2.1
+publish a19 1.1.0
+publish a19 3.0.2 lib16?@^3.0.2
+publish a19 1.1.3 z_22?@*,!=0.1.2 lib28@^1.2.2-alpha.1 lib27?@<1.0.4-beta.0
+publish a19 1.0.3-rc.1 z_22?@*,!=2.4.0||^0.2.2 q11?@*,!=2.3.4-beta.10
+publish a19 3.4.2 a4@>=0.0.0 a24@*,!=1.3.0-alpha.10||<1.0.4 q25@* a3?@*,!=3.4.0
+publish a19 2.1.1 q25@*
+publish lib18 1.1.4 lib28@^0.2.3||*
+publish lib18 3.2.4-alpha.0
+publish lib18 0.4.4 q25?@^0.2.2 a29@^1.0.4 z_6?@^0.2.3||!=1.2.2-alpha.0 lib2?@>=1.2.2-rc.10,<=1.4.4-beta.1||~1.3.2
+publish lib18 0.4.2 lib13?@>=1.0.1
+publish lib17 2.1.2 z_21?@>0.0.4,<2.3.0 lib28?@^1.1.4 z_22@*,!=2.4.0 q25?@>=0.4.3-beta.10,<=2.2.0||^1.0.3
+publish lib17 1.3.3 a3@^1.4.4
+publish lib17 1.2.3
+publish lib16 1.2.2 lib28?@>1.0.0-alpha.0,<=3.0.3-beta.1 q23?@>1.3.3||*,!=2.0.0 lib18?@=2.3.1
+publish lib16 1.0.3 lib27?@>=1.0.4-beta.0,<2.3.2-alpha.10
+publish a15 1.2.4 a19@>=1.3.1,<=3.0.2||* a20@>0.0.4 lib17@>=1.2.3 z_9?@*,!=2.1.2-alpha.2
+publish a15 1.0.0 z_22?@=0.2.1 q11@<1.1.2
+publish a15 0.3.3-beta.0 lib28?@~1.1.4-rc.1
+publish a15 1.0.3-beta.1 lib28@!=3.0.3-beta.1 a24@~2.3.4-beta.10 z_22@>=1.3.1
+publish a15 3.3.1 lib18@* a19@*,!=1.1.0 z_21?@<2.3.3
+publish a15 1.0.3 lib28?@^0.3.2-rc.1 q12?@>0.0.3,<=2.3.1
+publish a15 2.1.1 z_6?@^1.2.3
+publish a15 1.2.3
+publish a15 1.0.0-beta.2 a20?@>1.2.1,<=1.2.1
+publish z_14 3.4.4 q25?@*,!=0.1.2 lib16@>=1.2.2
+publish z_14 0.4.1-rc.1 lib27@*,!=2.4.0
+publish z_14 1.1.2-alpha.0
+publish lib13 3.3.0 z_9?@>1.2.2,<=1.2.3||>1.3.3-alpha.2,<2.1.3-alpha.1
+publish lib13 3.3.1
+publish lib13 1.0.3 lib27?@^3.2.0 z_21?@<=2.3.0||* a20?@~0.2.0||>=0.2.3 q23?@<=2.1.3
+publish lib13 1.1.2-beta.1
+publish lib13 2.2.1-rc.10 q25?@^2.2.0 lib17?@>1.2.3,<=1.3.3||>1.3.3,<2.4.3-alpha.1 a19@>=0.0.0
+publish lib13 0.0.1-beta.10 a15@>=1.0.3-beta.1||* a20@>=0.0.0 lib27?@<1.2.3 q8?@^3.1.0-beta.2
+publish lib13 3.0.0 q23?@>=2.0.2||^2.1.3
+publish lib13 3.1.3 z_21?@*
+publish q12 1.2.1 q25?@~2.2.2 lib1@>=3.2.4||>=2.1.3,<3.4.3 lib17?@^2.1.2
+publish q11 1.2.4-beta.1 a24@=1.3.0-alpha.10 lib17?@=1.2.3||>3.2.1 a19@*,!=3.0.2||*
+publish z_10 1.2.1
+publish z_10 1.3.4 q23?@* lib28@>=0.0.0||>=0.0.0 lib26?@>2.3.3,<=3.4.2 lib17?@^1.2.0-rc.1||>=0.0.0 q8?@>=0.1.4,<=3.2.2
+publish z_9 1.1.2-alpha.2 lib27@=2.2.0||<1.0.4-beta.0 lib17?@^1.3.3||~1.2.3 a20?@>=0.0.0
+publish z_9 3.2.1 lib18?@>=0.4.2,<0.4.2 a20@>=2.3.1 lib13?@* a3?@~1.0.1||^3.1.1 a7?@>=1.3.4-alpha.0,<=1.4.0-beta.2
+publish q8 3.1.4 z_9?@>=1.1.2-alpha.2,<1.1.2-alpha.2 z_21@* lib28?@^2.0.3||>1.1.4,<=1.2.1-beta.10
+publish q8 0.0.3 lib13?@^3.1.3||* lib27@*,!=2.4.0 a20@*,!=1.4.0||>0.2.0
+publish q8 2.3.4 lib28?@~0.3.2 z_22?@>=0.2.1||=2.4.1-beta.10
+publish q8 2.4.3
+publish q8 2.2.1 lib16@>1.2.2,<1.2.2 z_22?@~0.2.4
+publish q8 3.3.3 a24@~2.2.1 lib2@*
+publish q8 2.1.3 lib17@*,!=2.1.2
+publish a7 2.3.2 z_9?@^1.1.2-alpha.2||^1.1.2-alpha.2 a29@* lib18@*,!=0.4.2 z_21?@>=0.0.4
+publish a7 1.1.2
+publish a7 0.0.1-rc.0 a29?@^0.3.1 lib28@*,!=1.2.2-alpha.1
+publish a7 2.2.3 a15@>1.0.0-beta.2,<1.2.4||^1.2.3 lib28?@* q8?@~3.1.4
+publish a7 3.3.0 z_10@>=1.2.1,<1.3.4 lib27?@>=2.4.0 a3?@^2.2.4
+publish a7 3.4.4 q23@>1.3.2,<=1.3.2
+publish a7 1.0.0 a15?@>1.0.0-beta.2,<=1.0.3
+publish a7 0.4.2-rc.2 a20@>=0.0.0
+publish a7 0.2.3-alpha.10 z_9?@>1.1.2-alpha.2 lib26?@>0.2.0,<=1.1.3 lib17@*,!=1.2.1-beta.1
+publish a7 2.2.2-beta.0
+publish z_6 0.0.0 lib27@>=0.0.0 z_10?@~1.3.4 lib26?@^1.1.1-rc.1
+publish z_6 0.2.3 z_9?@>=1.1.2-alpha.2,<3.2.1 lib16?@~1.0.3
+publish z_6 3.4.0 lib27@*||^3.2.0 a15@>=0.0.0 a19@>=0.0.0
+publish lib5 3.1.1 lib28?@>1.1.4,<=1.2.4 z_9@>1.1.2-alpha.2,<=3.2.1||^1.3.1 a7@>=0.0.0
+publish lib5 0.4.2 z_9@>=0.0.0 lib18@>=0.0.0||>=0.0.0 q23@>=1.3.2
+publish lib5 1.0.0-alpha.1 lib13?@*||>=1.4.0,<=3.0.0
+publish lib5 2.4.1
+publish lib5 2.2.3 z_6?@* z_22@*
+publish lib5 0.4.4 q23?@^1.3.2
+publish lib5 2.1.0 q8?@>=3.1.4
+publish a4 2.1.1 lib17@~2.1.2
+publish a4 0.2.3 lib17?@>1.2.3,<=1.2.3 a29?@*||>=0.3.1
+publish a4 3.0.4 z_9?@<=3.2.1 q23?@^1.3.2 z_14@^3.4.4
+publish a4 0.0.2 lib28@* a19?@*,!=0.4.4||>1.0.3-rc.1,<=1.1.3
+publish a4 0.4.3
+publish a3 3.1.2 a29?@* a20@>=0.0.0 lib26@^0.2.0 lib16?@<=1.0.3||*,!=1.2.2
+publish a3 1.0.1 z_22@>=0.2.2||*,!=0.2.2
+publish a3 1.0.2 q8@^3.3.3||>=0.0.0 q23?@<=2.1.3||~2.1.3 lib28@<=0.1.4||>=0.2.3,<1.0.0-alpha.0
+publish a3 1.0.4 a19?@^1.1.0 z_22@>=2.2.4
+publish a3 0.1.1
+publish a3 2.2.0 lib28@*||*
+publish lib2 3.1.2 lib26@* z_9@*,!=3.4.3
+publish lib2 1.3.4-rc.10
+publish lib2 1.0.2 q12@^1.2.1 lib18@~0.4.2 a15@<=1.0.0||>2.0.2
+publish lib2 2.2.1-rc.1 a4@>=0.4.3,<=3.0.2 lib28@>=0.0.0
+publish lib2 0.1.3 a15?@* z_9?@^3.2.1||>=1.1.2-alpha.2,<1.1.3 lib27@>=3.2.0||*,!=2.4.0 q11?@*||^1.2.4-beta.1
+publish lib2 1.1.0 q25@>=0.0.0 a24@*
+publish lib2 0.1.2-rc.10 lib16?@>=1.0.3,<1.2.2
+publish lib2 3.4.2 a15?@^1.0.0 a19?@~2.1.1
+publish lib2 3.4.3 q11@^1.2.4-beta.1
+publish lib1 2.3.1 lib5@*,!=2.4.1||~0.4.2 a29@>=0.3.1
+publish lib1 2.2.1 lib17?@^2.3.1 a3?@>=0.0.0 lib28?@*,!=1.1.4-rc.1
+publish lib1 1.3.0 q12@>=0.0.0 a20@>=1.4.4 a3@>=1.0.2
+publish lib1 1.2.0 q12@>1.2.1,<1.3.2
+publish lib1 1.4.1 a19@* lib18@>=1.1.4||*
+publish lib1 1.4.2 a19?@^3.0.2 lib17@>0.1.1,<2.1.2 q12@*,!=1.2.1
+publish lib1 1.3.4
+publish lib1 1.0.0 z_6@* a7@>=0.2.3-alpha.10,<=2.2.3
+publish lib1 3.3.3 z_22?@~0.2.1
+publish q0 2.4.4
+publish q0 3.2.4 z_21?@~2.3.3 a29@>0.3.1,<=0.3.1
+publish q0 0.0.1-rc.1 a20@>=0.0.0||^1.2.1 a24@>=0.0.0
+publish q0 1.1.3 a29?@>=0.0.0 z_14?@^3.4.4
+require q11 >=1.2.4-beta.1
+require q12 >=0.0.0
+require a3 >=0.1.1
+require lib5 <=2.2.3
+require q8 *
+resolve
+list
+yank lib27 2.4.0
+resolve
+publish lib27 1.1.3-rc.2 lib28@>=0.0.0 lib17@>=1.2.3,<2.1.2 a3@*,!=3.1.2||>=1.0.1 q23?@>=0.0.0
+resolve
+yank z_22 2.4.1-beta.10
+require lib2 >=3.4.2
+resolve
+require q8 >=0.0.3
+publish a24 2.0.0 q25@>=2.2.0,<=2.2.2 a29?@*,!=0.3.1
+publish lib16 1.0.4-alpha.10 lib18?@>=3.0.1
+resolve
+list
+require q0 *
+drop a3
+resolve
+list
+publish q0 2.4.1
+require q0 *
+require q8 ~0.0.3
+resolve
+require q8 >=3.4.4||*
+resolve
+list
+yank q23 1.3.2
+upgrade
+publish lib26 1.4.2
+upgrade
+list
+publish z_14 0.3.1
+require lib13 >=1.0.3
+publish z_22 0.3.4 a24?@^1.0.2 lib26@=1.4.2||>1.2.1,<3.0.2 z_14@^1.1.2-alpha.0
+resolve
+require lib13 >=0.0.1-beta.10
+require q0 >=0.0.0
+drop a4
+yank q12 1.2.1
+resolve
+publish a29 1.1.0 lib27@^0.0.1-beta.0 z_14?@>0.3.1,<0.4.1-rc.1||=3.4.4 z_22?@>=0.2.2,<1.3.1||>0.2.4,<1.3.1
+yank lib5 1.0.0-alpha.1
+resolve
+list
+publish a24 1.2.2-alpha.10 a4?@>=0.0.0 lib5?@>=0.4.2,<=3.3.4||^2.2.3
+drop z_6
+publish q25 2.2.3-rc.0 lib26?@~1.4.2 lib28@^1.1.4||>1.2.2-alpha.1,<2.0.3 a29@>=0.0.0
+publish lib18 2.0.2 z_6?@*
+upgrade
+publish z_14 2.1.4-rc.10 z_22@>=0.2.2 lib27?@>=2.4.0,<2.4.0 a19?@>=2.1.1,<=3.0.2
+yank lib2 1.3.4-rc.10
+require q11 >=0.0.0
+upgrade
+publish lib17 1.2.3-beta.2 lib5@>=0.0.0||>=1.0.0-alpha.1,<=1.0.1 a20?@<=1.4.0||>=0.2.0,<0.2.0
+resolve
+drop z_6
+resolve
+yank lib27 2.4.0
+yank a29 1.1.0
+upgrade
+publish q8 3.4.1 z_10@<1.3.4
+publish a24 1.0.1 lib28?@>=0.3.1 lib27?@>=2.4.0||>=2.4.0,<=3.2.0
+yank lib13 1.0.3
+yank a15 1.2.3
+resolve
+yank q23 1.3.2
+require a4 *,!=0.4.3
+resolve
+list
+require a4 ^2.1.1
+publish lib18 3.0.1 z_22?@>=0.2.4 q25@^0.1.2||* lib26?@^2.3.4
+resolve
+drop a3
+yank a29 0.3.1
+publish lib28 3.0.1 q12?@>=1.2.1,<=1.2.1 a29?@~0.3.1||*,!=1.4.0 a3?@>=1.1.3,<=3.1.2 a24?@>=1.1.2
+upgrade
+drop a4
+publish q8 1.4.3 q25@*
+yank z_6 3.0.1-beta.10
+resolve
+yank z_22 1.3.1-beta.2
+publish q25 0.0.1 lib27?@<=2.4.0 lib28?@*,!=1.1.4
+publish z_10 2.0.2
+upgrade
+publish q11 0.1.3-rc.10 lib17?@^1.2.3 lib16?@>=1.0.3,<1.2.2||^1.0.4-alpha.10 a19?@*,!=3.0.2
+require lib13 >=0.0.1-beta.10,<3.0.0
+publish a19 1.0.2 a4?@~1.3.1||>=1.2.2,<=3.0.4
+yank a4 2.1.1
+resolve
+list
+publish q23 1.2.1 q0?@>=0.0.0||*,!=2.4.4 a24@>1.3.3 lib28@>=0.0.0||^1.0.0-alpha.0 a19?@>1.1.3,<2.1.1
+resolve
+require q0 *,!=1.1.3||>=0.0.0
+publish lib17 1.4.2 z_21@!=1.0.1 a29@~1.1.0 lib28?@^1.1.4-rc.1
+drop lib13
+publish q23 3.1.1 lib26@>=0.0.0||* lib27?@>2.4.0
+resolve
+list
+yank z_21 1.3.3
+publish z_6 0.0.3 a15?@^1.0.3 q12?@>=0.4.4,<=1.2.1
+publish lib13 2.2.0-rc.10 z_21?@^0.0.4 lib18?@>=0.4.2,<3.0.1
+resolve
+drop lib2
+publish lib18 1.1.0
+drop lib5
+publish q12 2.3.2 z_21@>=0.0.0 z_22@>0.2.1,<1.0.1
+upgrade
+publish a3 3.2.2 a15?@>=0.0.0
+yank z_21 1.3.3
+resolve
+drop q11
+yank lib18 1.1.4
+upgrade
+publish a4 1.0.4 q23@*,!=2.1.3
+resolve
+publish a15 0.4.2
+drop q0
+upgrade
+list
+publish a4 1.0.2 lib16@>=1.0.4-alpha.10 lib17@>=1.2.3-beta.2||>=0.0.0 z_22@^0.2.1||^0.1.0
+publish q25 3.3.4-beta.1 q8@*||>=0.0.0 lib27@^1.0.4-beta.0 lib28?@^0.3.1||*,!=1.2.2-alpha.1
+publish z_6 0.2.3-rc.2 lib26?@>=0.0.0 lib2?@<1.0.2
+resolve
+yank lib27 2.4.0
+publish lib28 2.1.0
+publish q0 2.3.0 a15?@>1.0.3,<=1.2.3
+resolve
+require q0 *,!=2.4.1
+publish a4 0.4.4-alpha.1 a29@>=0.3.1
+drop a4
+resolve
+drop z_14
+publish a20 0.0.3 a29@>1.4.4,<=3.4.1
+drop lib2
+yank lib17 1.2.3
+resolve
+list
+drop q12
+publish a19 2.4.0 z_21@>=1.3.3 a24@^3.0.1
+resolve
+require z_10 >1.2.1,<=2.0.2
+require z_14 <0.4.1-rc.1
+resolve
+list
+publish lib27 0.0.0 q11@* q8?@*,!=1.4.4||>=0.0.0
+yank lib16 1.2.2
+resolve
+drop a7
+publish a3 2.1.2
+resolve
+publish q8 1.3.1
+upgrade
+list
+publish z_22 1.0.0 q11?@>0.1.3-rc.10,<0.1.3-rc.10||^0.1.3-rc.10
+drop z_10
+resolve
+publish a7 0.1.2 a20@~3.0.4 q25?@* z_6?@>1.0.1,<=2.2.4 z_10?@^1.3.3||>1.1.1
+resolve
+publish z_21 3.1.2 z_22@* lib2?@>=0.1.2-rc.10,<=3.1.2
+resolve
+publish lib27 2.0.2-alpha.10 lib28?@>1.0.0-alpha.0,<1.2.2-alpha.1||* z_21?@~2.3.0
+upgrade
+yank a19 1.1.0
+require q0 *
+upgrade
+list
+yank a7 0.2.3-alpha.10
+drop z_10
+yank a7 0.1.2
+publish lib18 3.3.2 a19@^1.1.0||* z_22?@^0.2.4
+resolve
+list
+publish a3 3.2.0 lib13@=1.1.2-beta.1 a4?@>=1.0.4
+publish lib16 3.0.0 a7?@^0.1.2||^1.0.0
+yank q23 2.1.3
+yank a15 2.1.1
+resolve
+publish lib27 1.0.2-rc.0 q8@*,!=0.4.2-beta.2
+yank a20 1.4.4
+require q12 ~1.2.1
+publish a7 1.1.1 lib27@*,!=2.3.2-alpha.10||<=3.2.0 q25?@*
+resolve
+yank a15 1.0.0
+publish a24 2.1.2-beta.2 lib5@=2.1.0
+upgrade
+require q12 ~2.3.2
+resolve
+drop lib5
+publish lib5 2.3.3 a15?@~1.0.0||>1.0.0 a24@^1.3.2||>=1.0.1,<1.3.3
+publish a3 2.2.1 q23@>=1.3.2 q11?@~1.4.1 z_9?@>=1.1.2-alpha.2,<=3.2.1||^1.1.2-alpha.2
+resolve
+require a7 ~2.4.2
+publish lib17 3.0.4 a29@*,!=1.1.0||*,!=0.3.1 lib28?@*,!=0.3.1||>0.1.0,<0.1.0 lib26@*
+require z_6 ~0.2.3-rc.2
+resolve
+publish lib2 2.3.0 a3@<1.0.4||*,!=2.2.0 z_10?@>=2.0.2
+resolve
+publish q25 3.2.4-beta.10 a29?@* lib28@>2.0.3,<=3.0.3-beta.1
+yank z_6 0.2.3
+resolve
+publish lib28 3.4.3 z_21@>=2.3.3
+resolve
+yank z_9 1.1.2-alpha.2
+require q12 *
+upgrade
+require q11 >=0.0.0
+require lib2 >=0.1.2-rc.10
+resolve
+list
+yank a3 1.0.2
+yank lib17 1.2.3-beta.2
+require lib1 >=0.3.0,<=1.4.1||>=1.3.4
+resolve
+list
+require lib5 *
+drop lib1
+resolve
